@@ -8,10 +8,28 @@ out.mkdir(exist_ok=True)
 with sync_playwright() as p:
     chrome = shutil.which('google-chrome') or shutil.which('chromium')
     browser = p.chromium.launch(executable_path=chrome, headless=True, args=['--no-sandbox']) if chrome else p.chromium.launch(headless=True)
+    # Opening overlay must pause the initial month until it finishes.
+    intro=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='no-preference')
+    intro_errors=[]
+    intro.on('pageerror',lambda e:intro_errors.append(str(e)))
+    intro.goto((root/'index.html').as_uri(),wait_until='load')
+    intro.locator('[data-ink-intro]').wait_for(state='attached')
+    assert intro.evaluate("!playing && index===0")
+    intro.wait_for_timeout(1000)
+    intro.screenshot(path=str(out/'00-ink-intro.png'),animations='disabled')
+    intro.locator('[data-ink-intro]').wait_for(state='detached',timeout=7000)
+    assert intro.evaluate("playing && index===0 && !document.querySelector('main').inert")
+    assert not intro_errors, intro_errors
+    intro.close()
+    reduced_intro=browser.new_page(reduced_motion='reduce')
+    reduced_intro.goto((root/'index.html').as_uri(),wait_until='load')
+    assert reduced_intro.locator('[data-ink-intro]').count()==0
+    assert reduced_intro.evaluate("playing")
+    reduced_intro.close()
     page = browser.new_page(viewport={'width':1440,'height':1000}, device_scale_factor=1)
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
-    page.goto((root/'index.html').as_uri(),wait_until='load')
+    page.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
     page.evaluate("setPlaying(false)")
     page.evaluate("focus('E004',true)")
     assert page.locator('#detail .detail-title').inner_text()=='永安建制'
@@ -386,7 +404,7 @@ with sync_playwright() as p:
     for width,height in ((320,667),(390,844),(768,1024),(1024,768),(1440,1000),(1920,1080)):
         visual=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
         visual.on('pageerror',lambda e:errors.append(str(e)))
-        visual.goto((root/'index.html').as_uri(),wait_until='load')
+        visual.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
         visual.evaluate("setPlaying(false);focus('E001',true)")
         def fits(selector):
             assert visual.locator(selector).evaluate("""e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.width>0}"""), (width,selector)
@@ -449,7 +467,7 @@ with sync_playwright() as p:
     # 34 motion scenes: check actual transition/animation start events, not declarations.
     m=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='no-preference')
     m.on('pageerror',lambda e:errors.append(str(e)))
-    m.goto((root/'index.html').as_uri(),wait_until='load')
+    m.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
     m.evaluate("""() => {
       setPlaying(false); window.motionEvents=[];
       for(const name of ['transitionrun','animationstart'])document.addEventListener(name,e=>motionEvents.push({el:e.target,kind:name,prop:e.propertyName||e.animationName,pseudo:e.pseudoElement||''}),true);
