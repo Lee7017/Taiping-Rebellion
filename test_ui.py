@@ -281,7 +281,7 @@ with sync_playwright() as p:
     assert not page.locator('#slReader .sl-cited-target:visible').count()
     # Verify that the merged map filter cannot collide with the map attribution.
     page.evaluate("document.getElementById('sourceLibrary').close();EventSidebar.setOpen(false)")
-    for width in (320,390,600,768,900,1024,1440):
+    for width in (280,320,360,390,430,600,768,900,1024,1440):
         page.set_viewport_size({'width':width,'height':844})
         page.evaluate("EventSidebar.setOpen(false)")
         page.locator('#showUndetermined').wait_for(state='visible')
@@ -290,6 +290,13 @@ with sync_playwright() as p:
                 b=e.querySelector('.legend-dock').getBoundingClientRect();
           return a.right<=b.left||b.right<=a.left||a.bottom<=b.top||b.bottom<=a.top;
         }"""), width
+        if width<=900:
+            assert page.locator('.map-panel').evaluate("""e=>{
+              const p=e.getBoundingClientRect(), l=e.querySelector('.legend-dock').getBoundingClientRect(),
+                    c=e.querySelector('.map-caption').getBoundingClientRect();
+              return Math.abs(l.top-p.top-8)<1 && Math.abs(l.left-p.left-8)<1 &&
+                     Math.abs(c.top-l.top)<1 && Math.abs(p.right-c.right-8)<1;
+            }"""), width
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()
