@@ -1118,12 +1118,15 @@ main.chronicle-closed{--left-width:0px}
 @media(max-width:900px){.event-sidebar .detail-head{gap:6px}.event-sidebar .detail-kicker{padding:3px 5px}.event-sidebar .detail-title{font-size:20px}}
 
 
-/* Event citations: lightweight entry under the relevant fact or narrative. */
-.sl-citation-link{display:flex;align-items:center;gap:7px;width:100%;min-height:28px;margin:3px 0 0;padding:2px 0;border:0;border-radius:0;background:transparent;color:var(--muted);font-size:var(--fs-1);line-height:1.4;text-align:left;cursor:pointer}
-.sl-citation-link::before{content:'';flex:1;min-width:12px;border-top:1px dashed currentColor;opacity:.55}
-.sl-citation-link:hover,.sl-citation-link:focus-visible{color:var(--red);background:transparent}
-.sl-citation-link:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-.sl-citation-link>span{flex:none}
+/* Inline citation: the existing text is the trigger, with no extra row. */
+.sl-citation-link{
+  display:inline;color:inherit;cursor:pointer;
+  text-decoration-line:underline;text-decoration-style:dashed;
+  text-decoration-color:var(--muted);text-decoration-thickness:1px;
+  text-underline-offset:3px;text-decoration-skip-ink:none;
+}
+.sl-citation-link:hover,.sl-citation-link:focus-visible{ text-decoration-color:var(--red); }
+.sl-citation-link:focus-visible{outline:1px solid var(--gold);outline-offset:2px;border-radius:2px}
 .sl-event-remarks{margin-top:var(--s3);border:0;background:transparent;padding:0}
 .sl-event-remarks .sl-event-note{margin:0;padding:0;color:var(--muted);font-size:var(--fs-1);line-height:1.7}
 #slCitationDialog{width:min(560px,calc(100% - 28px));max-width:calc(100% - 28px);height:fit-content;max-height:calc(100dvh - 32px);padding:0;background:var(--card)}
@@ -1139,7 +1142,7 @@ main.chronicle-closed{--left-width:0px}
 .sl-citation-scroll .sl-event-note{color:var(--muted);font-size:var(--fs-1);line-height:1.7}
 .sl-citation-scroll .sl-event-attribution{display:flex;justify-content:flex-end;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
 .sl-citation-scroll .sl-event-attribution button{min-height:32px;padding:4px 10px;font-size:var(--fs-2)}
-@media(max-width:600px){#slCitationDialog{width:calc(100% - 20px);max-width:calc(100% - 20px);max-height:calc(100dvh - 24px)}.sl-citation-scroll{padding:4px 14px 14px}.sl-citation-link{min-height:36px}}
+@media(max-width:600px){#slCitationDialog{width:calc(100% - 20px);max-width:calc(100% - 20px);max-height:calc(100dvh - 24px)}.sl-citation-scroll{padding:4px 14px 14px}}
 
 
 /* A cited passage is located as one original + translation card. */
