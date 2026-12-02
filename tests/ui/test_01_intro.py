@@ -25,27 +25,13 @@ def test_intro(browser, root, out, width, height):
             }
             return sum;
         }""")
-    intro.clock.run_for(40)
-    intro.clock.fast_forward(120)
-    assert glyph_alpha()==[0]*28, width
-    intro.clock.fast_forward(230)
-    early=glyph_alpha()
-    assert early[0]>0 and early[1]>0 and early[7:]==[0]*21, (width,early)
-    intro.screenshot(path=str(out/f'00-ink-early-{width}.png'),animations='disabled')
-    intro.clock.fast_forward(470)
-    middle=glyph_alpha()
-    assert all(middle[i]>=early[i] for i in range(28)), (width,middle,early)
-    assert middle[7]>0 and middle[14]>0 and middle[27]==0, (width,middle)
-    intro.screenshot(path=str(out/f'00-ink-reveal-{width}.png'),animations='disabled')
-    import base64
-    preview=base64.b64encode(intro.screenshot(type='jpeg',quality=68,animations='disabled')).decode('ascii')
-    for off in range(0,len(preview),2000):
-        print(f'INK_GROWTH_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
-    intro.clock.fast_forward(930)
+    # The very first frame must contain all 28 completed glyphs.
     full=glyph_alpha()
-    assert all(v>0 for v in full) and all(0<early[i]<full[i] for i in (0,1)), (width,full,early)
-    assert all(v<=f for v,f in zip(middle,full)), (width,middle,full)
-    print(f'Glyph alpha {width}: early={early}; middle={middle}; full={full}',flush=True)
+    assert all(v>0 for v in full), (width,full)
+    intro.clock.run_for(40)
+    assert glyph_alpha()==full, (width,'entrance animation is not permitted')
+    intro.clock.fast_forward(1000)
+    assert glyph_alpha()==full, (width,'the first second must remain still')
     assert intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(16, 16, 16)'
     stats=intro.locator('[data-ink-intro] canvas').evaluate("""c=>{
         const w=c.width,h=c.height,cell=Math.min(w/7.1,h/10.1);
@@ -95,14 +81,25 @@ def test_intro(browser, root, out, width, height):
     for off in range(0,len(preview),2000):
         print(f'INK_REVIEW_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
     print(f'Ink intro {width}x{height}: {stats}',flush=True)
-    intro.clock.fast_forward(240)
-    assert glyph_alpha()==full, (width,'hold must be completely still')
-    intro.clock.fast_forward(520)
+    # Compare complete screenshots, not just glyph opacity. The paper, ink and
+    # foil must all be identical throughout the static hold.
+    still_image=intro.screenshot(animations='disabled')
+    intro.clock.fast_forward(1000)
+    assert glyph_alpha()==full, (width,'the hold must be completely still')
+    assert intro.screenshot(animations='disabled')==still_image, (width,'surface moved during hold')
+    intro.clock.fast_forward(300)
+    assert intro.locator('[data-ink-intro] canvas').evaluate("e=>getComputedStyle(e).filter")!='none'
+    intro.clock.fast_forward(300)
     fading=glyph_alpha()
     assert 0<sum(fading)<sum(full)*.85, (width,fading,full)
     assert 0<float(intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).opacity"))<1
     intro.screenshot(path=str(out/f'00-ink-retreat-{width}.png'),animations='disabled')
-    intro.clock.fast_forward(650)
+    preview=base64.b64encode(intro.screenshot(type='jpeg',quality=68,animations='disabled')).decode('ascii')
+    for off in range(0,len(preview),2000):
+        print(f'INK_EXIT_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
+    intro.clock.fast_forward(310)
+    assert sum(glyph_alpha())==0, (width,'all calligraphy must be gone before the overlay is removed')
+    intro.clock.fast_forward(200)
     intro.locator('[data-ink-intro]').wait_for(state='detached',timeout=7000)
     assert intro.evaluate("playing && index===0 && !document.querySelector('main').inert")
     assert not intro_errors, intro_errors
