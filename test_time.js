@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),T=require('./time.js'),fs=require('node:fs');
 const p=(year,precision,extra={})=>({year,precision,...extra});
-const t=(type,start,end=null,other={})=>({type,start,end,calendar:'gregorian',certainty:'certain',originalText:'',conversionBasis:'',...other});
+const t=(type,start,end=null,other={})=>({type,start,end,calendar:'gregorian',certainty:'certain',originalText:'',notes:'',...other});
 const bounds=(point,lo,hi)=>assert.deepEqual(T.bounds(point),{lo,hi});
 bounds(p(1853,'year'),'1853-01-01','1853-12-31');
 bounds(p(1853,'half',{halfYear:'first'}),'1853-01-01','1853-06-30');
@@ -17,5 +17,5 @@ let d=t('duration',p(1853,'month',{month:5}),p(1855,'month',{month:5}));assert(T
 assert.throws(()=>T.validateTime(t('duration',p(1855,'year'),p(1853,'year'))));
 for(let type of ['before','after','unknown']){let x=t(type,type==='unknown'?null:p(1853,'year'));assert(T.validateTime(x));assert.equal(T.windowOf(x),null);}
 let approx=t('instant',p(1853,'year'),null,{certainty:'approximate'});assert.equal(T.visual(approx),'estimated');assert.equal(T.windowOf(approx).startMonth,'1853-01');assert.equal(T.windowOf(approx).endMonth,'1853-12');
-let lunar=t('instant',null,null,{calendar:'lunar',originalText:'咸丰三年冬'});assert(T.validateTime(lunar));assert.equal(T.windowOf(lunar),null);lunar.start=p(1854,'month',{month:1});assert.throws(()=>T.validateTime(lunar));lunar.conversionBasis='测试：此处仅为程序测试，不作为史料';assert(T.validateTime(lunar));
-let data=JSON.parse(fs.readFileSync(__dirname+'/events.json','utf8'));assert.equal(data.schemaVersion,4);data.events.forEach(e=>T.validateTime(e.time));assert.equal(new Set(data.events.map(e=>e.id)).size,data.events.length);console.log('全部时间模型断言通过；数据库 '+data.events.length+' 条记录。');
+let lunar=t('instant',null,null,{calendar:'lunar',originalText:'咸丰三年冬'});assert(T.validateTime(lunar));assert.equal(T.windowOf(lunar),null);lunar.start=p(1854,'month',{month:1});assert.throws(()=>T.validateTime(lunar));lunar.notes='测试：此处仅为程序测试，不作为史料';assert(T.validateTime(lunar));
+let data=JSON.parse(fs.readFileSync(__dirname+'/events.json','utf8'));assert.equal(data.schemaVersion,5);data.events.forEach(e=>T.validateTime(e.time));assert.equal(new Set(data.events.map(e=>e.id)).size,data.events.length);console.log('全部时间模型断言通过；数据库 '+data.events.length+' 条记录。');

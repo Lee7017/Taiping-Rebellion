@@ -1,6 +1,6 @@
 # 山河纪事 · 太平天国历史地图
 
-1851 年 1 月至 1864 年 11 月的历史事件地图、时间轴和史料库。当前数据库包含 306 条事件、131 个地点、177 个史料来源及 148 段原文。
+1851 年 1 月至 1864 年 11 月的历史事件地图、时间轴和史料库。当前包含 306 条事件、131 个地点、107 个人物姓名、10 种势力、217 个史料来源、306 段原文和 333 条段落引用。
 
 ## 使用
 
@@ -8,30 +8,32 @@
 - 自动播放固定每月 3 秒，跳过无变化月份；通过时间尺或年月下拉框跳转。
 - 全景、主线、人物志三个视角，地图分类筛选及月份未定开关。
 - 点击地图事件或事件列表打开详情；点击带虚线下划线的正文打开史料原文及译文；查看馆藏定位到相应段落。
-- 事件和史料可在资料库编辑；浏览器保存当前格式的数据，JSON 导入导出仅支持当前结构。将需要提交的完整导出保存为 events.json，再执行 python3 sync_json.py 同步派生文件。浏览器内的修改不会自动写回 GitHub。
+- 事件和史料可在资料库编辑；浏览器保存当前格式的数据，JSON 导入导出仅支持当前结构。将需要提交的完整导出保存为 events.json，再执行 python3 sync_json.py 同步 data.js。浏览器修改不会自动写回 GitHub。
 
-## 数据文件
+## 数据模型
 
-events.json 是唯一完整的默认数据库（schemaVersion: 4）。data.js 是它的离线运行镜像，不需要网络请求。不要单独修改派生文件。
+events.json 是唯一正式数据库（schemaVersion: 5），data.js 是自动生成的浏览器镜像。period 为时间轴范围配置。
 
-| 集合 | 内容 |
+| 集合 | 主要字段 |
 | --- | --- |
-| events | 事件及时间、人物、主线、引用 |
-| places | 历史地点、经纬度、现代地名及别名 |
-| categories | 事件分类 |
-| storylines | 统一历史脉络（事件通过 storylineIds 多选关联） |
-| sources | 史料来源 |
-| passages | 原文与白话译文 |
-| books | 书籍、卷章和来源关系（运行时由来源构建） |
-| period | 时间轴范围 |
+| events | id, title, time, placeId, categoryId, storylineIds, participants, factionIds, mainlineRelation, before, event, after, references, relatedEventIds, sequence, notes |
+| places | id, name, modernName, longitude, latitude, locationNote, aliases（可选） |
+| categories | id, name, color |
+| storylines | id, name, description |
+| persons | id, name |
+| factions | id, name |
+| documents | id, title, author, category, language |
+| chapters | id, documentId, title, sequence |
+| sources | id, chapterId, edition, url, rights, isComplete, notes；可选 label、editionAuthor、sourceCategory、sourceLanguage（仅在版本特有时保存） |
+| passages | id, sourceId, locator, originalText, modernChinese, kind, notes |
 
-sources.json、passages.json、books.json、source-library.json、mainline-index.json、person-index.json 为同步生成的独立数据和索引。
+事件人物关联 participants 使用 personId，可选 role；历史脉络及势力均通过 ID 多选关联。事件标签实时计算。references 只接受 passageId、supports、claim 及可选 personIds；没有原文不能建立引用。引用经原文段落查来源、卷章及文献；未收录原文的文献可以保留在目录，但不算事件证据。收录状态由段落是否存在及人工确认的 isComplete 计算。
 
-时间结构包含 originalText、calendar、type、certainty、start、end、conversionBasis。时间端点以年、月、日等精度表示；单次、持续、区间、无界和未换算的时间均由 time.js 处理。非公历已换算日期需要换算依据。日期不确定不能当作持续事件。
+时间包含 originalText、calendar、type、certainty、start、end、notes；非公历已换算日期需要换算依据。保留原始纪年、日期精度和不确定区间，不得将不确定发生时间当作持续事件。
 
-史料通过 passageId 引用段落，通过 sourceId 关联来源。原文只在段落库保存一份。史料库允许合并导入当前格式的独立 JSON，或导入 TXT/Markdown 原文，需核对来源、文字及权利。
+史料来源数据来自 research/source-audit-20261202 研究分支，原文、译文及引用范围保留。研究报告见 source-audit-20261202.md 和 source-audit-unresolved-20261202.md；这些报告包含研究过程与尚未解决的问题，不是运行数据。原文存在不代表全部史实已独立核证。
 
-collect_public_sources.py 仅用于获取公共领域网页候选段落，需人工核对后才可入库；运行 python3 collect_public_sources.py --help 查看选项。
+史料库可以导出或合并导入含 schemaVersion、documents、chapters、sources、passages 的 JSON，或导入 TXT/Markdown。collect_public_sources.py 生成待人工核对的公共领域网页候选段落，默认读取 events.json。
 
 ## 地图
 

@@ -59,7 +59,7 @@ with sync_playwright() as p:
     page.keyboard.press('Escape')
     assert not popup.is_visible()
     page.evaluate("focus('E002',true)")
-    assert page.locator('#detail [data-sl-field]').count()==0
+    assert page.locator('#detail [data-sl-field="event"]').count()==1
     assert page.locator('#detail .sl-event-fold').count()==0
     page.evaluate("focus('CULT_010',true)")
     assert page.locator('#detail .scene [data-sl-field="before"]').count()==1
@@ -91,10 +91,33 @@ with sync_playwright() as p:
     page.screenshot(path=str(out/'04-jintian-translation.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
     # Current-format database: validate, persist, reload and round-trip imports.
-    assert page.evaluate("validate(data) && data.schemaVersion===4")
+    assert page.evaluate("validate(data) && data.schemaVersion===5")
+    assert page.evaluate("data.events.length===306 && Object.keys(data.passages).length===306 && data.events.reduce((n,e)=>n+e.references.length,0)===333")
+    assert page.evaluate("Object.keys(data.persons).length===107 && Object.keys(data.factions).length===10 && Object.keys(data.documents).length===176 && Object.keys(data.chapters).length===214")
+    assert page.evaluate("data.events.every(e=>e.references.length>0 && e.references.every(r=>Object.keys(r).every(k=>['passageId','supports','claim','personIds'].includes(k)) && data.passages[r.passageId].originalText.trim()))")
+    assert page.evaluate("""() => {
+      const d=clone(data);d.events[0].references=[{sourceId:'Q401',supports:['event'],claim:'测试'}];
+      try{validate(d);return false}catch(e){return true}
+    }""")
+    assert page.evaluate("""() => {
+      const d=clone(data);d.passages[d.events[0].references[0].passageId].originalText='';
+      try{validate(d);return false}catch(e){return true}
+    }""")
+    assert page.evaluate("""() => {
+      const d=clone(data);const incoming={schemaVersion:5,documents:d.documents,chapters:d.chapters,sources:d.sources,passages:d.passages};
+      return AtlasSources.merge(d,incoming).addedS===0
+    }""")
     assert page.evaluate("Object.keys(data.storylines).length===37 && data.events.every(e=>e.storylineIds.length&&e.storylineIds.every(id=>data.storylines[id]))")
     page.evaluate("openEditor('E148')")
     assert page.locator('#edStorylines').evaluate("(e)=>Array.from(e.selectedOptions,o=>o.value)") == page.evaluate("getEvent('E148').storylineIds")
+    assert page.evaluate("""() => Array.from(document.getElementById('slCitationSource').options).filter(o=>o.value).every(o=>Object.values(data.passages).some(p=>p.sourceId===o.value))""")
+    page.locator('#slCitationSource').select_option('J48')
+    page.locator('#slCitationPassage').select_option('')
+    page.once('dialog',lambda d:d.accept())
+    before=page.evaluate("JSON.stringify(sourceUI.readEvent())")
+    page.locator('#slCitationAdd').click()
+    assert page.evaluate("JSON.stringify(sourceUI.readEvent())")==before
+    page.screenshot(path=str(out/'19-reference-editor.png'),full_page=True,animations='disabled')
     page.locator('#editor [data-close="editor"]').first.click()
     page.evaluate("openLibrary()")
     page.locator('#libThread').select_option('rise')
@@ -103,7 +126,7 @@ with sync_playwright() as p:
     page.locator('#library [data-close="library"]').first.click()
     assert page.evaluate("JSON.stringify(data.events)===JSON.stringify(ATLAS_DATA.events)")
     assert page.evaluate("""() => {
-      const d=clone(data);d.schemaVersion=3;
+      const d=clone(data);d.schemaVersion=4;
       try{validate(d);return false}catch(e){return true}
     }""")
     assert page.evaluate("""() => {
@@ -148,17 +171,17 @@ with sync_playwright() as p:
     popup.locator('[data-sl-citation-close]').click()
     assert '其他参考文献' not in detail.inner_text()
     assert '参考文献（' not in detail.inner_text()
-    assert page.evaluate("Object.values(data.books).filter(b=>b.title==='清史稿').length")==1
-    assert page.evaluate("data.books['book-qing'].chapters.v475.sourceIds.length")>=2
-    assert page.evaluate("getEvent('E008').citations.some(c=>c.sourceId==='TY_TAO_HU')")
+    assert page.evaluate("Object.values(data.documents).filter(b=>b.title==='清史稿').length")==1
+    assert page.evaluate("AtlasSources.documentView(data,'book-qing').chapters['book-qing/v475'].sourceIds.length")>=2
+    assert page.evaluate("getEvent('E008').references.some(c=>data.passages[c.passageId].sourceId==='TY_TAO_HU')")
     page.evaluate("sourceUI.open()")
     assert page.locator('#slDirectory').is_visible() and not page.locator('#slDetail').is_visible()
     page.locator('#slQuery').fill('清史稿')
     page.screenshot(path=str(out/'06-source-directory.png'),full_page=True,animations='disabled')
     page.locator('[data-book="book-qing"]').click()
     assert not page.locator('#slDirectory').is_visible() and page.locator('#slDetail').is_visible()
-    page.locator('#slChapter').select_option('v475')
-    assert '惟洪秀全' not in page.locator('#slReader').inner_text()
+    page.locator('#slChapter').select_option('book-qing/v475')
+    assert page.locator('#slReader [data-passage-id]').count()>0
     assert '白话译文' in page.locator('#slReader').inner_text()
     page.screenshot(path=str(out/'07-source-reader.png'),full_page=True,animations='disabled')
     page.locator('[data-tab="events"]').click()
@@ -169,8 +192,14 @@ with sync_playwright() as p:
     page.locator('#slBack').click()
     assert page.locator('#slQuery').input_value()=='清史稿'
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('Q401')")
-    assert page.locator('#slChapter').input_value()=='v401'
+    assert page.locator('#slChapter').input_value()=='book-qing/v401'
     assert '狡悍為諸賊冠' in page.locator('#slReader').inner_text()
+    page.locator('[data-tab="info"]').click()
+    page.locator('[data-edit-source="Q401"]').click()
+    assert page.locator('#sf_title').input_value()=='清史稿'
+    assert page.locator('#sf_chapterId').input_value()=='book-qing/v401'
+    page.screenshot(path=str(out/'20-source-editor.png'),full_page=True,animations='disabled')
+    page.locator('#slSourceEditor [data-close="slSourceEditor"]').last.click()
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('C_HAIGUO')")
     page.locator('[data-tab="events"]').click()
     assert '海国图志' in page.locator('#slReader').inner_text()
@@ -193,7 +222,7 @@ with sync_playwright() as p:
     page.locator('#showUndetermined').click()
     assert page.locator('#mapMarkers .month-undetermined').count()>0
     assert page.evaluate("getEvent('QG_002').time.start.month===10&&getEvent('QG_002').time.start.day===11")
-    assert page.evaluate("Object.keys(data.sources).every(id=>data.events.some(e=>e.sources.includes(id)||e.citations.some(c=>c.sourceId===id)||(e.personReferences||[]).some(r=>r.sourceId===id)))")
+    assert page.evaluate("data.events.every(e=>e.references.length&&e.references.every(r=>data.passages[r.passageId].originalText.trim()))")
     page.screenshot(path=str(out/'09-map-undetermined-visible.png'),full_page=True,animations='disabled')
     page.evaluate("changeMode('all');focus('E001',true)")
     assert page.locator('main > aside').count()==1
@@ -268,10 +297,10 @@ with sync_playwright() as p:
     popup.locator('[data-sl-citation-close]').click()
     # Locate a late passage in a long chapter, including when several source IDs share a chapter.
     page.evaluate("""() => {
-      const e=getEvent('E004'), c=e.citations[0], p=data.passages[c.passageId];
+      const e=getEvent('E004'), c=e.references[0], p=data.passages[c.passageId];
       for(let i=0;i<30;i++){const id='ui-test-'+i;data.passages[id]={...p,id,originalText:'测试段落 '+i+' '+p.originalText}}
       const id='ui-test-last';data.passages[id]={...p,id,originalText:'最后定位测试 '+p.originalText};
-      e.citations=[{...c,passageId:id}];focus(e.id,true)
+      e.references=[{...c,passageId:id}];focus(e.id,true)
     }""")
     page.locator('#detail [data-sl-field="event"]').click()
     popup.locator('[data-sl-open]').first.click()
