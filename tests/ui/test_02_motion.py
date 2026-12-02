@@ -1,0 +1,120 @@
+"""Atlas browser regression tests."""
+import json
+import pytest
+
+def test_motion(browser, root, out, errors, settle_page):
+    m=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='no-preference')
+    m.on('pageerror',lambda e:errors.append(str(e)))
+    m.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
+    m.evaluate("""() => {
+      setPlaying(false); window.motionEvents=[];
+      for(const name of ['transitionrun','animationstart'])document.addEventListener(name,e=>motionEvents.push({el:e.target,kind:name,prop:e.propertyName||e.animationName,pseudo:e.pseudoElement||''}),true);
+      const original=Element.prototype.animate;
+      Element.prototype.animate=function(frames,options){
+        motionEvents.push({el:this,kind:'waapi',prop:Object.keys(frames[0]).join(','),pseudo:''});
+        return original.call(this,frames,options);
+      }
+    }""")
+    passed=[]
+    def settle(): settle_page(m)
+    def clear(): m.evaluate("motionEvents.length=0")
+    def observed(name,selector,prop,pseudo=''):
+        m.wait_for_function("""([s,p,q])=>motionEvents.some(e=>e.el.matches?.(s)&&e.prop.split(',').includes(p)&&e.pseudo===q)""",arg=[selector,prop,pseudo],timeout=3500)
+        passed.append(name)
+        print(f'Motion {len(passed)}/34: {name}', flush=True)
+    def act(name,selector,prop,fn,pseudo=''):
+        settle();clear();fn();observed(name,selector,prop,pseudo)
+    def click(selector): m.locator(selector).click()
+    def key(k): m.keyboard.press(k)
+    # Base controls (5)
+    m.mouse.move(500,200)
+    act('button hover','#manageToggle','background-color',lambda:m.locator('#manageToggle').hover())
+    settle();clear()
+    m.mouse.down()
+    observed('button press','#manageToggle','scale')
+    m.mouse.up();key('Escape');settle()
+    m.evaluate("sourceUI.open()");settle()
+    m.mouse.move(15,15)
+    act('card hover','.sl-book-card','box-shadow',lambda:m.locator('.sl-book-card').first.hover())
+    m.evaluate("document.activeElement.blur()");settle()
+    act('field focus','#slQuery','box-shadow',lambda:m.evaluate("document.getElementById('slQuery').focus()"))
+    m.evaluate("document.getElementById('sourceLibrary').close();focus('E004',true)");settle()
+    m.mouse.move(500,100)
+    act('citation hover','.sl-citation-link','background-color',lambda:m.locator('#detail [data-sl-field="event"]').hover())
+    # Menus (8)
+    act('lens enter','#lensPop','opacity',lambda:click('#lensTrigger'))
+    act('submenu enter','#lensL2','opacity',lambda:click('[data-lens="people"]'))
+    settle();clear();key('Escape')
+    observed('lens exit','#lensPop','opacity')
+    observed('submenu exit','#lensL2','opacity')
+    m.screenshot(path=str(out/'motion-lens-exit.png'))
+    settle()
+    act('manage enter','#manageActions','opacity',lambda:click('#manageToggle'))
+    act('manage exit','#manageActions','opacity',lambda:key('Escape'))
+    m.evaluate("sourceUI.open()");settle()
+    act('source manage enter','.sl-menu-pop','opacity',lambda:click('#slDirectory .sl-book-menu summary'))
+    act('source manage exit','.sl-menu-pop','opacity',lambda:click('#slDirectory .sl-book-menu summary'))
+    m.evaluate("document.getElementById('sourceLibrary').close()");settle()
+    # Sidebar (7): desktop grid both ways; mobile drawer and scrim; page navigation both ways.
+    m.evaluate("EventSidebar.setOpen(true)");settle();clear()
+    m.evaluate("EventSidebar.setOpen(false)")
+    observed('desktop sidebar close','main','grid-template-columns')
+    settle();clear();m.evaluate("EventSidebar.setOpen(true)")
+    # Reopening must run the same transition. Count this together as one bidirectional scene.
+    m.wait_for_function("motionEvents.some(e=>e.el.matches('main')&&e.prop==='grid-template-columns')")
+    settle()
+    m.evaluate("EventSidebar.showList({open:true})");settle()
+    act('list to detail','#eventDetailPage','atlas-page-in',lambda:m.evaluate("focus('E001',true)"))
+    act('detail to list','#eventListPage','atlas-page-in',lambda:click('#eventBack'))
+    m.set_viewport_size({'width':390,'height':844});settle()
+    clear();m.evaluate("EventSidebar.setOpen(true)")
+    observed('mobile drawer enter','#chronicleSidebar','translate')
+    observed('mobile scrim enter','main','opacity','::after')
+    settle();clear();m.evaluate("EventSidebar.setOpen(false)")
+    observed('mobile drawer exit','#chronicleSidebar','translate')
+    observed('mobile scrim exit','main','opacity','::after')
+    m.screenshot(path=str(out/'motion-drawer-exit.png'))
+    settle()
+    # Dialog and backdrop (4).
+    clear();m.evaluate("openLibrary()")
+    observed('dialog enter','#library','opacity')
+    observed('backdrop enter','#library','opacity','::backdrop')
+    settle();clear();m.evaluate("document.getElementById('library').close()")
+    observed('dialog exit','#library','opacity')
+    observed('backdrop exit','#library','opacity','::backdrop')
+    m.screenshot(path=str(out/'motion-dialog-exit.png'))
+    settle()
+    # Source reader (4).
+    m.set_viewport_size({'width':1440,'height':1000});settle()
+    m.evaluate("sourceUI.open()");settle()
+    m.locator('#slQuery').fill('清史稿')
+    act('document to reader','#slDetail','atlas-page-in',lambda:click('[data-book="book-qing"]'))
+    act('reader tab','.sl-book-pages','atlas-page-in',lambda:click('[data-tab="info"]'))
+    act('reader to directory','#slDirectory','atlas-page-in',lambda:click('#slBack'))
+    m.evaluate("document.getElementById('sourceLibrary').close()");settle()
+    act('citation locate','.sl-cited-target','atlas-cited-in',lambda:m.evaluate("sourceUI.open('book-qing','Q401-p001')"))
+    m.locator('#slReader .sl-cited-target').wait_for()
+    m.evaluate("document.getElementById('sourceLibrary').close()");settle()
+    # Map and time (6).
+    m.evaluate("changeMode('all');go(months.indexOf('1851-01'))");settle()
+    act('time ruler','#rulerTrack','transform',lambda:m.evaluate("go(months.indexOf('1853-03'))"))
+    act('undetermined switch','.map-toggle-track','background-color',lambda:click('#showUndetermined'))
+    m.evaluate("changeMode('all');go(months.indexOf('1851-01'))");settle()
+    act('marker selection','#mapMarkers .bubble.selected','scale',lambda:m.evaluate("focus('E004',true)"))
+    m.evaluate("changeMode('all');go(months.indexOf('1853-03'))");settle()
+    clear()
+    # Pick a category different from the first visible marker, so at least one exits.
+    m.evaluate("""()=>{const first=document.querySelector('#mapMarkers .bubble[data-pin]');const cat=getEvent(first.dataset.pin).categoryId;document.querySelector('#legend button[data-thread]:not([data-thread="'+cat+'"])').click()}""")
+    observed('map filter exit','.motion-map-layer .bubble','opacity')
+    settle();m.evaluate("changeMode('all');go(months.indexOf('1851-01'))");settle()
+    clear();m.evaluate("go(months.indexOf('1853-03'))")
+    observed('month list update','#eventList','opacity')
+    m.wait_for_function("motionEvents.some(e=>e.el.matches('#mapMarkers .bubble')&&e.prop.split(',').includes('opacity'))")
+    settle()
+    act('play icon','.motion-play-icon','opacity',lambda:m.evaluate("setPlaying(!playing)"))
+    m.evaluate("setPlaying(false)")
+    assert len(passed)==34, passed
+    print('34/34 motion scenes observed:', ', '.join(passed))
+    m.emulate_media(reduced_motion='reduce');settle()
+    assert m.evaluate("""()=>getComputedStyle(document.querySelector('#manageToggle')).transitionDuration.split(',').every(x=>parseFloat(x)<.01)""")
+    m.close()

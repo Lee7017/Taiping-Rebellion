@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           git archive HEAD | tar -x -C _site
-          rm -rf _site/.github _site/test_ui.py
+          rm -rf _site/.github _site/test_ui.py _site/tests
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -42,7 +42,7 @@ jobs:
         run: |
           echo "python=$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')" >> "$GITHUB_OUTPUT"
           echo "image=${ImageOS:-unknown}" >> "$GITHUB_OUTPUT"
-          echo "PYTHONPATH=$RUNNER_TEMP/atlas-python" >> "$GITHUB_ENV"
+          echo "PYTHONPATH=$RUNNER_TEMP/atlas-python:$RUNNER_TEMP/atlas-pytest" >> "$GITHUB_ENV"
           chrome="$(command -v google-chrome || command -v chromium)"
           "$chrome" --version
           python3 --version
@@ -56,10 +56,21 @@ jobs:
           key: atlas-python-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.image }}-py${{ steps.runtime.outputs.python }}-pw${{ env.PLAYWRIGHT_VERSION }}
       - name: Install Playwright on cache miss
         if: steps.playwright-cache.outputs.cache-hit != 'true'
-        run: python3 -m pip install --target "$PYTHONPATH" "playwright==$PLAYWRIGHT_VERSION"
+        run: python3 -m pip install --target "$RUNNER_TEMP/atlas-python" "playwright==$PLAYWRIGHT_VERSION"
       - name: Verify Playwright runtime
         run: |
           python3 -c 'from playwright.sync_api import sync_playwright; from importlib.metadata import version; print("Playwright", version("playwright"))'
+
+      # Keep the original Playwright cache; only pytest/xdist needs a new cache.
+      - name: Restore test runner packages
+        id: pytest-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/atlas-pytest
+          key: atlas-pytest-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.image }}-py${{ steps.runtime.outputs.python }}-${{ hashFiles('tests/ui/requirements.txt') }}
+      - name: Install test runner on cache miss
+        if: steps.pytest-cache.outputs.cache-hit != 'true'
+        run: python3 -m pip install --target "$RUNNER_TEMP/atlas-pytest" -r tests/ui/requirements.txt
 
       # Use the same Ubuntu Noto CJK font package without a system-wide install.
       - name: Restore Chinese fonts
@@ -108,6 +119,7 @@ jobs:
 
       # Same full regression suite and screenshots; use runner's Chrome.
       - name: Verify reading interface with Chromium
+        timeout-minutes: 5
         run: python3 test_ui.py
       - uses: actions/upload-artifact@v4
         if: always()
