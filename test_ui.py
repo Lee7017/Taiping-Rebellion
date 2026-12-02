@@ -18,12 +18,19 @@ with sync_playwright() as p:
     link=page.locator('#detail .scene [data-sl-field="event"]')
     popup=page.locator('#slCitationDialog')
     assert link.count()==1 and not popup.is_visible()
+    assert link.evaluate("(e)=>e.parentElement.tagName==='P' && e.tagName==='SPAN' && getComputedStyle(e).display==='inline' && getComputedStyle(e).textDecorationStyle==='dashed'")
+    assert link.inner_text()==page.evaluate("getEvent('E004').event")
+    assert page.locator('#detail .sl-reference-list').count()==0
+    assert page.locator('#detail button.sl-citation-link').count()==0
+    assert '史料原文 ·' not in page.locator('#detail').inner_text()
+
     assert '主线审核与关联理由' not in page.locator('#detail').inner_text()
     assert '待人工审核' not in page.locator('#detail').inner_text()
     assert '史料与校勘' not in page.locator('#detail').inner_text()
     assert '受东王节制' in page.locator('#detail').inner_text()
     page.screenshot(path=str(out/'01-event-collapsed.png'),full_page=True,animations='disabled')
-    link.click()
+    link.focus()
+    page.keyboard.press('Enter')
     assert popup.is_visible()
     assert '俱受東王節制' in popup.inner_text()
     assert '洪秀全' not in popup.inner_text()
