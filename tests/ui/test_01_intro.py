@@ -11,7 +11,7 @@ def test_intro(browser, root, out, width, height):
     intro.clock.pause_at("2026-12-02T00:00:01Z")
     intro.goto((root/'index.html').as_uri(),wait_until='load')
     intro.locator('[data-ink-intro]').wait_for(state='attached')
-    assert intro.evaluate("!playing && index===0")
+    assert intro.evaluate("playing && index===0 && document.querySelector('main').inert")
     assert intro.evaluate("Object.keys(window.AtlasInkGlyphs).length===28")
     # Sample the real animation at fixed times rather than using wall-clock sleeps.
     def glyph_alpha():
@@ -52,7 +52,7 @@ def test_intro(browser, root, out, width, height):
     assert stats['opaque']>0 and stats['gold']/stats['opaque']>.98, (width,stats)
     assert min(stats['counts'])>12, (width,stats)
     assert stats['range']>25, (width,stats)
-    assert intro.evaluate("!playing && index===0")
+    assert intro.evaluate("playing && index===0 && document.querySelector('main').inert")
     # Check the non-text surface separately: real texture contrast, dark ink,
     # and sparse static foil fragments, with the original glyph canvas untouched.
     surface=intro.evaluate("""async () => {
@@ -81,27 +81,38 @@ def test_intro(browser, root, out, width, height):
     for off in range(0,len(preview),2000):
         print(f'INK_REVIEW_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
     print(f'Ink intro {width}x{height}: {stats}',flush=True)
-    # Compare complete screenshots, not just glyph opacity. The paper, ink and
-    # foil must all be identical throughout the static hold.
+    # The full composition stays unchanged; only the parent opacity may change.
+    host=intro.locator('[data-ink-intro]')
+    def opacity():
+        return float(host.evaluate("e=>getComputedStyle(e).opacity"))
     still_image=intro.screenshot(animations='disabled')
-    intro.clock.fast_forward(1000)
-    assert glyph_alpha()==full, (width,'the hold must be completely still')
-    assert intro.screenshot(animations='disabled')==still_image, (width,'surface moved during hold')
-    intro.clock.fast_forward(300)
-    assert intro.locator('[data-ink-intro] canvas').evaluate("e=>getComputedStyle(e).filter")!='none'
-    intro.clock.fast_forward(300)
-    fading=glyph_alpha()
-    assert 0<sum(fading)<sum(full)*.85, (width,fading,full)
-    assert 0<float(intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).opacity"))<1
-    intro.screenshot(path=str(out/f'00-ink-retreat-{width}.png'),animations='disabled')
-    preview=base64.b64encode(intro.screenshot(type='jpeg',quality=68,animations='disabled')).decode('ascii')
-    for off in range(0,len(preview),2000):
-        print(f'INK_EXIT_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
-    intro.clock.fast_forward(310)
-    assert sum(glyph_alpha())==0, (width,'all calligraphy must be gone before the overlay is removed')
+    intro.clock.fast_forward(400)
+    assert opacity()==1 and glyph_alpha()==full
+    assert intro.screenshot(animations='disabled')==still_image
+    values=[]
+    for i in range(7):
+        intro.clock.fast_forward(200)
+        values.append(opacity())
+        assert glyph_alpha()==full, (width,'canvas was redrawn during exit')
+        assert intro.evaluate("playing && index===0 && document.querySelector('main').inert")
+        assert host.evaluate("""e=>getComputedStyle(e.querySelector('canvas')).filter==='none' &&
+            getComputedStyle(e.firstElementChild).opacity==='1' &&
+            getComputedStyle(e.querySelector('[data-ink-surface]')).opacity==='1' &&
+            getComputedStyle(e.querySelector('[data-ink-foil]')).opacity==='0.82'""")
+        if i in (1,3,5):
+            intro.screenshot(path=str(out/f'00-ink-exit-{width}-{i}.png'),animations='disabled')
+            preview=base64.b64encode(intro.screenshot(type='jpeg',quality=68,animations='disabled')).decode('ascii')
+            for off in range(0,len(preview),2000):
+                print(f'INK_EXIT_{width}_{i}_{off:06d}:{preview[off:off+2000]}',flush=True)
+    assert all(0<b<a<1 for a,b in zip(values,values[1:])), (width,values)
+    assert max(a-b for a,b in zip(values,values[1:]))<.23, (width,values)
+    assert values[-1]<.05, (width,values)
+    print(f'Crossfade {width}: {values}',flush=True)
     intro.clock.fast_forward(200)
     intro.locator('[data-ink-intro]').wait_for(state='detached',timeout=7000)
     assert intro.evaluate("playing && index===0 && !document.querySelector('main').inert")
+    intro.clock.fast_forward(2700)
+    assert intro.evaluate("index===0"), "first month must keep its full playback interval"
     assert not intro_errors, intro_errors
     intro.close()
 

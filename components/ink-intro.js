@@ -88,8 +88,6 @@ function surfaceLayers(mask,w,h,cell){
   fc.globalCompositeOperation='destination-out';fc.drawImage(stamp,0,0);
   return {ink:ink.toDataURL(),foil:foil.toDataURL()};
 }
-// Quintic ease-in-out: zero speed and acceleration at both ends.
-function ease(a,b,x){const u=clamp((x-a)/(b-a));return u*u*u*(10+u*(-15+6*u));}
 function prepare(ctx,w,h,paths){
   const cell=Math.min(w/7.1,h/10.1),colGap=1.40*cell,rowGap=1.04*cell;
   ctx.clearRect(0,0,w,h);
@@ -104,7 +102,6 @@ function prepare(ctx,w,h,paths){
   }
   const mask=ctx.getImageData(0,0,w,h).data, frame=ctx.createImageData(w,h),d=frame.data;
   const surface=surfaceLayers(mask,w,h,cell);
-  const offsets=[],alphas=[],retreat=[];
   const edgeStep=Math.max(1,Math.round(cell*.018));
   const alphaAt=(x,y)=>x>=0&&x<w&&y>=0&&y<h?mask[(y*w+x)*4+3]:0;
   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
@@ -118,7 +115,6 @@ function prepare(ctx,w,h,paths){
     const chip=smooth(.50,.85,.63*wear+.37*fibre)*edge;
     const dry=smooth(.69,.94,fibre*.72+wear*.28)*.58;
     const coverage=clamp(1-.93*chip-dry);
-    const fade=clamp(.47*noise(nx*4.7+23,ny*4.7+19)+.24*noise(nx*15+83,ny*15+3)+.29*(1-edge));
     // Static antique foil: broad tonal patches, irregular folds and fine matte grain.
     // Work in glyph-relative coordinates so the finish scales with the calligraphy.
     const patina=noise(nx*4.1+31,ny*4.1+29);
@@ -137,10 +133,9 @@ function prepare(ctx,w,h,paths){
     d[i+1]=Math.round(lo[1]+(hi[1]-lo[1])*k);
     d[i+2]=Math.round(lo[2]+(hi[2]-lo[2])*k);
     d[i+3]=Math.round(a*coverage);
-    offsets.push(i+3);alphas.push(d[i+3]);retreat.push(fade);
   }
   ctx.putImageData(frame,0,0);
-  return {surface,frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),retreat:Float32Array.from(retreat),still:true};
+  return surface;
 }
 function playInkIntro(options={}){
   current?.stop('replaced');
@@ -150,49 +145,31 @@ function playInkIntro(options={}){
   catch(e){console.error('Ink intro:',e);return Promise.resolve({reason:'asset-error'});}
   const host=document.createElement('div');
   host.setAttribute('aria-hidden','true');host.dataset.inkIntro='';
-  host.style.cssText='position:fixed;inset:0;z-index:2147483647;isolation:isolate;overflow:hidden;pointer-events:auto;touch-action:none;';
+  host.style.cssText='position:fixed;inset:0;z-index:2147483647;isolation:isolate;overflow:hidden;pointer-events:auto;touch-action:none;opacity:1;will-change:opacity;';
   const shade=document.createElement('div');
   shade.style.cssText='position:absolute;inset:0;background:#101010;opacity:1;';
   shade.style.backgroundSize='100% 100%';
   const ink=document.createElement('span'),foil=document.createElement('span');
   ink.dataset.inkSurface='';foil.dataset.inkFoil='';
   for(const layer of [ink,foil])layer.style.cssText='position:absolute;inset:0;display:block;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat;opacity:1;';
+  foil.style.opacity='.82';
   shade.append(ink,foil);
   const canvas=document.createElement('canvas');
   canvas.style.cssText='position:absolute;inset:0;display:block;width:100%;height:100%;opacity:1;';
   host.append(shade,canvas);document.body.append(host);
   const ctx=canvas.getContext('2d',{willReadFrequently:true});
-  let prepared,raf=0,start=null,done=false,resolve,last=0;
+  let raf=0,start=null,done=false,resolve;
   const result=new Promise(r=>resolve=r);
-  function render(t){
-    last=t;const time=3*clamp(t/duration);
-    // All four layers are already painted at t=0. No entrance animation.
-    shade.style.opacity=String(1-ease(2.55,3,time));
-    ink.style.opacity=String(1-ease(2.30,2.93,time));
-    foil.style.opacity=String(.82*(1-ease(2.12,2.87,time)));
-    canvas.style.filter=time<=2.10?'none':'brightness('+String(1-.37*ease(2.10,2.52,time))+')';
-    if(!prepared)return;
-    const still=time<=2.10;
-    if(still&&prepared.still)return;
-    const {frame,offsets,alphas,retreat}=prepared,d=frame.data;
-    const loss=-.18+1.36*ease(2.18,2.89,time);
-    for(let k=0;k<offsets.length;k++){
-      const gone=still?0:smooth(retreat[k]-.14,retreat[k]+.14,loss);
-      d[offsets[k]]=Math.round(alphas[k]*(1-gone));
-    }
-    ctx.putImageData(frame,0,0);prepared.still=still;
-  }
   function resize(){
     if(done)return;
     const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;
     const scale=Math.min(devicePixelRatio||1,1.5,1400/w,1000/h);
     canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));
     try{
-      prepared=prepare(ctx,canvas.width,canvas.height,paths);
+      const surface=prepare(ctx,canvas.width,canvas.height,paths);
       shade.style.backgroundImage='radial-gradient(ellipse at 52% 46%, transparent 20%, rgba(0,0,0,.48) 100%), url("'+paperTexture(canvas.width,canvas.height)+'")';
-      ink.style.backgroundImage='url("'+prepared.surface.ink+'")';
-      foil.style.backgroundImage='url("'+prepared.surface.foil+'")';
-      render(last);
+      ink.style.backgroundImage='url("'+surface.ink+'")';
+      foil.style.backgroundImage='url("'+surface.foil+'")';
     }
     catch(e){console.error('Ink intro:',e);stop('render-error');}
   }
@@ -210,7 +187,9 @@ function playInkIntro(options={}){
     if(done)return;
     if(start===null)start=now;
     const t=Math.min(duration,(now-start)/1000);
-    try{render(t);}catch(e){console.error('Ink intro:',e);stop('render-error');return;}
+    // One composited layer, no Canvas redraw, filters or independent fades.
+    // Hold the complete still for half the duration, then crossfade smoothly.
+    if(t>duration/2)host.style.opacity=String(1-smooth(duration/2,duration,t));
     if(t>=duration)stop('finished');else raf=requestAnimationFrame(tick);
   }
   if(!done)raf=requestAnimationFrame(tick);

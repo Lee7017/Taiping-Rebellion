@@ -20,14 +20,19 @@
   blocked.forEach(el=>el.inert=true);
   function onKey(e){e.preventDefault();e.stopImmediatePropagation();if(e.key==='Escape')window.stopInkIntro?.();}
   window.addEventListener('keydown',onKey,true);
+  let playbackPrepared=false;
   const finish=()=>{
     cover.remove();root.classList.remove('ink-intro-pending');
     window.removeEventListener('keydown',onKey,true);
     blocked.forEach(el=>el.inert=false);
-    if(typeof setPlaying==='function')setPlaying(true);
+    if(playbackPrepared)schedulePlayback();
+    else if(typeof setPlaying==='function')setPlaying(true);
   };
   try{
     if(typeof window.playInkIntro!=='function'){finish();return;}
+    // Prepare the final UI under the opaque cover. Start the first month's
+    // three-second timer only once the crossfade has completely ended.
+    setPlaying(true,{deferTimer:true});playbackPrepared=true;
     const playback=window.playInkIntro({duration:3});
     cover.remove();
     Promise.resolve(playback).then(finish,finish);
