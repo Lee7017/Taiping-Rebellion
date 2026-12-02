@@ -1,4 +1,4 @@
-/* Four-second calligraphy intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
+/* Three-second, four-column ink-bloom intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
 (() => {
 'use strict';
 const lines=['九州生气恃风雷','万马齐喑究可哀','我劝天公重抖擞','不拘一格降人才'];
@@ -20,7 +20,7 @@ function prepare(ctx,w,h,paths){
     ctx.restore();
   }
   const mask=ctx.getImageData(0,0,w,h).data, frame=ctx.createImageData(w,h),d=frame.data;
-  const offsets=[],alphas=[],fields=[];
+  const offsets=[],alphas=[],fields=[],columns=[];
   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
     const i=(y*w+x)*4,a=mask[i+3];if(!a)continue;
     // Broad, coherent variation rather than high-frequency dissolving speckles.
@@ -29,13 +29,14 @@ function prepare(ctx,w,h,paths){
     const shade=Math.round((noise(nx*5.8+29,ny*5.8)-.5)*10);
     d[i]=200+shade;d[i+1]=196+shade;d[i+2]=186+shade;
     offsets.push(i+3);alphas.push(a);fields.push(f);
+    columns.push(Math.max(0,Math.min(3,Math.round(1.5-(x+.5-w/2)/colGap))));
   }
   ctx.clearRect(0,0,w,h);
-  return {frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),settled:false};
+  return {frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),columns:Uint8Array.from(columns),settled:false};
 }
 function playInkIntro(options={}){
   current?.stop('replaced');
-  const duration=Math.max(.5,Number(options.duration)||4);
+  const duration=Math.max(.5,Number(options.duration)||3);
   let paths;
   try{paths=lines.map(line=>[...line].map(ch=>{const path=window.AtlasInkGlyphs?.[ch];if(!path)throw Error('Missing glyph: '+ch);return new Path2D(path);}));}
   catch(e){console.error('Ink intro:',e);return Promise.resolve({reason:'asset-error'});}
@@ -52,14 +53,15 @@ function playInkIntro(options={}){
   const result=new Promise(r=>resolve=r);
   function render(t){
     last=t;const p=clamp(t/duration);
-    shade.style.opacity=String(1-smooth(.60,1,p));
-    canvas.style.opacity=String(1-smooth(.64,.98,p));
+    shade.style.opacity=String(1-smooth(.70,1,p));
+    canvas.style.opacity=String(1-smooth(.65,.96,p));
     if(!prepared||prepared.settled)return;
-    const {frame,offsets,alphas,fields}=prepared,d=frame.data;
-    const progress=-.15+1.30*clamp(p/.20);
-    for(let k=0;k<offsets.length;k++)d[offsets[k]]=Math.round(alphas[k]*smooth(fields[k]-.16,fields[k]+.16,progress));
+    const {frame,offsets,alphas,fields,columns}=prepared,d=frame.data;
+    // Each vertical sentence blooms together; the next begins before it settles.
+    const progress=Array.from({length:4},(_,r)=>-.18+1.36*clamp((p-.015-r*.10)/.23));
+    for(let k=0;k<offsets.length;k++)d[offsets[k]]=Math.round(alphas[k]*smooth(fields[k]-.16,fields[k]+.16,progress[columns[k]]));
     ctx.putImageData(frame,0,0);
-    prepared.settled=p>=.20;
+    prepared.settled=p>=.545;
   }
   function resize(){
     if(done)return;
