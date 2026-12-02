@@ -270,4 +270,4 @@ $('query').oninput=renderLibrary;$('libThread').onchange=renderLibrary;$('libYea
 // Keyboard navigation outside form inputs.
 window.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(document.activeElement.tagName))return;if(e.code==='Space'){e.preventDefault();setPlaying(!playing)}else if(e.key==='ArrowRight'){setPlaying(false);step(1)}else if(e.key==='ArrowLeft'){setPlaying(false);step(-1)}});
 const sourceUI=S.mount({data:()=>data,save, pause:()=>setPlaying(false),view:id=>{if($('editor').open)$('editor').close();if($('library').open)$('library').close();focus(id,true)},refresh:()=>{const scroller=$('eventDetailPage').querySelector('.reading-pane'),top=scroller.scrollTop;renderDetail();scroller.scrollTop=top;if($('library').open)renderLibrary()}});$('sourceBtn').onclick=()=>sourceUI.open();
-validate(data);initMap();render();setPlaying(true);
+validate(data);initMap();render();setPlaying(!document.documentElement.classList.contains('ink-intro-pending'));
