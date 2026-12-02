@@ -175,6 +175,9 @@ with sync_playwright() as p:
     assert n>0
     page.locator('#showUndetermined').click()
     assert page.locator('#showUndetermined').get_attribute('aria-pressed')=='false'
+    assert page.locator('.legend-dock #showUndetermined').count()==1
+    assert page.locator('#viewport #showUndetermined').count()==0
+    assert page.locator('#showUndetermined').inner_text().strip()=='月份未定'
     assert page.locator('#mapMarkers .month-undetermined').count()==0
     assert page.locator('#eventList .month-undetermined').count()==n
     page.screenshot(path=str(out/'08-map-undetermined-hidden.png'),full_page=True,animations='disabled')
@@ -276,6 +279,17 @@ with sync_playwright() as p:
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open()")
     assert page.locator('#slDirectory').is_visible()
     assert not page.locator('#slReader .sl-cited-target:visible').count()
+    # Verify that the merged map filter cannot collide with the map attribution.
+    page.evaluate("document.getElementById('sourceLibrary').close();EventSidebar.setOpen(false)")
+    for width in (320,390,600,768,900,1024,1440):
+        page.set_viewport_size({'width':width,'height':844})
+        page.evaluate("EventSidebar.setOpen(false)")
+        page.locator('#showUndetermined').wait_for(state='visible')
+        assert page.locator('.map-panel').evaluate("""e=>{
+          const a=e.querySelector('.map-caption').getBoundingClientRect(),
+                b=e.querySelector('.legend-dock').getBoundingClientRect();
+          return a.right<=b.left||b.right<=a.left||a.bottom<=b.top||b.bottom<=a.top;
+        }"""), width
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()
