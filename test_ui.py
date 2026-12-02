@@ -97,7 +97,7 @@ with sync_playwright() as p:
       try{validate(d);return false}catch(e){return true}
     }""")
     assert page.evaluate("data.events.length===306 && Object.keys(data.passages).length===306 && data.events.reduce((n,e)=>n+e.references.length,0)===333")
-    assert page.evaluate("Object.keys(data.persons).length===107 && Object.keys(data.factions).length===10 && Object.keys(data.documents).length===178 && !('chapters' in data) && !('sources' in data)")
+    assert page.evaluate("Object.keys(data.persons).length===107 && Object.keys(data.factions).length===10 && Object.keys(data.documents).length===174 && !('chapters' in data) && !('sources' in data)")
     assert page.evaluate("data.events.every(e=>e.references.length>0 && e.references.every(r=>Object.keys(r).every(k=>['passageId','supports','claim','personIds'].includes(k)) && data.passages[r.passageId].originalText.trim()))")
     assert page.evaluate("""() => {
       const d=clone(data);d.events[0].references=[{sourceId:'Q401',supports:['event'],claim:'测试'}];

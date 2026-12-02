@@ -16493,7 +16493,7 @@
       "edition": "",
       "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/c71432e3f1910a8c3bc2deeb6b7c69de.md",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": ""
+      "notes": "另有旧条目名称：中国通史 · 太平军北伐和西征\n旧条目类型：研究资料"
     },
     "H2": {
       "id": "H2",
@@ -16504,7 +16504,7 @@
       "edition": "",
       "url": "https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/867d1765b943d73544c1c3b786c2c333.md",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": ""
+      "notes": "另有旧条目名称：中国通史 · 镇压太平天国\n旧条目类型：研究资料"
     },
     "H3": {
       "id": "H3",
@@ -16581,7 +16581,7 @@
       "edition": "山东地情档案公开镜像，原纸本版本未核",
       "url": "https://shandong-chorography.org/database/a/section/17/article/382/",
       "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
-      "notes": ""
+      "notes": "另有旧条目名称：山东地方志 · 北伐军高唐、冯官屯之战\n旧条目类型：研究资料"
     },
     "SD2": {
       "id": "SD2",
@@ -17617,17 +17617,6 @@
       "rights": "",
       "notes": ""
     },
-    "PERS_NORTH2": {
-      "id": "PERS_NORTH2",
-      "title": "山东地方志 · 北伐军高唐、冯官屯之战",
-      "author": "",
-      "category": "研究资料",
-      "language": "modern_chinese",
-      "edition": "",
-      "url": "https://shandong-chorography.org/database/a/section/17/article/382/",
-      "rights": "",
-      "notes": ""
-    },
     "PERS_NORTH3": {
       "id": "PERS_NORTH3",
       "title": "中国近代史 · 太平军的北伐和西征",
@@ -17672,17 +17661,6 @@
       "rights": "",
       "notes": ""
     },
-    "PERS_BREAK": {
-      "id": "PERS_BREAK",
-      "title": "知识服务 · 天京破围战",
-      "author": "",
-      "category": "研究资料",
-      "language": "modern_chinese",
-      "edition": "",
-      "url": "https://gj.bpglunyang.com/home/devent/detail.html?id=1146",
-      "rights": "",
-      "notes": ""
-    },
     "PERS_EAST": {
       "id": "PERS_EAST",
       "title": "中国近代史 · 重振天朝的努力",
@@ -17724,17 +17702,6 @@
       "language": "modern_chinese",
       "edition": "",
       "url": "https://szzy.7lue.cn/read/fd49474ea4b458f2d0c9cc879fd1d534/4b0b2b62cda3a0c9f66c78079b249457.md",
-      "rights": "",
-      "notes": ""
-    },
-    "PERS_SANHE": {
-      "id": "PERS_SANHE",
-      "title": "中国通史 · 镇压太平天国",
-      "author": "",
-      "category": "研究资料",
-      "language": "modern_chinese",
-      "edition": "",
-      "url": "https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/867d1765b943d73544c1c3b786c2c333.md",
       "rights": "",
       "notes": ""
     },
@@ -17836,17 +17803,6 @@
       "url": "https://ctext.org/wiki.pl?chapter=116651&if=en&remap=gb",
       "rights": "",
       "notes": "原条目：清史纪事本末 · 卷五十一\n卷章：卷51"
-    },
-    "PERS_WEST2": {
-      "id": "PERS_WEST2",
-      "title": "中国通史 · 太平军北伐和西征",
-      "author": "",
-      "category": "研究资料",
-      "language": "modern_chinese",
-      "edition": "",
-      "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/c71432e3f1910a8c3bc2deeb6b7c69de.md",
-      "rights": "",
-      "notes": ""
     },
     "PERS_HOPE": {
       "id": "PERS_HOPE",
@@ -18396,7 +18352,7 @@
       "edition": "北京出版集团知识服务在线版",
       "url": "https://gj.bpglunyang.com/home/devent/detail.html?id=1146",
       "rights": "现代资料必要短引，不收录全文。",
-      "notes": "现代概述；年份和地点可与当事人文书互证。"
+      "notes": "现代概述；年份和地点可与当事人文书互证。\n另有旧条目名称：知识服务 · 天京破围战\n旧条目类型：研究资料"
     }
   },
   "passages": {
