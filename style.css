@@ -991,3 +991,24 @@ fieldset>.form-grid+.form-grid{margin-top:0}
   .map-caption h2{font-size:var(--fs-2)}
   .map-caption{padding:2px 8px}
 }
+
+/* v3.12: monthly uncertainty changes fill only, never element opacity. */
+.bubble.month-undetermined,.event-row.month-undetermined,.bubble.month-undetermined:hover,.event-row.month-undetermined:hover,.pin.month-undetermined{background:color-mix(in srgb,var(--c,var(--ink)) 50%,transparent)}
+/* Dark ink stays legible against the lighter fill. */
+.bubble.month-undetermined,.event-row.month-undetermined strong,.event-row.month-undetermined small,.event-row.month-undetermined .arrow,.event-row.month-undetermined .event-tag{color:var(--ink)}
+.event-row.month-undetermined .event-tag{border-color:currentColor}
+.sl-event-reading{margin-top:var(--s4);padding:0;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card)}
+.sl-event-fold>summary{display:flex;align-items:center;gap:var(--s2);cursor:pointer;padding:var(--s3);list-style:none;font-size:var(--fs-3);color:var(--ink)}
+.sl-event-fold>summary::-webkit-details-marker{display:none}
+.sl-event-fold>summary span{margin-left:auto;font-size:var(--fs-1);color:var(--muted)}
+.sl-event-fold>summary::after{content:'⌄';font-size:var(--fs-4);line-height:1;color:var(--muted)}
+.sl-event-fold[open]>summary::after{transform:rotate(180deg)}
+.sl-event-content{padding:0 var(--s3) var(--s3)}
+.sl-event-evidence{border-top:1px solid var(--line);padding:var(--s3) 0;overflow-wrap:anywhere}
+.sl-event-evidence h4{margin:0 0 var(--s2);font-size:var(--fs-3);color:var(--ink);line-height:1.5}
+.source .sl-event-original{font-size:var(--fs-4);color:var(--ink);line-height:1.95;white-space:pre-wrap;margin-bottom:var(--s3)}
+.sl-event-evidence .sl-translation p{color:var(--ink);white-space:pre-wrap}
+.sl-event-attribution{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:var(--fs-1);color:var(--muted);border-top:1px solid var(--line);padding-top:var(--s2);margin-top:var(--s2)}
+.sl-event-attribution button,.sl-event-index-row button{font-size:var(--fs-1);min-height:24px;padding:2px 6px;white-space:normal;text-align:left}
+.source .sl-event-note{font-size:var(--fs-1);color:var(--muted);padding:0 var(--s2) var(--s2);line-height:1.7}
+.sl-event-index-row{padding:4px 0;overflow-wrap:anywhere}

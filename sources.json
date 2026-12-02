@@ -1945,5 +1945,17 @@
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
     "notes": "主线补编检索依据，待进一步查原始史料。"
+  },
+  "TY_YONGAN_EDICT": {
+    "id": "TY_YONGAN_EDICT",
+    "title": "《天命诏旨书》· 永安封五王诏",
+    "author": "洪秀全",
+    "category": "太平天国文献",
+    "language": "classical_chinese",
+    "edition": "维基文库电子转录本（oldid=7912976）",
+    "url": "https://zh.wikisource.org/w/index.php?title=永安封五王詔&oldid=7912976",
+    "rights": "历史原著为公有领域；电子转录见来源页面。",
+    "collectionStatus": "excerpt",
+    "notes": "太平天国官方诏令，辛开十月二十五日，原文所载制度。"
   }
 }

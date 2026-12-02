@@ -1,92 +1,40 @@
-name: Import atlas and deploy Pages
+name: Deploy atlas to Pages
 on:
   push:
     branches: [main]
-    paths:
-      - 'taiping-atlas-v3.11-20261202.zip'
-      - '.github/workflows/import-atlas.yml'
   workflow_dispatch:
 permissions:
   contents: read
+  pages: write
+  id-token: write
 concurrency:
   group: atlas-pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  import:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
-      - name: Extract and verify original archive
-        shell: bash
+      - name: Check scripts and timeline
         run: |
-          python3 - <<'PY'
-          import hashlib, pathlib, zipfile, shutil
-          archive = pathlib.Path('taiping-atlas-v3.11-20261202.zip')
-          raw = archive.read_bytes()
-          assert hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest() == 'e6d21a45d7aee1cc48bb723072636b00a76b5dab'
-          out = pathlib.Path('_site')
-          out.mkdir(exist_ok=True)
-          seen = set()
-          with zipfile.ZipFile(archive) as z:
-              assert z.testzip() is None
-              for member in z.infolist():
-                  if member.is_dir():
-                      continue
-                  parts = member.filename.replace(chr(92), '/').split('/')
-                  assert parts[0] == 'taiping-atlas' and len(parts) >= 2
-                  assert all(p not in ('', '.', '..') for p in parts)
-                  rel = pathlib.Path(*parts[1:])
-                  assert rel.parts[0] not in ('.git', '.github', '_site')
-                  assert rel not in seen
-                  seen.add(rel)
-                  data = z.read(member)
-                  target = out / rel
-                  target.parent.mkdir(parents=True, exist_ok=True)
-                  target.write_bytes(data)
-                  assert target.read_bytes() == data
-                  if rel.exists():
-                      assert rel.read_bytes() == data, f'Existing file differs: {rel}'
-                  rel.parent.mkdir(parents=True, exist_ok=True)
-                  shutil.copyfile(target, rel)
-                  assert rel.read_bytes() == data
-                  print(hashlib.sha256(data).hexdigest(), rel)
-          assert len(seen) == 40 and (out / 'index.html').is_file()
-          (out / '.nojekyll').touch()
-          pathlib.Path('.nojekyll').touch()
-          print('Verified all 40 original files')
-          PY
-      - name: Commit original files
+          node --check app.js
+          node --check components/source-library.js
+          node test_time.js
+      - name: Prepare site from current source
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python3 - <<'PY'
-          import pathlib, subprocess
-          files = sorted(str(p.relative_to('_site')) for p in pathlib.Path('_site').rglob('*') if p.is_file())
-          subprocess.run(['git', 'add', '--', *files], check=True)
-          PY
-          if ! git diff --cached --quiet; then
-            git commit -m 'Import verified Taiping Atlas v3.11 sources'
-            git push origin HEAD:main
-          fi
-      - name: Check timeline
-        run: node test_time.js
+          mkdir -p _site
+          cp index.html style.css app.js data.js time.js qing-map.js ui-layout.js .nojekyll _site/
+          cp -r assets components _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
   deploy:
-    needs: import
+    needs: build
     runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/deploy-pages@v4
         id: deployment

@@ -60,10 +60,11 @@
   {
     "id": "E004",
     "title": "永安建制",
-    "researchStatus": "pending",
+    "researchStatus": "partial",
     "sources": [
       "T",
-      "Q"
+      "Q",
+      "TY_YONGAN_EDICT"
     ]
   },
   {

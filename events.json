@@ -3153,6 +3153,18 @@
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
       "notes": "主线补编检索依据，待进一步查原始史料。"
+    },
+    "TY_YONGAN_EDICT": {
+      "id": "TY_YONGAN_EDICT",
+      "title": "《天命诏旨书》· 永安封五王诏",
+      "author": "洪秀全",
+      "category": "太平天国文献",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本（oldid=7912976）",
+      "url": "https://zh.wikisource.org/w/index.php?title=永安封五王詔&oldid=7912976",
+      "rights": "历史原著为公有领域；电子转录见来源页面。",
+      "collectionStatus": "excerpt",
+      "notes": "太平天国官方诏令，辛开十月二十五日，原文所载制度。"
     }
   },
   "calibration": {
@@ -3169,8 +3181,8 @@
           -111.1964699185658
         ],
         [
-          6.113805959728746e-07,
-          7.674736661833084e-06,
+          6.113805959728746e-7,
+          0.000007674736661833084,
           1
         ]
       ],
@@ -3697,11 +3709,12 @@
       "placeId": "yongan",
       "title": "永安建制",
       "before": "永安驻守为建立制度提供机会。",
-      "event": "杨秀清、萧朝贵、冯云山、韦昌辉、石达开等受封，初步确定权力层级。",
+      "event": "杨秀清、萧朝贵、冯云山、韦昌辉、石达开等受封；《永安封五王诏》规定所封各王俱受东王节制，初步确定政权权力层级。",
       "after": "这套等级结构使指挥集中，也留下天王与东王权力并存的隐患。",
       "sources": [
         "T",
-        "Q"
+        "Q",
+        "TY_YONGAN_EDICT"
       ],
       "verification": "初编：日期与定位待逐条校勘",
       "notes": "",
@@ -3718,8 +3731,18 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
-      "researchStatus": "pending",
+      "citations": [
+        {
+          "sourceId": "TY_YONGAN_EDICT",
+          "passageId": "TY_YONGAN_EDICT-p001",
+          "supports": [
+            "event"
+          ],
+          "claim": "永安封东、西、南、北、翼五王，诸王受东王节制。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial",
       "personNames": [
         "洪秀全",
         "冯云山",
@@ -23156,6 +23179,16 @@
       "modernChinese": "晋封曾国藩一等侯、曾国荃一等伯，并加曾国荃太子少保衔。",
       "verification": "text_checked",
       "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "kind": "excerpt"
+    },
+    "TY_YONGAN_EDICT-p001": {
+      "id": "TY_YONGAN_EDICT-p001",
+      "sourceId": "TY_YONGAN_EDICT",
+      "locator": "辛开十月二十五日 · 封王条款",
+      "originalText": "今特褒封左輔正軍師爲東王，管治東方各囯；褒封右弼又正軍師爲西王，管治西方各囯；褒封前導副軍師爲南王，管治南方各囯；褒封後護又副軍師爲北王，管治北方各囯；又褒封達胞爲翼王，羽翼天朝。以上所封各王，俱受東王節制。",
+      "modernChinese": "现在特意封左辅正军师为东王，管理东方各地；封右弼又正军师为西王，管理西方各地；封前导副军师为南王，管理南方各地；封后护又副军师为北王，管理北方各地；又封石达开为翼王，辅佐天朝。以上所封的诸王，都受东王节制。",
+      "verification": "text_checked",
+      "notes": "保留转录本字形；此段为诏令中的完整封王条款，并非整篇诏书。",
       "kind": "excerpt"
     }
   },
