@@ -28,7 +28,7 @@
   };
   try{
     if(typeof window.playInkIntro!=='function'){finish();return;}
-    const playback=window.playInkIntro({duration:4});
+    const playback=window.playInkIntro({duration:3});
     cover.remove();
     Promise.resolve(playback).then(finish,finish);
   }catch(e){console.error('Ink intro startup:',e);window.stopInkIntro?.();finish();}
