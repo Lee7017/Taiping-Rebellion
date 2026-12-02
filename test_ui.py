@@ -28,6 +28,7 @@ with sync_playwright() as p:
     assert '待人工审核' not in page.locator('#detail').inner_text()
     assert '史料与校勘' not in page.locator('#detail').inner_text()
     assert '受东王节制' in page.locator('#detail').inner_text()
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'01-event-collapsed.png'),full_page=True,animations='disabled')
     link.focus()
     page.keyboard.press('Enter')
@@ -55,6 +56,7 @@ with sync_playwright() as p:
     assert not popup.is_visible()
     link.click()
     assert '原文定位' not in popup.inner_text()
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'02-source-popup.png'),full_page=True,animations='disabled')
     page.keyboard.press('Escape')
     assert not popup.is_visible()
@@ -81,6 +83,7 @@ with sync_playwright() as p:
         assert el.count(), selector
         style=el.evaluate("(e)=>({background:getComputedStyle(e).backgroundColor,opacity:getComputedStyle(e).opacity})")
         assert ('0.5' in style['background'] or '50%' in style['background']) and style['opacity']=='1', (selector,style)
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'03-month-undetermined.png'),full_page=True,animations='disabled')
     page.evaluate("focus('E001',true)")
     page.locator('#detail .scene [data-sl-field="event"]').click()
@@ -88,6 +91,7 @@ with sync_playwright() as p:
     assert '狡猾凶悍，在各路叛军中居首' in popup.inner_text()
     assert '撰史者' not in popup.inner_text()
     assert '清方史书带有贬义' not in popup.inner_text()
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'04-jintian-translation.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
     # Current-format database: validate, persist, reload and round-trip imports.
@@ -123,6 +127,7 @@ with sync_playwright() as p:
     before=page.evaluate("JSON.stringify(sourceUI.readEvent())")
     page.locator('#slCitationAdd').click()
     assert page.evaluate("JSON.stringify(sourceUI.readEvent())")==before
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'19-reference-editor.png'),full_page=True,animations='disabled')
     page.locator('#editor [data-close="editor"]').first.click()
     page.evaluate("openLibrary()")
@@ -161,6 +166,7 @@ with sync_playwright() as p:
     assert page.evaluate("data.events.filter(isMain).length") == 233
     page.locator('#libMain').select_option('none')
     assert '暂不纳入' not in page.locator('#libResults').inner_text()
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'05-mainline-filter.png'),full_page=True,animations='disabled')
     page.evaluate("document.getElementById('library').close();openEditor('E001')")
     assert page.locator('#edMainRelation').input_value()=='included'
@@ -183,6 +189,7 @@ with sync_playwright() as p:
     page.evaluate("sourceUI.open()")
     assert page.locator('#slDirectory').is_visible() and not page.locator('#slDetail').is_visible()
     page.locator('#slQuery').fill('清史稿')
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'06-source-directory.png'),full_page=True,animations='disabled')
     page.locator('[data-book="book-qing"]').click()
     assert not page.locator('#slDirectory').is_visible() and page.locator('#slDetail').is_visible()
@@ -190,6 +197,7 @@ with sync_playwright() as p:
     assert page.locator('#slReader [data-passage-id]').count()==page.evaluate("Object.values(data.passages).filter(p=>p.documentId==='book-qing').length")
     assert '卷475' in page.locator('#slReader').inner_text() and '卷401' in page.locator('#slReader').inner_text()
     assert '白话译文' in page.locator('#slReader').inner_text()
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'07-source-reader.png'),full_page=True,animations='disabled')
     page.locator('[data-tab="events"]').click()
     assert '金田起义' in page.locator('#slReader').inner_text()
@@ -210,6 +218,7 @@ with sync_playwright() as p:
     assert page.locator('#sf_title').input_value()=='清史稿'
     assert page.locator('#sf_edition').input_value()=='维基文库电子转录本'
     assert page.locator('#sf_isComplete').count()==0
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'20-source-editor.png'),full_page=True,animations='disabled')
     page.locator('#slSourceEditor [data-close="slSourceEditor"]').last.click()
     page.locator('[data-tab="text"]').click()
@@ -219,6 +228,7 @@ with sync_playwright() as p:
     assert page.locator('#pf_locator').input_value()==page.evaluate("data.passages['Q401-p001'].locator")
     assert page.locator('#pf_url').input_value()==page.evaluate("data.passages['Q401-p001'].url")
     assert page.locator('#pf_kind').count()==0
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'21-passage-editor.png'),full_page=True,animations='disabled')
     page.locator('#slPassageEditor [data-close="slPassageEditor"]').last.click()
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('C_HAIGUO')")
@@ -239,11 +249,13 @@ with sync_playwright() as p:
     assert page.locator('#showUndetermined').inner_text().strip()=='月份未定'
     assert page.locator('#mapMarkers .month-undetermined').count()==0
     assert page.locator('#eventList .month-undetermined').count()==n
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'08-map-undetermined-hidden.png'),full_page=True,animations='disabled')
     page.locator('#showUndetermined').click()
     assert page.locator('#mapMarkers .month-undetermined').count()>0
     assert page.evaluate("getEvent('QG_002').time.start.month===10&&getEvent('QG_002').time.start.day===11")
     assert page.evaluate("data.events.every(e=>e.references.length&&e.references.every(r=>data.passages[r.passageId].originalText.trim()))")
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'09-map-undetermined-visible.png'),full_page=True,animations='disabled')
     page.evaluate("changeMode('all');focus('E001',true)")
     assert page.locator('main > aside').count()==1
@@ -255,11 +267,13 @@ with sync_playwright() as p:
     assert page.locator('[data-tag-mode="people"]').count()==1
     assert all(not t.startswith('#') for t in page.locator('#detail .subtag').all_text_contents())
     month=page.evaluate("currentMonth()")
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'10-unified-event-detail.png'),full_page=True,animations='disabled')
     page.locator('#eventBack').click()
     assert page.locator('#eventListPage').is_visible() and not page.locator('#eventDetailPage').is_visible()
     assert page.locator('#eventPanelTitle').inner_text()=='事件列表'
     assert page.evaluate("currentMonth()")==month
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'11-unified-event-list.png'),full_page=True,animations='disabled')
     page.locator('#eventList [data-event="E001"]').click()
     assert page.locator('#eventDetailPage').is_visible()
@@ -279,6 +293,7 @@ with sync_playwright() as p:
     page.wait_for_function("document.getElementById('chronicleSidebar').classList.contains('collapsed')")
     page.evaluate("focus('E001',true)")
     page.locator('#eventDetailPage').wait_for(state='visible')
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'12-unified-mobile-detail.png'),full_page=True,animations='disabled')
     page.locator('#eventBack').click()
     assert page.locator('#eventListPage').is_visible()
@@ -286,12 +301,14 @@ with sync_playwright() as p:
     page.locator('#chronicleSidebar').wait_for(state='hidden')
     page.locator('#toggleChronicle').click()
     page.locator('#eventListPage').wait_for(state='visible')
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'13-unified-mobile-list.png'),full_page=True,animations='disabled')
     page.locator('#eventList [data-event="E001"]').click()
     page.locator('#eventDetailPage').wait_for(state='visible')
     page.locator('#eventBack').click()
     page.locator('#toggleChronicle').click()
     page.locator('#chronicleSidebar').wait_for(state='hidden')
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'14-unified-mobile-map.png'),full_page=True,animations='disabled')
     page.set_viewport_size({'width':1440,'height':1000})
     page.wait_for_function("!document.getElementById('chronicleSidebar').classList.contains('collapsed')")
@@ -303,6 +320,7 @@ with sync_playwright() as p:
     assert page.locator('#detail .fact-sub').inner_text()=='今广西象州县'
     assert page.locator('#detail .fact-sub').evaluate("(e)=>getComputedStyle(e).display")=='inline'
     assert page.locator('#detail .detail-head').evaluate("(e)=>getComputedStyle(e).display")=='flex'
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'15-compact-event-header-desktop.png'),full_page=True,animations='disabled')
     page.set_viewport_size({'width':390,'height':844})
     page.wait_for_function("document.getElementById('chronicleSidebar').classList.contains('collapsed')")
@@ -310,10 +328,12 @@ with sync_playwright() as p:
     assert page.locator('#eventDetailPage').is_visible()
     assert page.locator('#detail .detail-head').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
     assert page.locator('#detail .detail-facts').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'16-compact-event-header-mobile.png'),full_page=True,animations='disabled')
     page.locator('#detail [data-sl-field="event"]').click()
     assert popup.is_visible()
     assert popup.evaluate("e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}")
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'17-source-popup-mobile.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
     # Locate a late passage in a flat document, including multiple paragraphs at the same locator.
@@ -334,6 +354,7 @@ with sync_playwright() as p:
       const a=r.getBoundingClientRect(),b=t.getBoundingClientRect();
       return r.scrollTop>0&&b.top>=a.top-2&&b.top<a.bottom-32
     }""")
+    page.wait_for_timeout(400)
     page.screenshot(path=str(out/'18-located-passage-mobile.png'),full_page=True)
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open()")
     assert page.locator('#slDirectory').is_visible()
@@ -356,6 +377,69 @@ with sync_playwright() as p:
               return Math.abs(l.top-p.top-8)<1 && Math.abs(l.left-p.left-8)<1 &&
                      Math.abs(c.top-l.top)<1 && Math.abs(p.right-c.right-8)<1;
             }"""), width
+    # UI-specific visual regression: stable state, native select arrows, and narrow layouts.
+    for width,height in ((320,667),(390,844),(768,1024),(1024,768),(1440,1000),(1920,1080)):
+        visual=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
+        visual.on('pageerror',lambda e:errors.append(str(e)))
+        visual.goto((root/'index.html').as_uri(),wait_until='load')
+        visual.evaluate("setPlaying(false);focus('E001',true)")
+        def fits(selector):
+            assert visual.locator(selector).evaluate("""e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.width>0}"""), (width,selector)
+        def no_overflow(selector):
+            assert visual.locator(selector).evaluate("e=>e.scrollWidth<=e.clientWidth+2"), (width,selector)
+        def arrows():
+            assert visual.evaluate("""()=>[...document.querySelectorAll('select:not([multiple])')].filter(e=>e.getClientRects().length).every(e=>getComputedStyle(e).backgroundRepeat==='no-repeat')"""), width
+        no_overflow('#detail .detail-head')
+        no_overflow('#detail .detail-facts')
+        visual.screenshot(path=str(out/f'audit-{width}-detail.png'),animations='disabled')
+        visual.evaluate("EventSidebar.showList({open:true})")
+        visual.screenshot(path=str(out/f'audit-{width}-list.png'),animations='disabled')
+        visual.evaluate("EventSidebar.setOpen(false)")
+        visual.locator('#lensTrigger').click()
+        visual.locator('[data-lens="people"]').click()
+        fits('#lensPop')
+        visual.screenshot(path=str(out/f'audit-{width}-lens.png'),animations='disabled')
+        visual.keyboard.press('Escape')
+        visual.locator('#manageToggle').click()
+        fits('#manageActions')
+        visual.keyboard.press('Escape')
+        visual.evaluate("openLibrary()")
+        fits('#library')
+        arrows()
+        visual.locator('#query').fill('无匹配测试xyz123')
+        visual.locator('.lib-empty').wait_for()
+        visual.screenshot(path=str(out/f'audit-{width}-empty-events.png'),animations='disabled')
+        visual.evaluate("document.getElementById('library').close();openEditor('E001')")
+        fits('#editor')
+        arrows()
+        no_overflow('#editor .form-actions')
+        visual.screenshot(path=str(out/f'audit-{width}-editor.png'),animations='disabled')
+        visual.evaluate("document.getElementById('editor').close();sourceUI.open()")
+        fits('#sourceLibrary')
+        no_overflow('.sl-directory-tools')
+        arrows()
+        visual.locator('#slQuery').fill('无匹配测试xyz123')
+        visual.screenshot(path=str(out/f'audit-{width}-empty-source.png'),animations='disabled')
+        visual.locator('#slQuery').fill('清史稿')
+        visual.locator('[data-book="book-qing"]').click()
+        no_overflow('.sl-book-tabs')
+        visual.screenshot(path=str(out/f'audit-{width}-reader.png'),animations='disabled')
+        visual.locator('[data-tab="info"]').click()
+        visual.locator('[data-edit-document="book-qing"]').click()
+        fits('#slSourceEditor')
+        arrows()
+        visual.screenshot(path=str(out/f'audit-{width}-document-editor.png'),animations='disabled')
+        visual.evaluate("document.getElementById('slSourceEditor').close();document.getElementById('sourceLibrary').close();sourceUI.open('book-qing','Q401-p001')")
+        visual.locator('[data-passage-id="Q401-p001"].sl-cited-target').wait_for()
+        visual.locator('[data-passage-id="Q401-p001"] summary').click()
+        visual.locator('[data-pe="Q401-p001"]').click()
+        fits('#slPassageEditor')
+        visual.screenshot(path=str(out/f'audit-{width}-passage-editor.png'),animations='disabled')
+        visual.evaluate("document.getElementById('slPassageEditor').close();document.getElementById('sourceLibrary').close();document.getElementById('help').showModal()")
+        fits('#help')
+        visual.screenshot(path=str(out/f'audit-{width}-help.png'),animations='disabled')
+        visual.close()
+    print('Responsive visual audit: 6 viewport sizes, 10 UI states per viewport passed.')
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、当前格式导入、本地保存全部通过。')
     browser.close()
