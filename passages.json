@@ -826,5 +826,248 @@
     "modernChinese": "现特褒封左辅正军师为东王，治理东方各国；褒封右弼又正军师为西王，治理西方各国；褒封前导副军师为南王，治理南方各国；褒封后护又副军师为北王，治理北方各国；又褒封达胞（石达开）为翼王，辅佐天朝。以上所封诸王，都受东王节制。",
     "notes": "",
     "kind": "excerpt"
+  },
+  "V315-001": {
+    "id": "V315-001",
+    "sourceId": "TY_TAO_HU",
+    "locator": "开篇",
+    "originalText": "嗟爾有众，明聽予言！予惟天下者，上帝之天下，非胡虏之天下也；衣食者，上帝之衣食，非胡虏之衣食也；子女民人者，上帝之子女民人，非胡虏之子女民人也。",
+    "modernChinese": "诸位百姓，仔细听我说！天下是上帝的天下，不是胡虏的天下；衣食是上帝赐予的衣食，不是胡虏的衣食；百姓是上帝的子女百姓，不是胡虏的子女百姓。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-002": {
+    "id": "V315-002",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "馮雲山、羅大綱先驅陷興安、全州，將順流趨長沙。浙江知縣江忠源禦之蓑衣渡，馮雲山中砲死，寇退走道州。",
+    "modernChinese": "冯云山、罗大纲率先攻陷兴安、全州，准备顺流前往长沙。浙江知县江忠源在蓑衣渡抵御，冯云山中炮身亡，太平军退往道州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-003": {
+    "id": "V315-003",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "七月，陷桂陽州，江忠源躡至，一戰走之，趨郴州。",
+    "modernChinese": "农历七月，太平军攻陷桂阳州，江忠源追至，交战后将其击退，太平军转向郴州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-004": {
+    "id": "V315-004",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "八月，蕭朝貴攻南門，官兵擊之，殪，尸埋老龍潭，後起出梟其首。",
+    "modernChinese": "农历八月，萧朝贵进攻长沙南门，被官兵击毙，遗体葬在老龙潭，后来被掘出枭首。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-005": {
+    "id": "V315-005",
+    "sourceId": "Q",
+    "locator": "咸丰二年十一月",
+    "originalText": "十一月丁未朔，日有食之。丁巳，賊陷岳州。",
+    "modernChinese": "农历十一月初一丁未日，发生日食。丁巳日，叛军攻陷岳州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-006": {
+    "id": "V315-006",
+    "sourceId": "Q",
+    "locator": "咸丰二年十一月",
+    "originalText": "癸酉，賊陷漢陽，命陸建瀛馳赴上游防堵。",
+    "modernChinese": "癸酉日，叛军攻陷汉阳，朝廷命陆建瀛赶赴上游防堵。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-007": {
+    "id": "V315-007",
+    "sourceId": "Q",
+    "locator": "咸丰二年十二月",
+    "originalText": "癸巳，賊陷武昌，巡撫常大淳死之。",
+    "modernChinese": "癸巳日，叛军攻陷武昌，巡抚常大淳殉难。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-008": {
+    "id": "V315-008",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "八月，鳳祥竄山西，陷平陽，直抵洪洞；竄直隸，踞臨洺關，擾至深州。",
+    "modernChinese": "农历八月，林凤祥进入山西，攻陷平阳，直抵洪洞；随后进入直隶，占据临洺关，进扰深州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-009": {
+    "id": "V315-009",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "十月，竄天津，踞靜海，屯獨流、楊柳青諸鎮。",
+    "modernChinese": "农历十月，太平军进至天津，占据静海，驻扎独流、杨柳青等镇。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-010": {
+    "id": "V315-010",
+    "sourceId": "Q411",
+    "locator": "李鸿章传",
+    "originalText": "咸豐三年，廬州陷，鴻章建議先取含山、巢縣圖規复。",
+    "modernChinese": "咸丰三年，庐州失陷，李鸿章建议先夺取含山、巢县，再图收复庐州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-011": {
+    "id": "V315-011",
+    "sourceId": "Q411",
+    "locator": "李鸿章传",
+    "originalText": "巡撫福濟授以兵，連克二縣，逾年復廬州。",
+    "modernChinese": "巡抚福济拨兵交给李鸿章，他接连攻克两县，过了一年多收复庐州。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-012": {
+    "id": "V315-012",
+    "sourceId": "PERS_Q409",
+    "locator": "塔齐布传",
+    "originalText": "賊棄城走，六日而湘潭平。",
+    "modernChinese": "叛军弃城逃走，六天后湘潭平定。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-013": {
+    "id": "V315-013",
+    "sourceId": "PERS_Q409",
+    "locator": "塔齐布传",
+    "originalText": "時曾國籓師挫於靖港，長沙震動，賴此一戰破賊，人心始定。",
+    "modernChinese": "当时曾国藩的军队在靖港受挫，长沙震动，幸赖这一战打败叛军，人心才安定下来。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-014": {
+    "id": "V315-014",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "賊築壘湖口斷其後，舟不得出，於是外江、內湖阻絕。",
+    "modernChinese": "叛军在湖口筑垒截断后路，战船无法驶出，于是长江水师与鄱阳湖内水师被隔断。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-015": {
+    "id": "V315-015",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "五年，賊再陷武漢，擾荊襄。",
+    "modernChinese": "咸丰五年，叛军再次攻陷武昌、汉阳，进扰荆襄一带。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-016": {
+    "id": "V315-016",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "而是時江南大營潰，督師向榮退守丹陽，卒。",
+    "modernChinese": "当时江南大营溃败，督师向荣退守丹阳，随后去世。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-017": {
+    "id": "V315-017",
+    "sourceId": "Q",
+    "locator": "咸丰七年四月",
+    "originalText": "丁亥，江西賊竄福建，陷邵武、光澤。",
+    "modernChinese": "丁亥日，江西的叛军进入福建，攻陷邵武、光泽。",
+    "notes": "《清史稿》记农历四月，与现有事件所列公历三月不同。",
+    "kind": "excerpt"
+  },
+  "V315-018": {
+    "id": "V315-018",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "達開從之，乃還走安徽，約陳玉成、李秀成偕行，二人不從，益不能還金陵。",
+    "modernChinese": "石达开听从了这一建议，返回安徽，约陈玉成、李秀成同行，两人没有答应，他便更无法回到金陵。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-019": {
+    "id": "V315-019",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "我軍屢圍金陵，玉成多方抗拒，而秀成出陷杭州，以掣圍師之肘，我軍不動。",
+    "modernChinese": "清军屡次围攻金陵，陈玉成多方抵抗，李秀成出兵攻陷杭州，以牵制围城军队，清军却没有行动。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-020": {
+    "id": "V315-020",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "蘇、常相繼而陷。",
+    "modernChinese": "苏州、常州相继陷落。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-021": {
+    "id": "V315-021",
+    "sourceId": "Q2",
+    "locator": "同治二年十一月",
+    "originalText": "李鴻章督軍復甦州，粵酋郜雲官等降。",
+    "modernChinese": "李鸿章督军收复苏州，太平军将领郜云官等投降。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-022": {
+    "id": "V315-022",
+    "sourceId": "Q2",
+    "locator": "同治二年十一月",
+    "originalText": "丁巳，李鶴章軍克無錫、金匱。",
+    "modernChinese": "丁巳日，李鹤章的军队攻克无锡、金匮。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-023": {
+    "id": "V315-023",
+    "sourceId": "Q2",
+    "locator": "同治三年五月",
+    "originalText": "賞戈登黃馬褂、花翎，並提督章服，汰留常勝軍，撤遣外國兵官。",
+    "modernChinese": "赏赐戈登黄马褂、花翎以及提督官服，裁汰留用常胜军士兵，遣撤外国军官。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-024": {
+    "id": "V315-024",
+    "sourceId": "Q2",
+    "locator": "同治三年六月",
+    "originalText": "戊戌，官軍克復江寧，洪秀全先自盡，其子福瑱遁，獲賊酋洪仁達、李秀成，江南平。",
+    "modernChinese": "戊戌日，官军收复江宁，洪秀全此前已自尽，他的儿子福瑱逃走，叛军首领洪仁达、李秀成被捕，江南平定。",
+    "notes": "《清史稿》记洪秀全自尽；其死因另有病逝等记载。",
+    "kind": "excerpt"
+  },
+  "V315-025": {
+    "id": "V315-025",
+    "sourceId": "Q2",
+    "locator": "同治三年六月",
+    "originalText": "戊寅，庫車漢、回亂，辦事大臣文藝、回子郡王愛默特死之。",
+    "modernChinese": "戊寅日，库车汉民、回民发生动乱，办事大臣文艺、回子郡王爱默特死于此事。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-026": {
+    "id": "V315-026",
+    "sourceId": "Q2",
+    "locator": "同治二年十月",
+    "originalText": "撤退李泰國，以赫德辦理總稅務司。",
+    "modernChinese": "撤去李泰国职务，由赫德办理总税务司事务。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-027": {
+    "id": "V315-027",
+    "sourceId": "Q",
+    "locator": "咸丰二年十一月",
+    "originalText": "詔在籍侍郎曾國籓督辦團練。",
+    "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
+    "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
+    "kind": "excerpt"
   }
 }

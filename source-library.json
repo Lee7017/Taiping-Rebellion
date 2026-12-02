@@ -1,8 +1,2453 @@
 {
   "sourceSchemaVersion": 1,
+  "bookSchemaVersion": 1,
+  "books": {
+    "source:CHRON": {
+      "id": "source:CHRON",
+      "title": "英王府·天国风云编年",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "CHRON"
+          ]
+        }
+      }
+    },
+    "source:EARLY": {
+      "id": "source:EARLY",
+      "title": "《中国近代史》·金田起义与定都天京",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "EARLY"
+          ]
+        }
+      }
+    },
+    "book-qing": {
+      "id": "book-qing",
+      "title": "清史稿",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "chapters": {
+        "v20": {
+          "id": "v20",
+          "title": "卷20 · 文宗本纪",
+          "order": 20,
+          "sourceIds": [
+            "Q"
+          ]
+        },
+        "v21": {
+          "id": "v21",
+          "title": "卷21 · 穆宗本纪一",
+          "order": 21,
+          "sourceIds": [
+            "Q2"
+          ]
+        },
+        "v107": {
+          "id": "v107",
+          "title": "卷107 · 选举志",
+          "order": 107,
+          "sourceIds": [
+            "Q107"
+          ]
+        },
+        "v119": {
+          "id": "v119",
+          "title": "卷119 · 职官志",
+          "order": 119,
+          "sourceIds": [
+            "Q119"
+          ]
+        },
+        "v154": {
+          "id": "v154",
+          "title": "卷154 · 邦交志",
+          "order": 154,
+          "sourceIds": [
+            "Q154"
+          ]
+        },
+        "v170": {
+          "id": "v170",
+          "title": "卷170 · 封爵世表",
+          "order": 170,
+          "sourceIds": [
+            "Q170"
+          ]
+        },
+        "v370": {
+          "id": "v370",
+          "title": "卷370 · 琦善等",
+          "order": 370,
+          "sourceIds": [
+            "Q370"
+          ]
+        },
+        "v388": {
+          "id": "v388",
+          "title": "卷388 · 官文等",
+          "order": 388,
+          "sourceIds": [
+            "Q388"
+          ]
+        },
+        "v393": {
+          "id": "v393",
+          "title": "卷393 · 列传",
+          "order": 393,
+          "sourceIds": [
+            "Q393"
+          ]
+        },
+        "v398": {
+          "id": "v398",
+          "title": "卷398 · 列传",
+          "order": 398,
+          "sourceIds": [
+            "Q398"
+          ]
+        },
+        "v400": {
+          "id": "v400",
+          "title": "卷400 · 列传",
+          "order": 400,
+          "sourceIds": [
+            "Q400"
+          ]
+        },
+        "v401": {
+          "id": "v401",
+          "title": "卷401 · 列传",
+          "order": 401,
+          "sourceIds": [
+            "Q401"
+          ]
+        },
+        "v404": {
+          "id": "v404",
+          "title": "卷404 · 僧格林沁等",
+          "order": 404,
+          "sourceIds": [
+            "Q404"
+          ]
+        },
+        "v405": {
+          "id": "v405",
+          "title": "卷405 · 曾国藩、胡林翼等",
+          "order": 405,
+          "sourceIds": [
+            "Q405"
+          ]
+        },
+        "v406": {
+          "id": "v406",
+          "title": "卷406 · 胡林翼等",
+          "order": 406,
+          "sourceIds": [
+            "Q406"
+          ]
+        },
+        "v408": {
+          "id": "v408",
+          "title": "卷408 · 李续宾等",
+          "order": 408,
+          "sourceIds": [
+            "Q408"
+          ]
+        },
+        "v409": {
+          "id": "v409",
+          "title": "卷409 · 塔齐布等传",
+          "order": 409,
+          "sourceIds": [
+            "PERS_Q409"
+          ]
+        },
+        "v411": {
+          "id": "v411",
+          "title": "卷411 · 李鸿章等",
+          "order": 411,
+          "sourceIds": [
+            "Q411"
+          ]
+        },
+        "v412": {
+          "id": "v412",
+          "title": "卷412 · 左宗棠",
+          "order": 412,
+          "sourceIds": [
+            "Q412"
+          ]
+        },
+        "v417": {
+          "id": "v417",
+          "title": "卷417 · 都兴阿等",
+          "order": 417,
+          "sourceIds": [
+            "Q417"
+          ]
+        },
+        "v418": {
+          "id": "v418",
+          "title": "卷418 · 列传",
+          "order": 418,
+          "sourceIds": [
+            "Q418"
+          ]
+        },
+        "v425": {
+          "id": "v425",
+          "title": "卷425 · 列传",
+          "order": 425,
+          "sourceIds": [
+            "Q425"
+          ]
+        },
+        "v428": {
+          "id": "v428",
+          "title": "卷428 · 列传",
+          "order": 428,
+          "sourceIds": [
+            "Q428"
+          ]
+        },
+        "v429": {
+          "id": "v429",
+          "title": "卷429 · 列传",
+          "order": 429,
+          "sourceIds": [
+            "Q429"
+          ]
+        },
+        "v431": {
+          "id": "v431",
+          "title": "卷431 · 列传",
+          "order": 431,
+          "sourceIds": [
+            "Q431"
+          ]
+        },
+        "v432": {
+          "id": "v432",
+          "title": "卷432 · 列传",
+          "order": 432,
+          "sourceIds": [
+            "Q432"
+          ]
+        },
+        "v433": {
+          "id": "v433",
+          "title": "卷433 · 列传",
+          "order": 433,
+          "sourceIds": [
+            "Q433"
+          ]
+        },
+        "v435": {
+          "id": "v435",
+          "title": "卷435 · 列传",
+          "order": 435,
+          "sourceIds": [
+            "Q435"
+          ]
+        },
+        "v456": {
+          "id": "v456",
+          "title": "卷456 · 列传",
+          "order": 456,
+          "sourceIds": [
+            "Q456"
+          ]
+        },
+        "v475": {
+          "id": "v475",
+          "title": "卷475 · 洪秀全等",
+          "order": 475,
+          "sourceIds": [
+            "Q475",
+            "PERS_Q475"
+          ]
+        },
+        "v491": {
+          "id": "v491",
+          "title": "卷491 · 列传",
+          "order": 491,
+          "sourceIds": [
+            "Q491"
+          ]
+        }
+      }
+    },
+    "source:T": {
+      "id": "source:T",
+      "title": "太平天国历史年表",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "T"
+          ]
+        }
+      }
+    },
+    "source:N": {
+      "id": "source:N",
+      "title": "《中国通史》近代前编·太平军北伐和西征",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "N"
+          ]
+        }
+      }
+    },
+    "source:H": {
+      "id": "source:H",
+      "title": "《中国近代史》与《清史稿》相关章节",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "H"
+          ]
+        }
+      }
+    },
+    "source:H2": {
+      "id": "source:H2",
+      "title": "《中国通史》近代前编·镇压太平天国",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "H2"
+          ]
+        }
+      }
+    },
+    "source:H3": {
+      "id": "source:H3",
+      "title": "《中国近代史（四版）》·分裂后的形势和《资政新篇》的提出",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "H3"
+          ]
+        }
+      }
+    },
+    "source:O": {
+      "id": "source:O",
+      "title": "故宫博物院·第二次鸦片战争",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "O"
+          ]
+        }
+      }
+    },
+    "source:DPM": {
+      "id": "source:DPM",
+      "title": "故宫博物院·咸丰皇帝",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "DPM"
+          ]
+        }
+      }
+    },
+    "source:DPM2": {
+      "id": "source:DPM2",
+      "title": "故宫博物院·同治皇帝",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "DPM2"
+          ]
+        }
+      }
+    },
+    "source:NI": {
+      "id": "source:NI",
+      "title": "故宫博物院·捻军起义",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "NI"
+          ]
+        }
+      }
+    },
+    "source:YN": {
+      "id": "source:YN",
+      "title": "云南省民族宗教事务委员会·杜文秀",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "YN"
+          ]
+        }
+      }
+    },
+    "source:SD": {
+      "id": "source:SD",
+      "title": "山东地方志·北伐军高唐、冯官屯之战",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "SD"
+          ]
+        }
+      }
+    },
+    "source:SD2": {
+      "id": "source:SD2",
+      "title": "山东地情档案·镇压捻军",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "SD2"
+          ]
+        }
+      }
+    },
+    "source:LAND": {
+      "id": "source:LAND",
+      "title": "罗尔纲《太平天国史》卷二十三·天朝田亩制度",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "LAND"
+          ]
+        }
+      }
+    },
+    "source:SELF": {
+      "id": "source:SELF",
+      "title": "《李秀成自述》及编者注",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "SELF"
+          ]
+        }
+      }
+    },
+    "source:RED": {
+      "id": "source:RED",
+      "title": "《中国近代史》·各地民众的反清斗争",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "RED"
+          ]
+        }
+      }
+    },
+    "source:RIVER": {
+      "id": "source:RIVER",
+      "title": "铜瓦厢决口资料",
+      "author": "",
+      "category": "历史资料线索",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "RIVER"
+          ]
+        }
+      }
+    },
+    "book-jishi": {
+      "id": "book-jishi",
+      "title": "清史纪事本末",
+      "author": "黄鸿寿",
+      "category": "史籍",
+      "chapters": {
+        "v48": {
+          "id": "v48",
+          "title": "卷48",
+          "order": 48,
+          "sourceIds": [
+            "J48"
+          ]
+        },
+        "v50": {
+          "id": "v50",
+          "title": "卷50",
+          "order": 50,
+          "sourceIds": [
+            "J50"
+          ]
+        },
+        "v51": {
+          "id": "v51",
+          "title": "卷51",
+          "order": 51,
+          "sourceIds": [
+            "J51",
+            "PERS_ZJ2"
+          ]
+        },
+        "v52": {
+          "id": "v52",
+          "title": "卷52",
+          "order": 52,
+          "sourceIds": [
+            "J52"
+          ]
+        }
+      }
+    },
+    "source:LAND_ORIG": {
+      "id": "source:LAND_ORIG",
+      "title": "天朝田亩制度",
+      "author": "太平天国",
+      "category": "制度文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "LAND_ORIG"
+          ]
+        }
+      }
+    },
+    "source:ZIZHENG": {
+      "id": "source:ZIZHENG",
+      "title": "资政新篇",
+      "author": "洪仁玕",
+      "category": "制度文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "ZIZHENG"
+          ]
+        }
+      }
+    },
+    "source:AIGUN": {
+      "id": "source:AIGUN",
+      "title": "瑷珲条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AIGUN"
+          ]
+        }
+      }
+    },
+    "source:UK_TJ": {
+      "id": "source:UK_TJ",
+      "title": "中英天津条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "UK_TJ"
+          ]
+        }
+      }
+    },
+    "source:FR_TJ": {
+      "id": "source:FR_TJ",
+      "title": "中法天津条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "FR_TJ"
+          ]
+        }
+      }
+    },
+    "source:UK_BJ": {
+      "id": "source:UK_BJ",
+      "title": "中英北京条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "UK_BJ"
+          ]
+        }
+      }
+    },
+    "source:RU_BJ": {
+      "id": "source:RU_BJ",
+      "title": "中俄北京条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "RU_BJ"
+          ]
+        }
+      }
+    },
+    "source:US_TJ": {
+      "id": "source:US_TJ",
+      "title": "中美天津条约",
+      "author": "签约双方",
+      "category": "条约",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "US_TJ"
+          ]
+        }
+      }
+    },
+    "source:QBIJI": {
+      "id": "source:QBIJI",
+      "title": "《清稗类钞》023",
+      "author": "徐珂编",
+      "category": "笔记史料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "QBIJI"
+          ]
+        }
+      }
+    },
+    "source:TAIPING_WAR": {
+      "id": "source:TAIPING_WAR",
+      "title": "太平天国战记",
+      "author": "作者待核",
+      "category": "史籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "TAIPING_WAR"
+          ]
+        }
+      }
+    },
+    "source:C_SH_OPERA": {
+      "id": "source:C_SH_OPERA",
+      "title": "上海社会科学院：晚清上海租界公共娱乐区的兴起（1860—1872）",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_SH_OPERA"
+          ]
+        }
+      }
+    },
+    "source:C_SH_DRAMA": {
+      "id": "source:C_SH_DRAMA",
+      "title": "清史研究所：近代上海戏剧娱乐文化研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_SH_DRAMA"
+          ]
+        }
+      }
+    },
+    "source:C_TP_PRINT": {
+      "id": "source:C_TP_PRINT",
+      "title": "丁鼎：太平天国刻书情况（清史研究所）",
+      "author": "丁鼎",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_TP_PRINT"
+          ]
+        }
+      }
+    },
+    "source:C_YOUXUE": {
+      "id": "source:C_YOUXUE",
+      "title": "幼学诗",
+      "author": "太平天国",
+      "category": "诗歌与蒙学",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_YOUXUE"
+          ]
+        }
+      }
+    },
+    "source:C_HAIGUO": {
+      "id": "source:C_HAIGUO",
+      "title": "国家博物馆：魏源《海国图志》版本研究",
+      "author": "马琼",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_HAIGUO"
+          ]
+        }
+      }
+    },
+    "book:几何原本": {
+      "id": "book:几何原本",
+      "title": "几何原本",
+      "author": "李善兰、伟烈亚力",
+      "category": "科技译著",
+      "chapters": {
+        "续译原序": {
+          "id": "续译原序",
+          "title": "续译原序",
+          "order": 0,
+          "sourceIds": [
+            "C_JIHE"
+          ]
+        }
+      }
+    },
+    "source:C_JIHE_STUDY": {
+      "id": "source:C_JIHE_STUDY",
+      "title": "复旦大学：守山阁学人群体的崛起与明清“西学”的延续性",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_JIHE_STUDY"
+          ]
+        }
+      }
+    },
+    "source:C_JINHE": {
+      "id": "source:C_JINHE",
+      "title": "胡适《五十年来中国之文学》所引金和纪事诗",
+      "author": "胡适（引金和诗）",
+      "category": "文学史与诗歌",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_JINHE"
+          ]
+        }
+      }
+    },
+    "source:C_JINHE_DATES": {
+      "id": "source:C_JINHE_DATES",
+      "title": "《秋蟪吟馆诗钞》书目简介",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_JINHE_DATES"
+          ]
+        }
+      }
+    },
+    "book:水云楼词": {
+      "id": "book:水云楼词",
+      "title": "水云楼词",
+      "author": "蒋春霖",
+      "category": "诗词",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "词",
+          "order": 0,
+          "sourceIds": [
+            "C_SHUIYUN"
+          ]
+        }
+      }
+    },
+    "source:C_JIANG_MULAN": {
+      "id": "source:C_JIANG_MULAN",
+      "title": "文艺报：清代三大词人（含蒋春霖词引文）",
+      "author": "蒋春霖",
+      "category": "词集",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_JIANG_MULAN"
+          ]
+        }
+      }
+    },
+    "source:C_GESONG": {
+      "id": "source:C_GESONG",
+      "title": "国家博物馆藏《太平救世歌》",
+      "author": "太平天国",
+      "category": "馆藏古籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_GESONG"
+          ]
+        }
+      }
+    },
+    "source:C_CANTON_OPERA": {
+      "id": "source:C_CANTON_OPERA",
+      "title": "中国文化研究院：红船与八和的关系",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_CANTON_OPERA"
+          ]
+        }
+      }
+    },
+    "source:C_CANTON_OPERA2": {
+      "id": "source:C_CANTON_OPERA2",
+      "title": "人民日报海外版：粤剧红船子弟",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_CANTON_OPERA2"
+          ]
+        }
+      }
+    },
+    "source:C_HUANG_DRAMA": {
+      "id": "source:C_HUANG_DRAMA",
+      "title": "《倚晴楼七种曲（韵珊外集）》咸丰七年刻本书目",
+      "author": "黄燮清",
+      "category": "戏曲剧本书目",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_HUANG_DRAMA"
+          ]
+        }
+      }
+    },
+    "source:C_HUANG_CHRON": {
+      "id": "source:C_HUANG_CHRON",
+      "title": "戏曲文学年表（咸丰、同治）",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_HUANG_CHRON"
+          ]
+        }
+      }
+    },
+    "source:C_LIUHE": {
+      "id": "source:C_LIUHE",
+      "title": "上海市民政局：老上海的期刊",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_LIUHE"
+          ]
+        }
+      }
+    },
+    "book:代微积拾级": {
+      "id": "book:代微积拾级",
+      "title": "代微积拾级",
+      "author": "李善兰、伟烈亚力",
+      "category": "科技译著",
+      "chapters": {
+        "序": {
+          "id": "序",
+          "title": "序",
+          "order": 0,
+          "sourceIds": [
+            "C_CALCULUS"
+          ]
+        }
+      }
+    },
+    "source:C_CALCULUS_STUDY": {
+      "id": "source:C_CALCULUS_STUDY",
+      "title": "李善兰传播西方科学的研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_CALCULUS_STUDY"
+          ]
+        }
+      }
+    },
+    "source:C_PALACE": {
+      "id": "source:C_PALACE",
+      "title": "恭王府博物馆：清代宫廷与王府的戏剧活动",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_PALACE"
+          ]
+        }
+      }
+    },
+    "source:C_SHENGPING": {
+      "id": "source:C_SHENGPING",
+      "title": "京剧往事：清朝管理戏曲的衙门与戏班戏园关系",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_SHENGPING"
+          ]
+        }
+      }
+    },
+    "source:C_ZHENG_STUDY": {
+      "id": "source:C_ZHENG_STUDY",
+      "title": "马卫中：道咸时期宋诗派源流考",
+      "author": "马卫中",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_ZHENG_STUDY"
+          ]
+        }
+      }
+    },
+    "source:C_ZHENG_JINGSI": {
+      "id": "source:C_ZHENG_JINGSI",
+      "title": "郑珍《经死哀》（作品原文转录）",
+      "author": "郑珍",
+      "category": "诗歌",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_ZHENG_JINGSI"
+          ]
+        }
+      }
+    },
+    "source:C_WENYU": {
+      "id": "source:C_WENYU",
+      "title": "《中国通史》近代前编：诗文",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_WENYU"
+          ]
+        }
+      }
+    },
+    "source:C_WENYU_TEXT": {
+      "id": "source:C_WENYU_TEXT",
+      "title": "《戒浮文巧言谕》原文转录",
+      "author": "洪仁玕等",
+      "category": "文学与政令",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_WENYU_TEXT"
+          ]
+        }
+      }
+    },
+    "source:C_SH_NEWS": {
+      "id": "source:C_SH_NEWS",
+      "title": "上海虹口区政府：近代中文报刊",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_SH_NEWS"
+          ]
+        }
+      }
+    },
+    "source:C_SH_NEWS_ALT": {
+      "id": "source:C_SH_NEWS_ALT",
+      "title": "《新闻与写作》：早期中西文日报",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_SH_NEWS_ALT"
+          ]
+        }
+      }
+    },
+    "source:C_HONG_ARCHIVE": {
+      "id": "source:C_HONG_ARCHIVE",
+      "title": "清史研究所：洪仁玕等被俘后亲笔文书研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_HONG_ARCHIVE"
+          ]
+        }
+      }
+    },
+    "source:C_HONG_POEM": {
+      "id": "source:C_HONG_POEM",
+      "title": "洪仁玕诗文（绝命诗及遂安诗引文）",
+      "author": "洪仁玕",
+      "category": "诗歌",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_HONG_POEM"
+          ]
+        }
+      }
+    },
+    "source:C_TIANRI": {
+      "id": "source:C_TIANRI",
+      "title": "《太平天日》书目",
+      "author": "太平天国",
+      "category": "历史文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "C_TIANRI"
+          ]
+        }
+      }
+    },
+    "source:R2S_CUSTOMS": {
+      "id": "source:R2S_CUSTOMS",
+      "title": "上海市口岸办：近代上海海关",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_CUSTOMS"
+          ]
+        }
+      }
+    },
+    "source:R2S_MONEY": {
+      "id": "source:R2S_MONEY",
+      "title": "上海博物馆：清代户部官票",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_MONEY"
+          ]
+        }
+      }
+    },
+    "source:R2S_NOTE": {
+      "id": "source:R2S_NOTE",
+      "title": "国家博物馆：大清宝钞",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_NOTE"
+          ]
+        }
+      }
+    },
+    "source:R2S_COIN": {
+      "id": "source:R2S_COIN",
+      "title": "华东师范大学数字博物馆：咸丰通宝",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_COIN"
+          ]
+        }
+      }
+    },
+    "source:R2S_FZ": {
+      "id": "source:R2S_FZ",
+      "title": "福州史志：大事记",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_FZ"
+          ]
+        }
+      }
+    },
+    "source:R2S_FZC": {
+      "id": "source:R2S_FZC",
+      "title": "《仓山区志》大事记",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_FZC"
+          ]
+        }
+      }
+    },
+    "source:R2S_TEA": {
+      "id": "source:R2S_TEA",
+      "title": "福州史志：福州茶叶贸易历史",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_TEA"
+          ]
+        }
+      }
+    },
+    "source:R2S_SHGOV": {
+      "id": "source:R2S_SHGOV",
+      "title": "国家博物馆：上海公共租界界碑碑心",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SHGOV"
+          ]
+        }
+      }
+    },
+    "source:R2S_SHDATES": {
+      "id": "source:R2S_SHDATES",
+      "title": "上海租界形成史",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SHDATES"
+          ]
+        }
+      }
+    },
+    "source:R2S_FR": {
+      "id": "source:R2S_FR",
+      "title": "上海法租界研究：旧上海一市三制如何而来",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_FR"
+          ]
+        }
+      }
+    },
+    "source:R2S_SHIP": {
+      "id": "source:R2S_SHIP",
+      "title": "招商局历史博物馆：近代航运史",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SHIP"
+          ]
+        }
+      }
+    },
+    "source:R2S_INS": {
+      "id": "source:R2S_INS",
+      "title": "中国保险学会：近代上海保险业",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_INS"
+          ]
+        }
+      }
+    },
+    "source:R2S_PORT": {
+      "id": "source:R2S_PORT",
+      "title": "中国人民大学清史研究所：长江各口开埠与海关",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_PORT"
+          ]
+        }
+      }
+    },
+    "source:R2S_HANKOU": {
+      "id": "source:R2S_HANKOU",
+      "title": "武汉市档案馆：汉口旧领事馆",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_HANKOU"
+          ]
+        }
+      }
+    },
+    "source:R2S_ZJ": {
+      "id": "source:R2S_ZJ",
+      "title": "镇江开埠及港口变迁研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_ZJ"
+          ]
+        }
+      }
+    },
+    "source:R2S_EPID": {
+      "id": "source:R2S_EPID",
+      "title": "中国人民大学清史研究所：江南霍乱历史研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_EPID"
+          ]
+        }
+      }
+    },
+    "source:R2S_SHMED": {
+      "id": "source:R2S_SHMED",
+      "title": "上海党史网：市一医院与时疫",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SHMED"
+          ]
+        }
+      }
+    },
+    "source:R2S_HOSP": {
+      "id": "source:R2S_HOSP",
+      "title": "上海虹口区：上海公济医院历史",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_HOSP"
+          ]
+        }
+      }
+    },
+    "source:R2S_REN": {
+      "id": "source:R2S_REN",
+      "title": "故宫博物院：任熊大梅诗意图页",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_REN"
+          ]
+        }
+      }
+    },
+    "source:R2S_DOG": {
+      "id": "source:R2S_DOG",
+      "title": "中央美术学院美术馆：海派绘画展",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_DOG"
+          ]
+        }
+      }
+    },
+    "source:R2S_PLUM": {
+      "id": "source:R2S_PLUM",
+      "title": "人民网：任熊艺术简历",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_PLUM"
+          ]
+        }
+      }
+    },
+    "source:R2S_PHOTO": {
+      "id": "source:R2S_PHOTO",
+      "title": "纽约现代艺术博物馆：Beato, Entrance to Treasury, Canton",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_PHOTO"
+          ]
+        }
+      }
+    },
+    "source:R2S_PEKING": {
+      "id": "source:R2S_PEKING",
+      "title": "Wellcome Collection：Beato, Beijing panorama",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_PEKING"
+          ]
+        }
+      }
+    },
+    "source:R2S_XH": {
+      "id": "source:R2S_XH",
+      "title": "徐汇区档案馆：徐汇大事记",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_XH"
+          ]
+        }
+      }
+    },
+    "source:R2S_STEAM": {
+      "id": "source:R2S_STEAM",
+      "title": "中国机械工程数字博物馆：近代机械工业",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_STEAM"
+          ]
+        }
+      }
+    },
+    "source:R2S_EDU": {
+      "id": "source:R2S_EDU",
+      "title": "人民教育出版社：中国近代教育史教学参考资料（上册）",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_EDU"
+          ]
+        }
+      }
+    },
+    "source:R2S_SCHOOL": {
+      "id": "source:R2S_SCHOOL",
+      "title": "中国作家网：晚清同文三馆启示录",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SCHOOL"
+          ]
+        }
+      }
+    },
+    "source:R2S_GIRLS": {
+      "id": "source:R2S_GIRLS",
+      "title": "上海师范大学：教会女子高等教育早期发展",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_GIRLS"
+          ]
+        }
+      }
+    },
+    "source:R2S_YUNG": {
+      "id": "source:R2S_YUNG",
+      "title": "孙中山故居纪念馆：容闳",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_YUNG"
+          ]
+        }
+      }
+    },
+    "source:R2S_HK": {
+      "id": "source:R2S_HK",
+      "title": "中科院自然科学史所：香港旧报纸全文数据库",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_HK"
+          ]
+        }
+      }
+    },
+    "source:R2S_BOOK": {
+      "id": "source:R2S_BOOK",
+      "title": "《中国通史》：图书出版事业",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_BOOK"
+          ]
+        }
+      }
+    },
+    "source:R2S_LAW": {
+      "id": "source:R2S_LAW",
+      "title": "北京师范大学：惠顿《万国公法》中文译本研究",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_LAW"
+          ]
+        }
+      }
+    },
+    "source:R2S_LAWBOOK": {
+      "id": "source:R2S_LAWBOOK",
+      "title": "中国哲学书电子化计划：《万国公法》书目",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_LAWBOOK"
+          ]
+        }
+      }
+    },
+    "source:R2S_NEWS": {
+      "id": "source:R2S_NEWS",
+      "title": "上海交通大学图书馆：字林洋行报纸数据库",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_NEWS"
+          ]
+        }
+      }
+    },
+    "source:R2S_OPERA1": {
+      "id": "source:R2S_OPERA1",
+      "title": "故宫博物院：《万年甲子》（总本）",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_OPERA1"
+          ]
+        }
+      }
+    },
+    "source:R2S_OPERA2": {
+      "id": "source:R2S_OPERA2",
+      "title": "故宫博物院：《万民感仰》（总本）",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_OPERA2"
+          ]
+        }
+      }
+    },
+    "source:R2S_SHI": {
+      "id": "source:R2S_SHI",
+      "title": "石达开：《广西白龙洞题壁诗》",
+      "author": "石达开",
+      "category": "历史原作",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_SHI"
+          ]
+        }
+      }
+    },
+    "source:R2S_DAI": {
+      "id": "source:R2S_DAI",
+      "title": "立法机构档案：戴潮春事件",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_DAI"
+          ]
+        }
+      }
+    },
+    "source:R2S_DAI2": {
+      "id": "source:R2S_DAI2",
+      "title": "国家文化记忆库：《戴施两案纪略》",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_DAI2"
+          ]
+        }
+      }
+    },
+    "source:R2S_MIAO": {
+      "id": "source:R2S_MIAO",
+      "title": "故宫博物院：贵州苗民起义",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_MIAO"
+          ]
+        }
+      }
+    },
+    "source:R2S_MIAODATE": {
+      "id": "source:R2S_MIAODATE",
+      "title": "《中国近代战争史》：贵州苗军起义",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_MIAODATE"
+          ]
+        }
+      }
+    },
+    "source:R2S_DONG": {
+      "id": "source:R2S_DONG",
+      "title": "《中国民族史》：姜应芳、潘维干领导的侗族农民起义",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_DONG"
+          ]
+        }
+      }
+    },
+    "source:R2S_NOVEL": {
+      "id": "source:R2S_NOVEL",
+      "title": "福州市政府：魏秀仁与《花月痕》",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "R2S_NOVEL"
+          ]
+        }
+      }
+    },
+    "source:QGS_CIXI": {
+      "id": "source:QGS_CIXI",
+      "title": "故宫博物院：慈禧太后",
+      "author": "故宫博物院",
+      "category": "馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "QGS_CIXI"
+          ]
+        }
+      }
+    },
+    "source:QGS_ARCH": {
+      "id": "source:QGS_ARCH",
+      "title": "故宫博物院：《懿贵妃遇喜档》",
+      "author": "故宫博物院",
+      "category": "馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "QGS_ARCH"
+          ]
+        }
+      }
+    },
+    "source:PERS_YONG": {
+      "id": "source:PERS_YONG",
+      "title": "中国近代战争史 · 占领永安，粉碎围攻",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_YONG"
+          ]
+        }
+      }
+    },
+    "source:PERS_GUI": {
+      "id": "source:PERS_GUI",
+      "title": "论太平军围攻桂林之役及其战略意义",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_GUI"
+          ]
+        }
+      }
+    },
+    "source:PERS_NORTH": {
+      "id": "source:PERS_NORTH",
+      "title": "天津市西青区档案馆 · 太平军北伐",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_NORTH"
+          ]
+        }
+      }
+    },
+    "source:PERS_NORTH2": {
+      "id": "source:PERS_NORTH2",
+      "title": "山东地方志 · 北伐军高唐、冯官屯之战",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_NORTH2"
+          ]
+        }
+      }
+    },
+    "source:PERS_NORTH3": {
+      "id": "source:PERS_NORTH3",
+      "title": "中国近代史 · 太平军的北伐和西征",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_NORTH3"
+          ]
+        }
+      }
+    },
+    "source:PERS_WEST": {
+      "id": "source:PERS_WEST",
+      "title": "中国近代战争史 · 胜利进军",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_WEST"
+          ]
+        }
+      }
+    },
+    "source:PERS_LUZHOU": {
+      "id": "source:PERS_LUZHOU",
+      "title": "中国近代战争史 · 取九江，克庐州",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_LUZHOU"
+          ]
+        }
+      }
+    },
+    "source:PERS_HUKOU": {
+      "id": "source:PERS_HUKOU",
+      "title": "中国近代战争史 · 转败为胜",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_HUKOU"
+          ]
+        }
+      }
+    },
+    "source:PERS_BREAK": {
+      "id": "source:PERS_BREAK",
+      "title": "知识服务 · 天京破围战",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_BREAK"
+          ]
+        }
+      }
+    },
+    "source:PERS_EAST": {
+      "id": "source:PERS_EAST",
+      "title": "中国近代史 · 重振天朝的努力",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_EAST"
+          ]
+        }
+      }
+    },
+    "source:PERS_FINAL": {
+      "id": "source:PERS_FINAL",
+      "title": "世界近代后期军事史 · 天京变乱后的防御作战及太平天国的失败",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_FINAL"
+          ]
+        }
+      }
+    },
+    "source:PERS_YU": {
+      "id": "source:PERS_YU",
+      "title": "故宫学术季刊 · 同治元年的雨花台攻防战",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_YU"
+          ]
+        }
+      }
+    },
+    "source:PERS_ENC": {
+      "id": "source:PERS_ENC",
+      "title": "中国大百科全书中国历史 · 太平天国",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_ENC"
+          ]
+        }
+      }
+    },
+    "source:PERS_SANHE": {
+      "id": "source:PERS_SANHE",
+      "title": "中国通史 · 镇压太平天国",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_SANHE"
+          ]
+        }
+      }
+    },
+    "source:PERS_EARLY": {
+      "id": "source:PERS_EARLY",
+      "title": "中国近代史纲要 · 对国家出路的早期探索",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_EARLY"
+          ]
+        }
+      }
+    },
+    "source:PERS_CZ": {
+      "id": "source:PERS_CZ",
+      "title": "常州史志 · 陈坤书",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_CZ"
+          ]
+        }
+      }
+    },
+    "source:PERS_ZJ": {
+      "id": "source:PERS_ZJ",
+      "title": "辞海历史分册 · 洋务新政和反洋教斗争",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_ZJ"
+          ]
+        }
+      }
+    },
+    "source:PERS_HUKOU2": {
+      "id": "source:PERS_HUKOU2",
+      "title": "曾文正公奏稿 · 卷十二",
+      "author": "",
+      "category": "史籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_HUKOU2"
+          ]
+        }
+      }
+    },
+    "source:PERS_WC": {
+      "id": "source:PERS_WC",
+      "title": "中国近代通史 · 太平天国的重新振作",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_WC"
+          ]
+        }
+      }
+    },
+    "source:PERS_DPM_SENG": {
+      "id": "source:PERS_DPM_SENG",
+      "title": "故宫博物院 · 僧格林沁",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_DPM_SENG"
+          ]
+        }
+      }
+    },
+    "source:PERS_XM": {
+      "id": "source:PERS_XM",
+      "title": "中国人民大学清史研究所 · 厦门小刀会",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_XM"
+          ]
+        }
+      }
+    },
+    "source:PERS_LI_KAIFANG": {
+      "id": "source:PERS_LI_KAIFANG",
+      "title": "太平天国史 · 李开芳传",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_LI_KAIFANG"
+          ]
+        }
+      }
+    },
+    "source:PERS_WEST2": {
+      "id": "source:PERS_WEST2",
+      "title": "中国通史 · 太平军北伐和西征",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_WEST2"
+          ]
+        }
+      }
+    },
+    "source:PERS_HOPE": {
+      "id": "source:PERS_HOPE",
+      "title": "中国文化研究院 · 英法联军战事再起",
+      "author": "",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "PERS_HOPE"
+          ]
+        }
+      }
+    },
+    "source:MLS_001": {
+      "id": "source:MLS_001",
+      "title": "中国国家博物馆：肃顺与曾国藩集团关系述论",
+      "author": "",
+      "category": "研究资料 / 馆藏机构资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "MLS_001"
+          ]
+        }
+      }
+    },
+    "source:MLS_002": {
+      "id": "source:MLS_002",
+      "title": "文史广东：湘军与淮军",
+      "author": "",
+      "category": "研究资料 / 馆藏机构资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "MLS_002"
+          ]
+        }
+      }
+    },
+    "source:MLS_006": {
+      "id": "source:MLS_006",
+      "title": "《中国近代战争史（1）》：太平军余部的继续奋战与最后失败",
+      "author": "",
+      "category": "研究资料 / 馆藏机构资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "MLS_006"
+          ]
+        }
+      }
+    },
+    "source:MLS_007": {
+      "id": "source:MLS_007",
+      "title": "《近代史资料》总90号：湖州相关史料",
+      "author": "",
+      "category": "研究资料 / 馆藏机构资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "MLS_007"
+          ]
+        }
+      }
+    },
+    "source:MLS_008": {
+      "id": "source:MLS_008",
+      "title": "《中国通史》：对外妥协与御侮的双重心态",
+      "author": "",
+      "category": "研究资料 / 馆藏机构资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "MLS_008"
+          ]
+        }
+      }
+    },
+    "book:天命诏旨书": {
+      "id": "book:天命诏旨书",
+      "title": "天命诏旨书",
+      "author": "洪秀全",
+      "category": "太平天国文献",
+      "chapters": {
+        "永安封五王诏": {
+          "id": "永安封五王诏",
+          "title": "永安封五王诏",
+          "order": 0,
+          "sourceIds": [
+            "TY_YONGAN_EDICT"
+          ]
+        }
+      }
+    },
+    "book:颁行诏书": {
+      "id": "book:颁行诏书",
+      "title": "颁行诏书",
+      "author": "杨秀清、萧朝贵",
+      "category": "太平天国文献",
+      "chapters": {
+        "奉天讨胡檄布四方谕": {
+          "id": "奉天讨胡檄布四方谕",
+          "title": "奉天讨胡檄布四方谕",
+          "order": 0,
+          "sourceIds": [
+            "TY_TAO_HU"
+          ]
+        }
+      }
+    }
+  },
   "sources": {
     "CHRON": {
-      "title": "英王府·天国风云编年（网络年表，需进一步核对）",
+      "title": "英王府·天国风云编年",
       "url": "https://www.heroicprince.com/grandhall/taiping",
       "id": "CHRON",
       "author": "",
@@ -50,7 +2495,7 @@
       "notes": "民国时期编纂。"
     },
     "T": {
-      "title": "太平天国历史年表（检索线索）",
+      "title": "太平天国历史年表",
       "url": "https://zh.wikipedia.org/wiki/太平天國歷史年表",
       "id": "T",
       "author": "",
@@ -74,7 +2519,7 @@
       "notes": ""
     },
     "H": {
-      "title": "《中国近代史》与《清史稿》相关章节（进一步核对线索）",
+      "title": "《中国近代史》与《清史稿》相关章节",
       "url": "https://zh.wikisource.org/wiki/清史稿",
       "id": "H",
       "author": "赵尔巽等编纂",
@@ -230,7 +2675,7 @@
       "notes": ""
     },
     "RIVER": {
-      "title": "铜瓦厢决口资料（检索线索）",
+      "title": "铜瓦厢决口资料",
       "url": "https://bkso.baidu.com/item/铜瓦厢/8146479",
       "id": "RIVER",
       "author": "",
@@ -1071,7 +3516,7 @@
     },
     "C_TIANRI": {
       "id": "C_TIANRI",
-      "title": "《太平天日》书目及数字化线索",
+      "title": "《太平天日》书目",
       "url": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=997810",
       "author": "太平天国",
       "category": "历史文献",
@@ -1714,8 +4159,11 @@
       "url": "https://zh.wikisource.org/zh-hans/清史稿/卷409",
       "category": "史籍",
       "language": "classical_chinese",
-      "collectionStatus": "indexed",
-      "notes": ""
+      "collectionStatus": "excerpt",
+      "notes": "",
+      "author": "赵尔巽等编纂",
+      "edition": "维基文库电子转录本",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。"
     },
     "PERS_HUKOU": {
       "id": "PERS_HUKOU",
@@ -1959,6 +4407,18 @@
       "rights": "历史原著为公有领域；电子转录见来源页面。",
       "collectionStatus": "excerpt",
       "notes": "太平天国官方诏令，辛开十月二十五日，原文所载制度。"
+    },
+    "TY_TAO_HU": {
+      "id": "TY_TAO_HU",
+      "title": "《颁行诏书》· 奉天讨胡檄布四方谕",
+      "author": "杨秀清、萧朝贵",
+      "category": "太平天国文献",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "url": "https://zh.wikisource.org/wiki/奉天討胡檄布四方諭",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "collectionStatus": "excerpt",
+      "notes": "1852年。"
     }
   },
   "passages": {
@@ -2788,6 +5248,249 @@
       "originalText": "今特褒封左輔正軍師爲東王，管治東方各囯；褒封右弼又正軍師爲西王，管治西方各囯；褒封前導副軍師爲南王，管治南方各囯；褒封後護又副軍師爲北王，管治北方各囯；又褒封達胞爲翼王，羽翼天朝。以上所封各王，俱受東王節制。",
       "modernChinese": "现特褒封左辅正军师为东王，治理东方各国；褒封右弼又正军师为西王，治理西方各国；褒封前导副军师为南王，治理南方各国；褒封后护又副军师为北王，治理北方各国；又褒封达胞（石达开）为翼王，辅佐天朝。以上所封诸王，都受东王节制。",
       "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-001": {
+      "id": "V315-001",
+      "sourceId": "TY_TAO_HU",
+      "locator": "开篇",
+      "originalText": "嗟爾有众，明聽予言！予惟天下者，上帝之天下，非胡虏之天下也；衣食者，上帝之衣食，非胡虏之衣食也；子女民人者，上帝之子女民人，非胡虏之子女民人也。",
+      "modernChinese": "诸位百姓，仔细听我说！天下是上帝的天下，不是胡虏的天下；衣食是上帝赐予的衣食，不是胡虏的衣食；百姓是上帝的子女百姓，不是胡虏的子女百姓。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-002": {
+      "id": "V315-002",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "馮雲山、羅大綱先驅陷興安、全州，將順流趨長沙。浙江知縣江忠源禦之蓑衣渡，馮雲山中砲死，寇退走道州。",
+      "modernChinese": "冯云山、罗大纲率先攻陷兴安、全州，准备顺流前往长沙。浙江知县江忠源在蓑衣渡抵御，冯云山中炮身亡，太平军退往道州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-003": {
+      "id": "V315-003",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "七月，陷桂陽州，江忠源躡至，一戰走之，趨郴州。",
+      "modernChinese": "农历七月，太平军攻陷桂阳州，江忠源追至，交战后将其击退，太平军转向郴州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-004": {
+      "id": "V315-004",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "八月，蕭朝貴攻南門，官兵擊之，殪，尸埋老龍潭，後起出梟其首。",
+      "modernChinese": "农历八月，萧朝贵进攻长沙南门，被官兵击毙，遗体葬在老龙潭，后来被掘出枭首。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-005": {
+      "id": "V315-005",
+      "sourceId": "Q",
+      "locator": "咸丰二年十一月",
+      "originalText": "十一月丁未朔，日有食之。丁巳，賊陷岳州。",
+      "modernChinese": "农历十一月初一丁未日，发生日食。丁巳日，叛军攻陷岳州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-006": {
+      "id": "V315-006",
+      "sourceId": "Q",
+      "locator": "咸丰二年十一月",
+      "originalText": "癸酉，賊陷漢陽，命陸建瀛馳赴上游防堵。",
+      "modernChinese": "癸酉日，叛军攻陷汉阳，朝廷命陆建瀛赶赴上游防堵。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-007": {
+      "id": "V315-007",
+      "sourceId": "Q",
+      "locator": "咸丰二年十二月",
+      "originalText": "癸巳，賊陷武昌，巡撫常大淳死之。",
+      "modernChinese": "癸巳日，叛军攻陷武昌，巡抚常大淳殉难。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-008": {
+      "id": "V315-008",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "八月，鳳祥竄山西，陷平陽，直抵洪洞；竄直隸，踞臨洺關，擾至深州。",
+      "modernChinese": "农历八月，林凤祥进入山西，攻陷平阳，直抵洪洞；随后进入直隶，占据临洺关，进扰深州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-009": {
+      "id": "V315-009",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "十月，竄天津，踞靜海，屯獨流、楊柳青諸鎮。",
+      "modernChinese": "农历十月，太平军进至天津，占据静海，驻扎独流、杨柳青等镇。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-010": {
+      "id": "V315-010",
+      "sourceId": "Q411",
+      "locator": "李鸿章传",
+      "originalText": "咸豐三年，廬州陷，鴻章建議先取含山、巢縣圖規复。",
+      "modernChinese": "咸丰三年，庐州失陷，李鸿章建议先夺取含山、巢县，再图收复庐州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-011": {
+      "id": "V315-011",
+      "sourceId": "Q411",
+      "locator": "李鸿章传",
+      "originalText": "巡撫福濟授以兵，連克二縣，逾年復廬州。",
+      "modernChinese": "巡抚福济拨兵交给李鸿章，他接连攻克两县，过了一年多收复庐州。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-012": {
+      "id": "V315-012",
+      "sourceId": "PERS_Q409",
+      "locator": "塔齐布传",
+      "originalText": "賊棄城走，六日而湘潭平。",
+      "modernChinese": "叛军弃城逃走，六天后湘潭平定。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-013": {
+      "id": "V315-013",
+      "sourceId": "PERS_Q409",
+      "locator": "塔齐布传",
+      "originalText": "時曾國籓師挫於靖港，長沙震動，賴此一戰破賊，人心始定。",
+      "modernChinese": "当时曾国藩的军队在靖港受挫，长沙震动，幸赖这一战打败叛军，人心才安定下来。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-014": {
+      "id": "V315-014",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "賊築壘湖口斷其後，舟不得出，於是外江、內湖阻絕。",
+      "modernChinese": "叛军在湖口筑垒截断后路，战船无法驶出，于是长江水师与鄱阳湖内水师被隔断。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-015": {
+      "id": "V315-015",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "五年，賊再陷武漢，擾荊襄。",
+      "modernChinese": "咸丰五年，叛军再次攻陷武昌、汉阳，进扰荆襄一带。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-016": {
+      "id": "V315-016",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "而是時江南大營潰，督師向榮退守丹陽，卒。",
+      "modernChinese": "当时江南大营溃败，督师向荣退守丹阳，随后去世。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-017": {
+      "id": "V315-017",
+      "sourceId": "Q",
+      "locator": "咸丰七年四月",
+      "originalText": "丁亥，江西賊竄福建，陷邵武、光澤。",
+      "modernChinese": "丁亥日，江西的叛军进入福建，攻陷邵武、光泽。",
+      "notes": "《清史稿》记农历四月，与现有事件所列公历三月不同。",
+      "kind": "excerpt"
+    },
+    "V315-018": {
+      "id": "V315-018",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "達開從之，乃還走安徽，約陳玉成、李秀成偕行，二人不從，益不能還金陵。",
+      "modernChinese": "石达开听从了这一建议，返回安徽，约陈玉成、李秀成同行，两人没有答应，他便更无法回到金陵。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-019": {
+      "id": "V315-019",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "我軍屢圍金陵，玉成多方抗拒，而秀成出陷杭州，以掣圍師之肘，我軍不動。",
+      "modernChinese": "清军屡次围攻金陵，陈玉成多方抵抗，李秀成出兵攻陷杭州，以牵制围城军队，清军却没有行动。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-020": {
+      "id": "V315-020",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "蘇、常相繼而陷。",
+      "modernChinese": "苏州、常州相继陷落。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-021": {
+      "id": "V315-021",
+      "sourceId": "Q2",
+      "locator": "同治二年十一月",
+      "originalText": "李鴻章督軍復甦州，粵酋郜雲官等降。",
+      "modernChinese": "李鸿章督军收复苏州，太平军将领郜云官等投降。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-022": {
+      "id": "V315-022",
+      "sourceId": "Q2",
+      "locator": "同治二年十一月",
+      "originalText": "丁巳，李鶴章軍克無錫、金匱。",
+      "modernChinese": "丁巳日，李鹤章的军队攻克无锡、金匮。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-023": {
+      "id": "V315-023",
+      "sourceId": "Q2",
+      "locator": "同治三年五月",
+      "originalText": "賞戈登黃馬褂、花翎，並提督章服，汰留常勝軍，撤遣外國兵官。",
+      "modernChinese": "赏赐戈登黄马褂、花翎以及提督官服，裁汰留用常胜军士兵，遣撤外国军官。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-024": {
+      "id": "V315-024",
+      "sourceId": "Q2",
+      "locator": "同治三年六月",
+      "originalText": "戊戌，官軍克復江寧，洪秀全先自盡，其子福瑱遁，獲賊酋洪仁達、李秀成，江南平。",
+      "modernChinese": "戊戌日，官军收复江宁，洪秀全此前已自尽，他的儿子福瑱逃走，叛军首领洪仁达、李秀成被捕，江南平定。",
+      "notes": "《清史稿》记洪秀全自尽；其死因另有病逝等记载。",
+      "kind": "excerpt"
+    },
+    "V315-025": {
+      "id": "V315-025",
+      "sourceId": "Q2",
+      "locator": "同治三年六月",
+      "originalText": "戊寅，庫車漢、回亂，辦事大臣文藝、回子郡王愛默特死之。",
+      "modernChinese": "戊寅日，库车汉民、回民发生动乱，办事大臣文艺、回子郡王爱默特死于此事。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-026": {
+      "id": "V315-026",
+      "sourceId": "Q2",
+      "locator": "同治二年十月",
+      "originalText": "撤退李泰國，以赫德辦理總稅務司。",
+      "modernChinese": "撤去李泰国职务，由赫德办理总税务司事务。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-027": {
+      "id": "V315-027",
+      "sourceId": "Q",
+      "locator": "咸丰二年十一月",
+      "originalText": "詔在籍侍郎曾國籓督辦團練。",
+      "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
+      "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
       "kind": "excerpt"
     }
   }

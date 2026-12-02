@@ -10,7 +10,8 @@
       "event": "曾国藩接到协助湖南巡抚办理团练的谕旨。",
       "after": "他逐步组织地方兵力，后来形成湘军。",
       "sources": [
-        "MLS_001"
+        "MLS_001",
+        "Q"
       ],
       "time": {
         "type": "instant",
@@ -26,7 +27,16 @@
         "originalText": "1853-01-21",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-027",
+          "supports": [
+            "event"
+          ],
+          "claim": "曾国藩奉命督办团练。"
+        }
+      ],
       "notes": "地图标注湖南军政关联地，接旨地点不详。",
       "personNames": [
         "曾国藩"
@@ -414,9 +424,31 @@
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
       "notes": ""
+    },
+    "Q": {
+      "title": "《清史稿》卷二十·文宗本纪",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
+      "id": "Q",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "民国时期编纂。"
     }
   },
-  "passages": {},
+  "passages": {
+    "V315-027": {
+      "id": "V315-027",
+      "sourceId": "Q",
+      "locator": "咸丰二年十一月",
+      "originalText": "詔在籍侍郎曾國籓督辦團練。",
+      "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
+      "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
+      "kind": "excerpt"
+    }
+  },
   "threads": {
     "qing": {
       "name": "清廷与地方军",

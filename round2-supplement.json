@@ -1238,7 +1238,8 @@
       "event": "11月李泰国被免去总税务司职务，赫德继任。",
       "after": "海关的外籍总税务司制度继续发展。",
       "sources": [
-        "R2S_CUSTOMS"
+        "R2S_CUSTOMS",
+        "Q2"
       ],
       "notes": "",
       "time": {
@@ -1257,7 +1258,16 @@
       "relatedEventIds": [
         "R2_023"
       ],
-      "citations": []
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-026",
+          "supports": [
+            "event"
+          ],
+          "claim": "赫德接掌总税务司。"
+        }
+      ]
     },
     {
       "id": "R2_042",
@@ -2436,6 +2446,18 @@
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
       "notes": ""
+    },
+    "Q2": {
+      "title": "《清史稿》卷二十一·穆宗本纪一",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
+      "id": "Q2",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "民国时期编纂。"
     }
   },
   "passages": {
@@ -2456,6 +2478,15 @@
       "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。毁除佛像，尊崇天帝，改变民众习俗，恢复古风。临阵赞赏将领的勇武，游洞羡慕诗人的才华。剑气直冲星斗，文采照耀日虹。",
       "notes": "",
       "kind": "full_poem"
+    },
+    "V315-026": {
+      "id": "V315-026",
+      "sourceId": "Q2",
+      "locator": "同治二年十月",
+      "originalText": "撤退李泰國，以赫德辦理總稅務司。",
+      "modernChinese": "撤去李泰国职务，由赫德办理总税务司事务。",
+      "notes": "",
+      "kind": "excerpt"
     }
   }
 }

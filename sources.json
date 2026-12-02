@@ -1,6 +1,6 @@
 {
   "CHRON": {
-    "title": "英王府·天国风云编年（网络年表，需进一步核对）",
+    "title": "英王府·天国风云编年",
     "url": "https://www.heroicprince.com/grandhall/taiping",
     "id": "CHRON",
     "author": "",
@@ -48,7 +48,7 @@
     "notes": "民国时期编纂。"
   },
   "T": {
-    "title": "太平天国历史年表（检索线索）",
+    "title": "太平天国历史年表",
     "url": "https://zh.wikipedia.org/wiki/太平天國歷史年表",
     "id": "T",
     "author": "",
@@ -72,7 +72,7 @@
     "notes": ""
   },
   "H": {
-    "title": "《中国近代史》与《清史稿》相关章节（进一步核对线索）",
+    "title": "《中国近代史》与《清史稿》相关章节",
     "url": "https://zh.wikisource.org/wiki/清史稿",
     "id": "H",
     "author": "赵尔巽等编纂",
@@ -228,7 +228,7 @@
     "notes": ""
   },
   "RIVER": {
-    "title": "铜瓦厢决口资料（检索线索）",
+    "title": "铜瓦厢决口资料",
     "url": "https://bkso.baidu.com/item/铜瓦厢/8146479",
     "id": "RIVER",
     "author": "",
@@ -1069,7 +1069,7 @@
   },
   "C_TIANRI": {
     "id": "C_TIANRI",
-    "title": "《太平天日》书目及数字化线索",
+    "title": "《太平天日》书目",
     "url": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=997810",
     "author": "太平天国",
     "category": "历史文献",
@@ -1712,8 +1712,11 @@
     "url": "https://zh.wikisource.org/zh-hans/清史稿/卷409",
     "category": "史籍",
     "language": "classical_chinese",
-    "collectionStatus": "indexed",
-    "notes": ""
+    "collectionStatus": "excerpt",
+    "notes": "",
+    "author": "赵尔巽等编纂",
+    "edition": "维基文库电子转录本",
+    "rights": "历史原著为公共领域；电子转录参见来源页面。"
   },
   "PERS_HUKOU": {
     "id": "PERS_HUKOU",
@@ -1957,5 +1960,17 @@
     "rights": "历史原著为公有领域；电子转录见来源页面。",
     "collectionStatus": "excerpt",
     "notes": "太平天国官方诏令，辛开十月二十五日，原文所载制度。"
+  },
+  "TY_TAO_HU": {
+    "id": "TY_TAO_HU",
+    "title": "《颁行诏书》· 奉天讨胡檄布四方谕",
+    "author": "杨秀清、萧朝贵",
+    "category": "太平天国文献",
+    "language": "classical_chinese",
+    "edition": "维基文库电子转录本",
+    "url": "https://zh.wikisource.org/wiki/奉天討胡檄布四方諭",
+    "rights": "历史原著为公共领域；电子转录参见来源页面。",
+    "collectionStatus": "excerpt",
+    "notes": "1852年。"
   }
 }

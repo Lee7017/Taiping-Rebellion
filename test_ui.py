@@ -85,6 +85,35 @@ with sync_playwright() as p:
     assert page.locator('#edMainReviewed').count()==0
     assert page.locator('#slEventStatus').count()==0
     page.evaluate("document.getElementById('editor').close()")
+    page.evaluate("focus('E001',true)")
+    detail=page.locator('#detail')
+    assert detail.locator('.detail-facts dt').all_text_contents()==['时间','地点']
+    assert '人物角色与说明' not in detail.inner_text()
+    detail.locator('.sl-event-fold summary').click()
+    assert '其他参考文献' not in detail.inner_text()
+    assert '参考文献（' not in detail.inner_text()
+    assert page.evaluate("Object.values(data.books).filter(b=>b.title==='清史稿').length")==1
+    assert page.evaluate("data.books['book-qing'].chapters.v475.sourceIds.length")>=2
+    assert page.evaluate("getEvent('E008').citations.some(c=>c.sourceId==='TY_TAO_HU')")
+    page.evaluate("sourceUI.open()")
+    assert page.locator('#slDirectory').is_visible() and not page.locator('#slDetail').is_visible()
+    page.locator('#slQuery').fill('清史稿')
+    page.screenshot(path=str(out/'06-source-directory.png'),full_page=True,animations='disabled')
+    page.locator('[data-book="book-qing"]').click()
+    assert not page.locator('#slDirectory').is_visible() and page.locator('#slDetail').is_visible()
+    page.locator('#slChapter').select_option('v475')
+    assert '惟洪秀全' not in page.locator('#slReader').inner_text()
+    assert '白话译文' in page.locator('#slReader').inner_text()
+    page.screenshot(path=str(out/'07-source-reader.png'),full_page=True,animations='disabled')
+    page.locator('[data-tab="events"]').click()
+    assert '金田起义' in page.locator('#slReader').inner_text()
+    page.locator('[data-tab="info"]').click()
+    assert '卷475' in page.locator('#slReader').inner_text()
+    page.locator('#slBack').click()
+    assert page.locator('#slQuery').input_value()=='清史稿'
+    page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('Q401')")
+    assert page.locator('#slChapter').input_value()=='v401'
+    assert '狡悍為諸賊冠' in page.locator('#slReader').inner_text()
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()
