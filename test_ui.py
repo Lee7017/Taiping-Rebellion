@@ -20,8 +20,27 @@ with sync_playwright() as p:
         intro.locator('[data-ink-intro]').wait_for(state='attached')
         assert intro.evaluate("!playing && index===0")
         assert intro.evaluate("Object.keys(window.AtlasInkGlyphs).length===28")
+        # Sample the real animation at fixed times rather than using wall-clock sleeps.
+        def column_alpha():
+            return intro.locator('[data-ink-intro] canvas').evaluate("""c=>{
+                const w=c.width,h=c.height,cell=Math.min(w/7.1,h/10.1),sum=[0,0,0,0];
+                const d=c.getContext('2d').getImageData(0,0,w,h).data;
+                for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+                    const r=Math.round(1.5-(x+.5-w/2)/(1.40*cell));
+                    if(r>=0&&r<4)sum[r]+=d[(y*w+x)*4+3];
+                }
+                return sum;
+            }""")
         intro.clock.run_for(40)
-        intro.clock.fast_forward(1750)
+        intro.clock.fast_forward(120)
+        assert column_alpha()==[0,0,0,0], width
+        intro.clock.fast_forward(700)
+        early=column_alpha()
+        assert early[0]>early[1]>0 and early[3]==0, (width,early)
+        intro.screenshot(path=str(out/f'00-ink-reveal-{width}.png'),animations='disabled')
+        intro.clock.fast_forward(930)
+        full=column_alpha()
+        assert all(v>0 for v in full) and full[0]>=early[0], (width,full,early)
         assert intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(16, 16, 16)'
         stats=intro.locator('[data-ink-intro] canvas').evaluate("""c=>{
             const w=c.width,h=c.height,cell=Math.min(w/7.1,h/10.1);
@@ -50,7 +69,14 @@ with sync_playwright() as p:
         for off in range(0,len(preview),2000):
             print(f'INK_REVIEW_{width}_{off:06d}:{preview[off:off+2000]}',flush=True)
         print(f'Ink intro {width}x{height}: {stats}',flush=True)
-        intro.clock.fast_forward(1400)
+        intro.clock.fast_forward(240)
+        assert column_alpha()==full, (width,'hold must be completely still')
+        intro.clock.fast_forward(520)
+        fading=column_alpha()
+        assert 0<sum(fading)<sum(full)*.85, (width,fading,full)
+        assert 0<float(intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).opacity"))<1
+        intro.screenshot(path=str(out/f'00-ink-retreat-{width}.png'),animations='disabled')
+        intro.clock.fast_forward(650)
         intro.locator('[data-ink-intro]').wait_for(state='detached',timeout=7000)
         assert intro.evaluate("playing && index===0 && !document.querySelector('main').inert")
         assert not intro_errors, intro_errors
