@@ -1241,12 +1241,12 @@
       "title": "山东地方志·北伐军高唐、冯官屯之战",
       "url": "https://shandong-chorography.org/database/a/section/17/article/382/",
       "id": "SD",
-      "author": "",
+      "author": "山东地方志军事库编纂者（网页未署个人）",
       "category": "历史资料线索",
       "language": "modern_chinese",
-      "edition": "",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目与链接，原文权利待核",
+      "edition": "山东地情档案公开镜像，原纸本版本未核",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "SD2": {
@@ -1925,12 +1925,12 @@
       "id": "C_GESONG",
       "title": "国家博物馆藏《太平救世歌》",
       "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252606.shtml",
-      "author": "太平天国",
+      "author": "中国国家博物馆（馆藏说明）；杨秀清（原书序）",
       "category": "馆藏古籍",
       "language": "modern_chinese",
-      "edition": "馆藏介绍",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "edition": "国博馆藏网页",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "C_CANTON_OPERA": {
@@ -1985,12 +1985,12 @@
       "id": "C_LIUHE",
       "title": "上海市民政局：老上海的期刊",
       "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_13442.html",
-      "author": "",
+      "author": "朱争平",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "edition": "上海市民政局网站，2016-03-01",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "C_CALCULUS": {
@@ -2153,12 +2153,12 @@
       "id": "R2S_CUSTOMS",
       "title": "上海市口岸办：近代上海海关",
       "url": "https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html",
-      "author": "",
+      "author": "上海市口岸办网站（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "网页标示2026-03-26",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": "第3节，1853—1863洋关制度形成"
     },
     "R2S_MONEY": {
@@ -2177,12 +2177,12 @@
       "id": "R2S_NOTE",
       "title": "国家博物馆：大清宝钞",
       "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210610_250285.shtml",
-      "author": "",
+      "author": "中国国家博物馆（馆藏说明）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "国博馆藏网页",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": "始发年份有1853或1854两说"
     },
     "R2S_COIN": {
@@ -2213,12 +2213,12 @@
       "id": "R2S_FZC",
       "title": "《仓山区志》大事记",
       "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm",
-      "author": "",
+      "author": "《仓山区志》编纂者（该页未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "福建省地方志电子版，出版年待核",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "R2S_TEA": {
@@ -2237,12 +2237,12 @@
       "id": "R2S_SHGOV",
       "title": "国家博物馆：上海公共租界界碑碑心",
       "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml",
-      "author": "",
+      "author": "中国国家博物馆（馆藏说明）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "国博馆藏网页",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "R2S_SHDATES": {
@@ -2345,12 +2345,12 @@
       "id": "R2S_SHMED",
       "title": "上海党史网：市一医院与时疫",
       "url": "https://www.ccphistory.org.cn/shds/shkyws/content/48e27cf1-55cd-4d1e-838a-a87a3ae54427.html",
-      "author": "",
+      "author": "沈轶伦",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "上观新闻，上海党史网2020-04-13转载",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": "页面所记1864年与同治四年（1865年）不一致。"
     },
     "R2S_HOSP": {
@@ -2405,24 +2405,24 @@
       "id": "R2S_PHOTO",
       "title": "纽约现代艺术博物馆：Beato, Entrance to Treasury, Canton",
       "url": "https://www.moma.org/collection/works/44337",
-      "author": "",
+      "author": "纽约现代艺术博物馆（馆藏著录）；Felice Beato（照片）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "馆藏号33.1986，在线目录",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "R2S_PEKING": {
       "id": "R2S_PEKING",
       "title": "Wellcome Collection：Beato, Beijing panorama",
       "url": "https://wellcomecollection.org/works/gjsrqedh",
-      "author": "",
+      "author": "Wellcome Collection（馆藏著录）；Felice Beato（照片）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "馆藏号569913i，在线目录",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "R2S_XH": {
@@ -2465,12 +2465,12 @@
       "id": "R2S_SCHOOL",
       "title": "中国作家网：晚清同文三馆启示录",
       "url": "https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html",
-      "author": "",
+      "author": "赵鲁平、秦大忠",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "中华读书报，2023-04-04中国作家网转载",
+      "collectionStatus": "excerpt",
+      "rights": "仅为历史研究证据作必要短引，不收录现代全文；原件题记与现代著录分开说明。",
       "notes": ""
     },
     "R2S_GIRLS": {
@@ -3162,6 +3162,30 @@
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
       "notes": "2026-12-02查阅网页正文。"
+    },
+    "AUD_Q422": {
+      "id": "AUD_Q422",
+      "title": "《清史稿》卷422·雷以諴传",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库不转换电子转录本，实体底本未校",
+      "url": "https://zh.wikisource.org/zh/清史稿/卷422",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史文献必要节引；转录未校影印底本。",
+      "notes": "2026-12-02实际打开网页正文核对。"
+    },
+    "AUD_HAIGUO": {
+      "id": "AUD_HAIGUO",
+      "title": "《海国图志》·重刻海国图志叙",
+      "author": "左宗棠（序）；魏源（全书）",
+      "category": "历史文献",
+      "language": "classical_chinese",
+      "edition": "识典古籍电子转录本 CADAL02087089；序署光绪元年，原图未校",
+      "url": "https://www.shidianguji.com/book/CADAL02087089/chapter/1lcnlq4y1i1be",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史文献必要节引；转录未校影印底本。",
+      "notes": "2026-12-02实际打开网页正文核对。"
     }
   },
   "events": [
@@ -5223,7 +5247,9 @@
       "after": "县城与租界形成不同政治空间，清军围攻与外国势力介入相继出现。",
       "sources": [
         "Q",
-        "DPM"
+        "DPM",
+        "Q475",
+        "R2S_CUSTOMS"
       ],
       "notes": "",
       "time": {
@@ -5239,7 +5265,24 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-043",
+          "supports": [
+            "event"
+          ],
+          "claim": "上海县自咸丰三年秋被起事者占领。"
+        },
+        {
+          "sourceId": "R2S_CUSTOMS",
+          "passageId": "AUD26-059",
+          "supports": [
+            "event"
+          ],
+          "claim": "上海小刀会起义占领县城。"
+        }
+      ],
       "personNames": [
         "刘丽川"
       ],
@@ -5279,7 +5322,8 @@
       "after": "临时筹饷制度逐步扩散，加强地方财政权力，也增加商品流通成本。",
       "sources": [
         "Q",
-        "DPM"
+        "DPM",
+        "AUD_Q422"
       ],
       "notes": "",
       "time": {
@@ -5295,7 +5339,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q422",
+          "passageId": "AUD26-044",
+          "supports": [
+            "event"
+          ],
+          "claim": "雷以諴采钱江建议创收厘捐。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -5517,7 +5570,8 @@
       "sources": [
         "N",
         "Q",
-        "PERS_NORTH2"
+        "PERS_NORTH2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -5533,7 +5587,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-042",
+          "supports": [
+            "event"
+          ],
+          "claim": "北伐军从天津附近静海退至阜城。"
+        }
+      ],
       "personNames": [
         "林凤祥",
         "李开芳"
@@ -5993,7 +6056,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "SD",
+          "passageId": "AUD26-056",
+          "supports": [
+            "event"
+          ],
+          "claim": "地方志记李开芳部1854年5月29日占高唐州。"
+        }
+      ],
       "personNames": [
         "李开芳",
         "胜保"
@@ -6866,7 +6938,8 @@
       "sources": [
         "T",
         "Q",
-        "PERS_WEST2"
+        "PERS_WEST2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -6882,7 +6955,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-045",
+          "supports": [
+            "event"
+          ],
+          "claim": "天京方面组织援救镇江的反攻。"
+        }
+      ],
       "personNames": [
         "秦日纲",
         "吴如孝"
@@ -8011,7 +8093,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-046",
+          "supports": [
+            "event"
+          ],
+          "claim": "黄梅发生清军与太平军的战事，清方记获胜。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -8171,7 +8262,8 @@
       "after": "皖中战局仍有反复，天京外围暂时获得新的联络空间。",
       "sources": [
         "CHRON",
-        "NI"
+        "NI",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -8187,7 +8279,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-047",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军方面占领舒城。"
+        }
+      ],
       "personNames": [
         "李秀成"
       ],
@@ -9282,7 +9383,8 @@
       "after": "外国贸易在制度上进一步扩张，清廷关税自主受到约束。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "Q154"
       ],
       "notes": "",
       "time": {
@@ -9298,7 +9400,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q154",
+          "passageId": "AUD26-048",
+          "supports": [
+            "event"
+          ],
+          "claim": "清廷议定通商税则。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -9845,7 +9956,8 @@
       "after": "安庆外围清方压力继续增大，太平军面临新的防御考验。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -9861,7 +9973,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "AUD26-049",
+          "supports": [
+            "event"
+          ],
+          "claim": "曾国藩由宿松方向部署安庆军务。"
+        }
+      ],
       "personNames": [
         "曾国藩"
       ],
@@ -9971,7 +10092,8 @@
       "after": "新将领承担保卫天京与江南战事的关键责任。",
       "sources": [
         "T",
-        "H3"
+        "H3",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -9986,7 +10108,24 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-054",
+          "supports": [
+            "event"
+          ],
+          "claim": "陈玉成获封英王。"
+        },
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-055",
+          "supports": [
+            "event"
+          ],
+          "claim": "李秀成获封忠王。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "陈玉成"
@@ -10030,7 +10169,8 @@
       "after": "安庆上游与皖西的防御空间进一步受到压缩。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -10046,7 +10186,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "AUD26-050",
+          "supports": [
+            "event"
+          ],
+          "claim": "清军收复潜山。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -10420,7 +10569,8 @@
       "after": "外国军事人员开始更直接介入内战，为后来的常胜军奠定基础。",
       "sources": [
         "T",
-        "Q"
+        "Q",
+        "Q435"
       ],
       "notes": "",
       "time": {
@@ -10436,7 +10586,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q435",
+          "passageId": "AUD26-051",
+          "supports": [
+            "event"
+          ],
+          "claim": "吴煦组织外籍部队参加上海地区松江防务及作战。"
+        }
+      ],
       "personNames": [
         "华尔"
       ],
@@ -10519,7 +10678,8 @@
       "after": "中外合作武装逐渐在江南战局中承担作用。",
       "sources": [
         "Q",
-        "H"
+        "H",
+        "Q435"
       ],
       "notes": "",
       "time": {
@@ -10535,7 +10695,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q435",
+          "passageId": "AUD26-051",
+          "supports": [
+            "event"
+          ],
+          "claim": "吴煦组织外籍部队参加上海地区松江防务及作战。"
+        }
+      ],
       "personNames": [
         "华尔"
       ],
@@ -11416,7 +11585,8 @@
       "after": "湖北方向的进展并未直接解决安庆困局，太平军随后回援皖地。",
       "sources": [
         "CHRON",
-        "Q2"
+        "Q2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -11432,7 +11602,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-052",
+          "supports": [
+            "event"
+          ],
+          "claim": "陈玉成部攻陷黄州。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -12837,7 +13016,8 @@
       "event": "马氏势力在1862年向清廷归附。",
       "after": "滇西杜文秀仍继续抵抗，云南战事进入新的力量分化阶段。",
       "sources": [
-        "YN"
+        "YN",
+        "Q456"
       ],
       "notes": "",
       "time": {
@@ -12852,7 +13032,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q456",
+          "passageId": "AUD26-053",
+          "supports": [
+            "event"
+          ],
+          "claim": "同治元年马如龙归附清廷。"
+        }
+      ],
       "personNames": [
         "马如龙"
       ],
@@ -14631,7 +14820,8 @@
       "event": "《海国图志》百卷本在高邮刊刻，篇幅较此前五十卷、六十卷版本进一步扩大。",
       "after": "世界地理、历史与海外知识获得更丰富的中文文本载体。",
       "sources": [
-        "C_HAIGUO"
+        "C_HAIGUO",
+        "AUD_HAIGUO"
       ],
       "notes": "1852年刊行的是百卷本。",
       "time": {
@@ -14647,7 +14837,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HAIGUO",
+          "passageId": "AUD26-075",
+          "supports": [
+            "event"
+          ],
+          "claim": "《海国图志》百卷本于咸丰二年完成。"
+        }
+      ],
       "personNames": [
         "魏源"
       ],
@@ -14907,7 +15106,16 @@
         "CULT_002",
         "E016"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_GESONG",
+          "passageId": "AUD26-057",
+          "supports": [
+            "event"
+          ],
+          "claim": "国博著录《太平救世歌》为1853年刻本。"
+        }
+      ],
       "personNames": [
         "杨秀清"
       ],
@@ -15196,7 +15404,16 @@
         "CULT_014",
         "CULT_021"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_LIUHE",
+          "passageId": "AUD26-071",
+          "supports": [
+            "event"
+          ],
+          "claim": "1857年1月《六合丛谈》在上海创刊。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16049,7 +16266,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SHMED",
+          "passageId": "AUD26-072",
+          "supports": [
+            "event"
+          ],
+          "claim": "1851年5至7月上海伤寒流行。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16174,7 +16400,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZC",
+          "passageId": "AUD26-063",
+          "supports": [
+            "event"
+          ],
+          "claim": "美以美会在仓山设学塾。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16327,7 +16562,16 @@
         "R2_005",
         "R2_006"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_NOTE",
+          "passageId": "AUD26-058",
+          "supports": [
+            "event"
+          ],
+          "claim": "馆藏大清宝钞以制钱计值。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -16367,7 +16611,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZC",
+          "passageId": "AUD26-064",
+          "supports": [
+            "event"
+          ],
+          "claim": "屈臣氏西药房在大岭顶开业。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16409,7 +16662,16 @@
         "E028",
         "R2_010"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_CUSTOMS",
+          "passageId": "AUD26-060",
+          "supports": [
+            "event"
+          ],
+          "claim": "上海海关工作停顿。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -16456,7 +16718,16 @@
       "relatedEventIds": [
         "R2_009"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_CUSTOMS",
+          "passageId": "AUD26-061",
+          "supports": [
+            "event"
+          ],
+          "claim": "建立关税管理委员会。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -16502,7 +16773,16 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SHGOV",
+          "passageId": "AUD26-073",
+          "supports": [
+            "event"
+          ],
+          "claim": "1854年成立工部局。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -16899,7 +17179,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZC",
+          "passageId": "AUD26-065",
+          "supports": [
+            "event"
+          ],
+          "claim": "美华书局设置印刷机。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16937,7 +17226,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZC",
+          "passageId": "AUD26-066",
+          "supports": [
+            "event"
+          ],
+          "claim": "仓山太茂女校创设。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17014,7 +17312,16 @@
       "relatedEventIds": [
         "R2_010"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_CUSTOMS",
+          "passageId": "AUD26-062",
+          "supports": [
+            "event"
+          ],
+          "claim": "李泰国出任第一任总税务司。"
+        }
+      ],
       "personNames": [
         "李泰国"
       ],
@@ -17143,7 +17450,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_PHOTO",
+          "passageId": "AUD26-067",
+          "supports": [
+            "event"
+          ],
+          "claim": "馆藏著录贝亚托于1860年4月拍摄广州财政衙署入口。"
+        }
+      ],
       "personNames": [
         "贝亚托"
       ],
@@ -17196,7 +17512,16 @@
       "relatedEventIds": [
         "E092"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_PEKING",
+          "passageId": "AUD26-068",
+          "supports": [
+            "event"
+          ],
+          "claim": "贝亚托北京全景照片的馆藏题记。"
+        }
+      ],
       "personNames": [
         "贝亚托"
       ],
@@ -17714,7 +18039,16 @@
       "relatedEventIds": [
         "E113"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SCHOOL",
+          "passageId": "AUD26-069",
+          "supports": [
+            "event"
+          ],
+          "claim": "上海同文馆1863年由李鸿章创办。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17840,7 +18174,16 @@
         "R2_011",
         "R2_034"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SHGOV",
+          "passageId": "AUD26-074",
+          "supports": [
+            "event"
+          ],
+          "claim": "1863年英美租界合并。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -18135,7 +18478,16 @@
         "E113",
         "R2_036"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SCHOOL",
+          "passageId": "AUD26-070",
+          "supports": [
+            "event"
+          ],
+          "claim": "广东同文馆1864年创办。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -22912,6 +23264,312 @@
       "modernChinese": "他说，他很清楚这些措施的重要性，但在其他诸王回来之前，什么都不能做，因为任何措施都需要多数人同意才能实行。",
       "notes": "前文的He指干王；只能证明当时未能立即实行，不证明所有建议最终永远未被采纳。；2026-12-02直接查阅对应网页正文。",
       "kind": "excerpt"
+    },
+    "AUD26-042": {
+      "id": "AUD26-042",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰四年二月；网页正文143行",
+      "originalText": "靜海寇復竄踞阜城。",
+      "modernChinese": "驻静海的太平军又转移到阜城并驻守。",
+      "notes": "只证北伐军由静海撤至阜城，不证确切公历日。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-043": {
+      "id": "AUD26-043",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰五年正月追述；151行",
+      "originalText": "縣自三年秋陷於賊，至是始復。",
+      "modernChinese": "上海县自咸丰三年秋被起事者占领，到此时才收复。",
+      "notes": "不证刘丽川个人身份或确切九月日期；前句明确上海县。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-044": {
+      "id": "AUD26-044",
+      "sourceId": "AUD_Q422",
+      "locator": "雷以諴传；226行",
+      "originalText": "以諴在江北，用幕客錢江策，創收釐捐。",
+      "modernChinese": "雷以諴在江北采用幕僚钱江的建议，创设厘捐。",
+      "notes": "不证确切公历九月。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-045": {
+      "id": "AUD26-045",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰六年；163行",
+      "originalText": "秀清命四偽丞相李秀成、陳玉成、陳仕章、涂鎮興往援。",
+      "modernChinese": "杨秀清命李秀成、陈玉成、陈仕章、涂镇兴四名丞相前往救援。",
+      "notes": "前文记镇江受到张国梁围攻；只证太平军援镇江的反攻部署，不证二月起点、吴如孝秦日纲协同。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-046": {
+      "id": "AUD26-046",
+      "sourceId": "Q",
+      "locator": "咸丰七年七月甲午后；274行",
+      "originalText": "湖北官軍攻剿黃梅大勝",
+      "modernChinese": "湖北清军在黄梅作战获胜。",
+      "notes": "本纪农历七月，与公历八月大致对应；只证清军自报获胜，不证陈玉成具体指挥或多次反复。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-047": {
+      "id": "AUD26-047",
+      "sourceId": "Q",
+      "locator": "咸丰七年九月庚寅；278行",
+      "originalText": "庚寅，湖北賊陷舒城。",
+      "modernChinese": "庚寅日，来自湖北的起事军队攻陷舒城。",
+      "notes": "不证李秀成、捻军具体参与。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-048": {
+      "id": "AUD26-048",
+      "sourceId": "Q154",
+      "locator": "英吉利·咸丰八年冬十月；174行",
+      "originalText": "冬十月，定通商稅則。",
+      "modernChinese": "冬季农历十月，确定通商税则。",
+      "notes": "只证议定税则，不证所有缔约国、全称及日。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-049": {
+      "id": "AUD26-049",
+      "sourceId": "Q405",
+      "locator": "曾国藩传；130行",
+      "originalText": "國籓由宿松、石牌規安慶",
+      "modernChinese": "曾国藩由宿松、石牌方向谋取安庆。",
+      "notes": "证明部署方向，不单独证明进驻宿松的月份。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-050": {
+      "id": "AUD26-050",
+      "sourceId": "Q405",
+      "locator": "曾国藩传；130行",
+      "originalText": "多隆阿等既大破賊小池，复太湖、潛山",
+      "modernChinese": "多隆阿等在小池打败太平军后，收复太湖和潜山。",
+      "notes": "网页混用复字；不证具体公历日期。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-051": {
+      "id": "AUD26-051",
+      "sourceId": "Q435",
+      "locator": "华尔传；咸丰十年；117行",
+      "originalText": "咸豐十年，粵匪陷松江，煦令募西兵數十為前驅",
+      "modernChinese": "咸丰十年，太平军攻陷松江，吴煦命招募数十名西方士兵充当前队。",
+      "notes": "上下文为华尔传，证明组织外籍部队参与松江战事，非正式命名会防局或精确月份。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-052": {
+      "id": "AUD26-052",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰十一年二月；233行",
+      "originalText": "遂抵英山，入蘄水，襲陷黃州。",
+      "modernChinese": "随后到达英山，进入蕲水，攻陷黄州。",
+      "notes": "上下文主语陈玉成；本纪清方用语；公历日未核。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-053": {
+      "id": "AUD26-053",
+      "sourceId": "Q456",
+      "locator": "马如龙传；同治元年；繁体显示页136行",
+      "originalText": "如龍自稱三世效忠，願反正。",
+      "modernChinese": "马如龙自称三代效忠朝廷，愿意归顺清廷。",
+      "notes": "上下文为同治元年，繁体显示页：https://zh.wikisource.org/zh-hant/清史稿/卷456；清方立场。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-054": {
+      "id": "AUD26-054",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；193行",
+      "originalText": "秀全乃封玉成英王",
+      "modernChinese": "洪秀全于是封陈玉成为英王。",
+      "notes": "该段后文另记李秀成进封忠王；此句仅证陈玉成，尚不能证两人均于1859年封王。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-055": {
+      "id": "AUD26-055",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；193行",
+      "originalText": "即進封偽爵為忠王榮千歲。",
+      "modernChinese": "随即晋封李秀成为忠王荣千岁。",
+      "notes": "前文主语李秀成；清方称谓；不证明具体日期。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-056": {
+      "id": "AUD26-056",
+      "sourceId": "SD",
+      "locator": "军事库·三、北伐军高唐、冯官屯之战；16行",
+      "originalText": "29日袭占高唐州(今高唐县)",
+      "modernChinese": "29日攻占高唐州（今高唐县）。",
+      "notes": "现代地方志短引，不是清代原文；前文记1854年5月。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-057": {
+      "id": "AUD26-057",
+      "sourceId": "C_GESONG",
+      "locator": "馆藏说明正文40行",
+      "originalText": "本书是太平天国癸好三年刻本，为国内孤本。",
+      "modernChinese": "本书是太平天国癸好三年（1853年）刻本，为国内孤本。",
+      "notes": "国博现代著录，不是原书正文。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-058": {
+      "id": "AUD26-058",
+      "sourceId": "R2S_NOTE",
+      "locator": "国博大清宝钞馆藏说明正文38行",
+      "originalText": "准足制钱五百文",
+      "modernChinese": "准作足值制钱五百文。",
+      "notes": "馆方转录票面文字，未直接校图；同段著录咸丰肆年制，下一段称发行起年有1853/1854两说。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-059": {
+      "id": "AUD26-059",
+      "sourceId": "R2S_CUSTOMS",
+      "locator": "第3节·洋关制度形成经过；9行",
+      "originalText": "小刀会占领上海县城",
+      "modernChinese": "小刀会占领上海县城",
+      "notes": "现代史料短引；同段上文为1853年秋。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-060": {
+      "id": "AUD26-060",
+      "sourceId": "R2S_CUSTOMS",
+      "locator": "第3节；9行",
+      "originalText": "海关工作陷于停顿",
+      "modernChinese": "海关工作陷于停顿",
+      "notes": "现代史料短引；同段记1853年秋临时海关遭抵制。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-061": {
+      "id": "AUD26-061",
+      "sourceId": "R2S_CUSTOMS",
+      "locator": "第3节；9行",
+      "originalText": "组成关税管理委员会",
+      "modernChinese": "组成关税管理委员会",
+      "notes": "现代史料短引；同段记1854年6月29日及三国领事协议。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-062": {
+      "id": "AUD26-062",
+      "sourceId": "R2S_CUSTOMS",
+      "locator": "第3节；9行",
+      "originalText": "任命李泰国为中国海关第一任总税务司",
+      "modernChinese": "任命李泰国为中国海关第一任总税务司",
+      "notes": "现代史料短引；前文记1859年5月。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-063": {
+      "id": "AUD26-063",
+      "sourceId": "R2S_FZC",
+      "locator": "大事记·咸丰二年(1852)；100行",
+      "originalText": "美以美会在仓山设学塾",
+      "modernChinese": "美以美会在仓山设学塾",
+      "notes": "现代地方志短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-064": {
+      "id": "AUD26-064",
+      "sourceId": "R2S_FZC",
+      "locator": "大事记·咸丰三年(1853)；102行",
+      "originalText": "屈臣氏西药房在大岭顶开业",
+      "modernChinese": "屈臣氏西药房在大岭顶开业",
+      "notes": "现代地方志短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-065": {
+      "id": "AUD26-065",
+      "sourceId": "R2S_FZC",
+      "locator": "大事记·咸丰九年(1859)；111行",
+      "originalText": "建立美华书局，置一部印刷机",
+      "modernChinese": "建立美华书局，置一部印刷机",
+      "notes": "现代地方志短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-066": {
+      "id": "AUD26-066",
+      "sourceId": "R2S_FZC",
+      "locator": "大事记·咸丰九年(1859)；112行",
+      "originalText": "建太茂女校",
+      "modernChinese": "建太茂女校",
+      "notes": "现代地方志短引；同句前文记美以美会在土地庙。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-067": {
+      "id": "AUD26-067",
+      "sourceId": "R2S_PHOTO",
+      "locator": "馆藏号33.1986；页面61行",
+      "originalText": "Felice Beato. Entrance to Treasury, Canton. April 1860",
+      "modernChinese": "费利斯·贝亚托，《广州财政衙署入口》，1860年4月。",
+      "notes": "馆藏题名、作者及日期，不是作者手记。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-068": {
+      "id": "AUD26-068",
+      "sourceId": "R2S_PEKING",
+      "locator": "馆藏号569913i；Lettering字段44行",
+      "originalText": "Panorama of Pekin",
+      "modernChinese": "北京全景。",
+      "notes": "照片题记由馆方转录；同页5行记1860年，36行记蛋白相纸照片。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-069": {
+      "id": "AUD26-069",
+      "sourceId": "R2S_SCHOOL",
+      "locator": "同文三馆创办情况；44行",
+      "originalText": "上海同文馆（1863-1905年）的创办人是南洋通商大臣李鸿章",
+      "modernChinese": "上海同文馆（1863-1905年）的创办人是南洋通商大臣李鸿章",
+      "notes": "现代研究短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-070": {
+      "id": "AUD26-070",
+      "sourceId": "R2S_SCHOOL",
+      "locator": "同文三馆创办情况；44行",
+      "originalText": "广东同文馆（1864-1905年）的创办人是两广总督毛鸿宾",
+      "modernChinese": "广东同文馆（1864-1905年）的创办人是两广总督毛鸿宾",
+      "notes": "现代研究短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-071": {
+      "id": "AUD26-071",
+      "sourceId": "C_LIUHE",
+      "locator": "正文第2段；4行",
+      "originalText": "1857年1月，由英国传教士主编的《六合丛谈》在上海创刊",
+      "modernChinese": "1857年1月，由英国传教士主编的《六合丛谈》在上海创刊",
+      "notes": "现代研究短引。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-072": {
+      "id": "AUD26-072",
+      "sourceId": "R2S_SHMED",
+      "locator": "正文第3段；15行",
+      "originalText": "1851年5、6、7月间，上海伤寒广泛流行",
+      "modernChinese": "1851年5、6、7月间，上海伤寒广泛流行",
+      "notes": "现代史料短引；文章转述上海卫生志，未直接核对该志原页。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-073": {
+      "id": "AUD26-073",
+      "sourceId": "R2S_SHGOV",
+      "locator": "馆藏说明39行",
+      "originalText": "1854年，英、法、美三国在租界成立“工部局”",
+      "modernChinese": "1854年，英、法、美三国在租界成立“工部局”",
+      "notes": "现代馆藏说明短引，不是1899年碑文。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-074": {
+      "id": "AUD26-074",
+      "sourceId": "R2S_SHGOV",
+      "locator": "馆藏说明39行",
+      "originalText": "1863年上海英美租界合并为“公共租界”。",
+      "modernChinese": "1863年上海英美租界合并为“公共租界”。",
+      "notes": "现代馆藏说明短引；不证九月。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-075": {
+      "id": "AUD26-075",
+      "sourceId": "AUD_HAIGUO",
+      "locator": "重刻海国图志叙；6行",
+      "originalText": "续增四十卷，成于咸丰二年，通为一百卷。",
+      "modernChinese": "又增补四十卷，咸丰二年完成，合计一百卷。",
+      "notes": "左宗棠1875年重刻序，电子转录为简体；只证百卷成书年份，不单独证高邮刊刻。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 2,
@@ -23252,6 +23910,14 @@
           "order": 128,
           "sourceIds": [
             "AUD_Q128"
+          ]
+        },
+        "v422": {
+          "id": "v422",
+          "title": "卷422 · 雷以諴传",
+          "order": 422,
+          "sourceIds": [
+            "AUD_Q422"
           ]
         }
       }
@@ -25517,6 +26183,22 @@
           "order": 0,
           "sourceIds": [
             "AUD_YUNG"
+          ]
+        }
+      }
+    },
+    "source:AUD_HAIGUO": {
+      "id": "source:AUD_HAIGUO",
+      "title": "海国图志",
+      "author": "魏源",
+      "category": "历史文献",
+      "chapters": {
+        "preface": {
+          "id": "preface",
+          "title": "重刻海国图志叙",
+          "order": 0,
+          "sourceIds": [
+            "AUD_HAIGUO"
           ]
         }
       }
