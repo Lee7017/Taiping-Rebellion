@@ -1140,3 +1140,31 @@ main.chronicle-closed{--left-width:0px}
 .sl-citation-scroll .sl-event-attribution{display:flex;justify-content:flex-end;border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
 .sl-citation-scroll .sl-event-attribution button{min-height:32px;padding:4px 10px;font-size:var(--fs-2)}
 @media(max-width:600px){#slCitationDialog{width:calc(100% - 20px);max-width:calc(100% - 20px);max-height:calc(100dvh - 24px)}.sl-citation-scroll{padding:4px 14px 14px}.sl-citation-link{min-height:36px}}
+
+
+/* A cited passage is located as one original + translation card. */
+@property --sl-glint-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+#slReader .sl-evidence.sl-cited-target{
+  position:relative;border-color:var(--gold);
+  box-shadow:0 0 0 1px var(--gold);
+  scroll-margin-block:16px;
+}
+#slReader .sl-evidence.sl-cited-target::after{
+  content:"";position:absolute;inset:-2px;border-radius:calc(var(--r-sm) + 2px);
+  padding:2px;pointer-events:none;
+  background:conic-gradient(from var(--sl-glint-angle),transparent 0deg,transparent 235deg,var(--gold) 300deg,#fff8dc 330deg,transparent 360deg);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask-composite:exclude;
+  animation:sl-cited-glint 1.8s linear 3;
+  animation-fill-mode:forwards;
+}
+@keyframes sl-cited-glint{
+  from{--sl-glint-angle:0deg;opacity:1}
+  85%{opacity:1}
+  to{--sl-glint-angle:360deg;opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  #slReader .sl-evidence.sl-cited-target::after{animation:none;display:none}
+}
