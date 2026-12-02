@@ -65,15 +65,71 @@
 - R2_027：容闳自传第十章记计划年份及11月18日抵南京，需结合同行者记录判断实际年份。干王称需多数人同意才能实行，不等于最终所有建议都被拒绝。
 - E106：本纪记当时已称常胜军，不证明正式更名日。
 - E055、ML_006、R2_035：目前仅部分支持事件，尚需补完整人名、日期或事件核心细节。
-## 仍无具体原文的事件（111条）
+
+## 第三批实际正文核查（优先无原文事件）
+基准研究分支53e49a822a65f7ea7110bd209c03018a4621e8e5。此次仅针对111条缺口的部分事件，未完成全部。上一批记录沿用，不视为本批独立复核。
+### 当前统计
+- newSources：2
+- newPassages：34
+- newCitations：35
+- newlyCovered：33
+- covered：228
+- missing：78
+- bare：475
+- totalSources：183
+- totalPassages：223
+- totalCitations：249
+### 新增原文与核查位置
+- AUD26-042 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；咸丰四年二月；网页正文143行 | 靜海寇復竄踞阜城。 | 只证北伐军由静海撤至阜城，不证确切公历日。；2026-12-02打开所列网页正文核对。 | E033：北伐军从天津附近静海退至阜城。
+- AUD26-043 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；咸丰五年正月追述；151行 | 縣自三年秋陷於賊，至是始復。 | 不证刘丽川个人身份或确切九月日期；前句明确上海县。；2026-12-02打开所列网页正文核对。 | E028：上海县自咸丰三年秋被起事者占领。
+- AUD26-044 | 《清史稿》卷422·雷以諴传 | https://zh.wikisource.org/zh/清史稿/卷422 | 雷以諴传；226行 | 以諴在江北，用幕客錢江策，創收釐捐。 | 不证确切公历九月。；2026-12-02打开所列网页正文核对。 | E031：雷以諴采钱江建议创收厘捐。
+- AUD26-045 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；咸丰六年；163行 | 秀清命四偽丞相李秀成、陳玉成、陳仕章、涂鎮興往援。 | 前文记镇江受到张国梁围攻；只证太平军援镇江的反攻部署，不证二月起点、吴如孝秦日纲协同。；2026-12-02打开所列网页正文核对。 | E053：天京方面组织援救镇江的反攻。
+- AUD26-046 | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20 | 咸丰七年七月甲午后；274行 | 湖北官軍攻剿黃梅大勝 | 本纪农历七月，与公历八月大致对应；只证清军自报获胜，不证陈玉成具体指挥或多次反复。；2026-12-02打开所列网页正文核对。 | E156：黄梅发生清军与太平军的战事，清方记获胜。
+- AUD26-047 | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20 | 咸丰七年九月庚寅；278行 | 庚寅，湖北賊陷舒城。 | 不证李秀成、捻军具体参与。；2026-12-02打开所列网页正文核对。 | E158：太平军方面占领舒城。
+- AUD26-048 | 《清史稿》卷154 · 邦交志 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7154 | 英吉利·咸丰八年冬十月；174行 | 冬十月，定通商稅則。 | 只证议定税则，不证所有缔约国、全称及日。；2026-12-02打开所列网页正文核对。 | E076：清廷议定通商税则。
+- AUD26-049 | 《清史稿》卷405 · 曾国藩、胡林翼等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405 | 曾国藩传；130行 | 國籓由宿松、石牌規安慶 | 证明部署方向，不单独证明进驻宿松的月份。；2026-12-02打开所列网页正文核对。 | E168：曾国藩由宿松方向部署安庆军务。
+- AUD26-050 | 《清史稿》卷405 · 曾国藩、胡林翼等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405 | 曾国藩传；130行 | 多隆阿等既大破賊小池，复太湖、潛山 | 网页混用复字；不证具体公历日期。；2026-12-02打开所列网页正文核对。 | E169：清军收复潜山。
+- AUD26-051 | 《清史稿》卷435 · 列传 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7435 | 华尔传；咸丰十年；117行 | 咸豐十年，粵匪陷松江，煦令募西兵數十為前驅 | 上下文为华尔传，证明组织外籍部队参与松江战事，非正式命名会防局或精确月份。；2026-12-02打开所列网页正文核对。 | E086：吴煦组织外籍部队参加上海地区松江防务及作战。；E087：吴煦组织外籍部队参加上海地区松江防务及作战。
+- AUD26-052 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；咸丰十一年二月；233行 | 遂抵英山，入蘄水，襲陷黃州。 | 上下文主语陈玉成；本纪清方用语；公历日未核。；2026-12-02打开所列网页正文核对。 | E176：陈玉成部攻陷黄州。
+- AUD26-053 | 《清史稿》卷456 · 列传 | https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7456 | 马如龙传；同治元年；繁体显示页136行 | 如龍自稱三世效忠，願反正。 | 上下文为同治元年，繁体显示页：https://zh.wikisource.org/zh-hant/清史稿/卷456；清方立场。；2026-12-02打开所列网页正文核对。 | E145：同治元年马如龙归附清廷。
+- AUD26-054 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；193行 | 秀全乃封玉成英王 | 该段后文另记李秀成进封忠王；此句仅证陈玉成，尚不能证两人均于1859年封王。；2026-12-02打开所列网页正文核对。 | E144：陈玉成获封英王。
+- AUD26-055 | 《清史稿》卷475 · 洪秀全等 | https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475 | 洪秀全传；193行 | 即進封偽爵為忠王榮千歲。 | 前文主语李秀成；清方称谓；不证明具体日期。；2026-12-02打开所列网页正文核对。 | E144：李秀成获封忠王。
+- AUD26-056 | 山东地方志·北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/ | 军事库·三、北伐军高唐、冯官屯之战；16行 | 29日袭占高唐州(今高唐县) | 现代地方志短引，不是清代原文；前文记1854年5月。；2026-12-02打开所列网页正文核对。 | E040：地方志记李开芳部1854年5月29日占高唐州。
+- AUD26-057 | 国家博物馆藏《太平救世歌》 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252606.shtml | 馆藏说明正文40行 | 本书是太平天国癸好三年刻本，为国内孤本。 | 国博现代著录，不是原书正文。；2026-12-02打开所列网页正文核对。 | CULT_007：国博著录《太平救世歌》为1853年刻本。
+- AUD26-058 | 国家博物馆：大清宝钞 | https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210610_250285.shtml | 国博大清宝钞馆藏说明正文38行 | 准足制钱五百文 | 馆方转录票面文字，未直接校图；同段著录咸丰肆年制，下一段称发行起年有1853/1854两说。；2026-12-02打开所列网页正文核对。 | R2_007：馆藏大清宝钞以制钱计值。
+- AUD26-059 | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html | 第3节·洋关制度形成经过；9行 | 小刀会占领上海县城 | 现代史料短引；同段上文为1853年秋。；2026-12-02打开所列网页正文核对。 | E028：上海小刀会起义占领县城。
+- AUD26-060 | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html | 第3节；9行 | 海关工作陷于停顿 | 现代史料短引；同段记1853年秋临时海关遭抵制。；2026-12-02打开所列网页正文核对。 | R2_009：上海海关工作停顿。
+- AUD26-061 | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html | 第3节；9行 | 组成关税管理委员会 | 现代史料短引；同段记1854年6月29日及三国领事协议。；2026-12-02打开所列网页正文核对。 | R2_010：建立关税管理委员会。
+- AUD26-062 | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html | 第3节；9行 | 任命李泰国为中国海关第一任总税务司 | 现代史料短引；前文记1859年5月。；2026-12-02打开所列网页正文核对。 | R2_023：李泰国出任第一任总税务司。
+- AUD26-063 | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm | 大事记·咸丰二年(1852)；100行 | 美以美会在仓山设学塾 | 现代地方志短引。；2026-12-02打开所列网页正文核对。 | R2_004：美以美会在仓山设学塾。
+- AUD26-064 | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm | 大事记·咸丰三年(1853)；102行 | 屈臣氏西药房在大岭顶开业 | 现代地方志短引。；2026-12-02打开所列网页正文核对。 | R2_008：屈臣氏西药房在大岭顶开业。
+- AUD26-065 | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm | 大事记·咸丰九年(1859)；111行 | 建立美华书局，置一部印刷机 | 现代地方志短引。；2026-12-02打开所列网页正文核对。 | R2_020：美华书局设置印刷机。
+- AUD26-066 | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm | 大事记·咸丰九年(1859)；112行 | 建太茂女校 | 现代地方志短引；同句前文记美以美会在土地庙。；2026-12-02打开所列网页正文核对。 | R2_021：仓山太茂女校创设。
+- AUD26-067 | 纽约现代艺术博物馆：Beato, Entrance to Treasury, Canton | https://www.moma.org/collection/works/44337 | 馆藏号33.1986；页面61行 | Felice Beato. Entrance to Treasury, Canton. April 1860 | 馆藏题名、作者及日期，不是作者手记。；2026-12-02打开所列网页正文核对。 | R2_025：馆藏著录贝亚托于1860年4月拍摄广州财政衙署入口。
+- AUD26-068 | Wellcome Collection：Beato, Beijing panorama | https://wellcomecollection.org/works/gjsrqedh | 馆藏号569913i；Lettering字段44行 | Panorama of Pekin | 照片题记由馆方转录；同页5行记1860年，36行记蛋白相纸照片。；2026-12-02打开所列网页正文核对。 | R2_026：贝亚托北京全景照片的馆藏题记。
+- AUD26-069 | 中国作家网：晚清同文三馆启示录 | https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html | 同文三馆创办情况；44行 | 上海同文馆（1863-1905年）的创办人是南洋通商大臣李鸿章 | 现代研究短引。；2026-12-02打开所列网页正文核对。 | R2_036：上海同文馆1863年由李鸿章创办。
+- AUD26-070 | 中国作家网：晚清同文三馆启示录 | https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html | 同文三馆创办情况；44行 | 广东同文馆（1864-1905年）的创办人是两广总督毛鸿宾 | 现代研究短引。；2026-12-02打开所列网页正文核对。 | R2_045：广东同文馆1864年创办。
+- AUD26-071 | 上海市民政局：老上海的期刊 | https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_13442.html | 正文第2段；4行 | 1857年1月，由英国传教士主编的《六合丛谈》在上海创刊 | 现代研究短引。；2026-12-02打开所列网页正文核对。 | CULT_012：1857年1月《六合丛谈》在上海创刊。
+- AUD26-072 | 上海党史网：市一医院与时疫 | https://www.ccphistory.org.cn/shds/shkyws/content/48e27cf1-55cd-4d1e-838a-a87a3ae54427.html | 正文第3段；15行 | 1851年5、6、7月间，上海伤寒广泛流行 | 现代史料短引；文章转述上海卫生志，未直接核对该志原页。；2026-12-02打开所列网页正文核对。 | R2_001：1851年5至7月上海伤寒流行。
+- AUD26-073 | 国家博物馆：上海公共租界界碑碑心 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml | 馆藏说明39行 | 1854年，英、法、美三国在租界成立“工部局” | 现代馆藏说明短引，不是1899年碑文。；2026-12-02打开所列网页正文核对。 | R2_011：1854年成立工部局。
+- AUD26-074 | 国家博物馆：上海公共租界界碑碑心 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml | 馆藏说明39行 | 1863年上海英美租界合并为“公共租界”。 | 现代馆藏说明短引；不证九月。；2026-12-02打开所列网页正文核对。 | R2_039：1863年英美租界合并。
+- AUD26-075 | 《海国图志》·重刻海国图志叙 | https://www.shidianguji.com/book/CADAL02087089/chapter/1lcnlq4y1i1be | 重刻海国图志叙；6行 | 续增四十卷，成于咸丰二年，通为一百卷。 | 左宗棠1875年重刻序，电子转录为简体；只证百卷成书年份，不单独证高邮刊刻。；2026-12-02打开所列网页正文核对。 | CULT_003：《海国图志》百卷本于咸丰二年完成。
+### 已尝试但尚未解决的来源
+- YN：原网址返回502；E058未解决，E145改用清史稿卷456。
+- H3、C_TP_PRINT、R2S_HK：原网址访问超时，未取得正文，不填引用。
+- R2S_OPERA1、R2S_OPERA2、QGS_CIXI、R2S_REN：正文获取超时，不能依据网页标题补录。
+- O、NI：获取网页导航，定位正文时超时，未从这些网页新增引文。
+- C_HAIGUO：国博原链接是学者多年度发言合集，已读部分未定位相应段落；另找到左宗棠重刻序确认百卷成书，仍需核高邮刊刻依据。
+- C_SH_OPERA：取得参考文献注释但未取得足以直接证明三雅园开张的正文。
+- 其余未解决项含尚未检索者，不得标作查无原文。
+### 证明范围及差异
+- E053、E086、E168、E144、CULT_003、R2_007等仅有部分依据，精确时间、机构名称或刊刻地等仍需补证。
+- R2S_FZC地方志还记1848年中洲设学校；1852年学塾不是仓山最早教会学校。
+- 现代馆藏、研究资料的直接短引明确标为现代著录或研究，不冒充清代原件；有原文关联的统计包含这类证据。
+## 仍无具体原文的事件（78条）
 - E147 | 1851-02 | 大湟江口争夺 | EARLY、Q
-- E028 | 1853-09 | 上海小刀会起义 | Q、DPM
-- E031 | 1853-09 | 厘金逐渐推广 | Q、DPM
-- E033 | 1854-02 | 北伐军南撤 | N、Q、PERS_NORTH2
-- E040 | 1854-05 | 李开芳进入高唐 | N、SD、PERS_NORTH2
 - E042 | 1854-07 | 广东红兵起事 | Q、H、RED
 - E052 | 1855-09 | 大成国政权形成 | Q、H、RED
-- E053 | 1856-02 | 天京外围反攻展开 | T、Q、PERS_WEST2
 - E054 | 1856-02 | 西林教案 | O、Q
 - E150 | 1856-07 | 捻军与太平军开始联络 | CHRON、NI
 - E058 | 1856-08 | 杜文秀在蒙化起事 | YN
@@ -83,39 +139,26 @@
 - E154 | 1857-05 | 捻军与太平军在蕲水协作 | CHRON、NI
 - E066 | 1857-06 | 珠江水域战事扩大 | O、Q
 - E155 | 1857-07 | 蕲州方向清军受挫 | CHRON、Q
-- E156 | 1857-08 | 黄梅战局反复 | CHRON、Q
 - E157 | 1857-09 | 太平军在蕲水受挫 | CHRON、Q
-- E158 | 1857-10 | 舒城再次进入太平军控制 | CHRON、NI
 - E067 | 1857-12 | 英法联军攻占广州 | O、Q
 - E141 | 1858-08 | 白羊镇会商 | H3
-- E076 | 1858-11 | 通商章程善后条约 | O、Q
 - E165 | 1858-12 | 太湖一带战事 | CHRON、Q
 - E142 | 1859-03 | 陈玉成与捻军在庐州联合作战 | H3
 - E077 | 1859-04 | 洪仁玕抵天京 | T
 - E078 | 1859-05 | 洪仁玕受封干王 | T、H
 - E080 | 1859-07 | 设东王升天节 | T
 - E166 | 1859-10 | 翼王部进入庆远府 | CHRON、Q
-- E168 | 1859-12 | 曾国藩进驻宿松 | CHRON、Q
-- E144 | 1859 | 陈玉成与李秀成晋封王爵 | T、H3
-- E169 | 1860-02 | 潜山清方取得进展 | CHRON、Q
-- E086 | 1860-06 | 上海中外会防局出现 | T、Q
 - E171 | 1860-06 | 清军取得枞阳 | CHRON、Q
-- E087 | 1860-07 | 洋枪队参与松江战事 | Q、H
 - E088 | 1860-08 | 太平军进逼上海 | Q、H
 - E174 | 1860-12 | 早期解围努力受挫 | CHRON、Q
 - E096 | 1861-02 | 曹州府一带捻军战事 | NI、SD2
 - E175 | 1861-02 | 英国舰队代表访问天京 | CHRON
-- E176 | 1861-03 | 太平军进入黄州 | CHRON、Q2
 - E100 | 1861 | 安庆内军械所兴办 | Q2、H
 - E105 | 1862-01 | 太平天国与英方谈判破裂 | T
-- E145 | 1862 | 马如龙等归附清廷 | YN
 - E130 | 1864-06 | 幼天王继位 | T、Q2
 - CULT_001 | 1851年 | 三雅园开张 | C_SH_OPERA、C_SH_DRAMA
-- CULT_003 | 1852年 | 《海国图志》百卷本刊刻 | C_HAIGUO
-- CULT_007 | 1853年 | 《太平救世歌》刊行 | C_TP_PRINT、C_GESONG
 - CULT_009 | 1854年 | 粤剧红船遭查封、演出受限 | C_CANTON_OPERA、C_CANTON_OPERA2
 - CULT_011 | 1857年 | 黄燮清汇刻《倚晴楼七种曲》 | C_HUANG_DRAMA、C_HUANG_CHRON
-- CULT_012 | 1857年1月 | 《六合丛谈》创刊 | C_LIUHE
 - CULT_014 | 1859年 | 《代数学》译本刊行 | C_CALCULUS_STUDY
 - CULT_016 | 1860年 | 苏州战乱推动昆曲活动向上海转移 | C_SH_DRAMA
 - CULT_017 | 1860年 | 三庆、四喜等戏班入宫承应 | C_PALACE、C_SHENGPING
@@ -125,15 +168,8 @@
 - CULT_022 | 1861年 | 清宫再次选调民间戏曲艺人 | C_SHENGPING
 - CULT_023 | 1863年 | 清宫裁退此前选调的艺人 | C_SHENGPING
 - CULT_026 | 1862年 | 《太平天日》铜版刊行 | C_TIANRI、C_TP_PRINT
-- R2_001 | 1851年5至7月 | 上海伤寒流行 | R2S_SHMED
 - R2_002 | 1851年 | 任熊绘《大梅诗意图》 | R2S_REN
 - R2_003 | 咸丰二年六月初九 | 同乐园演出《万年甲子》 | R2S_OPERA1
-- R2_004 | 1852年 | 仓山设教会学塾 | R2S_FZC
-- R2_007 | 1853年至1854年 | 大清宝钞开始发行 | R2S_NOTE、R2S_MONEY
-- R2_008 | 1853年 | 屈臣氏西药房开业 | R2S_FZC
-- R2_009 | 1853年9月 | 上海江海关业务陷入停顿 | R2S_CUSTOMS、V316_CUSTOMS
-- R2_010 | 1854年6月29日 | 三国关税管理委员会成立 | R2S_CUSTOMS
-- R2_011 | 1854年7月 | 租界工部局成立 | R2S_SHGOV、R2S_SHDATES
 - R2_012 | 1854年 | 任熊绘《狗》轴 | R2S_DOG
 - R2_013 | 1855年 | 任熊作《四梅图》 | R2S_PLUM
 - R2_014 | 咸丰五年十一月初二 | 重华宫演出《万民感仰》 | R2S_OPERA2
@@ -142,12 +178,7 @@
 - R2_017 | 咸丰八年三月（农历） | 福州南台民众反对铁钱 | R2S_FZ
 - R2_018 | 1858年 | 东昇号生产茉莉花茶 | R2S_TEA
 - R2_019 | 1859年 | 胡林翼设武昌书局 | R2S_BOOK
-- R2_020 | 1859年 | 美华书局设机械印刷机 | R2S_FZC
-- R2_021 | 1859年 | 仓山太茂女校创设 | R2S_FZC、R2S_FZ
 - R2_022 | 1859年 | 《福州府差报》创刊 | R2S_FZ
-- R2_023 | 1859年5月 | 李泰国获任总税务司 | R2S_CUSTOMS
-- R2_025 | 1860年4月 | 贝亚托摄影记录广州 | R2S_PHOTO
-- R2_026 | 1860年 | 贝亚托拍摄北京城市全景 | R2S_PEKING
 - R2_028 | 1861年至1864年 | 江南战乱期间霍乱流行 | R2S_EPID
 - R2_029 | 1861年4月 | 汉口开埠通商 | R2S_HANKOU、R2S_PORT
 - R2_030 | 1861年5月 | 镇江开埠通商 | R2S_ZJ、R2S_PORT
@@ -155,15 +186,12 @@
 - R2_032 | 1862年4月30日 | 徐寿、华蘅芳试制蒸汽机模型 | R2S_STEAM
 - R2_033 | 1862年 | 旗昌轮船公司开办 | R2S_SHIP
 - R2_034 | 1862年4月 | 法租界退出联合市政管理 | R2S_FR
-- R2_036 | 1863年 | 上海同文馆设立 | R2S_EDU、R2S_SCHOOL
 - R2_037 | 1863年4月 | 松江洋炮局创设 | R2S_STEAM
 - R2_038 | 1863年 | 洋行在沪设立保家行 | R2S_INS
-- R2_039 | 1863年9月 | 英美租界合并 | R2S_SHGOV、R2S_FR
 - R2_040 | 1863年8月 | 丁曰健赴台处理戴潮春事件 | R2S_DAI
 - R2_042 | 1864年1月 | 松江洋炮局迁苏州 | R2S_STEAM
 - R2_043 | 1864年 | 上海公病院开始运行 | R2S_HOSP、R2S_SHMED
 - R2_044 | 1864年 | 土山湾孤儿院与画馆 | R2S_XH
-- R2_045 | 1864年 | 广东同文馆创办 | R2S_EDU、R2S_SCHOOL
 - R2_046 | 1864年 | 金陵书局设立 | R2S_BOOK
 - R2_047 | 1864年7月1日 | 《字林西报》独立发行 | R2S_NEWS、V316_NCDN
 - R2_048 | 1864年 | 《万国公法》中文译本刊行 | R2S_LAW、R2S_LAWBOOK
@@ -177,8 +205,8 @@
 - ML_003 | 1853-05 | 张乐行等响应太平军北伐 | NI、SD2
 - ML_004 | 1856-03 | 吴如孝与秦日纲解镇江之围 | N
 - ML_005 | 1863 | 清廷购置的阿思本舰队发生指挥权争议 | MLS_008
-## 仍无对应原文的事件—来源关联（494组）
-这是未解决清单，不是已经检索无果的清单。尚未逐一查阅，不能将未检索标记为未找到。原有引用全部保留。
+## 仍无对应原文的事件—来源关联（475组）
+尚未逐一核查。
 - E001 | 金田起义 | T | 太平天国历史年表 | https://zh.wikipedia.org/wiki/太平天國歷史年表
 - E001 | 金田起义 | Q | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20
 - E147 | 大湟江口争夺 | EARLY | 《中国近代史》·金田起义与定都天京 | https://szzy.7lue.cn/read/959eeaa96f97f3229a0a3141011f7c30/d7c3a2bf991fc7c2ca835eb6bd96bf25.md
@@ -286,7 +314,6 @@
 - E039 | 北伐军据连镇 | SD | 山东地方志·北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/
 - E039 | 北伐军据连镇 | PERS_NORTH2 | 山东地方志 · 北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/
 - E040 | 李开芳进入高唐 | N | 《中国通史》近代前编·太平军北伐和西征 | https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/c71432e3f1910a8c3bc2deeb6b7c69de.md
-- E040 | 李开芳进入高唐 | SD | 山东地方志·北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/
 - E040 | 李开芳进入高唐 | PERS_NORTH2 | 山东地方志 · 北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/
 - E041 | 太平军再次取得武昌 | T | 太平天国历史年表 | https://zh.wikipedia.org/wiki/太平天國歷史年表
 - E041 | 太平军再次取得武昌 | Q | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20
@@ -361,7 +388,6 @@
 - E155 | 蕲州方向清军受挫 | CHRON | 英王府·天国风云编年 | https://www.heroicprince.com/grandhall/taiping
 - E155 | 蕲州方向清军受挫 | Q | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20
 - E156 | 黄梅战局反复 | CHRON | 英王府·天国风云编年 | https://www.heroicprince.com/grandhall/taiping
-- E156 | 黄梅战局反复 | Q | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20
 - E157 | 太平军在蕲水受挫 | CHRON | 英王府·天国风云编年 | https://www.heroicprince.com/grandhall/taiping
 - E157 | 太平军在蕲水受挫 | Q | 《清史稿》卷二十·文宗本纪 | https://zh.wikisource.org/wiki/清史稿/卷20
 - E140 | 湘军取得湖口 | H2 | 《中国通史》近代前编·镇压太平天国 | https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/867d1765b943d73544c1c3b786c2c333.md
@@ -563,13 +589,11 @@
 - CULT_005 | 金和《痛定》纪事诗 | C_JINHE_DATES | 《秋蟪吟馆诗钞》书目简介 | https://m.pinshiwen.com/cidian/wendian/20190830234776.html
 - CULT_006 | 金和《六月初二日纪事一百韵》 | C_JINHE_DATES | 《秋蟪吟馆诗钞》书目简介 | https://m.pinshiwen.com/cidian/wendian/20190830234776.html
 - CULT_007 | 《太平救世歌》刊行 | C_TP_PRINT | 丁鼎：太平天国刻书情况（清史研究所） | https://iqh.ruc.edu.cn/old/jsmmhsymjjpyj/wxycb/afc2e478bef6434080ac00a39f99cc0c.htm
-- CULT_007 | 《太平救世歌》刊行 | C_GESONG | 国家博物馆藏《太平救世歌》 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252606.shtml
 - CULT_009 | 粤剧红船遭查封、演出受限 | C_CANTON_OPERA | 中国文化研究院：红船与八和的关系 | https://www.chiculture.org.hk/sc/china-five-thousand-years/4412
 - CULT_009 | 粤剧红船遭查封、演出受限 | C_CANTON_OPERA2 | 人民日报海外版：粤剧红船子弟 | https://paper.people.com.cn/rmrbhwb/html/2013-09/06/content_1294832.htm
 - CULT_010 | 《几何原本》后九卷译成并刊行 | C_JIHE_STUDY | 复旦大学：守山阁学人群体的崛起与明清“西学”的延续性 | https://fddi.fudan.edu.cn/51/5d/c19046a479581/page.htm
 - CULT_011 | 黄燮清汇刻《倚晴楼七种曲》 | C_HUANG_DRAMA | 《倚晴楼七种曲（韵珊外集）》咸丰七年刻本书目 | https://www.guoxuedashi.com/shumu/295768o.html
 - CULT_011 | 黄燮清汇刻《倚晴楼七种曲》 | C_HUANG_CHRON | 戏曲文学年表（咸丰、同治） | https://doosho.com/cn/1125/3/2
-- CULT_012 | 《六合丛谈》创刊 | C_LIUHE | 上海市民政局：老上海的期刊 | https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_13442.html
 - CULT_013 | 《代微积拾级》译本刊行 | C_CALCULUS_STUDY | 李善兰传播西方科学的研究 | https://kxbz.cbpt.cnki.net/portal/journal/portal/client/paper/d7277158fc84567b8b685cc2eca412b6
 - CULT_014 | 《代数学》译本刊行 | C_CALCULUS_STUDY | 李善兰传播西方科学的研究 | https://kxbz.cbpt.cnki.net/portal/journal/portal/client/paper/d7277158fc84567b8b685cc2eca412b6
 - CULT_015 | 蒋春霖作《满庭芳·黄叶人家》 | C_JIANG_MULAN | 文艺报：清代三大词人（含蒋春霖词引文） | https://wyb.chinawriter.com.cn/Pad/content/202009/09/content56276.html
@@ -590,19 +614,12 @@
 - CULT_026 | 《太平天日》铜版刊行 | C_TIANRI | 《太平天日》书目 | https://ctext.org/wiki.pl?if=gb&remap=gb&res=997810
 - CULT_026 | 《太平天日》铜版刊行 | C_TP_PRINT | 丁鼎：太平天国刻书情况（清史研究所） | https://iqh.ruc.edu.cn/old/jsmmhsymjjpyj/wxycb/afc2e478bef6434080ac00a39f99cc0c.htm
 - CULT_027 | 洪仁玕在遂安城北吟诗 | C_HONG_ARCHIVE | 清史研究所：洪仁玕等被俘后亲笔文书研究 | https://iqh.ruc.edu.cn/old/jsmmhsymjjpyj/mjzj/19e4d81bddec4d2db1b00a4209534eb8.htm
-- R2_001 | 上海伤寒流行 | R2S_SHMED | 上海党史网：市一医院与时疫 | https://www.ccphistory.org.cn/shds/shkyws/content/48e27cf1-55cd-4d1e-838a-a87a3ae54427.html
 - R2_002 | 任熊绘《大梅诗意图》 | R2S_REN | 故宫博物院：任熊大梅诗意图页 | https://www.dpm.org.cn/collection/paint/233687.html
 - R2_003 | 同乐园演出《万年甲子》 | R2S_OPERA1 | 故宫博物院：《万年甲子》（总本） | https://www.dpm.org.cn/ancient/text/141471.html
-- R2_004 | 仓山设教会学塾 | R2S_FZC | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm
 - R2_005 | 户部官票发行 | R2S_MONEY | 上海博物馆：清代户部官票 | https://www.shanghaimuseum.net/mu/frontend/pg/article/id/P00005038
 - R2_006 | 咸丰大钱开铸 | R2S_COIN | 华东师范大学数字博物馆：咸丰通宝 | https://digitalmuseum.ecnu.edu.cn/b1/16/c37313a438550/page.htm
-- R2_007 | 大清宝钞开始发行 | R2S_NOTE | 国家博物馆：大清宝钞 | https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210610_250285.shtml
 - R2_007 | 大清宝钞开始发行 | R2S_MONEY | 上海博物馆：清代户部官票 | https://www.shanghaimuseum.net/mu/frontend/pg/article/id/P00005038
-- R2_008 | 屈臣氏西药房开业 | R2S_FZC | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm
-- R2_009 | 上海江海关业务陷入停顿 | R2S_CUSTOMS | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html
 - R2_009 | 上海江海关业务陷入停顿 | V316_CUSTOMS | 《中国通史》第十一卷·海关、关税和子口税 | https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/814d77a98ddfe704a8049d4206acab7d.md
-- R2_010 | 三国关税管理委员会成立 | R2S_CUSTOMS | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html
-- R2_011 | 租界工部局成立 | R2S_SHGOV | 国家博物馆：上海公共租界界碑碑心 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml
 - R2_011 | 租界工部局成立 | R2S_SHDATES | 上海租界形成史 | https://www.thepaper.cn/newsDetail_forward_6758807
 - R2_012 | 任熊绘《狗》轴 | R2S_DOG | 中央美术学院美术馆：海派绘画展 | https://cafamuseum.org/exhibit/newsdetail/3048
 - R2_013 | 任熊作《四梅图》 | R2S_PLUM | 人民网：任熊艺术简历 | https://art.people.com.cn/n/2015/0825/c398773-27515394.html
@@ -612,13 +629,8 @@
 - R2_017 | 福州南台民众反对铁钱 | R2S_FZ | 福州史志：大事记 | https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html
 - R2_018 | 东昇号生产茉莉花茶 | R2S_TEA | 福州史志：福州茶叶贸易历史 | https://fz.fjdsfzw.org.cn/wap/2021-05-31/content_104774.html
 - R2_019 | 胡林翼设武昌书局 | R2S_BOOK | 《中国通史》：图书出版事业 | https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/8c38a9ecea37313d3ff83913bb32af33.md
-- R2_020 | 美华书局设机械印刷机 | R2S_FZC | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm
-- R2_021 | 仓山太茂女校创设 | R2S_FZC | 《仓山区志》大事记 | https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm
 - R2_021 | 仓山太茂女校创设 | R2S_FZ | 福州史志：大事记 | https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html
 - R2_022 | 《福州府差报》创刊 | R2S_FZ | 福州史志：大事记 | https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html
-- R2_023 | 李泰国获任总税务司 | R2S_CUSTOMS | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html
-- R2_025 | 贝亚托摄影记录广州 | R2S_PHOTO | 纽约现代艺术博物馆：Beato, Entrance to Treasury, Canton | https://www.moma.org/collection/works/44337
-- R2_026 | 贝亚托拍摄北京城市全景 | R2S_PEKING | Wellcome Collection：Beato, Beijing panorama | https://wellcomecollection.org/works/gjsrqedh
 - R2_027 | 容闳访问天京并提出新政建议 | R2S_YUNG | 孙中山故居纪念馆：容闳 | https://www.sunyat-sen.org/portal/list/index.html?id=440
 - R2_028 | 江南战乱期间霍乱流行 | R2S_EPID | 中国人民大学清史研究所：江南霍乱历史研究 | https://iqh.ruc.edu.cn/old/zgzhslt/ztyj_zh/mq/3f5774e1a7314911b7de909515626111.htm
 - R2_029 | 汉口开埠通商 | R2S_HANKOU | 武汉市档案馆：汉口旧领事馆 | https://www.whda.org.cn/dawh/whjy/202512/t20251223_2699332.shtml
@@ -632,10 +644,8 @@
 - R2_035 | 戴潮春事件爆发 | R2S_DAI | 立法机构档案：戴潮春事件 | https://daap.ly.gov.tw/tw/daap/125-3997.html
 - R2_035 | 戴潮春事件爆发 | R2S_DAI2 | 国家文化记忆库：《戴施两案纪略》 | https://tcmb.culture.tw/zh-tw/detail?id=600218&indexCode=Culture_Object
 - R2_036 | 上海同文馆设立 | R2S_EDU | 人民教育出版社：中国近代教育史教学参考资料（上册） | https://www.pep.com.cn/products/jc/201808/t20180803_1927933.shtml
-- R2_036 | 上海同文馆设立 | R2S_SCHOOL | 中国作家网：晚清同文三馆启示录 | https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html
 - R2_037 | 松江洋炮局创设 | R2S_STEAM | 中国机械工程数字博物馆：近代机械工业 | https://museum.cmes.org/machinery/detail/d34432ca70bc4a0ab65da2899caed56a
 - R2_038 | 洋行在沪设立保家行 | R2S_INS | 中国保险学会：近代上海保险业 | https://www.isc-org.cn/bxsh/4937.jhtml
-- R2_039 | 英美租界合并 | R2S_SHGOV | 国家博物馆：上海公共租界界碑碑心 | https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml
 - R2_039 | 英美租界合并 | R2S_FR | 上海法租界研究：旧上海一市三制如何而来 | https://www.thepaper.cn/newsDetail_forward_1248177
 - R2_040 | 丁曰健赴台处理戴潮春事件 | R2S_DAI | 立法机构档案：戴潮春事件 | https://daap.ly.gov.tw/tw/daap/125-3997.html
 - R2_041 | 赫德继任总税务司 | R2S_CUSTOMS | 上海市口岸办：近代上海海关 | https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html
@@ -644,7 +654,6 @@
 - R2_043 | 上海公病院开始运行 | R2S_SHMED | 上海党史网：市一医院与时疫 | https://www.ccphistory.org.cn/shds/shkyws/content/48e27cf1-55cd-4d1e-838a-a87a3ae54427.html
 - R2_044 | 土山湾孤儿院与画馆 | R2S_XH | 徐汇区档案馆：徐汇大事记 | https://www.xuhui.gov.cn/xhda/xhda/xhbl/xhqz/2015/12/07/d_105572.html
 - R2_045 | 广东同文馆创办 | R2S_EDU | 人民教育出版社：中国近代教育史教学参考资料（上册） | https://www.pep.com.cn/products/jc/201808/t20180803_1927933.shtml
-- R2_045 | 广东同文馆创办 | R2S_SCHOOL | 中国作家网：晚清同文三馆启示录 | https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html
 - R2_046 | 金陵书局设立 | R2S_BOOK | 《中国通史》：图书出版事业 | https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/8c38a9ecea37313d3ff83913bb32af33.md
 - R2_047 | 《字林西报》独立发行 | R2S_NEWS | 上海交通大学图书馆：字林洋行报纸数据库 | https://old.lib.sjtu.edu.cn/f/database/database_detail.shtml?id=78
 - R2_047 | 《字林西报》独立发行 | V316_NCDN | 宋庆龄故居纪念馆：《字林西报》 | https://sswgw.org.cn/wwdc/xgww/5685.htm
@@ -673,10 +682,7 @@
 - ML_006 | 天京余部转入湖州 | MLS_007 | 《近代史资料》总90号：湖州相关史料 | https://www.sklib.cn/booklib/bookPreview?ID=4087602&SiteID=122&fromSubID=303
 - ML_007 | 太平军撤离湖州 | MLS_007 | 《近代史资料》总90号：湖州相关史料 | https://www.sklib.cn/booklib/bookPreview?ID=4087602&SiteID=122&fromSubID=303
 - ML_007 | 太平军撤离湖州 | MLS_006 | 《中国近代战争史（1）》：太平军余部的继续奋战与最后失败 | https://szzy.7lue.cn/read/a182ac0da58b44a762c75af3a10d7f91/72a86e6c80eca14ad621906573e5c74c.md
-## 疑似重复文献与段落
-- 来源：N 《中国通史》近代前编·太平军北伐和西征；PERS_WEST2 中国通史 · 太平军北伐和西征 | https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/c71432e3f1910a8c3bc2deeb6b7c69de.md
-- 来源：H2 《中国通史》近代前编·镇压太平天国；PERS_SANHE 中国通史 · 镇压太平天国 | https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/867d1765b943d73544c1c3b786c2c333.md
-- 来源：SD 山东地方志·北伐军高唐、冯官屯之战；PERS_NORTH2 山东地方志 · 北伐军高唐、冯官屯之战 | https://shandong-chorography.org/database/a/section/17/article/382/
-## 数据校验和限制
-- 306条事件原有非引用字段均未修改；所有原有原文和译文完全保留；所有引用的来源和段落ID存在且对应；未变更数据结构；未删除任何原有引用。
-- 当前仅保存研究分支，不更新data.js、不合并、不部署。未完成全量人工核查；不能作为正式验收结果。容器无法解析外网域名，本地Mac连接不可用，因此未执行项目本地测试或浏览器验收。
+## 数据校验及未完成
+- 全部306条事件原有非引用字段不变，旧原文及译文不变，所有引用来源与段落一致。没有改前端、结构、没有删除原有引用；不合并主分支，不生成data.js，不部署。
+- 上一轮疑似重复来源：N/PERS_WEST2、H2/PERS_SANHE、SD/PERS_NORTH2；本轮复用已有来源，不合并。新增来源通过ID检查，尚未对全库重新进行近似重复检查。
+- 未完成全量人工核查，未校影印底本，未运行本地测试。
