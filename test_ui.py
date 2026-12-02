@@ -156,6 +156,7 @@ with sync_playwright() as p:
     assert '金田起义' in page.locator('#slReader').inner_text()
     page.locator('[data-tab="info"]').click()
     assert '卷475' in page.locator('#slReader').inner_text()
+    assert page.locator('#slBack').inner_text().strip()=='返回史料库'
     page.locator('#slBack').click()
     assert page.locator('#slQuery').input_value()=='清史稿'
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('Q401')")
@@ -186,6 +187,8 @@ with sync_playwright() as p:
     assert page.locator('main > aside').count()==1
     assert page.locator('#eventDetailPage').is_visible() and not page.locator('#eventListPage').is_visible()
     assert page.locator('#eventPanelTitle').inner_text()=='事件详情'
+    assert page.locator('#chronicleClose').count()==0
+    assert page.locator('#eventBack').inner_text().strip()=='返回列表'
     assert page.locator('[data-tag-mode="main"]').count()==1
     assert page.locator('[data-tag-mode="people"]').count()==1
     assert all(not t.startswith('#') for t in page.locator('#detail .subtag').all_text_contents())
@@ -200,7 +203,7 @@ with sync_playwright() as p:
     assert page.locator('#eventDetailPage').is_visible()
     page.locator('#detail [data-faction="太平天国"]').click()
     assert page.locator('#eventListPage').is_visible() and page.evaluate("viewMode==='main'&&mainFaction==='太平天国'")
-    page.locator('#chronicleClose').click()
+    page.locator('#toggleChronicle').click()
     assert page.locator('#chronicleSidebar').evaluate("(e)=>e.classList.contains('collapsed')")
     page.locator('#toggleChronicle').click()
     page.locator('#eventListPage').wait_for(state='visible')
@@ -217,7 +220,7 @@ with sync_playwright() as p:
     page.screenshot(path=str(out/'12-unified-mobile-detail.png'),full_page=True,animations='disabled')
     page.locator('#eventBack').click()
     assert page.locator('#eventListPage').is_visible()
-    page.locator('#chronicleClose').click()
+    page.locator('#toggleChronicle').click()
     page.locator('#chronicleSidebar').wait_for(state='hidden')
     page.locator('#toggleChronicle').click()
     page.locator('#eventListPage').wait_for(state='visible')
@@ -225,7 +228,7 @@ with sync_playwright() as p:
     page.locator('#eventList [data-event="E001"]').click()
     page.locator('#eventDetailPage').wait_for(state='visible')
     page.locator('#eventBack').click()
-    page.locator('#chronicleClose').click()
+    page.locator('#toggleChronicle').click()
     page.locator('#chronicleSidebar').wait_for(state='hidden')
     page.screenshot(path=str(out/'14-unified-mobile-map.png'),full_page=True,animations='disabled')
     page.set_viewport_size({'width':1440,'height':1000})
