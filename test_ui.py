@@ -31,7 +31,15 @@ with sync_playwright() as p:
     assert '维基文库电子转录本' not in popup.inner_text()
     assert '在线出处' not in popup.inner_text()
     assert popup.locator('.sl-event-attribution').first.inner_text().strip().startswith('查看馆藏')
-    popup.locator('[data-sl-open="TY_YONGAN_EDICT"]').click()
+    citation=popup.locator('[data-sl-open="TY_YONGAN_EDICT"]')
+    cited_id=citation.get_attribute('data-sl-passage')
+    assert cited_id
+    citation.click()
+    target=page.locator('#slReader .sl-cited-target')
+    target.wait_for()
+    assert target.count()==1 and target.get_attribute('data-passage-id')==cited_id
+    assert target.locator('.sl-book-original').count()==1
+    assert target.locator('.sl-translation').count()==1
     page.locator('[data-tab="info"]').click()
     assert '7912976' in page.locator('#slReader').inner_text()
     assert '洪秀全' in page.locator('#slReader').inner_text()
@@ -236,6 +244,28 @@ with sync_playwright() as p:
     assert popup.evaluate("e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}")
     page.screenshot(path=str(out/'17-source-popup-mobile.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
+    # Locate a late passage in a long chapter, including when several source IDs share a chapter.
+    page.evaluate("""() => {
+      const e=getEvent('E004'), c=e.citations[0], p=data.passages[c.passageId];
+      for(let i=0;i<30;i++){const id='ui-test-'+i;data.passages[id]={...p,id,originalText:'测试段落 '+i+' '+p.originalText}}
+      const id='ui-test-last';data.passages[id]={...p,id,originalText:'最后定位测试 '+p.originalText};
+      e.citations=[{...c,passageId:id}];focus(e.id,true)
+    }""")
+    page.locator('#detail [data-sl-field="event"]').click()
+    popup.locator('[data-sl-open]').first.click()
+    target=page.locator('#slReader .sl-cited-target')
+    target.wait_for()
+    assert target.count()==1 and target.get_attribute('data-passage-id')=='ui-test-last'
+    page.wait_for_function("""() => {
+      const r=document.getElementById('slReader'),t=r.querySelector('.sl-cited-target');
+      if(!t)return false;
+      const a=r.getBoundingClientRect(),b=t.getBoundingClientRect();
+      return r.scrollTop>0&&b.top>=a.top-2&&b.top<a.bottom-32
+    }""")
+    page.screenshot(path=str(out/'18-located-passage-mobile.png'),full_page=True)
+    page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open()")
+    assert page.locator('#slDirectory').is_visible()
+    assert not page.locator('#slReader .sl-cited-target:visible').count()
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()
