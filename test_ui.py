@@ -25,7 +25,7 @@ with sync_playwright() as p:
     fold.locator('summary').first.click()
     assert fold.get_attribute('open') is not None
     assert '俱受東王節制' in fold.inner_text()
-    assert '洪秀全' in fold.inner_text()
+    assert '洪秀全' not in fold.inner_text()
     assert '7912976' not in fold.inner_text()
     assert '维基文库电子转录本' not in fold.inner_text()
     assert '在线出处' not in fold.inner_text()
@@ -33,6 +33,7 @@ with sync_playwright() as p:
     fold.locator('[data-sl-open="TY_YONGAN_EDICT"]').click()
     page.locator('[data-tab="info"]').click()
     assert '7912976' in page.locator('#slReader').inner_text()
+    assert '洪秀全' in page.locator('#slReader').inner_text()
     page.evaluate("document.getElementById('sourceLibrary').close()")
     fold.locator('summary').first.click() if fold.get_attribute('open') is None else None
     assert '原文定位' not in fold.inner_text()
