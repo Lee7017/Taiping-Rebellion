@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),T=require('./time.js'),fs=require('node:fs');
+const p=(year,precision,extra={})=>({year,precision,...extra});
+const t=(type,start,end=null,other={})=>({type,start,end,calendar:'gregorian',certainty:'certain',originalText:'',conversionBasis:'',...other});
+const bounds=(point,lo,hi)=>assert.deepEqual(T.bounds(point),{lo,hi});
+bounds(p(1853,'year'),'1853-01-01','1853-12-31');
+bounds(p(1853,'half',{halfYear:'first'}),'1853-01-01','1853-06-30');
+bounds(p(1853,'half',{halfYear:'second'}),'1853-07-01','1853-12-31');
+for(const [season,lo,hi] of [['spring','1853-03-01','1853-05-31'],['summer','1853-06-01','1853-08-31'],['autumn','1853-09-01','1853-11-30'],['winter','1853-12-01','1854-02-28']])bounds(p(1853,'season',{season}),lo,hi);
+for(const [part,lo,hi] of [['early','1853-01-01','1853-04-30'],['middle','1853-05-01','1853-08-31'],['late','1853-09-01','1853-12-31']])bounds(p(1853,'yearPart',{part}),lo,hi);
+bounds(p(1864,'month',{month:2}),'1864-02-01','1864-02-29');
+for(const [part,lo,hi] of [['early',1,10],['middle',11,20],['late',21,29]])bounds(p(1864,'monthPart',{month:2,part}),`1864-02-${String(lo).padStart(2,'0')}`,`1864-02-${hi}`);
+bounds(p(1864,'day',{month:2,day:29}),'1864-02-29','1864-02-29');
+assert.throws(()=>T.bounds(p(1853,'day',{month:2,day:29})));assert.throws(()=>T.bounds(p(1853,'month',{month:13})));
+let a=t('instant',p(1853,'year'));assert(T.validateTime(a));assert.equal(T.state(a,'1853-12'),'background');assert.equal(T.state(a,'1854-01'),null);
+let r=t('uncertainRange',p(1853,'season',{season:'winter'}),p(1854,'day',{month:4,day:15}));assert(T.validateTime(r));assert.equal(T.state(r,'1854-03'),'background');assert.equal(T.state(r,'1854-05'),null);
+let d=t('duration',p(1853,'month',{month:5}),p(1855,'month',{month:5}));assert(T.validateTime(d));assert.equal(T.state(d,'1853-05'),'ongoing');assert.equal(T.state(d,'1855-05'),'ending');assert.equal(T.state(d,'1855-06'),null);assert.equal(T.progress(d,'1855-05'),1);
+assert.throws(()=>T.validateTime(t('duration',p(1855,'year'),p(1853,'year'))));
+for(let type of ['before','after','unknown']){let x=t(type,type==='unknown'?null:p(1853,'year'));assert(T.validateTime(x));assert.equal(T.windowOf(x),null);}
+let approx=t('instant',p(1853,'year'),null,{certainty:'approximate'});assert.equal(T.visual(approx),'estimated');assert.equal(T.windowOf(approx).startMonth,'1853-01');assert.equal(T.windowOf(approx).endMonth,'1853-12');
+let lunar=t('instant',null,null,{calendar:'lunar',originalText:'咸丰三年冬'});assert(T.validateTime(lunar));assert.equal(T.windowOf(lunar),null);lunar.start=p(1854,'month',{month:1});assert.throws(()=>T.validateTime(lunar));lunar.conversionBasis='测试：此处仅为程序测试，不作为史料';assert(T.validateTime(lunar));
+let old={schemaVersion:1,events:[{id:'E1',date:'1853',datePrecision:'year'}]};T.migrate(old);assert.equal(old.schemaVersion,2);assert.equal(old.events[0].time.start.precision,'year');assert(!('date'in old.events[0]));
+let data=JSON.parse(fs.readFileSync(__dirname+'/events.json','utf8'));data.events.forEach(e=>T.validateTime(e.time));assert.equal(new Set(data.events.map(e=>e.id)).size,data.events.length);console.log('全部时间模型断言通过；数据库 '+data.events.length+' 条记录。');

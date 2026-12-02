@@ -1,0 +1,2778 @@
+[
+  {
+    "id": "E001",
+    "title": "金田起义",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q401"
+    ]
+  },
+  {
+    "id": "E147",
+    "title": "大湟江口争夺",
+    "researchStatus": "pending",
+    "sources": [
+      "EARLY",
+      "Q"
+    ]
+  },
+  {
+    "id": "E002",
+    "title": "洪秀全称天王",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E148",
+    "title": "太平军进入象州",
+    "researchStatus": "partial",
+    "sources": [
+      "EARLY",
+      "Q",
+      "J48"
+    ]
+  },
+  {
+    "id": "E149",
+    "title": "太平军返回桂平地区",
+    "researchStatus": "pending",
+    "sources": [
+      "EARLY",
+      "Q"
+    ]
+  },
+  {
+    "id": "E003",
+    "title": "太平军占领永安",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q401",
+      "PERS_YONG"
+    ]
+  },
+  {
+    "id": "E004",
+    "title": "永安建制",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E005",
+    "title": "永安围困结束",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q393",
+      "QBIJI",
+      "PERS_YONG"
+    ]
+  },
+  {
+    "id": "E006",
+    "title": "桂林之围",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q393",
+      "PERS_GUI"
+    ]
+  },
+  {
+    "id": "E007",
+    "title": "南王冯云山去世",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E008",
+    "title": "发布讨清檄文",
+    "researchStatus": "pending",
+    "sources": [
+      "T"
+    ]
+  },
+  {
+    "id": "E009",
+    "title": "太平军进入郴州",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H"
+    ]
+  },
+  {
+    "id": "E010",
+    "title": "长沙之战与西王之死",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E011",
+    "title": "岳州落入太平军之手",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_LI_KAIFANG"
+    ]
+  },
+  {
+    "id": "E012",
+    "title": "太平军进入汉阳",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_LI_KAIFANG"
+    ]
+  },
+  {
+    "id": "E013",
+    "title": "武昌失守",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E014",
+    "title": "初占安庆",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q370",
+      "PERS_EARLY"
+    ]
+  },
+  {
+    "id": "E015",
+    "title": "攻占江宁",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q370",
+      "Q154",
+      "PERS_EARLY"
+    ]
+  },
+  {
+    "id": "E016",
+    "title": "定都天京",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q475",
+      "TAIPING_WAR"
+    ]
+  },
+  {
+    "id": "E017",
+    "title": "江南大营形成",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q428"
+    ]
+  },
+  {
+    "id": "E018",
+    "title": "太平军控制镇江",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "H",
+      "Q370",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "E019",
+    "title": "太平军占扬州",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "H",
+      "Q370",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "E020",
+    "title": "英国使团访天京",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q154"
+    ]
+  },
+  {
+    "id": "E021",
+    "title": "北伐开始",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "N",
+      "Q",
+      "Q404",
+      "PERS_NORTH"
+    ]
+  },
+  {
+    "id": "E022",
+    "title": "西征开始",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "N",
+      "Q",
+      "PERS_WEST"
+    ]
+  },
+  {
+    "id": "E029",
+    "title": "厦门小刀会起事",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_XM"
+    ]
+  },
+  {
+    "id": "E023",
+    "title": "安庆成为西征支点",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_WEST"
+    ]
+  },
+  {
+    "id": "E024",
+    "title": "南昌之围",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_WEST"
+    ]
+  },
+  {
+    "id": "E025",
+    "title": "北伐军抵河南",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_NORTH"
+    ]
+  },
+  {
+    "id": "E026",
+    "title": "怀庆之围",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_NORTH"
+    ]
+  },
+  {
+    "id": "E027",
+    "title": "北伐军进入直隶",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_NORTH"
+    ]
+  },
+  {
+    "id": "E028",
+    "title": "上海小刀会起义",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "DPM"
+    ]
+  },
+  {
+    "id": "E031",
+    "title": "厘金逐渐推广",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "DPM"
+    ]
+  },
+  {
+    "id": "E030",
+    "title": "北伐军抵静海",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_NORTH",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "E138",
+    "title": "《天朝田亩制度》",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "LAND",
+      "LAND_ORIG"
+    ]
+  },
+  {
+    "id": "E032",
+    "title": "庐州失守",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_LUZHOU"
+    ]
+  },
+  {
+    "id": "E033",
+    "title": "北伐军南撤",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "Q",
+      "PERS_NORTH2"
+    ]
+  },
+  {
+    "id": "E034",
+    "title": "湘军初具规模",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H"
+    ]
+  },
+  {
+    "id": "E035",
+    "title": "北伐援军抵临清",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "SD",
+      "PERS_NORTH3"
+    ]
+  },
+  {
+    "id": "E036",
+    "title": "北伐援军失败",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "SD",
+      "PERS_NORTH3"
+    ]
+  },
+  {
+    "id": "E037",
+    "title": "靖港战事",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E038",
+    "title": "湘潭战事",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_Q409"
+    ]
+  },
+  {
+    "id": "E039",
+    "title": "北伐军据连镇",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "SD",
+      "PERS_NORTH2"
+    ]
+  },
+  {
+    "id": "E040",
+    "title": "李开芳进入高唐",
+    "researchStatus": "pending",
+    "sources": [
+      "N",
+      "SD",
+      "PERS_NORTH2"
+    ]
+  },
+  {
+    "id": "E041",
+    "title": "太平军再次取得武昌",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E042",
+    "title": "广东红兵起事",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "RED"
+    ]
+  },
+  {
+    "id": "E043",
+    "title": "湘军收复武昌",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q491",
+      "PERS_Q409"
+    ]
+  },
+  {
+    "id": "E044",
+    "title": "田家镇战事",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "H",
+      "Q400",
+      "PERS_Q409"
+    ]
+  },
+  {
+    "id": "E045",
+    "title": "湖口之战",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_HUKOU"
+    ]
+  },
+  {
+    "id": "E046",
+    "title": "上海小刀会失败",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "DPM"
+    ]
+  },
+  {
+    "id": "E047",
+    "title": "连镇失守",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "N",
+      "SD",
+      "Q",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "E048",
+    "title": "太平军第三次取得武昌",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E049",
+    "title": "北伐结束",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "N",
+      "SD",
+      "Q",
+      "Q388",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "E050",
+    "title": "黄河铜瓦厢决口",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "RIVER"
+    ]
+  },
+  {
+    "id": "E051",
+    "title": "捻军会盟",
+    "researchStatus": "partial",
+    "sources": [
+      "NI",
+      "J52"
+    ]
+  },
+  {
+    "id": "E052",
+    "title": "大成国政权形成",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "RED"
+    ]
+  },
+  {
+    "id": "E139",
+    "title": "清军收复庐州",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "SELF"
+    ]
+  },
+  {
+    "id": "E053",
+    "title": "天京外围反攻展开",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_WEST2"
+    ]
+  },
+  {
+    "id": "E054",
+    "title": "西林教案",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E055",
+    "title": "江北大营受挫",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_BREAK"
+    ]
+  },
+  {
+    "id": "E056",
+    "title": "载淳出生",
+    "researchStatus": "partial",
+    "sources": [
+      "DPM",
+      "Q",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E057",
+    "title": "首次摧破江南大营",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_BREAK"
+    ]
+  },
+  {
+    "id": "E150",
+    "title": "捻军与太平军开始联络",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "NI"
+    ]
+  },
+  {
+    "id": "E058",
+    "title": "杜文秀在蒙化起事",
+    "researchStatus": "pending",
+    "sources": [
+      "YN"
+    ]
+  },
+  {
+    "id": "E059",
+    "title": "天京事变爆发",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "J51"
+    ]
+  },
+  {
+    "id": "E060",
+    "title": "大理政权建立",
+    "researchStatus": "partial",
+    "sources": [
+      "YN",
+      "Q456"
+    ]
+  },
+  {
+    "id": "E061",
+    "title": "亚罗号事件",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E062",
+    "title": "韦昌辉被处死",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "J51"
+    ]
+  },
+  {
+    "id": "E063",
+    "title": "武昌再次失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_WC"
+    ]
+  },
+  {
+    "id": "E151",
+    "title": "九江守军击退清军",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E152",
+    "title": "桐城解围",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E153",
+    "title": "太平军进入邵武",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E154",
+    "title": "捻军与太平军在蕲水协作",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "NI"
+    ]
+  },
+  {
+    "id": "E065",
+    "title": "石达开离开天京",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E066",
+    "title": "珠江水域战事扩大",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E155",
+    "title": "蕲州方向清军受挫",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E156",
+    "title": "黄梅战局反复",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E157",
+    "title": "太平军在蕲水受挫",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E140",
+    "title": "湘军取得湖口",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H2",
+      "PERS_HUKOU2"
+    ]
+  },
+  {
+    "id": "E158",
+    "title": "舒城再次进入太平军控制",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "NI"
+    ]
+  },
+  {
+    "id": "E159",
+    "title": "太平军控制和州",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E067",
+    "title": "英法联军攻占广州",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E068",
+    "title": "清军收复镇江",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H"
+    ]
+  },
+  {
+    "id": "E064",
+    "title": "捻军与太平军联系加强",
+    "researchStatus": "pending",
+    "sources": [
+      "NI"
+    ]
+  },
+  {
+    "id": "E069",
+    "title": "叶名琛被俘",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E160",
+    "title": "江南大营重新逼近天京",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q",
+      "PERS_EAST"
+    ]
+  },
+  {
+    "id": "E161",
+    "title": "江北大营向江浦推进",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E162",
+    "title": "太平军进入麻城",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E070",
+    "title": "九江失守",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q408"
+    ]
+  },
+  {
+    "id": "E071",
+    "title": "第一次大沽口战事",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E072",
+    "title": "《瑷珲条约》签订",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "O"
+    ]
+  },
+  {
+    "id": "E073",
+    "title": "《天津条约》陆续签订",
+    "researchStatus": "partial",
+    "sources": [
+      "O",
+      "Q",
+      "UK_TJ",
+      "FR_TJ",
+      "US_TJ"
+    ]
+  },
+  {
+    "id": "E163",
+    "title": "太平军离开麻城",
+    "researchStatus": "partial",
+    "sources": [
+      "CHRON",
+      "Q",
+      "Q408"
+    ]
+  },
+  {
+    "id": "E141",
+    "title": "白羊镇会商",
+    "researchStatus": "pending",
+    "sources": [
+      "H3"
+    ]
+  },
+  {
+    "id": "E074",
+    "title": "再破江北大营",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E164",
+    "title": "湘军进入桐城",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E075",
+    "title": "三河之战",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q",
+      "Q417",
+      "Q429",
+      "PERS_SANHE"
+    ]
+  },
+  {
+    "id": "E076",
+    "title": "通商章程善后条约",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E165",
+    "title": "太湖一带战事",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E142",
+    "title": "陈玉成与捻军在庐州联合作战",
+    "researchStatus": "pending",
+    "sources": [
+      "H3"
+    ]
+  },
+  {
+    "id": "E077",
+    "title": "洪仁玕抵天京",
+    "researchStatus": "pending",
+    "sources": [
+      "T"
+    ]
+  },
+  {
+    "id": "E078",
+    "title": "洪仁玕受封干王",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "H"
+    ]
+  },
+  {
+    "id": "E079",
+    "title": "第二次大沽口战事",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q",
+      "PERS_DPM_SENG",
+      "PERS_HOPE"
+    ]
+  },
+  {
+    "id": "E080",
+    "title": "设东王升天节",
+    "researchStatus": "pending",
+    "sources": [
+      "T"
+    ]
+  },
+  {
+    "id": "E081",
+    "title": "石达开部在宝庆受挫",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "H",
+      "Q433"
+    ]
+  },
+  {
+    "id": "E166",
+    "title": "翼王部进入庆远府",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E167",
+    "title": "太平军再取浦口",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E168",
+    "title": "曾国藩进驻宿松",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E143",
+    "title": "《资政新篇》提出",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "H3",
+      "ZIZHENG"
+    ]
+  },
+  {
+    "id": "E144",
+    "title": "陈玉成与李秀成晋封王爵",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "H3"
+    ]
+  },
+  {
+    "id": "E169",
+    "title": "潜山清方取得进展",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E082",
+    "title": "杭州战事改变江南局势",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_EAST"
+    ]
+  },
+  {
+    "id": "E170",
+    "title": "建平会商",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E083",
+    "title": "第二次摧破江南大营",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q",
+      "PERS_EAST"
+    ]
+  },
+  {
+    "id": "E084",
+    "title": "常州进入太平军控制",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_EAST",
+      "PERS_CZ"
+    ]
+  },
+  {
+    "id": "E085",
+    "title": "苏州失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H",
+      "PERS_CZ"
+    ]
+  },
+  {
+    "id": "E086",
+    "title": "上海中外会防局出现",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q"
+    ]
+  },
+  {
+    "id": "E171",
+    "title": "清军取得枞阳",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E087",
+    "title": "洋枪队参与松江战事",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H"
+    ]
+  },
+  {
+    "id": "E172",
+    "title": "曾国藩移驻祁门",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E088",
+    "title": "太平军进逼上海",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "H"
+    ]
+  },
+  {
+    "id": "E089",
+    "title": "大沽口再次失守",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q",
+      "PERS_DPM_SENG"
+    ]
+  },
+  {
+    "id": "E090",
+    "title": "京畿战局恶化",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q",
+      "PERS_DPM_SENG"
+    ]
+  },
+  {
+    "id": "E091",
+    "title": "咸丰帝赴热河",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E092",
+    "title": "圆明园遭焚毁",
+    "researchStatus": "pending",
+    "sources": [
+      "O",
+      "Q"
+    ]
+  },
+  {
+    "id": "E093",
+    "title": "英法《北京条约》",
+    "researchStatus": "partial",
+    "sources": [
+      "O",
+      "Q",
+      "UK_BJ"
+    ]
+  },
+  {
+    "id": "E173",
+    "title": "太平军进入徽州",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E094",
+    "title": "中俄《北京条约》",
+    "researchStatus": "partial",
+    "sources": [
+      "O",
+      "Q",
+      "RU_BJ"
+    ]
+  },
+  {
+    "id": "E174",
+    "title": "早期解围努力受挫",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q"
+    ]
+  },
+  {
+    "id": "E095",
+    "title": "总理各国事务衙门设立",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "DPM",
+      "Q119"
+    ]
+  },
+  {
+    "id": "E096",
+    "title": "曹州府一带捻军战事",
+    "researchStatus": "pending",
+    "sources": [
+      "NI",
+      "SD2"
+    ]
+  },
+  {
+    "id": "E175",
+    "title": "英国舰队代表访问天京",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON"
+    ]
+  },
+  {
+    "id": "E097",
+    "title": "安庆围困加深",
+    "researchStatus": "partial",
+    "sources": [
+      "Q",
+      "H",
+      "Q405",
+      "Q432",
+      "PERS_FINAL"
+    ]
+  },
+  {
+    "id": "E176",
+    "title": "太平军进入黄州",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E177",
+    "title": "太平军在景德镇取得进展",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E178",
+    "title": "太平军取得金华",
+    "researchStatus": "pending",
+    "sources": [
+      "CHRON",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E098",
+    "title": "咸丰帝去世",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "DPM2"
+    ]
+  },
+  {
+    "id": "E099",
+    "title": "安庆失守",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q2",
+      "J50",
+      "PERS_FINAL"
+    ]
+  },
+  {
+    "id": "E101",
+    "title": "辛酉政变",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "DPM2",
+      "J50"
+    ]
+  },
+  {
+    "id": "E102",
+    "title": "改年号为同治",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "DPM2",
+      "J50"
+    ]
+  },
+  {
+    "id": "E103",
+    "title": "太平军占领宁波",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_ZJ2"
+    ]
+  },
+  {
+    "id": "E104",
+    "title": "杭州失守",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E100",
+    "title": "安庆内军械所兴办",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E105",
+    "title": "太平天国与英方谈判破裂",
+    "researchStatus": "pending",
+    "sources": [
+      "T"
+    ]
+  },
+  {
+    "id": "E106",
+    "title": "洋枪队改称常胜军",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E107",
+    "title": "李鸿章率淮军到上海",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q411",
+      "Q431"
+    ]
+  },
+  {
+    "id": "E108",
+    "title": "清方收复宁波",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E109",
+    "title": "青浦战事",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E110",
+    "title": "湘军逼近天京",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E111",
+    "title": "陈玉成被俘",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q418"
+    ]
+  },
+  {
+    "id": "E114",
+    "title": "陕西回民起事扩展",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E112",
+    "title": "陈玉成被处死",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q2",
+      "Q418"
+    ]
+  },
+  {
+    "id": "E113",
+    "title": "京师同文馆创设",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q107"
+    ]
+  },
+  {
+    "id": "E115",
+    "title": "华尔在浙江战事中死亡",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E116",
+    "title": "雨花台解围战",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_YU"
+    ]
+  },
+  {
+    "id": "E145",
+    "title": "马如龙等归附清廷",
+    "researchStatus": "pending",
+    "sources": [
+      "YN"
+    ]
+  },
+  {
+    "id": "E117",
+    "title": "金华失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_ZJ"
+    ]
+  },
+  {
+    "id": "E118",
+    "title": "绍兴失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_ZJ"
+    ]
+  },
+  {
+    "id": "E119",
+    "title": "戈登接掌常胜军",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E120",
+    "title": "张乐行被俘遇害",
+    "researchStatus": "pending",
+    "sources": [
+      "NI",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E121",
+    "title": "昆山失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_ENC"
+    ]
+  },
+  {
+    "id": "E122",
+    "title": "翼王部在大渡河受困",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q425"
+    ]
+  },
+  {
+    "id": "E123",
+    "title": "石达开遇害",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E124",
+    "title": "苏州失守",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2",
+      "PERS_ENC"
+    ]
+  },
+  {
+    "id": "E125",
+    "title": "无锡失守",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H",
+      "PERS_ENC"
+    ]
+  },
+  {
+    "id": "E126",
+    "title": "清军收复杭州",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q398"
+    ]
+  },
+  {
+    "id": "E127",
+    "title": "常州失守",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2",
+      "H",
+      "Q435",
+      "PERS_CZ"
+    ]
+  },
+  {
+    "id": "E128",
+    "title": "常胜军解散",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E129",
+    "title": "洪秀全去世",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E130",
+    "title": "幼天王继位",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E131",
+    "title": "新疆库车起事",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E132",
+    "title": "天京陷落",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "Q2",
+      "Q170",
+      "PERS_FINAL"
+    ]
+  },
+  {
+    "id": "E133",
+    "title": "李秀成被处死",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E134",
+    "title": "《勘分西北界约记》签订",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "E135",
+    "title": "幼天王与洪仁玕先后被俘",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E136",
+    "title": "洪天贵福被处死",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E137",
+    "title": "洪仁玕被处死",
+    "researchStatus": "pending",
+    "sources": [
+      "T",
+      "Q2"
+    ]
+  },
+  {
+    "id": "E146",
+    "title": "迪化一带发生起事",
+    "researchStatus": "pending",
+    "sources": [
+      "Q2",
+      "H"
+    ]
+  },
+  {
+    "id": "D001",
+    "title": "北伐 · 全程",
+    "researchStatus": "partial",
+    "sources": [
+      "T",
+      "N",
+      "Q",
+      "SD",
+      "Q404",
+      "Q388",
+      "PERS_Q475"
+    ]
+  },
+  {
+    "id": "D002",
+    "title": "上海小刀会起义 · 全程",
+    "researchStatus": "pending",
+    "sources": [
+      "Q",
+      "DPM",
+      "T"
+    ]
+  },
+  {
+    "id": "D003",
+    "title": "第二次鸦片战争 · 全程",
+    "researchStatus": "partial",
+    "sources": [
+      "O",
+      "Q",
+      "UK_BJ",
+      "PERS_DPM_SENG"
+    ]
+  },
+  {
+    "id": "CULT_001",
+    "title": "三雅园开张",
+    "researchStatus": "pending",
+    "sources": [
+      "C_SH_OPERA",
+      "C_SH_DRAMA"
+    ]
+  },
+  {
+    "id": "CULT_002",
+    "title": "《幼学诗》刊印",
+    "researchStatus": "partial",
+    "sources": [
+      "C_TP_PRINT",
+      "C_YOUXUE"
+    ]
+  },
+  {
+    "id": "CULT_003",
+    "title": "《海国图志》百卷本刊刻",
+    "researchStatus": "pending",
+    "sources": [
+      "C_HAIGUO"
+    ]
+  },
+  {
+    "id": "CULT_004",
+    "title": "李善兰与伟烈亚力开始合作续译",
+    "researchStatus": "partial",
+    "sources": [
+      "C_JIHE",
+      "C_JIHE_STUDY"
+    ]
+  },
+  {
+    "id": "CULT_005",
+    "title": "金和《痛定》纪事诗",
+    "researchStatus": "partial",
+    "sources": [
+      "C_JINHE",
+      "C_JINHE_DATES"
+    ]
+  },
+  {
+    "id": "CULT_006",
+    "title": "金和《六月初二日纪事一百韵》",
+    "researchStatus": "partial",
+    "sources": [
+      "C_JINHE",
+      "C_JINHE_DATES"
+    ]
+  },
+  {
+    "id": "CULT_007",
+    "title": "《太平救世歌》刊行",
+    "researchStatus": "pending",
+    "sources": [
+      "C_TP_PRINT",
+      "C_GESONG"
+    ]
+  },
+  {
+    "id": "CULT_008",
+    "title": "蒋春霖作《木兰花慢》",
+    "researchStatus": "partial",
+    "sources": [
+      "C_JIANG_MULAN"
+    ]
+  },
+  {
+    "id": "CULT_009",
+    "title": "粤剧红船遭查封、演出受限",
+    "researchStatus": "pending",
+    "sources": [
+      "C_CANTON_OPERA",
+      "C_CANTON_OPERA2"
+    ]
+  },
+  {
+    "id": "CULT_010",
+    "title": "《几何原本》后九卷译成并刊行",
+    "researchStatus": "partial",
+    "sources": [
+      "C_JIHE",
+      "C_JIHE_STUDY"
+    ]
+  },
+  {
+    "id": "CULT_011",
+    "title": "黄燮清汇刻《倚晴楼七种曲》",
+    "researchStatus": "pending",
+    "sources": [
+      "C_HUANG_DRAMA",
+      "C_HUANG_CHRON"
+    ]
+  },
+  {
+    "id": "CULT_012",
+    "title": "《六合丛谈》创刊",
+    "researchStatus": "pending",
+    "sources": [
+      "C_LIUHE"
+    ]
+  },
+  {
+    "id": "CULT_013",
+    "title": "《代微积拾级》译本刊行",
+    "researchStatus": "partial",
+    "sources": [
+      "C_CALCULUS",
+      "C_CALCULUS_STUDY"
+    ]
+  },
+  {
+    "id": "CULT_014",
+    "title": "《代数学》译本刊行",
+    "researchStatus": "pending",
+    "sources": [
+      "C_CALCULUS_STUDY"
+    ]
+  },
+  {
+    "id": "CULT_015",
+    "title": "蒋春霖作《满庭芳·黄叶人家》",
+    "researchStatus": "partial",
+    "sources": [
+      "C_SHUIYUN",
+      "C_JIANG_MULAN"
+    ]
+  },
+  {
+    "id": "CULT_016",
+    "title": "苏州战乱推动昆曲活动向上海转移",
+    "researchStatus": "pending",
+    "sources": [
+      "C_SH_DRAMA"
+    ]
+  },
+  {
+    "id": "CULT_017",
+    "title": "三庆、四喜等戏班入宫承应",
+    "researchStatus": "pending",
+    "sources": [
+      "C_PALACE",
+      "C_SHENGPING"
+    ]
+  },
+  {
+    "id": "CULT_018",
+    "title": "粤剧禁演限制有所松动",
+    "researchStatus": "pending",
+    "sources": [
+      "C_CANTON_OPERA2",
+      "C_CANTON_OPERA"
+    ]
+  },
+  {
+    "id": "CULT_019",
+    "title": "黄燮清倚晴楼毁于战火",
+    "researchStatus": "pending",
+    "sources": [
+      "C_HUANG_CHRON"
+    ]
+  },
+  {
+    "id": "CULT_020",
+    "title": "郑珍作《经死哀》等纪事诗",
+    "researchStatus": "partial",
+    "sources": [
+      "C_ZHENG_STUDY",
+      "C_ZHENG_JINGSI"
+    ]
+  },
+  {
+    "id": "CULT_021",
+    "title": "《上海新报》创办",
+    "researchStatus": "pending",
+    "sources": [
+      "C_SH_NEWS",
+      "C_SH_NEWS_ALT"
+    ]
+  },
+  {
+    "id": "CULT_022",
+    "title": "清宫再次选调民间戏曲艺人",
+    "researchStatus": "pending",
+    "sources": [
+      "C_SHENGPING"
+    ]
+  },
+  {
+    "id": "CULT_023",
+    "title": "清宫裁退此前选调的艺人",
+    "researchStatus": "pending",
+    "sources": [
+      "C_SHENGPING"
+    ]
+  },
+  {
+    "id": "CULT_024",
+    "title": "洪仁玕等发布《戒浮文巧言谕》",
+    "researchStatus": "partial",
+    "sources": [
+      "C_WENYU",
+      "C_WENYU_TEXT"
+    ]
+  },
+  {
+    "id": "CULT_025",
+    "title": "洪仁玕被俘后留下《绝命诗》",
+    "researchStatus": "partial",
+    "sources": [
+      "C_HONG_ARCHIVE",
+      "C_HONG_POEM"
+    ]
+  },
+  {
+    "id": "CULT_026",
+    "title": "《太平天日》铜版刊行",
+    "researchStatus": "pending",
+    "sources": [
+      "C_TIANRI",
+      "C_TP_PRINT"
+    ]
+  },
+  {
+    "id": "CULT_027",
+    "title": "洪仁玕在遂安城北吟诗",
+    "researchStatus": "partial",
+    "sources": [
+      "C_HONG_POEM",
+      "C_HONG_ARCHIVE"
+    ]
+  },
+  {
+    "id": "R2_001",
+    "title": "上海伤寒流行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_SHMED"
+    ]
+  },
+  {
+    "id": "R2_002",
+    "title": "任熊绘《大梅诗意图》",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_REN"
+    ]
+  },
+  {
+    "id": "R2_003",
+    "title": "同乐园演出《万年甲子》",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_OPERA1"
+    ]
+  },
+  {
+    "id": "R2_004",
+    "title": "仓山设教会学塾",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZC"
+    ]
+  },
+  {
+    "id": "R2_005",
+    "title": "户部官票发行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_MONEY"
+    ]
+  },
+  {
+    "id": "R2_006",
+    "title": "咸丰大钱开铸",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_COIN"
+    ]
+  },
+  {
+    "id": "R2_007",
+    "title": "大清宝钞开始发行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_NOTE",
+      "R2S_MONEY"
+    ]
+  },
+  {
+    "id": "R2_008",
+    "title": "屈臣氏西药房开业",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZC"
+    ]
+  },
+  {
+    "id": "R2_009",
+    "title": "上海江海关业务陷入停顿",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_CUSTOMS"
+    ]
+  },
+  {
+    "id": "R2_010",
+    "title": "三国关税管理委员会成立",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_CUSTOMS"
+    ]
+  },
+  {
+    "id": "R2_011",
+    "title": "租界工部局成立",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_SHGOV",
+      "R2S_SHDATES"
+    ]
+  },
+  {
+    "id": "R2_012",
+    "title": "任熊绘《狗》轴",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_DOG"
+    ]
+  },
+  {
+    "id": "R2_013",
+    "title": "任熊作《四梅图》",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_PLUM"
+    ]
+  },
+  {
+    "id": "R2_014",
+    "title": "重华宫演出《万民感仰》",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_OPERA2"
+    ]
+  },
+  {
+    "id": "R2_015",
+    "title": "《遐迩贯珍》创刊",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_HK"
+    ]
+  },
+  {
+    "id": "R2_016",
+    "title": "《遐迩贯珍》停刊",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_HK"
+    ]
+  },
+  {
+    "id": "R2_017",
+    "title": "福州南台民众反对铁钱",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZ"
+    ]
+  },
+  {
+    "id": "R2_018",
+    "title": "东昇号生产茉莉花茶",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_TEA"
+    ]
+  },
+  {
+    "id": "R2_019",
+    "title": "胡林翼设武昌书局",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_BOOK"
+    ]
+  },
+  {
+    "id": "R2_020",
+    "title": "美华书局设机械印刷机",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZC"
+    ]
+  },
+  {
+    "id": "R2_021",
+    "title": "仓山太茂女校创设",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZC",
+      "R2S_FZ"
+    ]
+  },
+  {
+    "id": "R2_022",
+    "title": "《福州府差报》创刊",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FZ"
+    ]
+  },
+  {
+    "id": "R2_023",
+    "title": "李泰国获任总税务司",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_CUSTOMS"
+    ]
+  },
+  {
+    "id": "R2_024",
+    "title": "石达开题《广西白龙洞题壁诗》",
+    "researchStatus": "partial",
+    "sources": [
+      "R2S_SHI"
+    ]
+  },
+  {
+    "id": "R2_025",
+    "title": "贝亚托摄影记录广州",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_PHOTO"
+    ]
+  },
+  {
+    "id": "R2_026",
+    "title": "贝亚托拍摄北京城市全景",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_PEKING"
+    ]
+  },
+  {
+    "id": "R2_027",
+    "title": "容闳访问天京并提出新政建议",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_YUNG"
+    ]
+  },
+  {
+    "id": "R2_028",
+    "title": "江南战乱期间霍乱流行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_EPID"
+    ]
+  },
+  {
+    "id": "R2_029",
+    "title": "汉口开埠通商",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_HANKOU",
+      "R2S_PORT"
+    ]
+  },
+  {
+    "id": "R2_030",
+    "title": "镇江开埠通商",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_ZJ",
+      "R2S_PORT"
+    ]
+  },
+  {
+    "id": "R2_031",
+    "title": "九江开埠通商",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_PORT"
+    ]
+  },
+  {
+    "id": "R2_032",
+    "title": "徐寿、华蘅芳试制蒸汽机模型",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_STEAM"
+    ]
+  },
+  {
+    "id": "R2_033",
+    "title": "旗昌轮船公司开办",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_SHIP"
+    ]
+  },
+  {
+    "id": "R2_034",
+    "title": "法租界退出联合市政管理",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_FR"
+    ]
+  },
+  {
+    "id": "R2_035",
+    "title": "戴潮春事件爆发",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_DAI",
+      "R2S_DAI2"
+    ]
+  },
+  {
+    "id": "R2_036",
+    "title": "上海同文馆设立",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_EDU",
+      "R2S_SCHOOL"
+    ]
+  },
+  {
+    "id": "R2_037",
+    "title": "松江洋炮局创设",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_STEAM"
+    ]
+  },
+  {
+    "id": "R2_038",
+    "title": "洋行在沪设立保家行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_INS"
+    ]
+  },
+  {
+    "id": "R2_039",
+    "title": "英美租界合并",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_SHGOV",
+      "R2S_FR"
+    ]
+  },
+  {
+    "id": "R2_040",
+    "title": "丁曰健赴台处理戴潮春事件",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_DAI"
+    ]
+  },
+  {
+    "id": "R2_041",
+    "title": "赫德继任总税务司",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_CUSTOMS"
+    ]
+  },
+  {
+    "id": "R2_042",
+    "title": "松江洋炮局迁苏州",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_STEAM"
+    ]
+  },
+  {
+    "id": "R2_043",
+    "title": "上海公病院开始运行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_HOSP",
+      "R2S_SHMED"
+    ]
+  },
+  {
+    "id": "R2_044",
+    "title": "土山湾孤儿院与画馆",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_XH"
+    ]
+  },
+  {
+    "id": "R2_045",
+    "title": "广东同文馆创办",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_EDU",
+      "R2S_SCHOOL"
+    ]
+  },
+  {
+    "id": "R2_046",
+    "title": "金陵书局设立",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_BOOK"
+    ]
+  },
+  {
+    "id": "R2_047",
+    "title": "《字林西报》独立发行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_NEWS"
+    ]
+  },
+  {
+    "id": "R2_048",
+    "title": "《万国公法》中文译本刊行",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_LAW",
+      "R2S_LAWBOOK"
+    ]
+  },
+  {
+    "id": "R2_049",
+    "title": "天京设镌刻营与刷书衙",
+    "researchStatus": "pending",
+    "sources": [
+      "C_TP_PRINT"
+    ]
+  },
+  {
+    "id": "R2_050",
+    "title": "张秀眉领导贵州苗民起义",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_MIAO",
+      "R2S_MIAODATE"
+    ]
+  },
+  {
+    "id": "R2_051",
+    "title": "魏秀仁创作《花月痕》主体",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_NOVEL"
+    ]
+  },
+  {
+    "id": "R2_052",
+    "title": "同乐园再次演出《万年甲子》",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_OPERA1"
+    ]
+  },
+  {
+    "id": "R2_053",
+    "title": "侗族与苗族起义力量会合",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_DONG"
+    ]
+  },
+  {
+    "id": "R2_054",
+    "title": "贝满女子学校前身创办",
+    "researchStatus": "pending",
+    "sources": [
+      "R2S_GIRLS"
+    ]
+  },
+  {
+    "id": "QG_001",
+    "title": "清廷减免旧欠钱粮及受灾地区赋税",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_002",
+    "title": "军机章京考试规则厘定",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_003",
+    "title": "朝廷商议河运与海运并行漕粮",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_004",
+    "title": "慈禧入宫获封兰贵人",
+    "researchStatus": "pending",
+    "sources": [
+      "QGS_CIXI"
+    ]
+  },
+  {
+    "id": "QG_005",
+    "title": "道光帝安葬慕陵",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_006",
+    "title": "左宗棠出任湖南巡抚幕僚",
+    "researchStatus": "partial",
+    "sources": [
+      "Q412"
+    ]
+  },
+  {
+    "id": "QG_007",
+    "title": "恭亲王奕訢进入军机处",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_008",
+    "title": "清廷减免多省灾赋",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_009",
+    "title": "慈禧晋封懿嫔",
+    "researchStatus": "pending",
+    "sources": [
+      "QGS_ARCH"
+    ]
+  },
+  {
+    "id": "QG_010",
+    "title": "内库拨银支援胜保军营",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_011",
+    "title": "朝廷拒绝曾国藩所请的捐银入祀",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_012",
+    "title": "清廷命整顿团练流弊",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_013",
+    "title": "康慈皇太后去世",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_014",
+    "title": "奕訢退出军机处",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_015",
+    "title": "内帑续赈直隶山东灾民",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_016",
+    "title": "合肥获免三年额赋",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_017",
+    "title": "慈禧由懿嫔晋封懿妃",
+    "researchStatus": "pending",
+    "sources": [
+      "QGS_ARCH"
+    ]
+  },
+  {
+    "id": "QG_018",
+    "title": "京师米价上涨并开设饭厂",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_019",
+    "title": "慈禧晋封懿贵妃",
+    "researchStatus": "pending",
+    "sources": [
+      "QGS_CIXI"
+    ]
+  },
+  {
+    "id": "QG_020",
+    "title": "曾国藩父丧获准回乡治丧",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_021",
+    "title": "胡林翼建议改定漕粮征收章程",
+    "researchStatus": "partial",
+    "sources": [
+      "Q"
+    ]
+  },
+  {
+    "id": "QG_022",
+    "title": "八大臣获命赞襄政务",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_023",
+    "title": "载淳就学由李鸿藻授读",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_024",
+    "title": "董元醇奏请皇太后权理朝政",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_025",
+    "title": "胡林翼因病去世",
+    "researchStatus": "partial",
+    "sources": [
+      "Q406"
+    ]
+  },
+  {
+    "id": "QG_026",
+    "title": "奕訢任议政王",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_027",
+    "title": "两宫要求内务府节俭",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_028",
+    "title": "曾国藩获统辖苏皖赣浙军务",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_029",
+    "title": "清廷命难民归来免罪",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_030",
+    "title": "清廷重议何桂清案并下令处斩",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_031",
+    "title": "安庆定为省治并议设长江水师提督",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_032",
+    "title": "朝廷议减苏浙部分漕粮",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_033",
+    "title": "李鸿章暂兼南洋通商大臣",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_034",
+    "title": "沈桂芬实授山西巡抚",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_035",
+    "title": "清廷命抚恤江南民众",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_036",
+    "title": "裁撤江北厘金并恢复两淮盐务",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "QG_037",
+    "title": "曾国藩与曾国荃获封爵",
+    "researchStatus": "partial",
+    "sources": [
+      "Q2"
+    ]
+  },
+  {
+    "id": "ML_001",
+    "title": "曾国藩奉命帮办湖南团练",
+    "researchStatus": "pending",
+    "sources": [
+      "MLS_001"
+    ]
+  },
+  {
+    "id": "ML_002",
+    "title": "曾国藩发布《讨粤匪檄》",
+    "researchStatus": "pending",
+    "sources": [
+      "MLS_002"
+    ]
+  },
+  {
+    "id": "ML_003",
+    "title": "张乐行等响应太平军北伐",
+    "researchStatus": "pending",
+    "sources": [
+      "NI",
+      "SD2"
+    ]
+  },
+  {
+    "id": "ML_004",
+    "title": "吴如孝与秦日纲解镇江之围",
+    "researchStatus": "pending",
+    "sources": [
+      "N"
+    ]
+  },
+  {
+    "id": "ML_005",
+    "title": "清廷购置的阿思本舰队发生指挥权争议",
+    "researchStatus": "pending",
+    "sources": [
+      "MLS_008"
+    ]
+  },
+  {
+    "id": "ML_006",
+    "title": "天京余部转入湖州",
+    "researchStatus": "pending",
+    "sources": [
+      "MLS_006",
+      "MLS_007"
+    ]
+  },
+  {
+    "id": "ML_007",
+    "title": "太平军撤离湖州",
+    "researchStatus": "pending",
+    "sources": [
+      "MLS_007",
+      "MLS_006"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "eventCount": 306,
+  "places": 131,
+  "projectableEvents": 306,
+  "monthsTested": 167,
+  "eventsWithRenderedMarker": 306,
+  "monthCountMismatches": [],
+  "pathsUnchanged": 714,
+  "browser": "Playwright Chromium in-memory loading; file:// blocked by administrator",
+  "checkedFrontierPlaces": [
+    "瑷珲",
+    "伊犁·绥定一带",
+    "迪化州",
+    "库车"
+  ],
+  "limitations": [
+    "1820 static extent",
+    "approximate projection, particularly western and northeastern areas",
+    "some marker overlap possible",
+    "mobile page scroll required to see full map and details"
+  ],
+  "version": "3.7",
+  "singleMap": true,
+  "mapSelectionRemoved": true,
+  "checkedModes": [
+    "all",
+    "people",
+    "main"
+  ],
+  "screenshotsChecked": [
+    "desktop",
+    "mobile"
+  ]
+}

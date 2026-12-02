@@ -1,0 +1,1631 @@
+{
+  "description": "V3.1 文化补编（独立数据，不是完整备份）",
+  "events": [
+    {
+      "id": "CULT_001",
+      "sequence": 179,
+      "threadId": "culture_opera",
+      "placeId": "shanghai",
+      "title": "三雅园开张",
+      "before": "开埠后的上海吸引各地商人和艺人，营业性娱乐逐渐形成固定场所。",
+      "event": "上海县署西首、四牌楼附近出现营业性戏园三雅园，为观众提供付费观看戏曲的场所。",
+      "after": "戏曲演出由私人聚会和临时戏台进一步进入城市商业空间。",
+      "sources": [
+        "C_SH_OPERA",
+        "C_SH_DRAMA"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "年份可确定；未查到开业日。",
+      "time": {
+        "originalText": "1851年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1851,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E028"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_002",
+      "sequence": 180,
+      "threadId": "culture_poetry",
+      "placeId": "jintian",
+      "title": "《幼学诗》刊印",
+      "before": "太平天国建立后，需要以易懂、易背的文字向儿童及信众传播教义和伦理。",
+      "event": "元年已有《幼学诗》刻本，采用短篇五言诗讲述敬上帝、敬耶稣、家庭伦理等内容。",
+      "after": "诗歌兼作蒙学教材和宗教宣传文字，后来又有重刻版本。",
+      "sources": [
+        "C_TP_PRINT",
+        "C_YOUXUE"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "地图标注金田仅作早期政权区域参考，元年版具体刻印地未核实；现存转录为1852年版。",
+      "time": {
+        "originalText": "1851年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1851,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E001"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_YOUXUE",
+          "passageId": "C_YOUXUE_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "教材使用五言诗传播宗教观念；此段为1852年本。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_003",
+      "sequence": 181,
+      "threadId": "culture_print",
+      "placeId": "gaoyou",
+      "title": "《海国图志》百卷本刊刻",
+      "before": "鸦片战争促使魏源在既有世界地理资料基础上不断增订著作。",
+      "event": "《海国图志》百卷本在高邮刊刻，篇幅较此前五十卷、六十卷版本进一步扩大。",
+      "after": "世界地理、历史与海外知识获得更丰富的中文文本载体。",
+      "sources": [
+        "C_HAIGUO"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "此为百卷本刊刻，不是作品首次问世。",
+      "time": {
+        "originalText": "1852年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1852,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_004",
+      "sequence": 182,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "李善兰与伟烈亚力开始合作续译",
+      "before": "明代徐光启、利玛窦只译出《几何原本》前六卷；其余九卷长期未有完整汉译。",
+      "event": "李善兰到上海，与伟烈亚力约定继续翻译尚未译出的部分。",
+      "after": "合作为1857年后九卷译本的完成及其他科学汉译建立基础。",
+      "sources": [
+        "C_JIHE",
+        "C_JIHE_STUDY"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1852年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1852,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_010"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_JIHE",
+          "passageId": "C_JIHE_p1",
+          "supports": [
+            "event",
+            "date",
+            "place"
+          ],
+          "claim": "序文明确记载壬子年到上海相约续译。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_005",
+      "sequence": 183,
+      "threadId": "culture_poetry",
+      "placeId": "nanjing",
+      "title": "金和《痛定》纪事诗",
+      "before": "江宁失守后，身在城中的金和经历了战时生活，并接触城内外消息。",
+      "event": "金和以近似日记的形式写下《痛定》，记录城内人们对清军到来的期待、恐惧和消息传播。",
+      "after": "这些诗为观察战争中的城市生活提供文学材料，也带有作者的政治立场。",
+      "sources": [
+        "C_JINHE",
+        "C_JINHE_DATES"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "以诗所记1853年事件及诗集系年编排；实际动笔可能在事后，故使用1853—1854不确定区间。地图指诗中江宁。",
+      "time": {
+        "originalText": "1853年至1854年",
+        "calendar": "gregorian",
+        "type": "uncertainRange",
+        "certainty": "certain",
+        "start": {
+          "year": 1853,
+          "precision": "year"
+        },
+        "end": {
+          "year": 1854,
+          "precision": "year"
+        },
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E016",
+        "CULT_006"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_JINHE",
+          "passageId": "C_JINHE_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "诗篇采用日期和城中传闻展开纪事。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_006",
+      "sequence": 184,
+      "threadId": "culture_poetry",
+      "placeId": "nanjing",
+      "title": "金和《六月初二日纪事一百韵》",
+      "before": "金和对清军未能实现城中响应者所期待的攻城行动心存不满。",
+      "event": "长篇纪事诗写将士准备出战的场面，末尾以撤军形成强烈反差。",
+      "after": "诗歌既是战争见证，也是对清方军政失误的批评；具体军事过程须另核史料。",
+      "sources": [
+        "C_JINHE",
+        "C_JINHE_DATES"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "标题日期为农历记事日，不是确定写作日；以诗集系年1853—1854作展示范围。地图为所叙江宁战区。",
+      "time": {
+        "originalText": "1853年至1854年",
+        "calendar": "gregorian",
+        "type": "uncertainRange",
+        "certainty": "certain",
+        "start": {
+          "year": 1853,
+          "precision": "year"
+        },
+        "end": {
+          "year": 1854,
+          "precision": "year"
+        },
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_005"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_JINHE",
+          "passageId": "C_JINHE_p2",
+          "supports": [
+            "event"
+          ],
+          "claim": "诗末以讽刺语气描写清军返回。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_007",
+      "sequence": 185,
+      "threadId": "culture_print",
+      "placeId": "nanjing",
+      "title": "《太平救世歌》刊行",
+      "before": "建立都城前后，太平天国以刻印书籍传播教义和自身政治主张。",
+      "event": "《太平救世歌》以东王杨秀清名义颁布，包含序文和三首歌。",
+      "after": "宗教、政治宣传与歌谣相结合，形成太平天国特有的通俗传播方式。",
+      "sources": [
+        "C_TP_PRINT",
+        "C_GESONG"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "仅据馆藏及刊刻研究；未收录歌词原文，不确定具体刊刻地点，地图取政权中心参考。",
+      "time": {
+        "originalText": "1853年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1853,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_002",
+        "E016"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_008",
+      "sequence": 186,
+      "threadId": "culture_poetry",
+      "placeId": "taizhou",
+      "title": "蒋春霖作《木兰花慢》",
+      "before": "太平军据有江宁后，一位熟人从南京来到苏北，向蒋春霖讲述沿江见闻。",
+      "event": "蒋春霖据此写词，以江潮、旧城、烟雨等景象表现逃离战乱后的惶恐和伤感。",
+      "after": "词成为晚清战乱文学的代表材料之一，但取材于他人见闻，并非作者亲自经历战场。",
+      "sources": [
+        "C_JIANG_MULAN"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "地图标注苏北泰州仅为作者活动地区参考，具体创作地点未知。",
+      "time": {
+        "originalText": "1854年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1854,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E016",
+        "CULT_015"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_JIANG_MULAN",
+          "passageId": "C_JIANG_MULAN_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "词中以钟山、空城、莫愁舟写战乱江宁。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_009",
+      "sequence": 187,
+      "threadId": "culture_opera",
+      "placeId": "foshan",
+      "title": "粤剧红船遭查封、演出受限",
+      "before": "粤剧演员李文茂率梨园弟子参加广东起义，戏班的组织和流动网络被清廷视为威胁。",
+      "event": "官府对相关戏船和粤剧活动实施查禁，红船戏班演出遭受冲击。",
+      "after": "艺人谋生和地方戏曲传承受到影响，后续禁令变化与地方政治形势相关。",
+      "sources": [
+        "C_CANTON_OPERA",
+        "C_CANTON_OPERA2"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "1854为起义及查禁背景年，具体禁令颁布日及各地执行范围仍待核；不统一填写“禁演十五年”。",
+      "time": {
+        "originalText": "1854年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1854,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E042",
+        "CULT_018"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_010",
+      "sequence": 188,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "《几何原本》后九卷译成并刊行",
+      "before": "1852年起李善兰和伟烈亚力合作补译，须解决数学概念和中文术语表达。",
+      "event": "后九卷中文译本于这一时期完成刊行，使《几何原本》十五卷获得较完整的中文传本。",
+      "after": "几何学知识传播取得进展，此后又有重刊和学校教学使用。",
+      "sources": [
+        "C_JIHE",
+        "C_JIHE_STUDY"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "具体初印日未核，采用1857年。",
+      "time": {
+        "originalText": "1857年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1857,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_004",
+        "CULT_013"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_JIHE",
+          "passageId": "C_JIHE_p1",
+          "supports": [
+            "before"
+          ],
+          "claim": "序文交代1852年续译工作的开端。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_011",
+      "sequence": 189,
+      "threadId": "culture_opera",
+      "placeId": "haiyan",
+      "title": "黄燮清汇刻《倚晴楼七种曲》",
+      "before": "黄燮清长期创作传奇与杂剧，此前部分剧本以单行本流传。",
+      "event": "咸丰七年汇刻《倚晴楼七种曲》（韵珊外集），把多个剧本集中出版。",
+      "after": "汇刻让晚清文人戏曲创作获得较完整的版本载体，后来又出现其他刻本。",
+      "sources": [
+        "C_HUANG_DRAMA",
+        "C_HUANG_CHRON"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "海盐为作者及刻书关联地；不把七种曲都记为1857年创作或首演。",
+      "time": {
+        "originalText": "1857年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1857,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_019"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_012",
+      "sequence": 190,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "《六合丛谈》创刊",
+      "before": "上海开埠后，墨海书馆等出版机构发展，中文读者有了新的知识传播渠道。",
+      "event": "1月，《六合丛谈》在上海开始出版，刊载各类知识和宗教内容。",
+      "after": "定期刊物把新知识带入更连续的阅读场景，成为上海早期中文期刊史的重要节点。",
+      "sources": [
+        "C_LIUHE"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1857年1月",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1857,
+          "precision": "month",
+          "month": 1
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_014",
+        "CULT_021"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_013",
+      "sequence": 191,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "《代微积拾级》译本刊行",
+      "before": "数学汉译从几何扩展到代数及变化量的研究。",
+      "event": "李善兰、伟烈亚力合作的《代微积拾级》在1859年刊行，介绍微分和积分等内容。",
+      "after": "相关著作推动近代数学知识与术语在汉语世界的传播。",
+      "sources": [
+        "C_CALCULUS",
+        "C_CALCULUS_STUDY"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1859年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1859,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_010",
+        "CULT_014"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_CALCULUS",
+          "passageId": "C_CALCULUS_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "序言讨论代数、微分和变数。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_014",
+      "sequence": 192,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "《代数学》译本刊行",
+      "before": "科学著作的翻译需要一套表达抽象数学运算的汉语术语。",
+      "event": "李善兰与伟烈亚力合译《代数学》，与同年《代微积拾级》构成近代数学译介的重要成果。",
+      "after": "数学表达和教学逐步吸收来自西方的代数知识，为后来的科技教育提供材料。",
+      "sources": [
+        "C_CALCULUS_STUDY"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1859年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1859,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_004",
+        "CULT_013"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_015",
+      "sequence": 193,
+      "threadId": "culture_poetry",
+      "placeId": "qintong",
+      "title": "蒋春霖作《满庭芳·黄叶人家》",
+      "before": "江南战局再起，词人身处苏北海陵水乡，与来访乡人谈及战事和不能归乡的处境。",
+      "event": "蒋春霖写《满庭芳》，以秋水、芦花、舟行和漂泊的感受，写出战乱时代的个人乡愁。",
+      "after": "该词使宏大的历史战事有了普通士人的生活侧面，而不是一篇战场纪实。",
+      "sources": [
+        "C_SHUIYUN",
+        "C_JIANG_MULAN"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "词序写海陵村落与秋水；仅按1860年展示，不把传统季节直接换成公历月份。",
+      "time": {
+        "originalText": "1860年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1860,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_008"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_SHUIYUN",
+          "passageId": "C_SHUIYUN_p1",
+          "supports": [
+            "event",
+            "place"
+          ],
+          "claim": "词开篇写芦花、秋水与水乡人家。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_016",
+      "sequence": 194,
+      "threadId": "culture_opera",
+      "placeId": "shanghai",
+      "title": "苏州战乱推动昆曲活动向上海转移",
+      "before": "太平军进占苏州，战争促使江南居民和演艺人员流向相对集中的城市。",
+      "event": "原在江南各地活动的昆曲班社和艺人进一步聚集上海，推动当地商业演剧。",
+      "after": "上海在昆曲、徽班等不同声腔交流中逐渐成为重要的演出市场。",
+      "sources": [
+        "C_SH_DRAMA"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "1860年为转移的重要背景节点，不表示所有戏班在同一天迁移。",
+      "time": {
+        "originalText": "1860年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1860,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E085",
+        "CULT_001"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_017",
+      "sequence": 195,
+      "threadId": "culture_opera",
+      "placeId": "beijing",
+      "title": "三庆、四喜等戏班入宫承应",
+      "before": "咸丰帝喜爱戏曲，宫廷万寿庆典需要从民间吸纳表演人才。",
+      "event": "咸丰十年万寿期间，清宫征召民间戏班和艺人参加演出。",
+      "after": "宫廷与民间皮黄戏演出联系加强，为后来清宫戏曲演出格局的发展提供条件。",
+      "sources": [
+        "C_PALACE",
+        "C_SHENGPING"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "未指定某一剧目或公历演出日。",
+      "time": {
+        "originalText": "1860年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1860,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_022",
+        "CULT_023"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_018",
+      "sequence": 196,
+      "threadId": "culture_opera",
+      "placeId": "foshan",
+      "title": "粤剧禁演限制有所松动",
+      "before": "广东起义相关武装先后失势，长期禁演使地方艺人需要寻找其他演出机会。",
+      "event": "据地方戏曲史料，1861年查禁有所放松，一些本地戏班重新活动。",
+      "after": "粤剧恢复是渐进过程，不能把此年说成全省正式解禁。",
+      "sources": [
+        "C_CANTON_OPERA2",
+        "C_CANTON_OPERA"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "是否、何地恢复演出以及正式解禁时间仍需查具体档案。",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_009"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_019",
+      "sequence": 197,
+      "threadId": "culture_opera",
+      "placeId": "haiyan",
+      "title": "黄燮清倚晴楼毁于战火",
+      "before": "浙江战事波及海盐，文人的居所和藏书、刻书设施面临破坏。",
+      "event": "太平军进入海盐后，黄燮清的倚晴楼遭毁，作者被迫避难。",
+      "after": "剧本、诗词刻版的损失显示战争会破坏文化生产与作品保存条件。",
+      "sources": [
+        "C_HUANG_CHRON"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "资料记传统十月十五；暂仅采用年份。楼中究竟毁失哪些版本仍待核。",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_011"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_020",
+      "sequence": 198,
+      "threadId": "culture_poetry",
+      "placeId": "zunyi",
+      "title": "郑珍作《经死哀》等纪事诗",
+      "before": "贵州多年地方冲突与军费征收令民众承受经济压力，郑珍在遵义一带观察这些处境。",
+      "event": "郑珍在这一年写出《经死哀》《西家儿》《东家媪》《抽厘哀》等诗，借普通家庭遭遇反映地方生活。",
+      "after": "这些作品使税捐、离散等社会问题进入晚清诗歌，也为理解战时基层社会提供不同于官方奏报的材料。",
+      "sources": [
+        "C_ZHENG_STUDY",
+        "C_ZHENG_JINGSI"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "目前仅收《经死哀》开篇；其余作品名及系年据年谱引文，原文待补。",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E031"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_ZHENG_JINGSI",
+          "passageId": "C_ZHENG_JINGSI_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "《经死哀》开头描写催捐差役和家属的悲哀。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_021",
+      "sequence": 199,
+      "threadId": "culture_print",
+      "placeId": "shanghai",
+      "title": "《上海新报》创办",
+      "before": "上海商贸活动和城市人口增长，市场需要持续传播新闻和商业信息。",
+      "event": "字林洋行在上海创办中文《上海新报》。",
+      "after": "中文商业报纸逐渐成为城市社会获取新闻与商业资讯的渠道。",
+      "sources": [
+        "C_SH_NEWS",
+        "C_SH_NEWS_ALT"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "来源对创刊月份有11月、12月不同说法，暂只采用年份，不硬选其一。",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_012"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_022",
+      "sequence": 200,
+      "threadId": "culture_opera",
+      "placeId": "beijing",
+      "title": "清宫再次选调民间戏曲艺人",
+      "before": "咸丰十年已从民间选调艺人，宫廷继续补充戏曲演出人员。",
+      "event": "咸丰十一年又选二十名艺人入内承差。",
+      "after": "这批艺人与前一年选调的艺人继续成为清宫戏曲人员的一部分，后续有裁退安排。",
+      "sources": [
+        "C_SHENGPING"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_017",
+        "CULT_023"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_023",
+      "sequence": 201,
+      "threadId": "culture_opera",
+      "placeId": "beijing",
+      "title": "清宫裁退此前选调的艺人",
+      "before": "咸丰朝两次选调民间艺人后，宫廷演出管理发生调整。",
+      "event": "同治二年，前两年选调的民间戏曲艺人被一并裁退。",
+      "after": "这一批内廷承差结束，但民间皮黄戏仍继续发展。",
+      "sources": [
+        "C_SHENGPING"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1863年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1863,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_017",
+        "CULT_022"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_024",
+      "sequence": 202,
+      "threadId": "culture_poetry",
+      "placeId": "nanjing",
+      "title": "洪仁玕等发布《戒浮文巧言谕》",
+      "before": "太平天国政权希望改变文章流于形式和套语的风气，使文字服务政令与实际事务。",
+      "event": "洪仁玕等联名发表文告，倡导文章真实、语言切合实际。",
+      "after": "这份文告体现太平天国时期对文风和文字用途的主张，与传统文人创作形成不同的文化侧面。",
+      "sources": [
+        "C_WENYU",
+        "C_WENYU_TEXT"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E078",
+        "CULT_002"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_WENYU_TEXT",
+          "passageId": "C_WENYU_TEXT_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "开篇强调保存真实、去除虚假。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_025",
+      "sequence": 203,
+      "threadId": "culture_poetry",
+      "placeId": "nanchang",
+      "title": "洪仁玕被俘后留下《绝命诗》",
+      "before": "天京陷落后洪仁玕辗转江西，10月被俘，太平天国政权已走向覆亡。",
+      "event": "被囚期间留下署“廿七日仁玕”的诗作，抒发自己的志向、挫折和政治立场。",
+      "after": "手稿后来成为研究太平天国领导人思想与末期处境的文献；英译回译与现存中文原稿须区分。",
+      "sources": [
+        "C_HONG_ARCHIVE",
+        "C_HONG_POEM"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "日期在被俘至就义之间，具体哪月廿七日仍有考证分歧；南昌为羁押及就义关联地，未确认写作就在南昌。",
+      "time": {
+        "originalText": "1864年10月至1864年11月",
+        "calendar": "gregorian",
+        "type": "uncertainRange",
+        "certainty": "certain",
+        "start": {
+          "year": 1864,
+          "precision": "month",
+          "month": 10
+        },
+        "end": {
+          "year": 1864,
+          "precision": "month",
+          "month": 11
+        },
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "E135",
+        "E137"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_HONG_POEM",
+          "passageId": "C_HONG_POEM_p1",
+          "supports": [
+            "event"
+          ],
+          "claim": "诗句表达奔波与抱负未成的情绪。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    },
+    {
+      "id": "CULT_026",
+      "sequence": 204,
+      "threadId": "culture_print",
+      "placeId": "nanjing",
+      "title": "《太平天日》铜版刊行",
+      "before": "太平天国早期已经编纂讲述自身起源与洪秀全经历的文献。",
+      "event": "1862年《太平天日》刊行，封面注明铜版刷印，区别于许多木刻官书。",
+      "after": "这部自述性质的历史文献为研究太平天国自我叙事提供材料，同时须与其他史料互证。",
+      "sources": [
+        "C_TIANRI",
+        "C_TP_PRINT"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "地图取天京政权出版中心参考；未查具体印刷作坊。",
+      "time": {
+        "originalText": "1862年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1862,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_007"
+      ],
+      "citations": [],
+      "researchStatus": "pending"
+    },
+    {
+      "id": "CULT_027",
+      "sequence": 205,
+      "threadId": "culture_poetry",
+      "placeId": "suian",
+      "title": "洪仁玕在遂安城北吟诗",
+      "before": "洪仁玕奉命出征，在行府途中将自己的政治抱负写入诗中。",
+      "event": "《二月下瀚军次遂安城北吟于行府》留下作者对生民及官员责任的思考。",
+      "after": "研究者指出，1864年的绝命诗重用了其中部分诗句并有所修改，可观察其思想表达的变化。",
+      "sources": [
+        "C_HONG_POEM",
+        "C_HONG_ARCHIVE"
+      ],
+      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "notes": "系年据绝命诗研究称三年前；题名二月属传统纪月，不直接换算为公历二月。",
+      "time": {
+        "originalText": "1861年",
+        "calendar": "gregorian",
+        "type": "instant",
+        "certainty": "certain",
+        "start": {
+          "year": 1861,
+          "precision": "year"
+        },
+        "end": null,
+        "conversionBasis": ""
+      },
+      "relatedEventIds": [
+        "CULT_025"
+      ],
+      "citations": [
+        {
+          "sourceId": "C_HONG_POEM",
+          "passageId": "C_HONG_POEM_p2",
+          "supports": [
+            "event"
+          ],
+          "claim": "研究引录旧诗中的生灵之句。",
+          "verification": "partial"
+        }
+      ],
+      "researchStatus": "partial"
+    }
+  ],
+  "sources": {
+    "C_CALCULUS": {
+      "id": "C_CALCULUS",
+      "title": "《代微积拾级》序",
+      "url": "https://zh.wikisource.org/zh-hans/代微积拾级/序",
+      "author": "李善兰、伟烈亚力",
+      "category": "科技译著",
+      "language": "classical_chinese",
+      "edition": "1859年序电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": ""
+    },
+    "C_CALCULUS_STUDY": {
+      "id": "C_CALCULUS_STUDY",
+      "title": "李善兰传播西方科学的研究",
+      "url": "https://kxbz.cbpt.cnki.net/portal/journal/portal/client/paper/d7277158fc84567b8b685cc2eca412b6",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "列1859年《代微积拾级》《代数学》及术语传播。"
+    },
+    "C_CANTON_OPERA": {
+      "id": "C_CANTON_OPERA",
+      "title": "中国文化研究院：红船与八和的关系",
+      "url": "https://www.chiculture.org.hk/sc/china-five-thousand-years/4412",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_CANTON_OPERA2": {
+      "id": "C_CANTON_OPERA2",
+      "title": "人民日报海外版：粤剧红船子弟",
+      "url": "https://paper.people.com.cn/rmrbhwb/html/2013-09/06/content_1294832.htm",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "1861年禁令稍弛的说法不是正式全面解禁日期。"
+    },
+    "C_GESONG": {
+      "id": "C_GESONG",
+      "title": "国家博物馆藏《太平救世歌》",
+      "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252606.shtml",
+      "author": "太平天国",
+      "category": "馆藏古籍",
+      "language": "modern_chinese",
+      "edition": "馆藏介绍",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "作品原文尚未收录，待核影印。"
+    },
+    "C_HAIGUO": {
+      "id": "C_HAIGUO",
+      "title": "国家博物馆：魏源《海国图志》版本研究",
+      "url": "https://www.chnmuseum.cn/yj/yjxshjl/hy/ytyjyth_1/ytyjzk/202607/t20260717_280927.shtml",
+      "author": "马琼",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_HONG_ARCHIVE": {
+      "id": "C_HONG_ARCHIVE",
+      "title": "清史研究所：洪仁玕等被俘后亲笔文书研究",
+      "url": "https://iqh.ruc.edu.cn/old/jsmmhsymjjpyj/mjzj/19e4d81bddec4d2db1b00a4209534eb8.htm",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "档案署“廿七日仁玕”，不直接等于公历11月23日。"
+    },
+    "C_HONG_POEM": {
+      "id": "C_HONG_POEM",
+      "title": "洪仁玕诗文（绝命诗及遂安诗引文）",
+      "url": "https://www.heroicprince.com/archives/3631",
+      "author": "洪仁玕",
+      "category": "诗歌",
+      "language": "classical_chinese",
+      "edition": "据档案研究的电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "避免把英译回译的诗句当作中文原稿；未直接校勘档案照片。"
+    },
+    "C_HUANG_CHRON": {
+      "id": "C_HUANG_CHRON",
+      "title": "戏曲文学年表（咸丰、同治）",
+      "url": "https://doosho.com/cn/1125/3/2",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "黄燮清汇刻、倚晴楼毁坏；需补核原书版本和具体日期。"
+    },
+    "C_HUANG_DRAMA": {
+      "id": "C_HUANG_DRAMA",
+      "title": "《倚晴楼七种曲（韵珊外集）》咸丰七年刻本书目",
+      "url": "https://www.guoxuedashi.com/shumu/295768o.html",
+      "author": "黄燮清",
+      "category": "戏曲剧本书目",
+      "language": "modern_chinese",
+      "edition": "咸丰七年刻本目录",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "目录仅证明有此版本，非全文。"
+    },
+    "C_JIANG_MULAN": {
+      "id": "C_JIANG_MULAN",
+      "title": "文艺报：清代三大词人（含蒋春霖词引文）",
+      "url": "https://wyb.chinawriter.com.cn/Pad/content/202009/09/content56276.html",
+      "author": "蒋春霖",
+      "category": "词集",
+      "language": "classical_chinese",
+      "edition": "现代文章所引清代词句",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "用于核对两首词的写作年份及相关地域；仅收古代词句，不保存现代文章的评论原文。"
+    },
+    "C_JIHE": {
+      "id": "C_JIHE",
+      "title": "《几何原本》续译原序",
+      "url": "https://zh.wikisource.org/wiki/幾何原本/續譯原序",
+      "author": "李善兰、伟烈亚力",
+      "category": "科技译著",
+      "language": "classical_chinese",
+      "edition": "在线电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": ""
+    },
+    "C_JIHE_STUDY": {
+      "id": "C_JIHE_STUDY",
+      "title": "复旦大学：守山阁学人群体的崛起与明清“西学”的延续性",
+      "url": "https://fddi.fudan.edu.cn/51/5d/c19046a479581/page.htm",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_JINHE": {
+      "id": "C_JINHE",
+      "title": "胡适《五十年来中国之文学》所引金和纪事诗",
+      "url": "https://zh.wikisource.org/zh-hans/五十年来中国之文学",
+      "author": "胡适（引金和诗）",
+      "category": "文学史与诗歌",
+      "language": "classical_chinese",
+      "edition": "1922年文章电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "所收片段为金和诗句，不是胡适的评语。"
+    },
+    "C_JINHE_DATES": {
+      "id": "C_JINHE_DATES",
+      "title": "《秋蟪吟馆诗钞》书目简介",
+      "url": "https://m.pinshiwen.com/cidian/wendian/20190830234776.html",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "《椒雨集》收1853—1854年作品；诗中记事日不直接等于写作日。"
+    },
+    "C_LIUHE": {
+      "id": "C_LIUHE",
+      "title": "上海市民政局：老上海的期刊",
+      "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_13442.html",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_PALACE": {
+      "id": "C_PALACE",
+      "title": "恭王府博物馆：清代宫廷与王府的戏剧活动",
+      "url": "https://www.pgm.org.cn/pgm/xsyjou/200905/dd9f9f5bb2d04f4bb265f61a9eb14208.shtml",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_SHENGPING": {
+      "id": "C_SHENGPING",
+      "title": "京剧往事：清朝管理戏曲的衙门与戏班戏园关系",
+      "url": "https://m.bjnews.com.cn/detail/163936886714614.html",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "咸丰十年选43名、十一年增选20名、同治二年裁退。"
+    },
+    "C_SHUIYUN": {
+      "id": "C_SHUIYUN",
+      "title": "蒋春霖《水云楼词》",
+      "url": "https://zh.wikisource.org/zh-hans/水雲樓詞",
+      "author": "蒋春霖",
+      "category": "词集",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "词的系年另参考文艺报文章。"
+    },
+    "C_SH_DRAMA": {
+      "id": "C_SH_DRAMA",
+      "title": "清史研究所：近代上海戏剧娱乐文化研究",
+      "url": "https://iqh.ruc.edu.cn/old/qdzwgxyj/zwgx_yjqy/wh/8c1ff743409b475697da7368d60261b4.htm",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "上海戏曲移民、昆徽竞争。"
+    },
+    "C_SH_NEWS": {
+      "id": "C_SH_NEWS",
+      "title": "上海虹口区政府：近代中文报刊",
+      "url": "https://www.shhk.gov.cn/xwzx/002005/20090414/69584193-b16c-40c9-a2d5-50eef01106d7.html",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "记《上海新报》1861年11月创刊；另有12月说，因此本次仅按年份展示，待核原刊。"
+    },
+    "C_SH_NEWS_ALT": {
+      "id": "C_SH_NEWS_ALT",
+      "title": "《新闻与写作》：早期中西文日报",
+      "url": "https://xwxz.cbpt.cnki.net/portal/journal/portal/client/paper/3406910e06164163bb34da55ce642009",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "记1861年12月创刊，与其他资料月份不同。"
+    },
+    "C_SH_OPERA": {
+      "id": "C_SH_OPERA",
+      "title": "上海社会科学院：晚清上海租界公共娱乐区的兴起（1860—1872）",
+      "url": "https://www.sass.org.cn/_t31/2006/0112/c1282a33937/page.htm",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "三雅园开张的资料；对毁坏年份的说法与小刀会起义结束时间不一致，未据此单独编排毁园日期。"
+    },
+    "C_TIANRI": {
+      "id": "C_TIANRI",
+      "title": "《太平天日》书目及数字化线索",
+      "url": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=997810",
+      "author": "太平天国",
+      "category": "历史文献",
+      "language": "modern_chinese",
+      "edition": "1862年刊本书目",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "初稿编纂时间早于项目时段，事件为刊行。"
+    },
+    "C_TP_PRINT": {
+      "id": "C_TP_PRINT",
+      "title": "丁鼎：太平天国刻书情况（清史研究所）",
+      "url": "https://iqh.ruc.edu.cn/old/jsmmhsymjjpyj/wxycb/afc2e478bef6434080ac00a39f99cc0c.htm",
+      "author": "丁鼎",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": ""
+    },
+    "C_WENYU": {
+      "id": "C_WENYU",
+      "title": "《中国通史》近代前编：诗文",
+      "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/ed75febbf3d395411a8e87f3a9f9a497.md",
+      "author": "",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "《戒浮文巧言谕》的系年及文学主张。"
+    },
+    "C_WENYU_TEXT": {
+      "id": "C_WENYU_TEXT",
+      "title": "《戒浮文巧言谕》原文转录",
+      "url": "https://bkso.baidu.com/item/戒浮文巧言谕/8530565?fromModule=lemma_inlink",
+      "author": "洪仁玕等",
+      "category": "文学与政令",
+      "language": "classical_chinese",
+      "edition": "在线电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": ""
+    },
+    "C_YOUXUE": {
+      "id": "C_YOUXUE",
+      "title": "《幼学诗》",
+      "url": "https://wk.100ke.info/wiki/幼學詩",
+      "author": "太平天国",
+      "category": "诗歌与蒙学",
+      "language": "classical_chinese",
+      "edition": "壬子二年刻本电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "此转录为1852年版；1851年已有刻本，不能将当前转录当作元年原刻照片。"
+    },
+    "C_ZHENG_JINGSI": {
+      "id": "C_ZHENG_JINGSI",
+      "title": "郑珍《经死哀》（作品原文转录）",
+      "url": "https://www.pinshiwen.com/gsdq/msjs/20190716149388.html",
+      "author": "郑珍",
+      "category": "诗歌",
+      "language": "classical_chinese",
+      "edition": "现代文章所录历史原作",
+      "collectionStatus": "excerpt",
+      "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
+      "notes": "作品写作年份及背景参考同页说明；诗中叙述是文学见证，不等于每项细节独立证实。"
+    },
+    "C_ZHENG_STUDY": {
+      "id": "C_ZHENG_STUDY",
+      "title": "马卫中：道咸时期宋诗派源流考",
+      "url": "https://www.aisixiang.com/data/173396.html",
+      "author": "马卫中",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线资料",
+      "collectionStatus": "indexed",
+      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "notes": "引用《郑子尹年谱》咸丰十一年作品目录。"
+    }
+  },
+  "passages": {
+    "C_CALCULUS_p1": {
+      "id": "C_CALCULUS_p1",
+      "sourceId": "C_CALCULUS",
+      "locator": "序 · 数学、代数与微分",
+      "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
+      "modernChinese": "普通算术从已知数求其他数，代数可借符号求未知量；作者接着区分常量与变量，强调微分处理变化量的能力。",
+      "verification": "text_checked",
+      "notes": "这是译者当时的阐释，不是现代数学定义。",
+      "kind": "excerpt"
+    },
+    "C_HONG_POEM_p1": {
+      "id": "C_HONG_POEM_p1",
+      "sourceId": "C_HONG_POEM",
+      "locator": "《绝命诗》第二行节选",
+      "originalText": "足根踏破山云路，眼底空悬海月秋。",
+      "modernChinese": "奔波跋涉，走遍山间云路；眼前只剩海上秋月空悬，寄托抱负未成的惆怅。",
+      "verification": "text_checked",
+      "notes": "据网络转录，未核原件；写于被俘后，具体地点与日期仍待考。",
+      "kind": "excerpt"
+    },
+    "C_HONG_POEM_p2": {
+      "id": "C_HONG_POEM_p2",
+      "sourceId": "C_HONG_POEM",
+      "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
+      "originalText": "志在生灵愿未酬",
+      "modernChinese": "心愿在于百姓，但这个愿望还没有实现。",
+      "verification": "text_checked",
+      "notes": "据研究者引录，与1864年绝命诗有改写关系；未获全诗底本。",
+      "kind": "excerpt"
+    },
+    "C_JIANG_MULAN_p1": {
+      "id": "C_JIANG_MULAN_p1",
+      "sourceId": "C_JIANG_MULAN",
+      "locator": "《木兰花慢》 · 破惊涛一叶（节选）",
+      "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
+      "modernChinese": "云雾笼罩着依然青翠的钟山，夜里只有江潮拍打空寂的城郭。不知还有谁倚着莫愁湖的小船，在一片烟雨中徘徊。",
+      "verification": "text_checked",
+      "notes": "1854年词，取材于别人从南京逃往苏北的见闻；非词人亲历战场。",
+      "kind": "excerpt"
+    },
+    "C_JIHE_p1": {
+      "id": "C_JIHE_p1",
+      "sourceId": "C_JIHE",
+      "locator": "续译原序 · 岁壬子",
+      "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
+      "modernChinese": "壬子年（1852），我来到上海，与西方学者伟烈亚力约定继续徐光启、利玛窦没有完成的翻译工作。",
+      "verification": "text_checked",
+      "notes": "已核对所列网页文字；未校勘纸本。",
+      "kind": "excerpt"
+    },
+    "C_JINHE_p1": {
+      "id": "C_JINHE_p1",
+      "sourceId": "C_JINHE",
+      "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
+      "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
+      "modernChinese": "农历二月二十三日，传说清军即将到来，太平军首领似乎很慌张，一天之内多次警戒。",
+      "verification": "text_checked",
+      "notes": "原作称太平军为“贼”，是作者立场；所记日期不是已核实的写作日。",
+      "kind": "excerpt"
+    },
+    "C_JINHE_p2": {
+      "id": "C_JINHE_p2",
+      "sourceId": "C_JINHE",
+      "locator": "《六月初二日纪事一百韵》 · 胡适引诗末",
+      "originalText": "兵不血刃身不泥，全军而退归来兮！",
+      "modernChinese": "兵器没有沾血，身上没有泥污，整支军队就这样撤回来了！",
+      "verification": "text_checked",
+      "notes": "作者讽刺清军无功而退；诗句不独立证明军事细节。",
+      "kind": "excerpt"
+    },
+    "C_SHUIYUN_p1": {
+      "id": "C_SHUIYUN_p1",
+      "sourceId": "C_SHUIYUN",
+      "locator": "《满庭芳》 · 黄叶人家（开篇节选）",
+      "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
+      "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
+      "verification": "text_checked",
+      "notes": "对应1860年作品；本节选不包含全词。",
+      "kind": "excerpt"
+    },
+    "C_WENYU_TEXT_p1": {
+      "id": "C_WENYU_TEXT_p1",
+      "sourceId": "C_WENYU_TEXT",
+      "locator": "《戒浮文巧言谕》开篇节选",
+      "originalText": "施行正道，存真去伪，一洗颓风。",
+      "modernChinese": "要实行他们认定的正道，保存真实、去除虚假，改变此前被视为衰颓的风气。",
+      "verification": "text_checked",
+      "notes": "文告中的自我评价，非中立历史结论。",
+      "kind": "excerpt"
+    },
+    "C_YOUXUE_p1": {
+      "id": "C_YOUXUE_p1",
+      "sourceId": "C_YOUXUE",
+      "locator": "敬上帝（全首，壬子二年本转录）",
+      "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
+      "modernChinese": "作者称上帝是真神、万国应尊崇；世间男女都应早晚同样礼拜。",
+      "verification": "text_checked",
+      "notes": "此为太平天国宗教观念的表达，不是客观事实陈述；转录版不等同1851年原刻。",
+      "kind": "full_poem"
+    },
+    "C_ZHENG_JINGSI_p1": {
+      "id": "C_ZHENG_JINGSI_p1",
+      "sourceId": "C_ZHENG_JINGSI",
+      "locator": "《经死哀》开篇节选",
+      "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
+      "modernChinese": "一批凶狠的差役还未走，另一批又来了，像雷鸣般催缴欠捐。呵斥声未停，哭声便响起，有人跑来报告家中的老人已经死去。",
+      "verification": "text_checked",
+      "notes": "不把文学描写当作精确个案档案。",
+      "kind": "excerpt"
+    }
+  },
+  "places": {
+    "beijing": {
+      "id": "beijing",
+      "name": "京师",
+      "lon": 116.4,
+      "lat": 39.9,
+      "modern": "今北京市",
+      "precision": "今址附近（非精确遗址）"
+    },
+    "foshan": {
+      "id": "foshan",
+      "name": "佛山镇",
+      "lon": 113.12,
+      "lat": 23.03,
+      "modern": "今广东佛山市",
+      "precision": "今址附近（非精确遗址）"
+    },
+    "gaoyou": {
+      "id": "gaoyou",
+      "name": "高邮州",
+      "lon": 119.45,
+      "lat": 32.79,
+      "modern": "今江苏高邮市",
+      "precision": "州城附近；非刻书作坊原址"
+    },
+    "haiyan": {
+      "id": "haiyan",
+      "name": "海盐县",
+      "lon": 120.95,
+      "lat": 30.52,
+      "modern": "今浙江海盐县",
+      "precision": "县城附近；非倚晴楼原址"
+    },
+    "jintian": {
+      "id": "jintian",
+      "name": "桂平县金田村",
+      "lon": 110.08,
+      "lat": 23.58,
+      "modern": "今广西桂平市金田镇",
+      "precision": "今址附近（非精确遗址）"
+    },
+    "nanchang": {
+      "id": "nanchang",
+      "name": "南昌府",
+      "lon": 115.89,
+      "lat": 28.68,
+      "modern": "今江西南昌市",
+      "precision": "今址附近（非精确遗址）"
+    },
+    "nanjing": {
+      "id": "nanjing",
+      "name": "江宁府",
+      "lon": 118.79,
+      "lat": 32.05,
+      "modern": "今江苏南京市",
+      "precision": "今址附近（非精确遗址）",
+      "aliases": [
+        {
+          "from": "1853-03",
+          "until": "1864-07",
+          "name": "天京（江宁府）"
+        }
+      ]
+    },
+    "qintong": {
+      "id": "qintong",
+      "name": "泰州溱潼一带",
+      "lon": 120.08,
+      "lat": 32.63,
+      "modern": "今江苏泰州市姜堰区溱潼镇",
+      "precision": "词序所述海陵湖荡区域；不确定具体写作地点"
+    },
+    "shanghai": {
+      "id": "shanghai",
+      "name": "上海县",
+      "lon": 121.49,
+      "lat": 31.23,
+      "modern": "今上海市老城厢",
+      "precision": "今址附近（非精确遗址）"
+    },
+    "suian": {
+      "id": "suian",
+      "name": "遂安县",
+      "lon": 118.77,
+      "lat": 29.48,
+      "modern": "今浙江淳安县原遂安老县城一带（旧城已没入千岛湖）",
+      "precision": "旧县城概略位置"
+    },
+    "taizhou": {
+      "id": "taizhou",
+      "name": "泰州",
+      "lon": 119.92,
+      "lat": 32.49,
+      "modern": "今江苏泰州市海陵区",
+      "precision": "苏北活动地的区域定位，不等于准确写作处"
+    },
+    "zunyi": {
+      "id": "zunyi",
+      "name": "遵义府",
+      "lon": 106.93,
+      "lat": 27.7,
+      "modern": "今贵州遵义市",
+      "precision": "作者活动及作品所涉地区；非准确写作处"
+    }
+  },
+  "threads": {
+    "culture_opera": {
+      "name": "文化 · 戏曲与演出",
+      "color": "#a37518",
+      "description": "戏班、戏园、剧本刊刻与演出环境"
+    },
+    "culture_poetry": {
+      "name": "文化 · 诗词与文学",
+      "color": "#8b527f",
+      "description": "诗词创作、纪事文学及文学观念；同类不等于直接因果"
+    },
+    "culture_print": {
+      "name": "文化 · 出版与译介",
+      "color": "#427b9f",
+      "description": "书籍刊印、知识传播及报刊"
+    }
+  }
+}

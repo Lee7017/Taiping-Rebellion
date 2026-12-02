@@ -1,0 +1,4177 @@
+{
+  "notes": "人物事迹关联并非完整参与名单，空数组暂不显示；初编关联待校勘。",
+  "events": {
+    "E001": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E147": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E002": {
+      "personNames": [
+        "洪秀全"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E148": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E149": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E003": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全",
+            "杨秀清"
+          ],
+          "sourceId": "PERS_YONG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E004": {
+      "personNames": [
+        "洪秀全",
+        "冯云山",
+        "杨秀清",
+        "萧朝贵",
+        "韦昌辉",
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "冯云山"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "萧朝贵"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "韦昌辉"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E005": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清",
+        "向荣",
+        "乌兰泰"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全",
+            "杨秀清",
+            "向荣",
+            "乌兰泰"
+          ],
+          "sourceId": "PERS_YONG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E006": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全",
+            "杨秀清"
+          ],
+          "sourceId": "PERS_GUI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E007": {
+      "personNames": [
+        "冯云山"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "冯云山"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E008": {
+      "personNames": [
+        "杨秀清",
+        "萧朝贵"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "萧朝贵"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E009": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E010": {
+      "personNames": [
+        "萧朝贵"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "萧朝贵"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E011": {
+      "personNames": [
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李开芳"
+          ],
+          "sourceId": "PERS_LI_KAIFANG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E012": {
+      "personNames": [
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李开芳"
+          ],
+          "sourceId": "PERS_LI_KAIFANG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E013": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E014": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全",
+            "杨秀清"
+          ],
+          "sourceId": "PERS_EARLY",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E015": {
+      "personNames": [
+        "洪秀全",
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全",
+            "杨秀清"
+          ],
+          "sourceId": "PERS_EARLY",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E016": {
+      "personNames": [
+        "洪秀全"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E017": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E018": {
+      "personNames": [
+        "林凤祥",
+        "李开芳",
+        "罗大纲"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳",
+            "罗大纲"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E019": {
+      "personNames": [
+        "林凤祥",
+        "李开芳",
+        "罗大纲"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳",
+            "罗大纲"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E020": {
+      "personNames": [
+        "文咸"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "文咸"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E021": {
+      "personNames": [
+        "林凤祥",
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E022": {
+      "personNames": [
+        "胡以晃",
+        "赖汉英"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡以晃",
+            "赖汉英"
+          ],
+          "sourceId": "PERS_WEST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E029": {
+      "personNames": [
+        "黄德美",
+        "黄位"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "黄德美",
+            "黄位"
+          ],
+          "sourceId": "PERS_XM",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "黄德美": "闽南小刀会起义领导人",
+        "黄位": "闽南小刀会起义领导人"
+      }
+    },
+    "E023": {
+      "personNames": [
+        "胡以晃",
+        "赖汉英"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡以晃",
+            "赖汉英"
+          ],
+          "sourceId": "PERS_WEST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E024": {
+      "personNames": [
+        "赖汉英",
+        "江忠源",
+        "张芾"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "赖汉英",
+            "江忠源",
+            "张芾"
+          ],
+          "sourceId": "PERS_WEST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "赖汉英": "西征太平军将领",
+        "江忠源": "南昌守城清方将领",
+        "张芾": "参与守城的江西巡抚"
+      }
+    },
+    "E025": {
+      "personNames": [
+        "林凤祥",
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E026": {
+      "personNames": [
+        "林凤祥",
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E027": {
+      "personNames": [
+        "林凤祥",
+        "李开芳",
+        "讷尔经额"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "讷尔经额"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E028": {
+      "personNames": [
+        "刘丽川"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "刘丽川"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E031": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E030": {
+      "personNames": [
+        "林凤祥",
+        "李开芳",
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E138": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E032": {
+      "personNames": [
+        "江忠源",
+        "胡以晃",
+        "曾天养"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡以晃",
+            "曾天养",
+            "江忠源"
+          ],
+          "sourceId": "PERS_LUZHOU",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E033": {
+      "personNames": [
+        "林凤祥",
+        "李开芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳"
+          ],
+          "sourceId": "PERS_NORTH2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E034": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E035": {
+      "personNames": [
+        "曾立昌",
+        "陈仕保",
+        "许宗扬"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾立昌",
+            "陈仕保",
+            "许宗扬"
+          ],
+          "sourceId": "PERS_NORTH3",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E036": {
+      "personNames": [
+        "曾立昌",
+        "陈仕保",
+        "许宗扬"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾立昌",
+            "陈仕保",
+            "许宗扬"
+          ],
+          "sourceId": "PERS_NORTH3",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E037": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E038": {
+      "personNames": [
+        "塔齐布"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "塔齐布"
+          ],
+          "sourceId": "PERS_Q409",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E039": {
+      "personNames": [
+        "林凤祥",
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥"
+          ],
+          "sourceId": "PERS_NORTH2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_NORTH2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E040": {
+      "personNames": [
+        "李开芳",
+        "胜保"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胜保"
+          ],
+          "sourceId": "PERS_NORTH2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李开芳"
+          ],
+          "sourceId": "N",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E041": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E042": {
+      "personNames": [
+        "陈开",
+        "李文茂"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈开"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李文茂"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E043": {
+      "personNames": [
+        "塔齐布"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "塔齐布"
+          ],
+          "sourceId": "PERS_Q409",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E044": {
+      "personNames": [
+        "塔齐布",
+        "罗泽南",
+        "李续宾",
+        "杨岳斌",
+        "彭玉麟"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "塔齐布",
+            "罗泽南",
+            "李续宾",
+            "杨岳斌",
+            "彭玉麟"
+          ],
+          "sourceId": "PERS_Q409",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "塔齐布": "湘军陆师将领",
+        "罗泽南": "湘军陆师将领",
+        "李续宾": "随罗泽南参战",
+        "杨岳斌": "湘军水师将领（原名杨载福）",
+        "彭玉麟": "湘军水师将领"
+      }
+    },
+    "E045": {
+      "personNames": [
+        "石达开",
+        "胡以晃",
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开",
+            "胡以晃",
+            "曾国藩"
+          ],
+          "sourceId": "PERS_HUKOU",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E046": {
+      "personNames": [
+        "刘丽川"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "刘丽川"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E047": {
+      "personNames": [
+        "林凤祥",
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "林凤祥"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E048": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E049": {
+      "personNames": [
+        "李开芳",
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李开芳"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E050": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E051": {
+      "personNames": [
+        "张乐行"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张乐行"
+          ],
+          "sourceId": "NI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E052": {
+      "personNames": [
+        "陈开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈开"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E139": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E053": {
+      "personNames": [
+        "秦日纲",
+        "吴如孝"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "秦日纲",
+            "吴如孝"
+          ],
+          "sourceId": "PERS_WEST2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E054": {
+      "personNames": [
+        "马赖"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "马赖"
+          ],
+          "sourceId": "O",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E055": {
+      "personNames": [
+        "秦日纲",
+        "陈玉成",
+        "李秀成",
+        "托明阿"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "秦日纲",
+            "陈玉成",
+            "李秀成",
+            "托明阿"
+          ],
+          "sourceId": "PERS_BREAK",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E056": {
+      "personNames": [
+        "载淳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "载淳"
+          ],
+          "sourceId": "DPM",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E057": {
+      "personNames": [
+        "石达开",
+        "秦日纲",
+        "向荣"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开",
+            "秦日纲",
+            "向荣"
+          ],
+          "sourceId": "PERS_BREAK",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E150": {
+      "personNames": [
+        "张乐行",
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张乐行"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E058": {
+      "personNames": [
+        "杜文秀"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杜文秀"
+          ],
+          "sourceId": "YN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E059": {
+      "personNames": [
+        "杨秀清",
+        "韦昌辉"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "韦昌辉"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E060": {
+      "personNames": [
+        "杜文秀"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杜文秀"
+          ],
+          "sourceId": "YN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E061": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E062": {
+      "personNames": [
+        "洪秀全",
+        "韦昌辉"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "韦昌辉"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E063": {
+      "personNames": [
+        "韦俊",
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "韦俊",
+            "石达开"
+          ],
+          "sourceId": "PERS_WC",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E151": {
+      "personNames": [
+        "林启荣"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林启荣"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E152": {
+      "personNames": [
+        "李秀成",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E153": {
+      "personNames": [
+        "杨辅清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杨辅清"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E154": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E065": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E066": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E155": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E156": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E157": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E140": {
+      "personNames": [
+        "李续宾",
+        "彭玉麟",
+        "杨岳斌"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李续宾",
+            "彭玉麟",
+            "杨岳斌"
+          ],
+          "sourceId": "PERS_HUKOU2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E158": {
+      "personNames": [
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E159": {
+      "personNames": [
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E067": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E068": {
+      "personNames": [
+        "和春",
+        "张国梁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "和春",
+            "张国梁"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E064": {
+      "personNames": [
+        "张乐行"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张乐行"
+          ],
+          "sourceId": "NI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E069": {
+      "personNames": [
+        "叶名琛"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "叶名琛"
+          ],
+          "sourceId": "O",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E160": {
+      "personNames": [
+        "和春",
+        "张国梁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "和春",
+            "张国梁"
+          ],
+          "sourceId": "PERS_EAST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E161": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E162": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E070": {
+      "personNames": [
+        "林启荣",
+        "李续宾",
+        "胡林翼"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李续宾",
+            "胡林翼"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "林启荣"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E071": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E072": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E073": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E163": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E141": {
+      "personNames": [
+        "李秀成",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "H3",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "H3",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E074": {
+      "personNames": [
+        "李秀成",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E164": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E075": {
+      "personNames": [
+        "李秀成",
+        "陈玉成",
+        "李续宾"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成",
+            "李秀成",
+            "李续宾"
+          ],
+          "sourceId": "PERS_SANHE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "陈玉成": "太平军参战统帅之一",
+        "李秀成": "太平军参战统帅之一",
+        "李续宾": "湘军参战将领"
+      }
+    },
+    "E076": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E165": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E142": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "H3",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E077": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E078": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E079": {
+      "personNames": [
+        "僧格林沁",
+        "何伯"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_DPM_SENG",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "何伯"
+          ],
+          "sourceId": "PERS_HOPE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "僧格林沁": "清军大沽防务督办",
+        "何伯": "英方舰队指挥官"
+      }
+    },
+    "E080": {
+      "personNames": [
+        "洪秀全"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E081": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E166": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E167": {
+      "personNames": [
+        "李秀成",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E168": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E143": {
+      "personNames": [
+        "洪秀全",
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E144": {
+      "personNames": [
+        "李秀成",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E169": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E082": {
+      "personNames": [
+        "李秀成",
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕",
+            "李秀成"
+          ],
+          "sourceId": "PERS_EAST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E170": {
+      "personNames": [
+        "李秀成",
+        "李世贤"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李世贤"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E083": {
+      "personNames": [
+        "李秀成",
+        "和春",
+        "张国梁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成",
+            "和春",
+            "张国梁"
+          ],
+          "sourceId": "PERS_EAST",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E084": {
+      "personNames": [
+        "李秀成",
+        "陈坤书"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "PERS_EAST",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "陈坤书"
+          ],
+          "sourceId": "PERS_CZ",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E085": {
+      "personNames": [
+        "陈坤书",
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈坤书",
+            "李秀成"
+          ],
+          "sourceId": "PERS_CZ",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E086": {
+      "personNames": [
+        "华尔"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "华尔"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E171": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E087": {
+      "personNames": [
+        "华尔"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "华尔"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E172": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E088": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E089": {
+      "personNames": [
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_DPM_SENG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E090": {
+      "personNames": [
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_DPM_SENG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E091": {
+      "personNames": [
+        "咸丰帝",
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "咸丰帝"
+          ],
+          "sourceId": "O",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "O",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E092": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E093": {
+      "personNames": [
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "O",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E173": {
+      "personNames": [
+        "李世贤"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李世贤"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E094": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E174": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E095": {
+      "personNames": [
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E096": {
+      "personNames": [
+        "赵浩然",
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "赵浩然"
+          ],
+          "sourceId": "NI",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "NI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E175": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E097": {
+      "personNames": [
+        "曾国荃",
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国荃",
+            "陈玉成"
+          ],
+          "sourceId": "PERS_FINAL",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E176": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E177": {
+      "personNames": [
+        "李世贤"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李世贤"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E178": {
+      "personNames": [
+        "李世贤"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李世贤"
+          ],
+          "sourceId": "CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E098": {
+      "personNames": [
+        "载淳",
+        "咸丰帝"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "载淳"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "咸丰帝"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E099": {
+      "personNames": [
+        "叶云来",
+        "曾国荃",
+        "陈玉成",
+        "吴定彩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国荃",
+            "陈玉成"
+          ],
+          "sourceId": "PERS_FINAL",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "叶云来"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "吴定彩"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E101": {
+      "personNames": [
+        "奕訢",
+        "慈安",
+        "慈禧",
+        "肃顺",
+        "载垣",
+        "端华"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "慈安"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "慈禧"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "肃顺"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "载垣"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "端华"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E102": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E103": {
+      "personNames": [
+        "李世贤"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李世贤"
+          ],
+          "sourceId": "PERS_ZJ2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E104": {
+      "personNames": [
+        "李秀成",
+        "王有龄"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "王有龄"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E100": {
+      "personNames": [
+        "曾国藩",
+        "徐寿",
+        "华蘅芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "徐寿"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "华蘅芳"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E105": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E106": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E107": {
+      "personNames": [
+        "李鸿章"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李鸿章"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E108": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E109": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E110": {
+      "personNames": [
+        "曾国荃"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国荃"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E111": {
+      "personNames": [
+        "陈玉成",
+        "苗沛霖",
+        "胜保"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "苗沛霖"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "胜保"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E114": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E112": {
+      "personNames": [
+        "陈玉成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈玉成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E113": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E115": {
+      "personNames": [
+        "华尔"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "华尔"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E116": {
+      "personNames": [
+        "曾国荃",
+        "李秀成",
+        "洪秀全"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国荃",
+            "李秀成",
+            "洪秀全"
+          ],
+          "sourceId": "PERS_YU",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {
+        "李秀成": "回援天京的太平军将领",
+        "曾国荃": "雨花台湘军统帅",
+        "洪秀全": "下令回援天京"
+      }
+    },
+    "E145": {
+      "personNames": [
+        "马如龙"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "马如龙"
+          ],
+          "sourceId": "YN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E117": {
+      "personNames": [
+        "左宗棠"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "左宗棠"
+          ],
+          "sourceId": "PERS_ZJ",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E118": {
+      "personNames": [
+        "左宗棠"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "左宗棠"
+          ],
+          "sourceId": "PERS_ZJ",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E119": {
+      "personNames": [
+        "戈登"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "戈登"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E120": {
+      "personNames": [
+        "张乐行"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张乐行"
+          ],
+          "sourceId": "NI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E121": {
+      "personNames": [
+        "李鸿章",
+        "戈登"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李鸿章",
+            "戈登"
+          ],
+          "sourceId": "PERS_ENC",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E122": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E123": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E124": {
+      "personNames": [
+        "李鸿章",
+        "戈登"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李鸿章",
+            "戈登"
+          ],
+          "sourceId": "PERS_ENC",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E125": {
+      "personNames": [
+        "李鸿章",
+        "戈登"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李鸿章",
+            "戈登"
+          ],
+          "sourceId": "PERS_ENC",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E126": {
+      "personNames": [
+        "左宗棠"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "左宗棠"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E127": {
+      "personNames": [
+        "陈坤书",
+        "李鸿章"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "陈坤书",
+            "李鸿章"
+          ],
+          "sourceId": "PERS_CZ",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E128": {
+      "personNames": [
+        "戈登"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "戈登"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E129": {
+      "personNames": [
+        "洪秀全"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪秀全"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E130": {
+      "personNames": [
+        "洪天贵福"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪天贵福"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E131": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E132": {
+      "personNames": [
+        "曾国荃",
+        "曾国藩",
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国荃",
+            "曾国藩"
+          ],
+          "sourceId": "PERS_FINAL",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E133": {
+      "personNames": [
+        "李秀成"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李秀成"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E134": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "E135": {
+      "personNames": [
+        "洪仁玕",
+        "洪天贵福"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "洪天贵福"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E136": {
+      "personNames": [
+        "洪天贵福"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪天贵福"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E137": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "E146": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "D001": {
+      "personNames": [
+        "林凤祥",
+        "李开芳",
+        "僧格林沁",
+        "胜保"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林凤祥",
+            "李开芳",
+            "僧格林沁",
+            "胜保"
+          ],
+          "sourceId": "PERS_Q475",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "D002": {
+      "personNames": [
+        "刘丽川"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "刘丽川"
+          ],
+          "sourceId": "T",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "D003": {
+      "personNames": [
+        "僧格林沁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "僧格林沁"
+          ],
+          "sourceId": "PERS_DPM_SENG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_001": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_002": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_003": {
+      "personNames": [
+        "魏源"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "魏源"
+          ],
+          "sourceId": "C_HAIGUO",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_004": {
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_JIHE",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_JIHE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_005": {
+      "personNames": [
+        "金和"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "金和"
+          ],
+          "sourceId": "C_JINHE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_006": {
+      "personNames": [
+        "金和"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "金和"
+          ],
+          "sourceId": "C_JINHE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_007": {
+      "personNames": [
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "C_TP_PRINT",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_008": {
+      "personNames": [
+        "蒋春霖"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "蒋春霖"
+          ],
+          "sourceId": "C_JIANG_MULAN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_009": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_010": {
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_JIHE",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_JIHE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_011": {
+      "personNames": [
+        "黄燮清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "黄燮清"
+          ],
+          "sourceId": "C_HUANG_DRAMA",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_012": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_013": {
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_CALCULUS",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_CALCULUS",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_014": {
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_CALCULUS_STUDY",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_CALCULUS_STUDY",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_015": {
+      "personNames": [
+        "蒋春霖"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "蒋春霖"
+          ],
+          "sourceId": "C_SHUIYUN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_016": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_017": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_018": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_019": {
+      "personNames": [
+        "黄燮清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "黄燮清"
+          ],
+          "sourceId": "C_HUANG_CHRON",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_020": {
+      "personNames": [
+        "郑珍"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "郑珍"
+          ],
+          "sourceId": "C_ZHENG_STUDY",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_021": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_022": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_023": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_024": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_WENYU",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_025": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_HONG_ARCHIVE",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "CULT_026": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "CULT_027": {
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_HONG_POEM",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_001": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_002": {
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_REN",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_003": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_004": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_005": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_006": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_007": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_008": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_009": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_010": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_011": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_012": {
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_DOG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_013": {
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_PLUM",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_014": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_015": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_016": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_017": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_018": {
+      "personNames": [
+        "林天河"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林天河"
+          ],
+          "sourceId": "R2S_TEA",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_019": {
+      "personNames": [
+        "胡林翼"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡林翼"
+          ],
+          "sourceId": "R2S_BOOK",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_020": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_021": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_022": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_023": {
+      "personNames": [
+        "李泰国"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李泰国"
+          ],
+          "sourceId": "R2S_CUSTOMS",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_024": {
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "R2S_SHI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_025": {
+      "personNames": [
+        "贝亚托"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "贝亚托"
+          ],
+          "sourceId": "R2S_PHOTO",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_026": {
+      "personNames": [
+        "贝亚托"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "贝亚托"
+          ],
+          "sourceId": "R2S_PEKING",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_027": {
+      "personNames": [
+        "容闳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "容闳"
+          ],
+          "sourceId": "R2S_YUNG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_028": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_029": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_030": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_031": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_032": {
+      "personNames": [
+        "徐寿",
+        "华蘅芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "徐寿"
+          ],
+          "sourceId": "R2S_STEAM",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "华蘅芳"
+          ],
+          "sourceId": "R2S_STEAM",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_033": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_034": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_035": {
+      "personNames": [
+        "戴潮春"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "戴潮春"
+          ],
+          "sourceId": "R2S_DAI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_036": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_037": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_038": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_039": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_040": {
+      "personNames": [
+        "丁曰健"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "丁曰健"
+          ],
+          "sourceId": "R2S_DAI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_041": {
+      "personNames": [
+        "李泰国",
+        "赫德"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李泰国"
+          ],
+          "sourceId": "R2S_CUSTOMS",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "赫德"
+          ],
+          "sourceId": "R2S_CUSTOMS",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_042": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_043": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_044": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_045": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_046": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_047": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_048": {
+      "personNames": [
+        "丁韪良"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "丁韪良"
+          ],
+          "sourceId": "R2S_LAW",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_049": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_050": {
+      "personNames": [
+        "张秀眉"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张秀眉"
+          ],
+          "sourceId": "R2S_MIAO",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_051": {
+      "personNames": [
+        "魏秀仁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "魏秀仁"
+          ],
+          "sourceId": "R2S_NOVEL",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_052": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "R2_053": {
+      "personNames": [
+        "张秀眉",
+        "姜应芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张秀眉"
+          ],
+          "sourceId": "R2S_DONG",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "姜应芳"
+          ],
+          "sourceId": "R2S_DONG",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "R2_054": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_001": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_002": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_003": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_004": {
+      "personNames": [
+        "慈禧"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "慈禧"
+          ],
+          "sourceId": "QGS_CIXI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_005": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_006": {
+      "personNames": [
+        "左宗棠",
+        "张亮基",
+        "胡林翼"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "左宗棠"
+          ],
+          "sourceId": "Q412",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "张亮基"
+          ],
+          "sourceId": "Q412",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "胡林翼"
+          ],
+          "sourceId": "Q412",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_007": {
+      "personNames": [
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_008": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_009": {
+      "personNames": [
+        "慈禧"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "慈禧"
+          ],
+          "sourceId": "QGS_ARCH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_010": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_011": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_012": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_013": {
+      "personNames": [
+        "康慈皇太后"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "康慈皇太后"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_014": {
+      "personNames": [
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_015": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_016": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_017": {
+      "personNames": [
+        "慈禧"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "慈禧"
+          ],
+          "sourceId": "QGS_ARCH",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_018": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_019": {
+      "personNames": [
+        "慈禧"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "慈禧"
+          ],
+          "sourceId": "QGS_CIXI",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_020": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_021": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_022": {
+      "personNames": [
+        "载垣",
+        "端华",
+        "景寿",
+        "肃顺",
+        "穆荫",
+        "匡源",
+        "杜翰",
+        "焦佑瀛"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "载垣"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "端华"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "景寿"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "肃顺"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "穆荫"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "匡源"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "杜翰"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "焦佑瀛"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_023": {
+      "personNames": [
+        "载淳",
+        "李鸿藻"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "载淳"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "李鸿藻"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_024": {
+      "personNames": [
+        "董元醇"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "董元醇"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_025": {
+      "personNames": [
+        "胡林翼"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡林翼"
+          ],
+          "sourceId": "Q406",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_026": {
+      "personNames": [
+        "奕訢"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "奕訢"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_027": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_028": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_029": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_030": {
+      "personNames": [
+        "何桂清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "何桂清"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_031": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_032": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_033": {
+      "personNames": [
+        "李鸿章"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李鸿章"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_034": {
+      "personNames": [
+        "沈桂芬"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "沈桂芬"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "QG_035": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_036": {
+      "personNames": [],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "QG_037": {
+      "personNames": [
+        "曾国藩",
+        "曾国荃"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "曾国藩"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        },
+        {
+          "names": [
+            "曾国荃"
+          ],
+          "sourceId": "Q2",
+          "status": "pending_review"
+        }
+      ],
+      "personRoles": {}
+    },
+    "ML_001": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_002": {
+      "personNames": [
+        "曾国藩"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_003": {
+      "personNames": [
+        "张乐行"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_004": {
+      "personNames": [
+        "吴如孝",
+        "秦日纲"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_005": {
+      "personNames": [
+        "李泰国",
+        "阿思本",
+        "曾国藩",
+        "李鸿章"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_006": {
+      "personNames": [
+        "洪天贵福",
+        "洪仁玕",
+        "黄文金"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    },
+    "ML_007": {
+      "personNames": [
+        "黄文金",
+        "洪天贵福",
+        "洪仁玕",
+        "左宗棠",
+        "李鸿章"
+      ],
+      "personReferences": [],
+      "personRoles": {}
+    }
+  }
+}
