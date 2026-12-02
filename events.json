@@ -2561,25 +2561,25 @@
       "id": "R2S_OPERA1",
       "title": "故宫博物院：《万年甲子》（总本）",
       "url": "https://www.dpm.org.cn/ancient/text/141471.html",
-      "author": "",
+      "author": "白伯缟（馆藏说明撰稿人）；清昇平署（抄本），原剧撰者不详",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "列咸丰二、九、十年同乐园演出日"
+      "edition": "清昇平署朱墨抄本；故宫博物院馆藏说明网页电子本",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究的必要短引，非清代戏本原文，不收录现代说明全文。",
+      "notes": "2026-12-02检索返回该网址的完整网页正文索引副本（含正文、撰稿人、关键词及附释），已从完整演出记录段逐字核对；直接请求原网址未成功，未校馆藏戏本照片。"
     },
     "R2S_OPERA2": {
       "id": "R2S_OPERA2",
       "title": "故宫博物院：《万民感仰》（总本）",
       "url": "https://www.dpm.org.cn/ancient/text/159492.html",
-      "author": "",
+      "author": "白伯缟（馆藏说明撰稿人）；清昇平署（抄本），原剧撰者不详",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "列咸丰二、三、五年重华宫承应"
+      "edition": "清昇平署抄本；故宫博物院馆藏说明网页电子本",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究的必要短引，非清代戏本原文，不收录现代说明全文。",
+      "notes": "2026-12-02检索返回该网址的完整网页正文索引副本（含正文、撰稿人、关键词及附释），已从完整演出记录段逐字核对；直接请求原网址未成功，未校馆藏戏本照片。"
     },
     "R2S_SHI": {
       "id": "R2S_SHI",
@@ -16809,7 +16809,9 @@
       "before": "清宫以礼仪戏曲祝颂皇室。",
       "event": "故宫馆藏戏本记咸丰二年六月初九同乐园早膳承应此剧。",
       "after": "宫廷节庆与戏曲演出档案得以保留。",
-      "sources": [],
+      "sources": [
+        "R2S_OPERA1"
+      ],
       "notes": "",
       "time": {
         "type": "instant",
@@ -16826,7 +16828,18 @@
         "conversionBasis": "故宫博物院：《万年甲子》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_OPERA1",
+          "passageId": "AUD26-156",
+          "supports": [
+            "event",
+            "date",
+            "place"
+          ],
+          "claim": "白伯缟馆藏著录明确记咸丰二年六月初九日在同乐园早膳演出《万年甲子》；仅证明该场演出日期、地点及场合。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17381,7 +17394,9 @@
       "before": "清宫承应戏常以节庆、地方土产与祝颂为内容。",
       "event": "馆藏戏本记咸丰五年十一月初二在重华宫演出此剧。",
       "after": "剧目反映宫廷如何在戏曲中表现各地民俗与帝国秩序。",
-      "sources": [],
+      "sources": [
+        "R2S_OPERA2"
+      ],
       "notes": "",
       "time": {
         "type": "instant",
@@ -17398,7 +17413,18 @@
         "conversionBasis": "故宫博物院：《万民感仰》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_OPERA2",
+          "passageId": "AUD26-158",
+          "supports": [
+            "event",
+            "date",
+            "place"
+          ],
+          "claim": "白伯缟馆藏著录明确记咸丰五年十一月初二日在重华宫演出《万民感仰》。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -19478,7 +19504,9 @@
       "before": "宫廷承应戏有沿用旧戏目的传统。",
       "event": "故宫所藏总本著录咸丰九年六月初九同乐园演出此剧。",
       "after": "同一剧目多次搬演的记录提供观察清宫戏曲制度的具体节点。",
-      "sources": [],
+      "sources": [
+        "R2S_OPERA1"
+      ],
       "notes": "",
       "time": {
         "type": "instant",
@@ -19497,7 +19525,18 @@
       "relatedEventIds": [
         "R2_003"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_OPERA1",
+          "passageId": "AUD26-157",
+          "supports": [
+            "event",
+            "date",
+            "place"
+          ],
+          "claim": "白伯缟馆藏著录明确记咸丰九年六月初九日在同乐园演出《万年甲子》；原文下一括号记开戏、戏毕时刻，本次未收。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -24912,7 +24951,7 @@
       "sourceId": "AUD_KEPPEL",
       "locator": "Vol. III, Chapter LXVI, p. 2；网页正文191、193—195行",
       "originalText": "on which day I had the honour of leading the boats of the Fleet in an attack on a strong force of the Imperialist junks posted in two divisions in well-selected positions in the Fatshan Creek.",
-      "modernChinese": "当天，我率领舰队的小艇，对集结于佛山水道的清军水师发动进攻。",
+      "modernChinese": "当天，我有幸率领舰队的小艇，进攻一支实力强大的清军水师；它们分为两队，部署在佛山水道内精心选定的位置。",
       "notes": "当事人回忆录；后接1857年6月20日致其妹妹的信。；2026-12-02获取网页或电子文献正文。",
       "kind": "excerpt"
     },
@@ -25023,6 +25062,33 @@
       "modernChinese": "镇江守将吴如孝与秦日纲等从城内外共同作战。",
       "notes": "现代历史知识服务。；2026-12-02获取网页或电子文献正文。",
       "kind": "excerpt"
+    },
+    "AUD26-156": {
+      "id": "AUD26-156",
+      "sourceId": "R2S_OPERA1",
+      "locator": "馆藏说明正文第2自然段，咸丰二年条",
+      "originalText": "咸丰二年（1852年）六月初九日同乐园早膳承应戏",
+      "modernChinese": "咸丰二年（1852年）六月初九日同乐园早膳承应戏",
+      "kind": "excerpt",
+      "notes": "现代馆藏说明正文短引；完整网页索引副本已读，原网址直接访问失败，未校馆藏原件。"
+    },
+    "AUD26-157": {
+      "id": "AUD26-157",
+      "sourceId": "R2S_OPERA1",
+      "locator": "馆藏说明正文第2自然段，咸丰九年条",
+      "originalText": "咸丰九年（1859年）六月初九日同乐园承应",
+      "modernChinese": "咸丰九年（1859年）六月初九日同乐园承应",
+      "kind": "excerpt",
+      "notes": "现代馆藏说明正文短引；完整网页索引副本已读，原网址直接访问失败，未校馆藏原件。"
+    },
+    "AUD26-158": {
+      "id": "AUD26-158",
+      "sourceId": "R2S_OPERA2",
+      "locator": "馆藏说明正文第2自然段，咸丰五年条",
+      "originalText": "咸丰五年（1855年）十一月初二日重华宫承应戏",
+      "modernChinese": "咸丰五年（1855年）十一月初二日重华宫承应戏",
+      "kind": "excerpt",
+      "notes": "现代馆藏说明正文短引；完整网页索引副本已读，原网址直接访问失败，未校馆藏原件。"
     }
   },
   "mainlineSchemaVersion": 2,
