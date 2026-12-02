@@ -1253,11 +1253,11 @@
       "title": "山东地情档案·镇压捻军",
       "url": "https://shandong-chorography.org/database/a/section/12/article/233/",
       "id": "SD2",
-      "author": "",
+      "author": "山东地方志编纂者（未核个人）",
       "category": "历史资料线索",
       "language": "modern_chinese",
-      "edition": "",
-      "collectionStatus": "indexed",
+      "edition": "山东省情库政权库电子镜像",
+      "collectionStatus": "excerpt",
       "rights": "仅保存书目与链接，原文权利待核",
       "notes": ""
     },
@@ -2033,11 +2033,11 @@
       "id": "C_SHENGPING",
       "title": "京剧往事：清朝管理戏曲的衙门与戏班戏园关系",
       "url": "https://m.bjnews.com.cn/detail/163936886714614.html",
-      "author": "",
+      "author": "王芷章",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
+      "edition": "《京剧往事》第一卷，北京出版社2021年3月版；新京报2021-12-13授权摘编",
+      "collectionStatus": "excerpt",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
       "notes": "咸丰十年选43名、十一年增选20名、同治二年裁退。"
     },
@@ -2480,8 +2480,8 @@
       "author": "",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
+      "edition": "《教育评论》原文，上海师范大学2012-09-24转载；作者待核",
+      "collectionStatus": "excerpt",
       "rights": "仅收书目和事实摘要，不复制现代全文",
       "notes": ""
     },
@@ -2523,13 +2523,13 @@
     },
     "R2S_LAW": {
       "id": "R2S_LAW",
-      "title": "北京师范大学：惠顿《万国公法》中文译本研究",
+      "title": "《“政体”“国体”词义之嬗变与近代社会思潮之变迁》",
       "url": "https://bnuhh.bnu.edu.cn/sxll/104161.html",
-      "author": "",
+      "author": "王宏斌",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
+      "edition": "《安徽史学》2014年第5期，北京师范大学2015-03-24转载",
+      "collectionStatus": "excerpt",
       "rights": "仅收书目和事实摘要，不复制现代全文",
       "notes": ""
     },
@@ -2597,11 +2597,11 @@
       "id": "R2S_DAI",
       "title": "立法机构档案：戴潮春事件",
       "url": "https://daap.ly.gov.tw/tw/daap/125-3997.html",
-      "author": "",
+      "author": "许毓良",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
+      "edition": "《臺灣大百科全書》词条，2009-09-24修订；立法院2022-07-21转载",
+      "collectionStatus": "excerpt",
       "rights": "仅收书目和事实摘要，不复制现代全文",
       "notes": "1862—1865年事件。"
     },
@@ -3282,6 +3282,78 @@
       "collectionStatus": "excerpt",
       "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "页面题称1858年9月27日，同时正文写咸丰五年八月十七日，两种年份明显不一致；只用以支持建立政权，不作日期证据。"
+    },
+    "AUD_TIANRI": {
+      "id": "AUD_TIANRI",
+      "title": "《太平天日》",
+      "author": "洪秀全；太平天国（网页署名）",
+      "url": "https://zh.wikisource.org/wiki/太平天日",
+      "category": "历史文献",
+      "language": "classical_chinese",
+      "edition": "维基文库不转换电子转录；壬戌十二年刊本题记，未校影印本",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域原著节选；转录底本待校。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_WENCHAO": {
+      "id": "AUD_WENCHAO",
+      "title": "《太平天国文钞》·天历诏",
+      "author": "洪秀全（诏文）",
+      "url": "https://www.shidianguji.com/book/CADAL02025530/chapter/1m0qnl0yfmvjm",
+      "category": "诏书",
+      "language": "classical_chinese",
+      "edition": "识典古籍电子转录本 CADAL02025530；具体纸本版次待核",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域原著节选；转录底本待校。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_HK_SERIAL": {
+      "id": "AUD_HK_SERIAL",
+      "title": "《遐迩贯珍》── 香港第一份中文月刊",
+      "author": "邱逸",
+      "url": "https://chiculture.org.hk/sc/school-program/4091",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "《明报》2022-04-29，中国文化研究院转载；引录原刊文字",
+      "collectionStatus": "excerpt",
+      "rights": "仅必要短引；不收现代全文。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_AQ": {
+      "id": "AUD_AQ",
+      "title": "安庆概况",
+      "author": "安庆市投资促进局",
+      "url": "https://tzcjj.anqing.gov.cn/zspt/2003708301.html",
+      "category": "研究资料",
+      "language": "modern_chinese",
+      "edition": "政府网站在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅必要短引；不收现代全文。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_MATH": {
+      "id": "AUD_MATH",
+      "title": "明治维新至二战前后中日数学人才培养比较",
+      "author": "丘成桐",
+      "url": "https://www.edu.cn/expert_1163/20100203/t20100203_447230.shtml",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "中国教育和科研计算机网2010-02-03转载",
+      "collectionStatus": "excerpt",
+      "rights": "仅必要短引；不收现代全文。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_TUSHAN": {
+      "id": "AUD_TUSHAN",
+      "title": "循着书香，来一场徐家汇源寻源之旅",
+      "author": "上海市文化和旅游局网站（未核个人署名）",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20230302/2e61154ff6b148d5ae3a64aa5164f279.html",
+      "category": "研究资料",
+      "language": "modern_chinese",
+      "edition": "2023-03-02在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅必要短引；不收现代全文。",
+      "notes": "本次实际打开正文核对，2026-12-02。"
     }
   },
   "events": [
@@ -7681,6 +7753,14 @@
             "event"
           ],
           "claim": "支持广州亚罗号争端的起因；“詭張英旗”为史家叙述立场。"
+        },
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-125",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记述；证明查船争端引发军事冲突，不证明精确发生日。"
         }
       ],
       "personNames": [],
@@ -9362,7 +9442,8 @@
       "after": "天京北面压力暂时减轻，两人进一步成为军事支柱。",
       "sources": [
         "T",
-        "Q"
+        "Q",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -9386,6 +9467,14 @@
             "event"
           ],
           "claim": "清方记江北军在浦口失利并处分统将。"
+        },
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-126",
+          "supports": [
+            "event"
+          ],
+          "claim": "前文记陈玉成攻浦口；与已有原文相互印证。"
         }
       ],
       "personNames": [
@@ -9622,7 +9711,8 @@
       "after": "安徽战事并未因三河胜利结束，湘军继续争取长江上游据点。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "TAIPING_WAR"
       ],
       "notes": "",
       "time": {
@@ -9638,7 +9728,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "TAIPING_WAR",
+          "passageId": "AUD26-122",
+          "supports": [
+            "event"
+          ],
+          "claim": "自述紧接三河之战，支持太湖战事背景；不证公历12月精确日期。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -9665,7 +9764,8 @@
       "event": "双方在庐州附近击败清军。",
       "after": "清军在安徽的推进受挫，太平天国重新争得短期发展空间。",
       "sources": [
-        "H3"
+        "H3",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -9681,7 +9781,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-123",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方史书概述；仅证明庐州一带合作及清军受挫，不证1859年3月某次具体战斗。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -9922,7 +10031,8 @@
       "event": "洪秀全以节日方式重新纪念东王。",
       "after": "此举反映政权试图弥补内部撕裂，却无法恢复原有组织结构。",
       "sources": [
-        "T"
+        "T",
+        "AUD_WENCHAO"
       ],
       "notes": "",
       "time": {
@@ -9938,7 +10048,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_WENCHAO",
+          "passageId": "AUD26-108",
+          "supports": [
+            "event"
+          ],
+          "claim": "同段诏末署太平天国己未九年十月初七日；证明节日规定，不证明项目所列1859年7月为设立日期。"
+        }
+      ],
       "personNames": [
         "洪秀全"
       ],
@@ -11518,7 +11637,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-124",
+          "supports": [
+            "event"
+          ],
+          "claim": "奏报支持陈玉成在安庆附近受挫；未直接证明解围计划和公历12月确切日。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -11636,7 +11764,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "SD2",
+          "passageId": "AUD26-115",
+          "supports": [
+            "event"
+          ],
+          "claim": "前文明确1861年2月20日；现代地方志短引。"
+        }
+      ],
       "personNames": [
         "赵浩然",
         "僧格林沁"
@@ -12431,7 +12568,8 @@
       "after": "成为早期洋务军事工业的代表，为后来的机器制造积累经验。",
       "sources": [
         "Q2",
-        "H"
+        "H",
+        "AUD_AQ"
       ],
       "notes": "",
       "time": {
@@ -12446,7 +12584,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_AQ",
+          "passageId": "AUD26-117",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代政府资料；与中国机械工程数字博物馆记1862年存在差异，仍需查原始档案。"
+        }
+      ],
       "personNames": [
         "曾国藩",
         "徐寿",
@@ -15745,7 +15892,8 @@
       "event": "李善兰与伟烈亚力合译《代数学》，与同年《代微积拾级》构成近代数学译介的重要成果。",
       "after": "数学表达和教学逐步吸收来自西方的代数知识，为后来的科技教育提供材料。",
       "sources": [
-        "C_CALCULUS_STUDY"
+        "C_CALCULUS_STUDY",
+        "AUD_MATH"
       ],
       "notes": "",
       "time": {
@@ -15764,7 +15912,16 @@
         "CULT_004",
         "CULT_013"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_MATH",
+          "passageId": "AUD26-118",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究短引，紧接下文明确《代数学》《代微积拾级》；只证明翻译年份，刊印版本待核。"
+        }
+      ],
       "personNames": [
         "李善兰",
         "伟烈亚力"
@@ -15933,7 +16090,16 @@
         "CULT_022",
         "CULT_023"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_SHENGPING",
+          "passageId": "AUD26-109",
+          "supports": [
+            "event"
+          ],
+          "claim": "清代档案经王芷章转录；原档仅署月日，作者据昇平署档案考定为咸丰十年。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16197,7 +16363,16 @@
         "CULT_017",
         "CULT_023"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_SHENGPING",
+          "passageId": "AUD26-110",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究短引；支持清宫再选二十人。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16237,7 +16412,16 @@
         "CULT_017",
         "CULT_022"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_SHENGPING",
+          "passageId": "AUD26-111",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究短引；支持1863年裁退。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -16396,7 +16580,8 @@
       "after": "这部自述性质的历史文献为研究太平天国自我叙事提供材料，同时须与其他史料互证。",
       "sources": [
         "C_TIANRI",
-        "C_TP_PRINT"
+        "C_TP_PRINT",
+        "AUD_TIANRI"
       ],
       "notes": "地图标注天京出版中心，印刷作坊不详。",
       "time": {
@@ -16414,7 +16599,16 @@
       "relatedEventIds": [
         "CULT_007"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_TIANRI",
+          "passageId": "AUD26-107",
+          "supports": [
+            "event"
+          ],
+          "claim": "题记保留网页异体字及空格；支持铜版刊印年份，不证其他官书均为木刻。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -17205,7 +17399,8 @@
       "event": "中文月刊《遐迩贯珍》于8月发行。",
       "after": "刊物成为早期中文近代期刊及知识传播的载体。",
       "sources": [
-        "R2S_HK"
+        "R2S_HK",
+        "AUD_HK_SERIAL"
       ],
       "notes": "",
       "time": {
@@ -17222,7 +17417,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HK_SERIAL",
+          "passageId": "AUD26-112",
+          "supports": [
+            "event"
+          ],
+          "claim": "1853年创刊号题词，经邱逸转引；不证明公历8月，未校原刊。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17243,7 +17447,8 @@
       "event": "现存馆藏目录记其刊期截至1856年5月。",
       "after": "留下的报刊成为研究香港与早期中西交流的材料。",
       "sources": [
-        "R2S_HK"
+        "R2S_HK",
+        "AUD_HK_SERIAL"
       ],
       "notes": "",
       "time": {
@@ -17262,7 +17467,16 @@
       "relatedEventIds": [
         "R2_015"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HK_SERIAL",
+          "passageId": "AUD26-113",
+          "supports": [
+            "event"
+          ],
+          "claim": "原刊告止序经现代文章转引；证实停刊声明，不单独证明1856年5月。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18570,7 +18784,16 @@
       "relatedEventIds": [
         "R2_035"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_DAI",
+          "passageId": "AUD26-116",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究短引；紧接下文记进驻竹堑，非清代原件。"
+        }
+      ],
       "personNames": [
         "丁曰健"
       ],
@@ -18781,7 +19004,8 @@
       "event": "孤儿院迁至土山湾，设置画馆进行绘画训练。",
       "after": "成为近代西式美术传播与工艺教育的一个据点。",
       "sources": [
-        "R2S_XH"
+        "R2S_XH",
+        "AUD_TUSHAN"
       ],
       "notes": "",
       "time": {
@@ -18797,7 +19021,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_TUSHAN",
+          "passageId": "AUD26-119",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代政府资料；同句记传授绘画等技术，但不能单独证明画馆当年设立或迁入具体过程。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18982,7 +19215,16 @@
         "E095",
         "E113"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_LAW",
+          "passageId": "AUD26-121",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究书目注，直接证明研究所据刻本年份及译者，不证总理衙门支持、刊印地点。"
+        }
+      ],
       "personNames": [
         "丁韪良"
       ],
@@ -19289,7 +19531,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_GIRLS",
+          "passageId": "AUD26-120",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究短引，支持创办者及年份。网页未署作者，发布者陶桃不是作者。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -21679,7 +21930,16 @@
         "originalText": "1853-05",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "SD2",
+          "passageId": "AUD26-114",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代地方志短引；前文明确1853年5月。原始网址失效，现用档案镜像。"
+        }
+      ],
       "notes": "地图标注张乐行活动地永城，会师地点不详。",
       "personNames": [
         "张乐行"
@@ -24244,6 +24504,186 @@
       "originalText": "改浔州为秀州，府城为秀京，国号“大成”，年号洪德。",
       "modernChinese": "改浔州为秀州，府城为秀京，国号“大成”，年号洪德。",
       "notes": "2026-12-02核对所列网页正文；支持浔州建立大成政权及国号；原页面公历与清历年份自相矛盾，不支持任何建号日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-107": {
+      "id": "AUD26-107",
+      "sourceId": "AUD_TIANRI",
+      "locator": "刊印题记；网页第112行",
+      "originalText": "太平天囯壬戌十二年欽遵 㫖准刷印銅板頒行",
+      "modernChinese": "太平天国壬戌十二年（1862年），遵照旨意准予用铜版印刷颁行。",
+      "notes": "题记保留网页异体字及空格；支持铜版刊印年份，不证其他官书均为木刻。",
+      "kind": "excerpt"
+    },
+    "AUD26-108": {
+      "id": "AUD26-108",
+      "sourceId": "AUD_WENCHAO",
+      "locator": "天历诏；网页第498行",
+      "originalText": "七月二十七日是东王升天节",
+      "modernChinese": "七月二十七日为东王升天节。",
+      "notes": "同段诏末署太平天国己未九年十月初七日；证明节日规定，不证明项目所列1859年7月为设立日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-109": {
+      "id": "AUD26-109",
+      "sourceId": "C_SHENGPING",
+      "locator": "清宫内廷的庞大演戏机构昇平署；五月二十四日堂交，网页第67行",
+      "originalText": "传精忠庙会首，并三庆班、四喜班、双奎班掌班程椿、袁双喜、张发祥",
+      "modernChinese": "传召精忠庙会首及三庆、四喜、双奎三个戏班的负责人程椿、袁双喜、张发祥。",
+      "notes": "清代档案经王芷章转录；原档仅署月日，作者据昇平署档案考定为咸丰十年。",
+      "kind": "excerpt"
+    },
+    "AUD26-110": {
+      "id": "AUD26-110",
+      "sourceId": "C_SHENGPING",
+      "locator": "昇平署曾挑选外边艺人进宫当差；网页第86行",
+      "originalText": "十一年（1861）上，又选了艺人二十名。",
+      "modernChinese": "十一年（1861）上，又选了艺人二十名。",
+      "notes": "现代研究短引；支持清宫再选二十人。",
+      "kind": "excerpt"
+    },
+    "AUD26-111": {
+      "id": "AUD26-111",
+      "sourceId": "C_SHENGPING",
+      "locator": "昇平署曾挑选外边艺人进宫当差；网页第86行",
+      "originalText": "直到同治二年（1863）始将他们一并裁退。",
+      "modernChinese": "直到同治二年（1863）始将他们一并裁退。",
+      "notes": "现代研究短引；支持1863年裁退。",
+      "kind": "excerpt"
+    },
+    "AUD26-112": {
+      "id": "AUD26-112",
+      "sourceId": "AUD_HK_SERIAL",
+      "locator": "创刊号〈题词〉转录；网页1634—1636行",
+      "originalText": "创论通遐迩，宏词贯古今。",
+      "modernChinese": "创立言论沟通远近，以宏阔文辞贯通古今。",
+      "notes": "1853年创刊号题词，经邱逸转引；不证明公历8月，未校原刊。",
+      "kind": "excerpt"
+    },
+    "AUD26-113": {
+      "id": "AUD26-113",
+      "sourceId": "AUD_HK_SERIAL",
+      "locator": "末号〈遐迩贯珍告止序〉转录；网页1646—1649行",
+      "originalText": "然究其告止之由，非因刊刷乏资",
+      "modernChinese": "然而追究停刊的缘由，并非因为缺乏印刷资金。",
+      "notes": "原刊告止序经现代文章转引；证实停刊声明，不单独证明1856年5月。",
+      "kind": "excerpt"
+    },
+    "AUD26-114": {
+      "id": "AUD26-114",
+      "sourceId": "SD2",
+      "locator": "镇压捻军；网页第17行",
+      "originalText": "捻党首领 张乐行等组织起义，响应北伐军",
+      "modernChinese": "捻党首领张乐行等组织起义，响应北伐军。",
+      "notes": "现代地方志短引；前文明确1853年5月。原始网址失效，现用档案镜像。",
+      "kind": "excerpt"
+    },
+    "AUD26-115": {
+      "id": "AUD26-115",
+      "sourceId": "SD2",
+      "locator": "镇压捻军；网页第17行",
+      "originalText": "捻军赵浩然部在山东菏泽的关李家庄， 第二次与僧格林沁部大战",
+      "modernChinese": "捻军赵浩然部在山东菏泽关李家庄第二次与僧格林沁部交战。",
+      "notes": "前文明确1861年2月20日；现代地方志短引。",
+      "kind": "excerpt"
+    },
+    "AUD26-116": {
+      "id": "AUD26-116",
+      "sourceId": "R2S_DAI",
+      "locator": "戴潮春事件；网页第26行",
+      "originalText": "1863年8月，新任臺灣道丁曰健率援軍由滬尾",
+      "modernChinese": "1863年8月，新任台湾道丁曰健率援军从沪尾登陆。",
+      "notes": "现代研究短引；紧接下文记进驻竹堑，非清代原件。",
+      "kind": "excerpt"
+    },
+    "AUD26-117": {
+      "id": "AUD26-117",
+      "sourceId": "AUD_AQ",
+      "locator": "安庆概况；网页第10行",
+      "originalText": "清咸丰十一年（1861）曾国藩创办的安庆内军械所",
+      "modernChinese": "清咸丰十一年（1861）曾国藩创办的安庆内军械所",
+      "notes": "现代政府资料；与中国机械工程数字博物馆记1862年存在差异，仍需查原始档案。",
+      "kind": "excerpt"
+    },
+    "AUD26-118": {
+      "id": "AUD26-118",
+      "sourceId": "AUD_MATH",
+      "locator": "19世纪中日接受西方数学的过程；网页第25行",
+      "originalText": "1859年，中国数学家李善兰(1811～1882)和苏格兰传教士伟烈亚力(Alexander Wyle，1815～1889)翻译了",
+      "modernChinese": "1859年，中国数学家李善兰和苏格兰传教士伟烈亚力合作翻译。",
+      "notes": "现代研究短引，紧接下文明确《代数学》《代微积拾级》；只证明翻译年份，刊印版本待核。",
+      "kind": "excerpt"
+    },
+    "AUD26-119": {
+      "id": "AUD26-119",
+      "sourceId": "AUD_TUSHAN",
+      "locator": "徐家汇源寻源之旅：解读土山湾；网页第46行",
+      "originalText": "1864年土山湾孤儿院成立",
+      "modernChinese": "1864年土山湾孤儿院成立",
+      "notes": "现代政府资料；同句记传授绘画等技术，但不能单独证明画馆当年设立或迁入具体过程。",
+      "kind": "excerpt"
+    },
+    "AUD26-120": {
+      "id": "AUD26-120",
+      "sourceId": "R2S_GIRLS",
+      "locator": "论中国教会女子高等教育的早期发展；网页第5行第一节",
+      "originalText": "公理会建立的贝满女子中学（该校始创于1864年",
+      "modernChinese": "公理会建立的贝满女子中学（该校始创于1864年",
+      "notes": "现代研究短引，支持创办者及年份。网页未署作者，发布者陶桃不是作者。",
+      "kind": "excerpt"
+    },
+    "AUD26-121": {
+      "id": "AUD26-121",
+      "sourceId": "R2S_LAW",
+      "locator": "王宏斌《“政体”“国体”词义之嬗变与近代社会思潮之变迁》；注②，网页第147行",
+      "originalText": "[美]惠顿著、丁韪良译:《万国公法》卷1,清同治甲子年(1864)刻本",
+      "modernChinese": "美国惠顿著、丁韪良译：《万国公法》卷一，清同治甲子年（1864）刻本。",
+      "notes": "现代研究书目注，直接证明研究所据刻本年份及译者，不证总理衙门支持、刊印地点。",
+      "kind": "excerpt"
+    },
+    "AUD26-122": {
+      "id": "AUD26-122",
+      "sourceId": "TAIPING_WAR",
+      "locator": "李秀成自述附录；网页第168行",
+      "originalText": "陈玉成自宿松之败，仍回太湖与我会议",
+      "modernChinese": "陈玉成在宿松受挫后，仍回到太湖与我商议。",
+      "notes": "自述紧接三河之战，支持太湖战事背景；不证公历12月精确日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-123": {
+      "id": "AUD26-123",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；网页第190行",
+      "originalText": "徒以陳玉成往來江北，句結捻匪，擾廬州、浦口、三河等處，迭挫我師。",
+      "modernChinese": "陈玉成往来江北，与捻军联合，在庐州、浦口、三河等地活动，多次挫败清军。",
+      "notes": "清方史书概述；仅证明庐州一带合作及清军受挫，不证1859年3月某次具体战斗。",
+      "kind": "excerpt"
+    },
+    "AUD26-124": {
+      "id": "AUD26-124",
+      "sourceId": "Q",
+      "locator": "咸丰十年十一月甲寅；网页第335行",
+      "originalText": "官文、胡林翼奏陳玉成圖犯懷、桐，多隆阿會合李續宜迎剿，大敗之",
+      "modernChinese": "官文、胡林翼上奏，陈玉成计划进攻怀宁、桐城，多隆阿联合李续宜迎击并使其大败。",
+      "notes": "奏报支持陈玉成在安庆附近受挫；未直接证明解围计划和公历12月确切日。",
+      "kind": "excerpt"
+    },
+    "AUD26-125": {
+      "id": "AUD26-125",
+      "sourceId": "Q",
+      "locator": "咸丰六年十一月辛未；网页第259行",
+      "originalText": "英人在廣東以查船構釁，放砲攻城。",
+      "modernChinese": "英方在广东因查船争端引发冲突，炮击城池。",
+      "notes": "清方记述；证明查船争端引发军事冲突，不证明精确发生日。",
+      "kind": "excerpt"
+    },
+    "AUD26-126": {
+      "id": "AUD26-126",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；网页第181行",
+      "originalText": "江北大營遂失陷。",
+      "modernChinese": "江北大营于是失陷。",
+      "notes": "前文记陈玉成攻浦口；与已有原文相互印证。",
       "kind": "excerpt"
     }
   },
@@ -27002,6 +27442,102 @@
           "order": 0,
           "sourceIds": [
             "AUD_YANTIAN"
+          ]
+        }
+      }
+    },
+    "source:AUD_TIANRI": {
+      "id": "source:AUD_TIANRI",
+      "title": "《太平天日》",
+      "author": "洪秀全；太平天国（网页署名）",
+      "category": "历史文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_TIANRI"
+          ]
+        }
+      }
+    },
+    "source:AUD_WENCHAO": {
+      "id": "source:AUD_WENCHAO",
+      "title": "《太平天国文钞》·天历诏",
+      "author": "洪秀全（诏文）",
+      "category": "诏书",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_WENCHAO"
+          ]
+        }
+      }
+    },
+    "source:AUD_HK_SERIAL": {
+      "id": "source:AUD_HK_SERIAL",
+      "title": "《遐迩贯珍》── 香港第一份中文月刊",
+      "author": "邱逸",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_HK_SERIAL"
+          ]
+        }
+      }
+    },
+    "source:AUD_AQ": {
+      "id": "source:AUD_AQ",
+      "title": "安庆概况",
+      "author": "安庆市投资促进局",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_AQ"
+          ]
+        }
+      }
+    },
+    "source:AUD_MATH": {
+      "id": "source:AUD_MATH",
+      "title": "明治维新至二战前后中日数学人才培养比较",
+      "author": "丘成桐",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_MATH"
+          ]
+        }
+      }
+    },
+    "source:AUD_TUSHAN": {
+      "id": "source:AUD_TUSHAN",
+      "title": "循着书香，来一场徐家汇源寻源之旅",
+      "author": "上海市文化和旅游局网站（未核个人署名）",
+      "category": "研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_TUSHAN"
           ]
         }
       }
