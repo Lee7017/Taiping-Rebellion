@@ -56,7 +56,7 @@ def main():
                 key=norm(text)
                 if not key or key in existing:continue
                 pid=sid+'-web-'+hashlib.sha256(key.encode()).hexdigest()[:20];existing.add(key)
-                pout[pid]={'id':pid,'sourceId':sid,'locator':f'网页正文候选段落 {i}（待校对）','originalText':text,'modernChinese':None,'verification':'pending','notes':'自动提取自来源 URL；可能含网页说明、校注或转录错误，须人工核对原文、权利与段落定位后再引用。','kind':'imported'};n+=1
+                pout[pid]={'id':pid,'sourceId':sid,'locator':f'网页正文候选段落 {i}（待校对）','originalText':text,'modernChinese':None,'notes':'自动提取自来源 URL；可能含网页说明、校注或转录错误，须人工核对原文、权利与段落定位后再引用。','kind':'imported'};n+=1
             if n:sout[sid]=s
             report.append({'id':sid,'paragraphs':len(texts),'new':n,'status':'pending_review'})
         except Exception as e:report.append({'id':sid,'status':'failed','reason':str(e)});print('失败',sid,e,flush=True)

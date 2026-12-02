@@ -36,7 +36,7 @@ jobs:
         run: |
           mkdir -p _site
           git archive HEAD | tar -x -C _site
-          rm -rf _site/.github _site/taiping-atlas-v3.11-20261202.zip _site/test_ui.py
+          rm -rf _site/.github _site/test_ui.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

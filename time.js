@@ -27,6 +27,5 @@ function state(t,m){let w=windowOf(t);if(!w||m<w.startMonth||m>w.endMonth)return
 function monthOrdinal(m){let [y,n]=m.split('-').map(Number);return y*12+n;}
 function progress(t,m){let w=windowOf(t);return w?Math.max(0,Math.min(1,(monthOrdinal(m)-monthOrdinal(w.startMonth)+1)/(monthOrdinal(w.endMonth)-monthOrdinal(w.startMonth)+1))):0;}
 function visual(t){if(t.certainty!=='certain')return 'estimated';if(t.type==='duration')return 'duration';if(t.type==='instant'&&t.start&&['day','month','monthPart'].includes(t.start.precision))return 'exact';return 'uncertain';}
-function migrate(v){if(v.schemaVersion===1){for(let e of v.events){let d=e.date.split('-').map(Number);e.time={originalText:e.date,calendar:'gregorian',type:'instant',certainty:'certain',start:{year:d[0],precision:d.length===3?'day':d.length===2?'month':'year',...(d.length>1?{month:d[1]}:{}),...(d.length>2?{day:d[2]}:{})},end:null,conversionBasis:''};delete e.date;delete e.datePrecision;}v.schemaVersion=2;}return v;}
-const api={precisions,types,calendars,certainties,bounds,validateTime,windowOf,label,state,progress,visual,migrate,pointLabel};if(typeof module!=='undefined')module.exports=api;else root.AtlasTime=api;
+const api={precisions,types,calendars,certainties,bounds,validateTime,windowOf,label,state,progress,visual,pointLabel};if(typeof module!=='undefined')module.exports=api;else root.AtlasTime=api;
 })(typeof window!=='undefined'?window:globalThis);

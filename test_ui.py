@@ -1,4 +1,4 @@
-"""Browser regression checks for the v3.12 event reader."""
+"""Browser regression checks for the current atlas."""
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import json, os, shutil
@@ -90,33 +90,33 @@ with sync_playwright() as p:
     assert '清方史书带有贬义' not in popup.inner_text()
     page.screenshot(path=str(out/'04-jintian-translation.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
-    # Verify migration of an existing user's unedited v3.11 event, without replacing unrelated local edits.
-    page.evaluate("""() => {
-      const d=JSON.parse(JSON.stringify(ATLAS_DATA)), e=d.events.find(e=>e.id==='E004');
-      e.event='杨秀清、萧朝贵、冯云山、韦昌辉、石达开等受封，初步确定权力层级。';
-      e.sources=e.sources.filter(x=>x!=='TY_YONGAN_EDICT');e.citations=[];e.researchStatus='pending';
-      delete d.sources.TY_YONGAN_EDICT;delete d.passages['TY_YONGAN_EDICT-p001'];
-      d.events.find(e=>e.id==='E002').notes='本地用户编辑测试';
-      d.events.find(e=>e.id==='E002').subcategory='旧版二级类型';
-      d.passages['Q401-p001'].modernChinese="洪秀全等占据桂平金田；撰史者认为其势力是清方所称各路反抗力量中最强悍的。";
-      d.passages['Q401-p001'].notes="清方史书带有贬义，节选不能证明1851年1月11日的具体日期。";
-      d.passages['Q-p002'].modernChinese='本地自定义译文';
-      localStorage.setItem('shanhe-atlas-v31',JSON.stringify(d));
+    # Current-format database: validate, persist, reload and round-trip imports.
+    assert page.evaluate("validate(data) && data.schemaVersion===3")
+    assert page.evaluate("JSON.stringify(data.events)===JSON.stringify(ATLAS_DATA.events)")
+    assert page.evaluate("""() => {
+      const d=clone(data);d.schemaVersion=2;
+      try{validate(d);return false}catch(e){return true}
     }""")
+    assert page.evaluate("""() => {
+      const d=clone(data);d.unrecognizedField={};
+      try{validate(d);return false}catch(e){return true}
+    }""")
+    assert page.evaluate("""() => {
+      const d=clone(data);Object.values(d.places)[0].unrecognizedField=1;
+      try{validate(d);return false}catch(e){return true}
+    }""")
+    page.evaluate("getEvent('E002').notes='当前格式本地编辑测试';save()")
     page.reload(wait_until='load')
-    page.evaluate("setPlaying(false);focus('E004',true)")
-    assert '受东王节制' in page.locator('#detail').inner_text()
-    assert page.evaluate("getEvent('E002').notes")=='本地用户编辑测试'
-    assert page.evaluate("data.events.every(e=>!('subcategory' in e))")
-    page.evaluate("focus('E001',true)")
-    page.locator('#detail .scene [data-sl-field="event"]').click()
-    assert popup.is_visible()
-    assert '狡猾凶悍，在各路叛军中居首' in popup.inner_text()
-    assert '清方史书带有贬义' not in popup.inner_text()
-    assert page.evaluate("data.passages['Q-p002'].modernChinese")=='本地自定义译文'
-    assert page.evaluate("data.events.every(e=>!('researchStatus' in e)&&!('verification' in e)&&!('review' in e.mainline)&&e.mainline.relation!=='pending'&&e.citations.every(c=>!('verification' in c)))")
-    assert page.evaluate("Object.values(data.passages).every(p=>!('verification' in p))")
-    popup.locator('[data-sl-citation-close]').click()
+    page.evaluate("setPlaying(false)")
+    assert page.evaluate("getEvent('E002').notes")=='当前格式本地编辑测试'
+    assert page.evaluate("validate(data)")
+    page.evaluate("openLibrary()")
+    page.once('dialog',lambda d:d.accept())
+    page.locator('#file').set_input_files(str(root/'events.json'))
+    page.wait_for_function("getEvent('E002').notes===ATLAS_DATA.events.find(e=>e.id==='E002').notes")
+    assert page.evaluate("JSON.stringify(data.events)===JSON.stringify(ATLAS_DATA.events)")
+    assert page.evaluate("validate(data)")
+    page.evaluate("document.getElementById('library').close()")
     page.evaluate("changeMode('all');openLibrary()")
     page.locator('#libMain').select_option('included')
     assert '待人工审核' not in page.locator('#libResults').inner_text()
@@ -298,5 +298,5 @@ with sync_playwright() as p:
                      Math.abs(c.top-l.top)<1 && Math.abs(p.right-c.right-8)<1;
             }"""), width
     assert not errors, errors
-    print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
+    print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、当前格式导入、本地保存全部通过。')
     browser.close()
