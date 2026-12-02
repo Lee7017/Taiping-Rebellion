@@ -1,0 +1,60 @@
+"""Browser regression checks for the v3.12 event reader."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json, os, shutil
+root = Path(__file__).resolve().parent
+out = root / 'ui-screenshots'
+out.mkdir(exist_ok=True)
+with sync_playwright() as p:
+    chrome = shutil.which('google-chrome') or shutil.which('chromium')
+    browser = p.chromium.launch(executable_path=chrome, headless=True, args=['--no-sandbox']) if chrome else p.chromium.launch(headless=True)
+    page = browser.new_page(viewport={'width':1440,'height':1000}, device_scale_factor=1)
+    errors=[]
+    page.on('pageerror',lambda e:errors.append(str(e)))
+    page.goto((root/'index.html').as_uri(),wait_until='load')
+    page.evaluate("setPlaying(false)")
+    page.evaluate("focus('E004',true)")
+    assert page.locator('#detail .detail-title').inner_text()=='永安建制'
+    fold=page.locator('#detail .sl-event-fold')
+    assert fold.count()==1 and fold.get_attribute('open') is None
+    assert '主线审核与关联理由' not in page.locator('#detail').inner_text()
+    assert '待人工审核' not in page.locator('#detail').inner_text()
+    assert '史料与校勘' not in page.locator('#detail').inner_text()
+    assert '受东王节制' in page.locator('#detail').inner_text()
+    page.screenshot(path=str(out/'01-event-collapsed.png'),full_page=True,animations='disabled')
+    fold.locator('summary').first.click()
+    assert fold.get_attribute('open') is not None
+    assert '俱受東王節制' in fold.inner_text()
+    assert '洪秀全' in fold.inner_text()
+    assert '7912976' in fold.inner_text()
+    assert '原文定位' not in fold.inner_text()
+    fold.scroll_into_view_if_needed()
+    page.screenshot(path=str(out/'02-source-expanded.png'),full_page=True,animations='disabled')
+    page.evaluate("focus('E002',true)")
+    assert '原文尚未收录' in page.locator('#detail').inner_text()
+    assert '待考据' not in page.locator('#detail').inner_text()
+    page.evaluate("changeMode('all'); focus(ATLAS_DATA.events.find(e=>e.time.type==='instant'&&e.time.start.precision==='year').id,true)")
+    assert '月份未定' in page.locator('#eventList').inner_text()
+    assert '历史背景 · 时间不详' not in page.locator('#eventList').inner_text()
+    for selector in ['.event-row.month-undetermined','.bubble.month-undetermined','.pin.month-undetermined']:
+        el=page.locator(selector).first
+        assert el.count(), selector
+        style=el.evaluate("(e)=>({background:getComputedStyle(e).backgroundColor,opacity:getComputedStyle(e).opacity})")
+        assert ('0.5' in style['background'] or '50%' in style['background']) and style['opacity']=='1', (selector,style)
+    page.screenshot(path=str(out/'03-month-undetermined.png'),full_page=True,animations='disabled')
+    # Verify migration of an existing user's unedited v3.11 event, without replacing unrelated local edits.
+    page.evaluate("""() => {
+      const d=JSON.parse(JSON.stringify(ATLAS_DATA)), e=d.events.find(e=>e.id==='E004');
+      e.event='杨秀清、萧朝贵、冯云山、韦昌辉、石达开等受封，初步确定权力层级。';
+      e.sources=e.sources.filter(x=>x!=='TY_YONGAN_EDICT');e.citations=[];e.researchStatus='pending';
+      delete d.sources.TY_YONGAN_EDICT;delete d.passages['TY_YONGAN_EDICT-p001'];
+      d.events.find(e=>e.id==='E002').notes='本地用户编辑测试';
+      localStorage.setItem('shanhe-atlas-v31',JSON.stringify(d));
+    }""")
+    page.reload(wait_until='load')
+    page.evaluate("setPlaying(false);focus('E004',true)")
+    assert '受东王节制' in page.locator('#detail').inner_text()
+    assert page.evaluate("getEvent('E002').notes")=='本地用户编辑测试'
+    assert not errors, errors
+    print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
+    browser.close()

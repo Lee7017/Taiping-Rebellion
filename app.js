@@ -2,10 +2,23 @@
 const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x));
 const T=window.AtlasTime, S=window.AtlasSources, original=S.migrate(T.migrate(clone(window.ATLAS_DATA))), storeKey='shanhe-atlas-v31';
 let data=clone(original), storageOK=true;
+function mergeV312Sources(v){
+ const e=v.events.find(x=>x.id==='E004'),o=original.events.find(x=>x.id==='E004'),sid='TY_YONGAN_EDICT',pid=sid+'-p001';
+ if(!e||!o||!original.sources[sid]||!original.passages[pid])return;
+ if(!['title','before','after','placeId','threadId','time'].every(k=>JSON.stringify(e[k])===JSON.stringify(o[k])))return;
+ if(e.event!=='杨秀清、萧朝贵、冯云山、韦昌辉、石达开等受封，初步确定权力层级。'&&e.event!==o.event)return;
+ if(v.sources[sid]&&JSON.stringify(v.sources[sid])!==JSON.stringify(original.sources[sid]))return;
+ if(v.passages[pid]&&JSON.stringify(v.passages[pid])!==JSON.stringify(original.passages[pid]))return;
+ v.sources[sid]??=clone(original.sources[sid]);v.passages[pid]??=clone(original.passages[pid]);
+ if(!e.sources.includes(sid))e.sources.push(sid);
+ if(!e.citations.some(c=>c.passageId===pid))e.citations.push(clone(o.citations.find(c=>c.passageId===pid)));
+ e.event=o.event;if(e.researchStatus==='pending')e.researchStatus='partial';
+}
+
 const months=[];for(let y=1851;y<=1864;y++)for(let m=1;m<=12;m++){if(y===1864&&m>11)break;months.push(`${y}-${String(m).padStart(2,'0')}`)}
 function categoryOf(e){return original.categories?.[e.category]?e.category:'unknown'}
 function normalizeTaxonomy(v){v.categorySchemaVersion=1;v.categories=clone(original.categories);v.mainlineStorylines={...clone(original.mainlineStorylines),...(v.mainlineStorylines||{})};for(const e of v.events){const o=original.events.find(x=>x.id===e.id);const same=o&&['title','before','event','after','threadId'].every(k=>e[k]===o[k]);if(!v.categories[e.category])e.category=same?o.category:'unknown';if(typeof e.subcategory!=='string')e.subcategory=same?o.subcategory:'';if(!Array.isArray(e.mainline.storylines))e.mainline.storylines=same?clone(o.mainline.storylines||[]):[];e.mainline.storylines=[...new Set(e.mainline.storylines.filter(k=>Object.hasOwn(v.mainlineStorylines,k)))];e.tags=(['direct','context'].includes(e.mainline.relation)?['主线']:[]).concat(e.personNames?.length?['人物志']:[])}return v}
-try{let v=localStorage.getItem(storeKey)||localStorage.getItem('shanhe-atlas-v3')||localStorage.getItem('shanhe-atlas-v2')||localStorage.getItem('shanhe-atlas-v1'); if(v){let parsed=S.migrate(T.migrate(JSON.parse(v)),original);migratePeople(parsed);migrateMainline(parsed);normalizeTaxonomy(parsed);validate(parsed);data=parsed}}catch(e){storageOK=false}
+try{let v=localStorage.getItem(storeKey)||localStorage.getItem('shanhe-atlas-v3')||localStorage.getItem('shanhe-atlas-v2')||localStorage.getItem('shanhe-atlas-v1'); if(v){let parsed=S.migrate(T.migrate(JSON.parse(v)),original);migratePeople(parsed);migrateMainline(parsed);normalizeTaxonomy(parsed);mergeV312Sources(parsed);validate(parsed);data=parsed}}catch(e){storageOK=false}
 let index=0,playing=true,timer=null,selected=null,yearSelected=false,showLabels=true,showChain=true,filters=new Set(),editing=null;
 let viewMode="all",personFilter="",mainFaction="",mainStory="";
 let offsetX=0,offsetY=0,scale=1,drag=null;
