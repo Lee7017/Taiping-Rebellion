@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x));
-const T=window.AtlasTime, S=window.AtlasSources, original=clone(window.ATLAS_DATA), storeKey='shanhe-atlas-schema6';
+const T=window.AtlasTime, S=window.AtlasSources, original=clone(window.ATLAS_DATA), storeKey='shanhe-atlas-schema7';
 let data=clone(original), storageOK=true;
 const months=[];for(let y=1851;y<=1864;y++)for(let m=1;m<=12;m++){if(y===1864&&m>11)break;months.push(`${y}-${String(m).padStart(2,'0')}`)}
 function categoryOf(e){return e.categoryId}
@@ -8,7 +8,7 @@ const peopleOf=e=>(e?.participants||[]).map(p=>data.persons[p.personId].name), f
 const roleOf=(e,name)=>e.participants.find(p=>data.persons[p.personId].name===name)?.role||'';
 function resolveNames(value,table,prefix){return [...new Set(value.split(/[、,，;；\n]+/).map(n=>n.trim()).filter(Boolean))].map(name=>{let p=Object.values(table).find(x=>x.name===name);if(!p){let id;do{id=idGen(prefix)}while(Object.hasOwn(table,id));p={id,name};table[id]=p}return p.id})}
 function participantsFrom(value,previous){return resolveNames(value,data.persons,'person-').map(personId=>{const role=previous?.participants.find(p=>p.personId===personId)?.role;return {personId,...(role?{role}:{})}})}
-try{const saved=localStorage.getItem(storeKey);if(saved){const parsed=JSON.parse(saved);validate(parsed);data=parsed}}catch(e){storageOK=false}
+try{const saved=localStorage.getItem(storeKey),legacy=saved===null?localStorage.getItem('shanhe-atlas-schema6'):null;if(saved!==null||legacy!==null){const parsed=saved!==null?JSON.parse(saved):S.migrateV6(JSON.parse(legacy));validate(parsed);data=parsed;if(legacy!==null)localStorage.setItem(storeKey,JSON.stringify(parsed))}}catch(e){storageOK=false}
 let index=0,playing=true,timer=null,selected=null,yearSelected=false,showLabels=true,showChain=true,showUndetermined=true,filters=new Set(),editing=null;
 let viewMode="all",personFilter="",mainFaction="",mainStory="";
 let offsetX=0,offsetY=0,scale=1,drag=null;
@@ -247,7 +247,7 @@ function validate(v){
  const strings=x=>Array.isArray(x)&&x.every(n=>typeof n==='string'&&n.trim());
  const refs=(ids,table)=>strings(ids)&&new Set(ids).size===ids.length&&ids.every(id=>Object.hasOwn(table,id));
  const tables=['places','categories','storylines','persons','factions','documents','passages'];
- if(!record(v,['schemaVersion','period','events',...tables])||v.schemaVersion!==6||!Array.isArray(v.events)||!tables.every(k=>dictionary(v[k])))throw Error('仅支持当前数据格式');
+ if(!record(v,['schemaVersion','period','events',...tables])||v.schemaVersion!==7||!Array.isArray(v.events)||!tables.every(k=>dictionary(v[k])))throw Error('仅支持当前数据格式');
  if(!record(v.period,['start','end'])||v.period.start!==original.period.start||v.period.end!==original.period.end)throw Error('时间轴范围不一致');
  for(const k of ['places','categories','storylines'])if(!Object.keys(v[k]).length)throw Error('地点、分类和脉络不能为空');
  for(const k of ['persons','factions']){const names=new Set();for(const [id,p] of Object.entries(v[k])){if(!record(p,['id','name'])||p.id!==id||typeof p.name!=='string'||!p.name.trim()||names.has(p.name))throw Error('人物或势力格式错误：'+id);names.add(p.name)}}

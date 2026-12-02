@@ -4,10 +4,10 @@ from pathlib import Path
 root=Path(__file__).resolve().parent
 obj=json.loads((root/'events.json').read_text(encoding='utf-8'))
 expected={'schemaVersion','period','events','places','categories','storylines','persons','factions','documents','passages'}
-assert set(obj)==expected and obj['schemaVersion']==6 and isinstance(obj['events'],list), '仅支持当前数据格式'
+assert set(obj)==expected and obj['schemaVersion']==7 and isinstance(obj['events'],list), '仅支持当前数据格式'
 for p in obj['passages'].values():
-    assert set(p)=={'id','documentId','chapter','locator','url','originalText','modernChinese','notes'}
-    assert p['documentId'] in obj['documents'] and p['originalText'].strip()
+    assert set(p)=={'id','documentId','locator','url','originalText','modernChinese','notes'}
+    assert p['documentId'] in obj['documents'] and p['originalText'].strip() and p['locator'].strip()
 for e in obj['events']:
     for r in e['references']:
         assert set(r)<={'passageId','supports','claim','personIds'}

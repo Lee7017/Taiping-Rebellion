@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 6,
+  "schemaVersion": 7,
   "period": {
     "start": "1851-01",
     "end": "1864-11"
@@ -18359,8 +18359,7 @@
     "Q-p001": {
       "id": "Q-p001",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰五年 · 检索句“攻克連鎮”",
+      "locator": "卷20 · 文宗本纪 · 咸丰五年 · 检索句“攻克連鎮”",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "乙酉，僧格林沁奏攻克連鎮，首逆林鳳祥就擒。",
       "modernChinese": "乙酉日，僧格林沁上奏，攻克连镇，叛军首领林凤祥被俘。",
@@ -18369,8 +18368,7 @@
     "Q-p002": {
       "id": "Q-p002",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰五年 · 检索句“攻克馮官屯”",
+      "locator": "卷20 · 文宗本纪 · 咸丰五年 · 检索句“攻克馮官屯”",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "庚戌，僧格林沁等奏攻克馮官屯賊巢，擒獲首逆李開芳，餘匪盡殲。",
       "modernChinese": "庚戌日，僧格林沁等上奏，攻克冯官屯叛军据点，俘获叛军首领李开芳，余部全部被歼灭。",
@@ -18379,8 +18377,7 @@
     "Q2-p001": {
       "id": "Q2-p001",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "篇首 · 穆宗出生",
+      "locator": "卷21 · 穆宗本纪一 · 篇首 · 穆宗出生",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "咸豐六年三月二十三日，生於儲秀宮。",
       "modernChinese": "咸丰六年农历三月二十三日，载淳出生于储秀宫。",
@@ -18389,8 +18386,7 @@
     "Q2-p002": {
       "id": "Q2-p002",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰十一年七月 · 文宗崩",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰十一年七月 · 文宗崩",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "癸卯，文宗崩，召陳孚恩、文煜赴行在。",
       "modernChinese": "癸卯日，咸丰帝去世，召陈孚恩、文煜到皇帝驻跸处。",
@@ -18399,8 +18395,7 @@
     "Q475-p001": {
       "id": "Q475-p001",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传 · 定都金陵",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传 · 定都金陵",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "初，秀全定都金陵，一切文武之制，悉由偽東王楊秀清手定。",
       "modernChinese": "起初洪秀全定都金陵，一切文武制度，都由伪东王杨秀清亲自制定。",
@@ -18409,8 +18404,7 @@
     "Q404-p001": {
       "id": "Q404-p001",
       "documentId": "book-qing",
-      "chapter": "卷404 · 僧格林沁等",
-      "locator": "僧格林沁传 · 咸丰三年",
+      "locator": "卷404 · 僧格林沁等 · 僧格林沁传 · 咸丰三年",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7404",
       "originalText": "咸豐三年，粵匪林鳳祥、李開芳等北犯，命僧格林沁偕左都御史花沙納等專辦京師團防。",
       "modernChinese": "咸丰三年，太平军林凤祥、李开芳等人向北进犯，朝廷命僧格林沁与左都御史花沙纳等专办京师团防。",
@@ -18419,8 +18413,7 @@
     "Q388-p001": {
       "id": "Q388-p001",
       "documentId": "book-qing",
-      "chapter": "卷388 · 官文等",
-      "locator": "官文等传 · 北伐结束",
+      "locator": "卷388 · 官文等 · 官文等传 · 北伐结束",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7388",
       "originalText": "五年，僧格林沁連大破賊，賊首林鳳祥、李開芳先後就擒伏誅，畿輔肅清。",
       "modernChinese": "咸丰五年，僧格林沁接连大败叛军，叛军首领林凤祥、李开芳先后被俘处死，京畿一带平定。",
@@ -18429,8 +18422,7 @@
     "Q119-p001": {
       "id": "Q119-p001",
       "documentId": "book-qing",
-      "chapter": "卷119 · 职官志",
-      "locator": "职官志 · 总理各国事务衙门",
+      "locator": "卷119 · 职官志 · 职官志 · 总理各国事务衙门",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7119",
       "originalText": "其冬，設總理各國事務衙門，命恭親王奕訢領之。",
       "modernChinese": "该年冬天，设立总理各国事务衙门，命恭亲王奕訢负责。",
@@ -18439,8 +18431,7 @@
     "Q400-p001": {
       "id": "Q400-p001",
       "documentId": "book-qing",
-      "chapter": "卷400 · 列传",
-      "locator": "检索句“曾國籓破賊田家鎮”",
+      "locator": "卷400 · 列传 · 检索句“曾國籓破賊田家鎮”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7400",
       "originalText": "是年，曾國籓破賊田家鎮，進圍九江，桂珍通牒言戰狀，國籓以聞。",
       "modernChinese": "这一年，曾国藩在田家镇击败叛军，随后进围九江。桂珍发公文说明战况，曾国藩将此事上奏。",
@@ -18449,8 +18440,7 @@
     "Q417-p001": {
       "id": "Q417-p001",
       "documentId": "book-qing",
-      "chapter": "卷417 · 都兴阿等",
-      "locator": "都兴阿传 · 三河战后",
+      "locator": "卷417 · 都兴阿等 · 都兴阿传 · 三河战后",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7417",
       "originalText": "而李續賓戰歿三河，桐城、舒城再失，都興阿率軍退保宿松。",
       "modernChinese": "李续宾在三河阵亡，桐城、舒城再次失守，都兴阿率军退守宿松。",
@@ -18459,8 +18449,7 @@
     "Q429-p001": {
       "id": "Q429-p001",
       "documentId": "book-qing",
-      "chapter": "卷429 · 列传",
-      "locator": "检索句“進攻三河”",
+      "locator": "卷429 · 列传 · 检索句“進攻三河”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7429",
       "originalText": "十月，進攻三河，續賓戰沒，寬世斂餘眾守二日，彈丸俱盡，夜率親卒突圍，受重傷。",
       "modernChinese": "农历十月，清军进攻三河，李续宾阵亡。宽世收拢余部坚守两天，弹药耗尽，夜间率亲兵突围，身受重伤。",
@@ -18469,8 +18458,7 @@
     "Q408-p001": {
       "id": "Q408-p001",
       "documentId": "book-qing",
-      "chapter": "卷408 · 李续宾等",
-      "locator": "李续宾传 · 九江战后",
+      "locator": "卷408 · 李续宾等 · 李续宾传 · 九江战后",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7408",
       "originalText": "續賓既下九江，請假省親，抵湖北，陳玉成陷麻城、黃安，移兵擊走之。",
       "modernChinese": "李续宾攻下九江后请假探亲，抵达湖北时，陈玉成攻陷麻城、黄安，李续宾调兵将其击退。",
@@ -18479,8 +18467,7 @@
     "Q405-p001": {
       "id": "Q405-p001",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "胡林翼等传 · 安庆战略",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 胡林翼等传 · 安庆战略",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "國荃率諸軍圍安慶，與桐城軍相犄角。",
       "modernChinese": "曾国荃率领各军围困安庆，与桐城方面的清军相互策应。",
@@ -18489,8 +18476,7 @@
     "Q411-p001": {
       "id": "Q411-p001",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传 · 同治元年",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传 · 同治元年",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "同治元年，遂命鴻章召募淮勇七千人",
       "modernChinese": "同治元年，命李鸿章招募七千名淮勇。",
@@ -18499,8 +18485,7 @@
     "Q431-p001": {
       "id": "Q431-p001",
       "documentId": "book-qing",
-      "chapter": "卷431 · 列传",
-      "locator": "检索句“率淮軍八千赴上海”",
+      "locator": "卷431 · 列传 · 检索句“率淮軍八千赴上海”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7431",
       "originalText": "同治元年，李鴻章率淮軍八千赴上海，松林從",
       "modernChinese": "同治元年，李鸿章率八千淮军前往上海，松林随行。",
@@ -18509,8 +18494,7 @@
     "Q425-p001": {
       "id": "Q425-p001",
       "documentId": "book-qing",
-      "chapter": "卷425 · 列传",
-      "locator": "检索句“達開不得逞”",
+      "locator": "卷425 · 列传 · 检索句“達開不得逞”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7425",
       "originalText": "達開不得逞，徘徊於土司地，窮蹙就擒。",
       "modernChinese": "石达开未能达到目的，在土司辖地辗转，困窘之下被俘。",
@@ -18519,8 +18503,7 @@
     "Q491-p001": {
       "id": "Q491-p001",
       "documentId": "book-qing",
-      "chapter": "卷491 · 列传",
-      "locator": "检索句“武昌克復”",
+      "locator": "卷491 · 列传 · 检索句“武昌克復”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7491",
       "originalText": "咸豐四年秋，武昌克復，大吏以湖北缺員，請吏部揀發選人。",
       "modernChinese": "咸丰四年秋，清军收复武昌，地方大员因湖北官员缺额，请吏部选派人员。",
@@ -18529,8 +18512,7 @@
     "Q432-p001": {
       "id": "Q432-p001",
       "documentId": "book-qing",
-      "chapter": "卷432 · 列传",
-      "locator": "检索句“曾國荃圍安慶”",
+      "locator": "卷432 · 列传 · 检索句“曾國荃圍安慶”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7432",
       "originalText": "十年，曾國荃圍安慶，使湜總軍事。",
       "modernChinese": "咸丰十年，曾国荃围攻安庆，命湜总管军务。",
@@ -18539,8 +18521,7 @@
     "Q433-p001": {
       "id": "Q433-p001",
       "documentId": "book-qing",
-      "chapter": "卷433 · 列传",
-      "locator": "检索句“石達開犯湖南”",
+      "locator": "卷433 · 列传 · 检索句“石達開犯湖南”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7433",
       "originalText": "九年秋，石達開犯湖南，圍寶慶。",
       "modernChinese": "咸丰九年秋，石达开进军湖南，围攻宝庆。",
@@ -18549,8 +18530,7 @@
     "J51-p001": {
       "id": "J51-p001",
       "documentId": "book-jishi",
-      "chapter": "卷51",
-      "locator": "检索句“北王韋昌渾”",
+      "locator": "卷51 · 检索句“北王韋昌渾”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E4%BA%94%E5%8D%81%E4%B8%80",
       "originalText": "秋八月，太平天國北王韋昌渾以天王洪秀全命殺東王楊秀清，天王復殺昌輝，翼王石達開奔安慶。",
       "modernChinese": "秋季农历八月，北王韦昌辉奉天王洪秀全之命杀死东王杨秀清；洪秀全后来又杀韦昌辉，翼王石达开奔往安庆。",
@@ -18559,8 +18539,7 @@
     "J52-p001": {
       "id": "J52-p001",
       "documentId": "book-jishi",
-      "chapter": "卷52",
-      "locator": "咸丰五年秋八月",
+      "locator": "卷52 · 咸丰五年秋八月",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E4%BA%94%E5%8D%81%E4%BA%8C",
       "originalText": "五年，秋八月，捻首張樂行復據雉河集。",
       "modernChinese": "咸丰五年秋季农历八月，捻军首领张乐行再次占据雉河集。",
@@ -18569,7 +18548,6 @@
     "LAND_ORIG-p001": {
       "id": "LAND_ORIG-p001",
       "documentId": "LAND_ORIG",
-      "chapter": "正文",
       "locator": "分田条款 · 检索句“凡分田”",
       "url": "https://zh.wikisource.org/wiki/%E5%A4%A9%E6%9C%9D%E7%94%B0%E7%95%9D%E5%88%B6%E5%BA%A6",
       "originalText": "凡分田，照人口，不論男婦，算其家人口多寡，人多則分多，人寡則分寡，雜以九等",
@@ -18579,7 +18557,6 @@
     "ZIZHENG-p001": {
       "id": "ZIZHENG-p001",
       "documentId": "ZIZHENG",
-      "chapter": "正文",
       "locator": "开篇奏陈",
       "url": "https://zh.wikisource.org/wiki/%E8%B3%87%E6%94%BF%E6%96%B0%E7%AF%87",
       "originalText": "其要在於因時制宜，審勢而行而已。",
@@ -18589,7 +18566,6 @@
     "UK_TJ-p001": {
       "id": "UK_TJ-p001",
       "documentId": "UK_TJ",
-      "chapter": "正文",
       "locator": "第二款",
       "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%8B%B1%E5%A4%A9%E6%B4%A5%E6%A2%9D%E7%B4%84",
       "originalText": "大清皇帝、大英君主意存睦好不絕，約定照各大邦和好常規，亦可任意交派秉權大員，分詣大清、大英兩國京師。",
@@ -18599,7 +18575,6 @@
     "FR_TJ-p001": {
       "id": "FR_TJ-p001",
       "documentId": "FR_TJ",
-      "chapter": "正文",
       "locator": "批准换约条款",
       "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E6%B3%95%E5%A4%A9%E6%B4%A5%E6%A2%9D%E7%B4%84",
       "originalText": "自畫押用印之日起，約計限以一年，大清國大皇帝、大法國大皇帝彼此御覽，欽定批准，即在京師交互存照。",
@@ -18609,7 +18584,6 @@
     "US_TJ-p001": {
       "id": "US_TJ-p001",
       "documentId": "US_TJ",
-      "chapter": "正文",
       "locator": "最惠国条款 · 检索句“一体均沾”",
       "url": "https://zh.wikisource.org/zh-hans/%E4%B8%AD%E7%BE%8E%E5%A4%A9%E6%B4%A5%E6%A2%9D%E7%B4%84",
       "originalText": "亦当立准大合众国官民一体均沾。",
@@ -18619,7 +18593,6 @@
     "UK_BJ-p001": {
       "id": "UK_BJ-p001",
       "documentId": "UK_BJ",
-      "chapter": "正文",
       "locator": "第一款",
       "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E8%8B%B1%E5%8C%97%E4%BA%AC%E6%A2%9D%E7%B4%84",
       "originalText": "前於戊午年五月在天津所定原約，本為兩國敦睦之設",
@@ -18629,7 +18602,6 @@
     "RU_BJ-p001": {
       "id": "RU_BJ-p001",
       "documentId": "RU_BJ",
-      "chapter": "正文",
       "locator": "第一条",
       "url": "https://zh.wikisource.org/wiki/%E4%B8%AD%E4%BF%84%E5%8C%97%E4%BA%AC%E6%A2%9D%E7%B4%84",
       "originalText": "此後兩國東界定為由什勒喀、額爾古納兩河會處，即順黑龍江下流至該江、烏蘇里河會處。",
@@ -18639,8 +18611,7 @@
     "Q401-p001": {
       "id": "Q401-p001",
       "documentId": "book-qing",
-      "chapter": "卷401 · 列传",
-      "locator": "检索句“踞桂平金田”",
+      "locator": "卷401 · 列传 · 检索句“踞桂平金田”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7401",
       "originalText": "惟洪秀全等踞桂平金田，狡悍為諸賊冠。",
       "modernChinese": "唯独洪秀全等人占据桂平金田，狡猾凶悍，在各路叛军中居首。",
@@ -18649,8 +18620,7 @@
     "Q401-p002": {
       "id": "Q401-p002",
       "documentId": "book-qing",
-      "chapter": "卷401 · 列传",
-      "locator": "检索句“遂陷永安州”",
+      "locator": "卷401 · 列传 · 检索句“遂陷永安州”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7401",
       "originalText": "八月，賊冒雨竄逸，官軍失利於官村，遂陷永安州",
       "modernChinese": "农历八月，叛军冒雨逃脱，官军在官村失利，永安州随即陷落。",
@@ -18659,8 +18629,7 @@
     "Q393-p001": {
       "id": "Q393-p001",
       "documentId": "book-qing",
-      "chapter": "卷393 · 列传",
-      "locator": "检索句“永安突圍出犯桂林”",
+      "locator": "卷393 · 列传 · 检索句“永安突圍出犯桂林”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7393",
       "originalText": "尋金田賊洪秀全等永安突圍出犯桂林，命崇光回援",
       "modernChinese": "不久，金田起事的洪秀全等人从永安突围，进犯桂林，朝廷命崇光回援。",
@@ -18669,8 +18638,7 @@
     "Q370-p001": {
       "id": "Q370-p001",
       "documentId": "book-qing",
-      "chapter": "卷370 · 琦善等",
-      "locator": "琦善传 · 咸丰三年春",
+      "locator": "卷370 · 琦善等 · 琦善传 · 咸丰三年春",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7370",
       "originalText": "三年春，賊遂連陷安徽、江寧省城，分擾鎮江、揚州",
       "modernChinese": "咸丰三年春，叛军接连攻陷安徽、江宁的省城，并分兵袭扰镇江、扬州。",
@@ -18679,8 +18647,7 @@
     "Q154-p001": {
       "id": "Q154-p001",
       "documentId": "book-qing",
-      "chapter": "卷154 · 邦交志",
-      "locator": "邦交志 · 咸丰三年",
+      "locator": "卷154 · 邦交志 · 邦交志 · 咸丰三年",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7154",
       "originalText": "三年，洪秀全陷江寧，英以輪船駛至江寧，迎入城，與通款",
       "modernChinese": "咸丰三年，洪秀全攻陷江宁，英国派轮船驶往江宁，被迎入城中，与之交涉。",
@@ -18689,8 +18656,7 @@
     "Q428-p001": {
       "id": "Q428-p001",
       "documentId": "book-qing",
-      "chapter": "卷428 · 列传",
-      "locator": "检索句“甫至九江”",
+      "locator": "卷428 · 列传 · 检索句“甫至九江”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7428",
       "originalText": "三年，賊浮江東下，向榮率大軍由陸路追之",
       "modernChinese": "咸丰三年，叛军顺江东下，向荣率大军从陆路追赶。",
@@ -18699,8 +18665,7 @@
     "Q418-p001": {
       "id": "Q418-p001",
       "documentId": "book-qing",
-      "chapter": "卷418 · 列传",
-      "locator": "检索句“陳玉成走壽州”",
+      "locator": "卷418 · 列传 · 检索句“陳玉成走壽州”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7418",
       "originalText": "陳玉成走壽州投苗沛霖，執送勝保軍，誅之。",
       "modernChinese": "陈玉成前往寿州投奔苗沛霖，被拘捕后送到胜保军中，随后被处死。",
@@ -18709,8 +18674,7 @@
     "Q170-p001": {
       "id": "Q170-p001",
       "documentId": "book-qing",
-      "chapter": "卷170 · 封爵世表",
-      "locator": "封爵世表 · 同治三年",
+      "locator": "卷170 · 封爵世表 · 封爵世表 · 同治三年",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7170",
       "originalText": "同治三年六月，以金陵克復，封。",
       "modernChinese": "同治三年农历六月，因清军攻克金陵而获封。",
@@ -18719,8 +18683,7 @@
     "Q398-p001": {
       "id": "Q398-p001",
       "documentId": "book-qing",
-      "chapter": "卷398 · 列传",
-      "locator": "检索句“同治三年，杭州复”",
+      "locator": "卷398 · 列传 · 检索句“同治三年，杭州复”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7398",
       "originalText": "同治三年，杭州复，左宗棠奏瑞昌妾吳",
       "modernChinese": "同治三年，清军收复杭州，左宗棠就瑞昌之妾吴氏一事上奏。",
@@ -18729,8 +18692,7 @@
     "Q107-p001": {
       "id": "Q107-p001",
       "documentId": "book-qing",
-      "chapter": "卷107 · 选举志",
-      "locator": "检索句“京師同文館之設”",
+      "locator": "卷107 · 选举志 · 检索句“京師同文館之設”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7107",
       "originalText": "京師同文館之設，實為良法。",
       "modernChinese": "在京师设立同文馆，确实是个好办法。",
@@ -18739,8 +18701,7 @@
     "Q456-p001": {
       "id": "Q456-p001",
       "documentId": "book-qing",
-      "chapter": "卷456 · 列传",
-      "locator": "检索句“其据大理也”",
+      "locator": "卷456 · 列传 · 检索句“其据大理也”",
       "url": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7456",
       "originalText": "其据大理也，围埂回实助之。",
       "modernChinese": "杜文秀占据大理时，围埂的回民曾帮助他。",
@@ -18749,8 +18710,7 @@
     "Q435-p001": {
       "id": "Q435-p001",
       "documentId": "book-qing",
-      "chapter": "卷435 · 列传",
-      "locator": "检索句“進規常州”",
+      "locator": "卷435 · 列传 · 检索句“進規常州”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7435",
       "originalText": "進規常州，轟破南門，合諸軍掘壕築牆以敗之。",
       "modernChinese": "随后进攻常州，攻破南门，并与各军合力挖壕筑墙，击败守军。",
@@ -18759,8 +18719,7 @@
     "J48-p001": {
       "id": "J48-p001",
       "documentId": "book-jishi",
-      "chapter": "卷48",
-      "locator": "咸丰元年三月",
+      "locator": "卷48 · 咸丰元年三月",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E5%9B%9B%E5%8D%81%E5%85%AB",
       "originalText": "及咸豐元年三月，洪秀全自金田北走象州",
       "modernChinese": "到了咸丰元年农历三月，洪秀全从金田向北转移到象州。",
@@ -18769,8 +18728,7 @@
     "J50-p001": {
       "id": "J50-p001",
       "documentId": "book-jishi",
-      "chapter": "卷50",
-      "locator": "检索句“曾國荃獎等擢”",
+      "locator": "卷50 · 检索句“曾國荃獎等擢”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E4%BA%94%E5%8D%81",
       "originalText": "以克復安慶及池州、桐城、宿松各郡縣，道員曾國荃獎等擢有差。",
       "modernChinese": "因收复安庆及池州、桐城、宿松等地，曾国荃等获不同等级的奖励和升迁。",
@@ -18779,8 +18737,7 @@
     "J50-p002": {
       "id": "J50-p002",
       "documentId": "book-jishi",
-      "chapter": "卷50",
-      "locator": "检索句“遂改爲同治”",
+      "locator": "卷50 · 检索句“遂改爲同治”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E4%BA%94%E5%8D%81",
       "originalText": "初，載垣等擬建元爲祺祥，載垣等遂得罪，遂改爲同治。",
       "modernChinese": "起初载垣等拟定年号为祺祥，载垣等获罪后，改为同治。",
@@ -18789,7 +18746,6 @@
     "QBIJI-p001": {
       "id": "QBIJI-p001",
       "documentId": "QBIJI",
-      "chapter": "正文",
       "locator": "检索句“被圍永安州”",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E7%A8%97%E9%A1%9E%E9%88%94/023",
       "originalText": "咸豐辛亥冬，粵寇洪秀全有眾二千人，嘗被圍永安州。",
@@ -18799,7 +18755,6 @@
     "TAIPING_WAR-p001": {
       "id": "TAIPING_WAR-p001",
       "documentId": "TAIPING_WAR",
-      "chapter": "正文",
       "locator": "检索句“改金陵为天京”",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
       "originalText": "群下上尊号，改金陵为天京，改元太平天国，柴燎上帝，大赦。",
@@ -18809,7 +18764,6 @@
     "C_YOUXUE_p1": {
       "id": "C_YOUXUE_p1",
       "documentId": "C_YOUXUE",
-      "chapter": "正文",
       "locator": "敬上帝（全首，壬子二年本转录）",
       "url": "https://wk.100ke.info/wiki/幼學詩",
       "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
@@ -18819,7 +18773,6 @@
     "C_JIHE_p1": {
       "id": "C_JIHE_p1",
       "documentId": "C_JIHE",
-      "chapter": "续译原序",
       "locator": "续译原序 · 岁壬子",
       "url": "https://zh.wikisource.org/wiki/幾何原本/續譯原序",
       "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
@@ -18829,7 +18782,6 @@
     "C_JINHE_p1": {
       "id": "C_JINHE_p1",
       "documentId": "C_JINHE",
-      "chapter": "正文",
       "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
       "url": "https://zh.wikisource.org/zh-hans/五十年来中国之文学",
       "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
@@ -18839,7 +18791,6 @@
     "C_JINHE_p2": {
       "id": "C_JINHE_p2",
       "documentId": "C_JINHE",
-      "chapter": "正文",
       "locator": "《六月初二日纪事一百韵》 · 胡适引诗末",
       "url": "https://zh.wikisource.org/zh-hans/五十年来中国之文学",
       "originalText": "兵不血刃身不泥，全军而退归来兮！",
@@ -18849,7 +18800,6 @@
     "C_JIANG_MULAN_p1": {
       "id": "C_JIANG_MULAN_p1",
       "documentId": "C_JIANG_MULAN",
-      "chapter": "正文",
       "locator": "《木兰花慢》 · 破惊涛一叶（节选）",
       "url": "https://wyb.chinawriter.com.cn/Pad/content/202009/09/content56276.html",
       "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
@@ -18859,8 +18809,7 @@
     "C_SHUIYUN_p1": {
       "id": "C_SHUIYUN_p1",
       "documentId": "C_SHUIYUN",
-      "chapter": "词",
-      "locator": "《满庭芳》 · 黄叶人家（开篇节选）",
+      "locator": "词 · 《满庭芳》 · 黄叶人家（开篇节选）",
       "url": "https://zh.wikisource.org/zh-hans/水雲樓詞",
       "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
       "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
@@ -18869,7 +18818,6 @@
     "C_CALCULUS_p1": {
       "id": "C_CALCULUS_p1",
       "documentId": "C_CALCULUS",
-      "chapter": "序",
       "locator": "序 · 数学、代数与微分",
       "url": "https://zh.wikisource.org/zh-hans/代微积拾级/序",
       "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
@@ -18879,7 +18827,6 @@
     "C_ZHENG_JINGSI_p1": {
       "id": "C_ZHENG_JINGSI_p1",
       "documentId": "C_ZHENG_JINGSI",
-      "chapter": "正文",
       "locator": "《经死哀》开篇节选",
       "url": "https://www.pinshiwen.com/gsdq/msjs/20190716149388.html",
       "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
@@ -18889,7 +18836,6 @@
     "C_WENYU_TEXT_p1": {
       "id": "C_WENYU_TEXT_p1",
       "documentId": "C_WENYU_TEXT",
-      "chapter": "正文",
       "locator": "《戒浮文巧言谕》开篇节选",
       "url": "https://bkso.baidu.com/item/戒浮文巧言谕/8530565?fromModule=lemma_inlink",
       "originalText": "施行正道，存真去伪，一洗颓风。",
@@ -18899,7 +18845,6 @@
     "C_HONG_POEM_p1": {
       "id": "C_HONG_POEM_p1",
       "documentId": "C_HONG_POEM",
-      "chapter": "正文",
       "locator": "《绝命诗》第二行节选",
       "url": "https://www.heroicprince.com/archives/3631",
       "originalText": "足根踏破山云路，眼底空悬海月秋。",
@@ -18909,7 +18854,6 @@
     "C_HONG_POEM_p2": {
       "id": "C_HONG_POEM_p2",
       "documentId": "C_HONG_POEM",
-      "chapter": "正文",
       "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
       "url": "https://www.heroicprince.com/archives/3631",
       "originalText": "志在生灵愿未酬",
@@ -18919,7 +18863,6 @@
     "R2P_SHI": {
       "id": "R2P_SHI",
       "documentId": "R2S_SHI",
-      "chapter": "正文",
       "locator": "诗（全首）",
       "url": "https://zh.wikisource.org/zh-hans/%E5%BB%A3%E8%A5%BF%E7%99%BD%E9%BE%8D%E6%B4%9E%E9%A1%8C%E5%A3%81%E8%A9%A9",
       "originalText": "挺身登峻岭，举目照遥空。\n毁佛崇天帝，移民复古风。\n临军称将勇，玩洞羡诗雄。\n剑气冲星斗，文光射日虹。",
@@ -18929,7 +18872,6 @@
     "R2P_SHI_SEQ": {
       "id": "R2P_SHI_SEQ",
       "documentId": "R2S_SHI",
-      "chapter": "正文",
       "locator": "序 · 开头",
       "url": "https://zh.wikisource.org/zh-hans/%E5%BB%A3%E8%A5%BF%E7%99%BD%E9%BE%8D%E6%B4%9E%E9%A1%8C%E5%A3%81%E8%A9%A9",
       "originalText": "太平天囯庚申拾年，师驻庆远，时于季春，予以政暇，偕诸大员巡视荒郊。",
@@ -18939,8 +18881,7 @@
     "Q-QG_001": {
       "id": "Q-QG_001",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "1851年；检索句：是歲，普免道光三十年以前民欠",
+      "locator": "卷20 · 文宗本纪 · 1851年；检索句：是歲，普免道光三十年以前民欠",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "是歲，普免道光三十年以前民欠錢糧。",
       "modernChinese": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
@@ -18949,8 +18890,7 @@
     "Q-QG_002": {
       "id": "Q-QG_002",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰元年闰八月；检索句：定考試軍機章京例。",
+      "locator": "卷20 · 文宗本纪 · 咸丰元年闰八月；检索句：定考試軍機章京例。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "定考試軍機章京例。",
       "modernChinese": "制定军机章京的考试规则。",
@@ -18959,8 +18899,7 @@
     "Q-QG_003": {
       "id": "Q-QG_003",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰元年九月；检索句：詔議河海並運漕米章程。",
+      "locator": "卷20 · 文宗本纪 · 咸丰元年九月；检索句：詔議河海並運漕米章程。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "詔議河海並運漕米章程。",
       "modernChinese": "下令商议河运与海运并行运送漕米的章程。",
@@ -18969,8 +18908,7 @@
     "Q-QG_005": {
       "id": "Q-QG_005",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰2年三月；检索句：大葬宣宗成皇帝於慕陵。",
+      "locator": "卷20 · 文宗本纪 · 咸丰2年三月；检索句：大葬宣宗成皇帝於慕陵。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "大葬宣宗成皇帝於慕陵。",
       "modernChinese": "将道光帝安葬于慕陵。",
@@ -18979,8 +18917,7 @@
     "Q412-QG_006": {
       "id": "Q412-QG_006",
       "documentId": "book-qing",
-      "chapter": "卷412 · 左宗棠",
-      "locator": "1852年；检索句：咸豐初，廣西盜起，張亮基巡撫",
+      "locator": "卷412 · 左宗棠 · 1852年；检索句：咸豐初，廣西盜起，張亮基巡撫",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷412",
       "originalText": "咸豐初，廣西盜起，張亮基巡撫湖南，禮闢不就。林翼敦勸之，乃出。",
       "modernChinese": "咸丰初年广西发生起事，张亮基任湖南巡抚，礼聘左宗棠未果；胡林翼劝说后，左宗棠出山。",
@@ -18989,8 +18926,7 @@
     "Q-QG_007": {
       "id": "Q-QG_007",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰3年十月；检索句：命恭親王奕訢在軍機處行走。",
+      "locator": "卷20 · 文宗本纪 · 咸丰3年十月；检索句：命恭親王奕訢在軍機處行走。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "命恭親王奕訢在軍機處行走。",
       "modernChinese": "命恭亲王奕訢在军机处办事。",
@@ -18999,8 +18935,7 @@
     "Q-QG_008": {
       "id": "Q-QG_008",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "1853年；检索句：是歲，免奉天、直隸、山東、山",
+      "locator": "卷20 · 文宗本纪 · 1853年；检索句：是歲，免奉天、直隸、山東、山",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "是歲，免奉天、直隸、山東、山西、浙江、湖北、湖南、廣西、雲南、甘肅等省三百四十四廳州縣衛災賦。",
       "modernChinese": "这一年，免除奉天、直隶、山东、山西、浙江、湖北、湖南、广西、云南、甘肃等省三百四十四厅、州、县、卫的灾赋。",
@@ -19009,8 +18944,7 @@
     "Q-QG_010": {
       "id": "Q-QG_010",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰4年正月；检索句：撥內庫銀三十萬兩解赴勝保軍營",
+      "locator": "卷20 · 文宗本纪 · 咸丰4年正月；检索句：撥內庫銀三十萬兩解赴勝保軍營",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "撥內庫銀三十萬兩解赴勝保軍營。",
       "modernChinese": "从内库拨出三十万两银送往胜保军营。",
@@ -19019,8 +18953,7 @@
     "Q-QG_011": {
       "id": "Q-QG_011",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰4年二月；检索句：鄉賢鉅典，非可以捐納得之。",
+      "locator": "卷20 · 文宗本纪 · 咸丰4年二月；检索句：鄉賢鉅典，非可以捐納得之。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "鄉賢鉅典，非可以捐納得之。",
       "modernChinese": "入祀乡贤是重大礼典，不能通过捐钱取得。",
@@ -19029,8 +18962,7 @@
     "Q-QG_012": {
       "id": "Q-QG_012",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰5年五月；检索句：各督撫其尚加意整頓，勿令日久",
+      "locator": "卷20 · 文宗本纪 · 咸丰5年五月；检索句：各督撫其尚加意整頓，勿令日久",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "各督撫其尚加意整頓，勿令日久釀患。",
       "modernChinese": "各督抚应认真整顿，不要使问题积累成祸患。",
@@ -19039,8 +18971,7 @@
     "Q-QG_013": {
       "id": "Q-QG_013",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰5年七月；检索句：尊皇貴太妃為康慈皇太后。",
+      "locator": "卷20 · 文宗本纪 · 咸丰5年七月；检索句：尊皇貴太妃為康慈皇太后。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "尊皇貴太妃為康慈皇太后。",
       "modernChinese": "尊皇贵太妃为康慈皇太后。",
@@ -19049,8 +18980,7 @@
     "Q-QG_014": {
       "id": "Q-QG_014",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰5年七月；检索句：恭親王奕訢罷直軍機，回上書房",
+      "locator": "卷20 · 文宗本纪 · 咸丰5年七月；检索句：恭親王奕訢罷直軍機，回上書房",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "恭親王奕訢罷直軍機，回上書房讀書。",
       "modernChinese": "恭亲王奕訢不再在军机处值班，回上书房读书。",
@@ -19059,8 +18989,7 @@
     "Q-QG_015": {
       "id": "Q-QG_015",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰5年九月；检索句：發內帑十萬兩續賑直隸、山東災",
+      "locator": "卷20 · 文宗本纪 · 咸丰5年九月；检索句：發內帑十萬兩續賑直隸、山東災",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "發內帑十萬兩續賑直隸、山東災民。",
       "modernChinese": "从内帑拨十万两银继续救济直隶、山东灾民。",
@@ -19069,8 +18998,7 @@
     "Q-QG_016": {
       "id": "Q-QG_016",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰5年十月；检索句：免合肥三年額賦。",
+      "locator": "卷20 · 文宗本纪 · 咸丰5年十月；检索句：免合肥三年額賦。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "免合肥三年額賦。",
       "modernChinese": "免除合肥三年的规定赋税。",
@@ -19079,8 +19007,7 @@
     "Q-QG_018": {
       "id": "Q-QG_018",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰6年九月；检索句：京師米貴，開五城飯廠，並撥倉",
+      "locator": "卷20 · 文宗本纪 · 咸丰6年九月；检索句：京師米貴，開五城飯廠，並撥倉",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "京師米貴，開五城飯廠，並撥倉穀制錢賑固安六州縣飢民。",
       "modernChinese": "京师米价上涨，在五城开设饭厂，同时拨出仓粮和制钱救济固安等六州县饥民。",
@@ -19089,8 +19016,7 @@
     "Q-QG_020": {
       "id": "Q-QG_020",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰7年三月；检索句：曾國籓丁父憂，給假治喪。",
+      "locator": "卷20 · 文宗本纪 · 咸丰7年三月；检索句：曾國籓丁父憂，給假治喪。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "曾國籓丁父憂，給假治喪。",
       "modernChinese": "曾国藩遭逢父丧，获假办理丧事。",
@@ -19099,8 +19025,7 @@
     "Q-QG_021": {
       "id": "Q-QG_021",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰7年十月；检索句：胡林翼奏漕糧積弊，請改章徵收",
+      "locator": "卷20 · 文宗本纪 · 咸丰7年十月；检索句：胡林翼奏漕糧積弊，請改章徵收",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "胡林翼奏漕糧積弊，請改章徵收，以濟軍需，從之。",
       "modernChinese": "胡林翼上奏漕粮积弊，请求改变征收章程以补军需，朝廷同意。",
@@ -19109,8 +19034,7 @@
     "Q2-QG_022": {
       "id": "Q2-QG_022",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰11年七月；检索句：命載垣、端華、景壽、肅順、穆",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰11年七月；检索句：命載垣、端華、景壽、肅順、穆",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "命載垣、端華、景壽、肅順、穆廕、匡源、杜翰、焦佑瀛贊襄政務。",
       "modernChinese": "命载垣、端华、景寿、肃顺、穆荫、匡源、杜翰、焦祐瀛八人协助处理政务。",
@@ -19119,8 +19043,7 @@
     "Q2-QG_023": {
       "id": "Q2-QG_023",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "1861年；检索句：十一年，就學，編修李鴻藻授讀",
+      "locator": "卷21 · 穆宗本纪一 · 1861年；检索句：十一年，就學，編修李鴻藻授讀",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "十一年，就學，編修李鴻藻授讀。",
       "modernChinese": "咸丰十一年，载淳开始学习，由编修李鸿藻教读。",
@@ -19129,8 +19052,7 @@
     "Q2-QG_024": {
       "id": "Q2-QG_024",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰11年八月；检索句：御史董元醇請皇太后權理朝政，",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰11年八月；检索句：御史董元醇請皇太后權理朝政，",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "御史董元醇請皇太后權理朝政，簡親王一二人輔弼。",
       "modernChinese": "御史董元醇请求皇太后暂时处理朝政，选择一两位亲王辅佐。",
@@ -19139,8 +19061,7 @@
     "Q406-QG_025": {
       "id": "Q406-QG_025",
       "documentId": "book-qing",
-      "chapter": "卷406 · 胡林翼等",
-      "locator": "1861年；检索句：林翼久病，聞文宗崩於熱河行在",
+      "locator": "卷406 · 胡林翼等 · 1861年；检索句：林翼久病，聞文宗崩於熱河行在",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷406",
       "originalText": "林翼久病，聞文宗崩於熱河行在，大慟嘔血，八月，卒。",
       "modernChinese": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
@@ -19149,8 +19070,7 @@
     "Q2-QG_026": {
       "id": "Q2-QG_026",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰11年十月；检索句：命恭親王奕訢為議政王，在軍機",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰11年十月；检索句：命恭親王奕訢為議政王，在軍機",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "命恭親王奕訢為議政王，在軍機處行走。",
       "modernChinese": "命恭亲王奕訢为议政王，在军机处办事。",
@@ -19159,8 +19079,7 @@
     "Q2-QG_027": {
       "id": "Q2-QG_027",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰11年十月；检索句：懿旨以物力維艱，誡內務府，宮",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰11年十月；检索句：懿旨以物力維艱，誡內務府，宮",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "懿旨以物力維艱，誡內務府，宮闈器用，力行節儉。",
       "modernChinese": "太后谕旨指出物力艰难，要求内务府对宫中器用厉行节俭。",
@@ -19169,8 +19088,7 @@
     "Q2-QG_028": {
       "id": "Q2-QG_028",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰11年十月；检索句：命曾國籓統轄蘇、皖、贛、浙軍",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰11年十月；检索句：命曾國籓統轄蘇、皖、贛、浙軍",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "命曾國籓統轄蘇、皖、贛、浙軍務，節制巡撫、提督以下各官。",
       "modernChinese": "命曾国藩统辖江苏、安徽、江西、浙江军务，节制巡抚、提督以下官员。",
@@ -19179,8 +19097,7 @@
     "Q2-QG_029": {
       "id": "Q2-QG_029",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年六月；检索句：詔難民陷賊來歸者，概予免罪。",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年六月；检索句：詔難民陷賊來歸者，概予免罪。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "詔難民陷賊來歸者，概予免罪。",
       "modernChinese": "下诏，陷入叛军控制区后归来的难民，一律免罪。",
@@ -19189,8 +19106,7 @@
     "Q2-QG_030": {
       "id": "Q2-QG_030",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年六月；检索句：命六部、九卿再議何桂清罪。",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年六月；检索句：命六部、九卿再議何桂清罪。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "命六部、九卿再議何桂清罪。",
       "modernChinese": "命六部及九卿重新议定何桂清的罪责。",
@@ -19199,8 +19115,7 @@
     "Q2-QG_031": {
       "id": "Q2-QG_031",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年五月；检索句：允曾國籓議，仍以安慶為省治，",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年五月；检索句：允曾國籓議，仍以安慶為省治，",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "允曾國籓議，仍以安慶為省治，設長江水師提督，駐蕪湖。",
       "modernChinese": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
@@ -19209,8 +19124,7 @@
     "Q2-QG_032": {
       "id": "Q2-QG_032",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治2年六月；检索句：詔曾國籓、左宗棠等議減江蘇常",
+      "locator": "卷21 · 穆宗本纪一 · 同治2年六月；检索句：詔曾國籓、左宗棠等議減江蘇常",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "詔曾國籓、左宗棠等議減江蘇常、鎮，浙江杭、嘉、湖屬漕糧。",
       "modernChinese": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
@@ -19219,8 +19133,7 @@
     "Q2-QG_033": {
       "id": "Q2-QG_033",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治2年七月；检索句：命李鴻章暫兼南洋通商大臣。",
+      "locator": "卷21 · 穆宗本纪一 · 同治2年七月；检索句：命李鴻章暫兼南洋通商大臣。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "命李鴻章暫兼南洋通商大臣。",
       "modernChinese": "命李鸿章暂时兼任南洋通商大臣。",
@@ -19229,8 +19142,7 @@
     "Q2-QG_034": {
       "id": "Q2-QG_034",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治3年七月；检索句：實授沈桂芬山西巡撫。",
+      "locator": "卷21 · 穆宗本纪一 · 同治3年七月；检索句：實授沈桂芬山西巡撫。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "實授沈桂芬山西巡撫。",
       "modernChinese": "正式任命沈桂芬为山西巡抚。",
@@ -19239,8 +19151,7 @@
     "Q2-QG_035": {
       "id": "Q2-QG_035",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治3年七月；检索句：江南新復，民生彫敝，有司招徠",
+      "locator": "卷21 · 穆宗本纪一 · 同治3年七月；检索句：江南新復，民生彫敝，有司招徠",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "江南新復，民生彫敝，有司招徠撫恤之。",
       "modernChinese": "江南刚被收复，民生凋敝，地方官应招徕并抚恤居民。",
@@ -19249,8 +19160,7 @@
     "Q2-QG_036": {
       "id": "Q2-QG_036",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治3年七月；检索句：裁江北釐金。復兩淮鹺務。",
+      "locator": "卷21 · 穆宗本纪一 · 同治3年七月；检索句：裁江北釐金。復兩淮鹺務。",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "裁江北釐金。復兩淮鹺務。",
       "modernChinese": "裁撤江北厘金，恢复两淮盐务。",
@@ -19259,8 +19169,7 @@
     "Q2-QG_037": {
       "id": "Q2-QG_037",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治3年六月；检索句：晉封曾國籓一等候；曾國荃一等",
+      "locator": "卷21 · 穆宗本纪一 · 同治3年六月；检索句：晉封曾國籓一等候；曾國荃一等",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "晉封曾國籓一等候；曾國荃一等伯，加太子少保銜。",
       "modernChinese": "晋封曾国藩一等侯、曾国荃一等伯，并加曾国荃太子少保衔。",
@@ -19269,8 +19178,7 @@
     "TY_YONGAN_EDICT-p001": {
       "id": "TY_YONGAN_EDICT-p001",
       "documentId": "TY_YONGAN_EDICT",
-      "chapter": "永安封五王诏",
-      "locator": "辛开十月二十五日 · 封王条款",
+      "locator": "永安封五王诏 · 辛开十月二十五日 · 封王条款",
       "url": "https://zh.wikisource.org/w/index.php?title=永安封五王詔&oldid=7912976",
       "originalText": "今特褒封左輔正軍師爲東王，管治東方各囯；褒封右弼又正軍師爲西王，管治西方各囯；褒封前導副軍師爲南王，管治南方各囯；褒封後護又副軍師爲北王，管治北方各囯；又褒封達胞爲翼王，羽翼天朝。以上所封各王，俱受東王節制。",
       "modernChinese": "现特褒封左辅正军师为东王，治理东方各国；褒封右弼又正军师为西王，治理西方各国；褒封前导副军师为南王，治理南方各国；褒封后护又副军师为北王，治理北方各国；又褒封达胞（石达开）为翼王，辅佐天朝。以上所封诸王，都受东王节制。",
@@ -19279,8 +19187,7 @@
     "V315-001": {
       "id": "V315-001",
       "documentId": "TY_TAO_HU",
-      "chapter": "奉天讨胡檄布四方谕",
-      "locator": "开篇",
+      "locator": "奉天讨胡檄布四方谕 · 开篇",
       "url": "https://zh.wikisource.org/wiki/奉天討胡檄布四方諭",
       "originalText": "嗟爾有众，明聽予言！予惟天下者，上帝之天下，非胡虏之天下也；衣食者，上帝之衣食，非胡虏之衣食也；子女民人者，上帝之子女民人，非胡虏之子女民人也。",
       "modernChinese": "诸位百姓，仔细听我说！天下是上帝的天下，不是胡虏的天下；衣食是上帝赐予的衣食，不是胡虏的衣食；百姓是上帝的子女百姓，不是胡虏的子女百姓。",
@@ -19289,8 +19196,7 @@
     "V315-002": {
       "id": "V315-002",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "馮雲山、羅大綱先驅陷興安、全州，將順流趨長沙。浙江知縣江忠源禦之蓑衣渡，馮雲山中砲死，寇退走道州。",
       "modernChinese": "冯云山、罗大纲率先攻陷兴安、全州，准备顺流前往长沙。浙江知县江忠源在蓑衣渡抵御，冯云山中炮身亡，太平军退往道州。",
@@ -19299,8 +19205,7 @@
     "V315-003": {
       "id": "V315-003",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "七月，陷桂陽州，江忠源躡至，一戰走之，趨郴州。",
       "modernChinese": "农历七月，太平军攻陷桂阳州，江忠源追至，交战后将其击退，太平军转向郴州。",
@@ -19309,8 +19214,7 @@
     "V315-004": {
       "id": "V315-004",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "八月，蕭朝貴攻南門，官兵擊之，殪，尸埋老龍潭，後起出梟其首。",
       "modernChinese": "农历八月，萧朝贵进攻长沙南门，被官兵击毙，遗体葬在老龙潭，后来被掘出枭首。",
@@ -19319,8 +19223,7 @@
     "V315-005": {
       "id": "V315-005",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰二年十一月",
+      "locator": "卷20 · 文宗本纪 · 咸丰二年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "十一月丁未朔，日有食之。丁巳，賊陷岳州。",
       "modernChinese": "农历十一月初一丁未日，发生日食。丁巳日，叛军攻陷岳州。",
@@ -19329,8 +19232,7 @@
     "V315-006": {
       "id": "V315-006",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰二年十一月",
+      "locator": "卷20 · 文宗本纪 · 咸丰二年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "癸酉，賊陷漢陽，命陸建瀛馳赴上游防堵。",
       "modernChinese": "癸酉日，叛军攻陷汉阳，朝廷命陆建瀛赶赴上游防堵。",
@@ -19339,8 +19241,7 @@
     "V315-007": {
       "id": "V315-007",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰二年十二月",
+      "locator": "卷20 · 文宗本纪 · 咸丰二年十二月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "癸巳，賊陷武昌，巡撫常大淳死之。",
       "modernChinese": "癸巳日，叛军攻陷武昌，巡抚常大淳殉难。",
@@ -19349,8 +19250,7 @@
     "V315-008": {
       "id": "V315-008",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "八月，鳳祥竄山西，陷平陽，直抵洪洞；竄直隸，踞臨洺關，擾至深州。",
       "modernChinese": "农历八月，林凤祥进入山西，攻陷平阳，直抵洪洞；随后进入直隶，占据临洺关，进扰深州。",
@@ -19359,8 +19259,7 @@
     "V315-009": {
       "id": "V315-009",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "十月，竄天津，踞靜海，屯獨流、楊柳青諸鎮。",
       "modernChinese": "农历十月，太平军进至天津，占据静海，驻扎独流、杨柳青等镇。",
@@ -19369,8 +19268,7 @@
     "V315-010": {
       "id": "V315-010",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "咸豐三年，廬州陷，鴻章建議先取含山、巢縣圖規复。",
       "modernChinese": "咸丰三年，庐州失陷，李鸿章建议先夺取含山、巢县，再图收复庐州。",
@@ -19379,8 +19277,7 @@
     "V315-011": {
       "id": "V315-011",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "巡撫福濟授以兵，連克二縣，逾年復廬州。",
       "modernChinese": "巡抚福济拨兵交给李鸿章，他接连攻克两县，过了一年多收复庐州。",
@@ -19389,8 +19286,7 @@
     "V315-012": {
       "id": "V315-012",
       "documentId": "book-qing",
-      "chapter": "卷409 · 塔齐布等传",
-      "locator": "塔齐布传",
+      "locator": "卷409 · 塔齐布等传 · 塔齐布传",
       "url": "https://zh.wikisource.org/zh-hans/清史稿/卷409",
       "originalText": "賊棄城走，六日而湘潭平。",
       "modernChinese": "叛军弃城逃走，六天后湘潭平定。",
@@ -19399,8 +19295,7 @@
     "V315-013": {
       "id": "V315-013",
       "documentId": "book-qing",
-      "chapter": "卷409 · 塔齐布等传",
-      "locator": "塔齐布传",
+      "locator": "卷409 · 塔齐布等传 · 塔齐布传",
       "url": "https://zh.wikisource.org/zh-hans/清史稿/卷409",
       "originalText": "時曾國籓師挫於靖港，長沙震動，賴此一戰破賊，人心始定。",
       "modernChinese": "当时曾国藩的军队在靖港受挫，长沙震动，幸赖这一战打败叛军，人心才安定下来。",
@@ -19409,8 +19304,7 @@
     "V315-014": {
       "id": "V315-014",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "賊築壘湖口斷其後，舟不得出，於是外江、內湖阻絕。",
       "modernChinese": "叛军在湖口筑垒截断后路，战船无法驶出，于是长江水师与鄱阳湖内水师被隔断。",
@@ -19419,8 +19313,7 @@
     "V315-015": {
       "id": "V315-015",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "五年，賊再陷武漢，擾荊襄。",
       "modernChinese": "咸丰五年，叛军再次攻陷武昌、汉阳，进扰荆襄一带。",
@@ -19429,8 +19322,7 @@
     "V315-016": {
       "id": "V315-016",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "而是時江南大營潰，督師向榮退守丹陽，卒。",
       "modernChinese": "当时江南大营溃败，督师向荣退守丹阳，随后去世。",
@@ -19439,8 +19331,7 @@
     "V315-017": {
       "id": "V315-017",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年四月",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年四月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "丁亥，江西賊竄福建，陷邵武、光澤。",
       "modernChinese": "丁亥日，江西的叛军进入福建，攻陷邵武、光泽。",
@@ -19449,8 +19340,7 @@
     "V315-018": {
       "id": "V315-018",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "達開從之，乃還走安徽，約陳玉成、李秀成偕行，二人不從，益不能還金陵。",
       "modernChinese": "石达开听从了这一建议，返回安徽，约陈玉成、李秀成同行，两人没有答应，他便更无法回到金陵。",
@@ -19459,8 +19349,7 @@
     "V315-019": {
       "id": "V315-019",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "我軍屢圍金陵，玉成多方抗拒，而秀成出陷杭州，以掣圍師之肘，我軍不動。",
       "modernChinese": "清军屡次围攻金陵，陈玉成多方抵抗，李秀成出兵攻陷杭州，以牵制围城军队，清军却没有行动。",
@@ -19469,8 +19358,7 @@
     "V315-020": {
       "id": "V315-020",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "蘇、常相繼而陷。",
       "modernChinese": "苏州、常州相继陷落。",
@@ -19479,8 +19367,7 @@
     "V315-021": {
       "id": "V315-021",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治二年十一月",
+      "locator": "卷21 · 穆宗本纪一 · 同治二年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "李鴻章督軍復甦州，粵酋郜雲官等降。",
       "modernChinese": "李鸿章督军收复苏州，太平军将领郜云官等投降。",
@@ -19489,8 +19376,7 @@
     "V315-022": {
       "id": "V315-022",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治二年十一月",
+      "locator": "卷21 · 穆宗本纪一 · 同治二年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "丁巳，李鶴章軍克無錫、金匱。",
       "modernChinese": "丁巳日，李鹤章的军队攻克无锡、金匮。",
@@ -19499,8 +19385,7 @@
     "V315-023": {
       "id": "V315-023",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年五月",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年五月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "賞戈登黃馬褂、花翎，並提督章服，汰留常勝軍，撤遣外國兵官。",
       "modernChinese": "赏赐戈登黄马褂、花翎以及提督官服，裁汰留用常胜军士兵，遣撤外国军官。",
@@ -19509,8 +19394,7 @@
     "V315-024": {
       "id": "V315-024",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年六月",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年六月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "戊戌，官軍克復江寧，洪秀全先自盡，其子福瑱遁，獲賊酋洪仁達、李秀成，江南平。",
       "modernChinese": "戊戌日，官军收复江宁，洪秀全此前已自尽，他的儿子福瑱逃走，叛军首领洪仁达、李秀成被捕，江南平定。",
@@ -19519,8 +19403,7 @@
     "V315-025": {
       "id": "V315-025",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年六月",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年六月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "戊寅，庫車漢、回亂，辦事大臣文藝、回子郡王愛默特死之。",
       "modernChinese": "戊寅日，库车汉民、回民发生动乱，办事大臣文艺、回子郡王爱默特死于此事。",
@@ -19529,8 +19412,7 @@
     "V315-026": {
       "id": "V315-026",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治二年十月",
+      "locator": "卷21 · 穆宗本纪一 · 同治二年十月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "撤退李泰國，以赫德辦理總稅務司。",
       "modernChinese": "撤去李泰国职务，由赫德办理总税务司事务。",
@@ -19539,8 +19421,7 @@
     "V315-027": {
       "id": "V315-027",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰二年十一月",
+      "locator": "卷20 · 文宗本纪 · 咸丰二年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "詔在籍侍郎曾國籓督辦團練。",
       "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
@@ -19549,8 +19430,7 @@
     "V315-028": {
       "id": "V315-028",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "楊秀清遣偽豫王胡以晃陷安慶，又遣偽丞相賴漢英、石祥禎攻九江、湖口，進圍南昌。",
       "modernChinese": "杨秀清派伪豫王胡以晃攻陷安庆，又派伪丞相赖汉英、石祥祯进攻九江、湖口，进而围攻南昌。",
@@ -19559,8 +19439,7 @@
     "V315-029": {
       "id": "V315-029",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "楊秀清遣偽丞相吉文元由浦口竄亳州，偕林鳳祥陷永城，犯開封。",
       "modernChinese": "杨秀清派伪丞相吉文元从浦口进至亳州，与林凤祥一同攻陷永城，进犯开封。",
@@ -19569,8 +19448,7 @@
     "V315-030": {
       "id": "V315-030",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "鳳祥等自汜水敗退，犯鄭州、滎陽。六月，圍懷慶，以地道攻城，不克。",
       "modernChinese": "林凤祥等从汜水败退，进犯郑州、荥阳。农历六月，围攻怀庆，借地道攻城，未能攻下。",
@@ -19579,8 +19457,7 @@
     "V315-031": {
       "id": "V315-031",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "募水陸萬人，水軍以褚汝航、楊載福、彭玉麟領之，陸軍以塔齊布、羅澤南領之。",
       "modernChinese": "招募水陆军一万人，水军由褚汝航、杨载福、彭玉麟率领，陆军由塔齐布、罗泽南率领。",
@@ -19589,8 +19466,7 @@
     "V315-032": {
       "id": "V315-032",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "賊自岳州陷常德，旋北走，武昌再失。",
       "modernChinese": "叛军从岳州攻陷常德，随即向北进军，武昌再次失守。",
@@ -19599,8 +19475,7 @@
     "V315-033": {
       "id": "V315-033",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "而國籓前所遣援湖北諸軍，久之再克武漢，直下九江，李續賓八千人軍城東。",
       "modernChinese": "曾国藩此前派去支援湖北的诸军，经过一段时间再次攻克武昌、汉阳，直抵九江，李续宾率八千人驻扎城东。",
@@ -19609,8 +19484,7 @@
     "V315-034": {
       "id": "V315-034",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰四年三月",
+      "locator": "卷20 · 文宗本纪 · 咸丰四年三月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "丁巳，賊陷臨清。越十日，官軍復之，潰匪南竄，勝保追擊。",
       "modernChinese": "丁巳日，叛军攻陷临清。过了十天，官军收复临清，溃败的叛军向南逃走，胜保追击。",
@@ -19619,8 +19493,7 @@
     "V315-035": {
       "id": "V315-035",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰四年四月",
+      "locator": "卷20 · 文宗本纪 · 咸丰四年四月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "阜城賊竄連鎮，僧格林沁追擊圍之。",
       "modernChinese": "阜城的叛军转移到连镇，僧格林沁追击并将其围困。",
@@ -19629,8 +19502,7 @@
     "V315-036": {
       "id": "V315-036",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年十月",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年十月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "官文、胡林翼奏，李續賓等水陸齊進，攻克江西湖口縣城。",
       "modernChinese": "官文、胡林翼上奏，李续宾等水陆并进，攻克江西湖口县城。",
@@ -19639,8 +19511,7 @@
     "V315-037": {
       "id": "V315-037",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年十一月",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "安徽賊陷和州、霍山。",
       "modernChinese": "安徽叛军攻陷和州、霍山。",
@@ -19649,8 +19520,7 @@
     "V315-038": {
       "id": "V315-038",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年十一月",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年十一月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "和春奏同張國樑克復鎮江",
       "modernChinese": "和春上奏，与张国梁一同收复镇江。",
@@ -19659,8 +19529,7 @@
     "V315-039": {
       "id": "V315-039",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰十年闰三月",
+      "locator": "卷20 · 文宗本纪 · 咸丰十年闰三月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "和春等奏陳玉成率眾突犯大營，城賊出而合犯，官軍力不能支，退守鎮江。",
       "modernChinese": "和春等上奏，陈玉成率众突然进攻大营，城中叛军出城合攻，官军无力抵挡，退守镇江。",
@@ -19669,8 +19538,7 @@
     "V315-040": {
       "id": "V315-040",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "侍賢率寇四萬出廣德攻陷徽州，署皖南道李元度潰走開化。",
       "modernChinese": "李世贤率四万太平军从广德出发，攻陷徽州，署皖南道李元度溃退至开化。",
@@ -19679,8 +19547,7 @@
     "V315-041": {
       "id": "V315-041",
       "documentId": "book-qing",
-      "chapter": "卷425 · 列传",
-      "locator": "刘蓉传",
+      "locator": "卷425 · 列传 · 刘蓉传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7425",
       "originalText": "蓉親往受俘，檻送成都誅之，被旨嘉獎。",
       "modernChinese": "刘蓉亲自前往接受俘虏，将石达开押送成都处死，受到谕旨嘉奖。",
@@ -19689,8 +19556,7 @@
     "V315-042": {
       "id": "V315-042",
       "documentId": "book-qing",
-      "chapter": "卷404 · 僧格林沁等",
-      "locator": "僧格林沁传",
+      "locator": "卷404 · 僧格林沁等 · 僧格林沁传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7404",
       "originalText": "西洋寨捻首李勤邦投誠，誘擒張洛行及其子張憙以獻，磔之。",
       "modernChinese": "西洋寨捻军首领李勤邦投降，诱捕张洛行及其子张憙献给清军，二人被处以凌迟。",
@@ -19699,8 +19565,7 @@
     "V315-043": {
       "id": "V315-043",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "初，美人華爾所將兵名常勝軍，慈谿之役，歿於陣，其副白齊文懷異志，閉松江城索餉。",
       "modernChinese": "起初，美国人华尔所统率的军队名为常胜军，慈溪战役中阵亡。副手白齐文心怀异志，关闭松江城索饷。",
@@ -19709,8 +19574,7 @@
     "V315-044": {
       "id": "V315-044",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "鴻章裁其軍，易以英將戈登，常勝軍始復聽節制，命出海攻福山，不克而還。",
       "modernChinese": "李鸿章整顿其军，更换英国将领戈登为统帅，常胜军才恢复听从节制。受命出海进攻福山，未能攻克而返回。",
@@ -19719,8 +19583,7 @@
     "V315-045": {
       "id": "V315-045",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "國藩親訊秀成等，供讞成，駢誅於市。",
       "modernChinese": "曾国藩亲自审讯李秀成等人，供词审理完毕，在市中一同处死。",
@@ -19729,8 +19592,7 @@
     "V315-046": {
       "id": "V315-046",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年十月",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年十月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "席寶田軍獲賊酋洪仁玕等。",
       "modernChinese": "席宝田军俘获叛军首领洪仁玕等人。",
@@ -19739,8 +19601,7 @@
     "V315-047": {
       "id": "V315-047",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年十月",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年十月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "戊寅，獲洪福瑱於石城，誅之。",
       "modernChinese": "戊寅日，在石城捕获洪福瑱（洪天贵福），将其处死。",
@@ -19749,8 +19610,7 @@
     "V315-048": {
       "id": "V315-048",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "乙酉，明誼與俄使換分界約，科布多城卡外蒙古，阿爾泰淖爾烏梁海均屬俄。",
       "modernChinese": "乙酉日，明谊和俄国使臣交换分界条约，科布多城卡外蒙古地、阿尔泰淖尔乌梁海均归俄国。",
@@ -19759,8 +19619,7 @@
     "V315-049": {
       "id": "V315-049",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "乙亥，回匪陷烏魯木齊滿城及綏來，都統平瑞等死之。",
       "modernChinese": "乙亥日，回民起事者攻陷乌鲁木齐满城及绥来，都统平瑞等人死亡。",
@@ -19769,8 +19628,7 @@
     "V315-050": {
       "id": "V315-050",
       "documentId": "book-qing",
-      "chapter": "卷404 · 僧格林沁等",
-      "locator": "僧格林沁传",
+      "locator": "卷404 · 僧格林沁等 · 僧格林沁传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7404",
       "originalText": "文宗先幸熱河，圓明園被毀，詔褫僧格林沁爵、職，仍留欽差大臣。",
       "modernChinese": "咸丰帝此前赴热河，圆明园被毁，朝廷下诏剥夺僧格林沁爵位、官职，仍让他留任钦差大臣。",
@@ -19779,8 +19637,7 @@
     "V315-051": {
       "id": "V315-051",
       "documentId": "book-qing",
-      "chapter": "卷404 · 僧格林沁等",
-      "locator": "僧格林沁传",
+      "locator": "卷404 · 僧格林沁等 · 僧格林沁传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7404",
       "originalText": "戰於通州八里橋，敗績。瑞麟又敗於安定門外，聯軍遂入京。",
       "modernChinese": "在通州八里桥交战，清军大败。瑞麟又在安定门外战败，联军于是进入北京。",
@@ -19789,8 +19646,7 @@
     "V315-052": {
       "id": "V315-052",
       "documentId": "book-qing",
-      "chapter": "卷404 · 僧格林沁等",
-      "locator": "僧格林沁传",
+      "locator": "卷404 · 僧格林沁等 · 僧格林沁传",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7404",
       "originalText": "前此粵、捻各樹旗幟，近年彼此相通，聯爲一氣。",
       "modernChinese": "此前太平军与捻军各树旗帜，近年来彼此往来，联合起来。",
@@ -19799,8 +19655,7 @@
     "V315-053": {
       "id": "V315-053",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治三年",
+      "locator": "卷21 · 穆宗本纪一 · 同治三年",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "癸酉，蘇、浙官軍會克湖州及安吉。",
       "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
@@ -19809,7 +19664,6 @@
     "V316-AIGUN": {
       "id": "V316-AIGUN",
       "documentId": "AIGUN",
-      "chapter": "正文",
       "locator": "第一条",
       "url": "https://zh.wikisource.org/zh-hans/瑷珲条约",
       "originalText": "黑龙江、松花江左岸，由额尔古讷河至松花江海口，作为俄罗斯国所属之地；右岸顺江流至乌苏里河，作为大清国所属之地；由乌苏里河往彼至海所有之地，此地如同接连两国交界明定之间地方，作为大清国、俄罗斯国共管之地。",
@@ -19819,8 +19673,7 @@
     "V316-QG013": {
       "id": "V316-QG013",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰五年七月",
+      "locator": "卷20 · 文宗本纪 · 咸丰五年七月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "庚午，皇太后崩。",
       "modernChinese": "庚午日，皇太后去世。",
@@ -19829,7 +19682,6 @@
     "V316-HU": {
       "id": "V316-HU",
       "documentId": "V316_HU",
-      "chapter": "正文",
       "locator": "遗折",
       "url": "https://zh.wikisource.org/zh-hant/胡林翼遺折",
       "originalText": "今年六月由太湖回鄂，具折請假，蒙大行皇帝天恩，賞假兩月，在署調理。",
@@ -19839,8 +19691,7 @@
     "AUD26-001": {
       "id": "AUD26-001",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰三年五月；王懿德奏",
+      "locator": "卷20 · 文宗本纪 · 咸丰三年五月；王懿德奏",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "王懿德奏海澄會匪陷同安、安谿、廈門，嚴飭之。",
       "modernChinese": "王懿德上奏，海澄会党攻陷同安、安溪、厦门，朝廷严令处理。",
@@ -19849,8 +19700,7 @@
     "AUD26-002": {
       "id": "AUD26-002",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰五年正月戊寅",
+      "locator": "卷20 · 文宗本纪 · 咸丰五年正月戊寅",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "戊寅，吉爾杭阿奏克復上海縣城。",
       "modernChinese": "戊寅日，吉尔杭阿上奏收复上海县城。",
@@ -19859,8 +19709,7 @@
     "AUD26-003": {
       "id": "AUD26-003",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年十二月庚申",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年十二月庚申",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "庚申，英人入廣東省城，劫總督葉名琛以去。",
       "modernChinese": "庚申日，英方人员进入广东省城，将总督叶名琛带走。",
@@ -19869,8 +19718,7 @@
     "AUD26-004": {
       "id": "AUD26-004",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年二月庚午",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年二月庚午",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "官軍克復秣陵關，進圍金陵",
       "modernChinese": "清军收复秣陵关，进而包围南京。",
@@ -19879,8 +19727,7 @@
     "AUD26-005": {
       "id": "AUD26-005",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年四月乙卯",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年四月乙卯",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "乙卯，英、法兵船入大沽，官軍退守。",
       "modernChinese": "乙卯日，英国和法国军舰进入大沽，清军退守。",
@@ -19889,8 +19736,7 @@
     "AUD26-006": {
       "id": "AUD26-006",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年四月己酉",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年四月己酉",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "己酉，安徽賊陷麻城",
       "modernChinese": "己酉日，来自安徽的太平军攻陷麻城。",
@@ -19899,8 +19745,7 @@
     "AUD26-007": {
       "id": "AUD26-007",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年九月辛巳",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年九月辛巳",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "官文、胡林翼奏李續賓、都興阿分路克復桐城、潛山",
       "modernChinese": "官文、胡林翼上奏，李续宾、都兴阿分路收复桐城和潜山。",
@@ -19909,8 +19754,7 @@
     "AUD26-008": {
       "id": "AUD26-008",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰十年七月戊戌",
+      "locator": "卷20 · 文宗本纪 · 咸丰十年七月戊戌",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "戊戌，大沽砲台失守",
       "modernChinese": "戊戌日，大沽炮台失守。",
@@ -19919,8 +19763,7 @@
     "AUD26-009": {
       "id": "AUD26-009",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰三年五月戊申",
+      "locator": "卷20 · 文宗本纪 · 咸丰三年五月戊申",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "戊申，始制銀鈔。",
       "modernChinese": "戊申日，开始制作银钞。",
@@ -19929,8 +19772,7 @@
     "AUD26-010": {
       "id": "AUD26-010",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰三年五月辛未",
+      "locator": "卷20 · 文宗本纪 · 咸丰三年五月辛未",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "辛未，始鑄當十大錢。",
       "modernChinese": "辛未日，开始铸造当十大钱。",
@@ -19939,8 +19781,7 @@
     "AUD26-011": {
       "id": "AUD26-011",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰十一年十二月戊午",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰十一年十二月戊午",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "粵匪陷寧波、鎮海暨紹興各屬。",
       "modernChinese": "太平军攻陷宁波、镇海以及绍兴所属各地。",
@@ -19949,8 +19790,7 @@
     "AUD26-012": {
       "id": "AUD26-012",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "咸丰十一年十二月丁丑",
+      "locator": "卷21 · 穆宗本纪一 · 咸丰十一年十二月丁丑",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "兩淮粵匪陷杭州，瑞昌、王有齡死之。",
       "modernChinese": "两淮的太平军攻陷杭州，瑞昌、王有龄在此事中死亡。",
@@ -19959,8 +19799,7 @@
     "AUD26-013": {
       "id": "AUD26-013",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年四月己卯",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年四月己卯",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "上海官軍復青浦。",
       "modernChinese": "上海方面的清军收复青浦。",
@@ -19969,8 +19808,7 @@
     "AUD26-014": {
       "id": "AUD26-014",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年六月庚申",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年六月庚申",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "西安、同州漢、回械鬥，燒殺渭北村鎮。",
       "modernChinese": "西安、同州的汉民与回民发生械斗，渭北村镇遭到焚烧，人员遭到杀害。",
@@ -19979,8 +19817,7 @@
     "AUD26-015": {
       "id": "AUD26-015",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年九月甲子",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年九月甲子",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "粵酋李秀成大舉援金陵。",
       "modernChinese": "太平军将领李秀成大举援救南京。",
@@ -19989,8 +19826,7 @@
     "AUD26-016": {
       "id": "AUD26-016",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年四月己未",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年四月己未",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "令李鴻章裁製華爾常勝軍。",
       "modernChinese": "命李鸿章整顿、节制华尔的常胜军。",
@@ -19999,8 +19835,7 @@
     "AUD26-017": {
       "id": "AUD26-017",
       "documentId": "book-qing",
-      "chapter": "卷412 · 左宗棠",
-      "locator": "左宗棠传；同治二年正月",
+      "locator": "卷412 · 左宗棠 · 左宗棠传；同治二年正月",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷412",
       "originalText": "二年正月，益澧及高連升、熊建益、王德榜、餘佩玉等克金華、紹興，浙東諸郡縣皆定。",
       "modernChinese": "同治二年正月，蒋益澧及高连升、熊建益、王德榜、余佩玉等攻克金华、绍兴，浙东各郡县平定。",
@@ -20009,8 +19844,7 @@
     "AUD26-018": {
       "id": "AUD26-018",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传；同治二年常熟解围后",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传；同治二年常熟解围后",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "遂解常熟圍，進复太倉、崑山。",
       "modernChinese": "于是解除常熟之围，进而收复太仓、昆山。",
@@ -20019,8 +19853,7 @@
     "AUD26-019": {
       "id": "AUD26-019",
       "documentId": "book-qing",
-      "chapter": "卷411 · 李鸿章等",
-      "locator": "李鸿章传；同治元年四月",
+      "locator": "卷411 · 李鸿章等 · 李鸿章传；同治元年四月",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7411",
       "originalText": "四月，賊悉眾戰敗南路軍，嘉定、奉賢再陷，華爾棄青浦走保松江。",
       "modernChinese": "四月，太平军集中兵力打败南路军，嘉定、奉贤再次失陷，华尔放弃青浦退守松江。",
@@ -20029,8 +19862,7 @@
     "AUD26-020": {
       "id": "AUD26-020",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰元年",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰元年",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "咸豐元年，秀全僭號偽天王",
       "modernChinese": "咸丰元年，洪秀全自称天王。",
@@ -20039,8 +19871,7 @@
     "AUD26-021": {
       "id": "AUD26-021",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰元年四月",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰元年四月",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "四月，秀全自大林逸出走象州，犯桂平新墟。",
       "modernChinese": "四月，洪秀全从大林脱出前往象州，进至桂平新墟。",
@@ -20049,8 +19880,7 @@
     "AUD26-022": {
       "id": "AUD26-022",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传；咸丰十年冬",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传；咸丰十年冬",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "國籓駐祁門，本資餉江西，及景德失，議者爭言取徽州通浙米。",
       "modernChinese": "曾国藩驻扎祁门，原本依赖江西供应军饷；景德镇失守后，有人主张夺取徽州以打通浙江粮米供应。",
@@ -20059,8 +19889,7 @@
     "AUD26-023": {
       "id": "AUD26-023",
       "documentId": "book-qing",
-      "chapter": "卷214 · 后妃传",
-      "locator": "孝钦显皇后传；咸丰四年、六年、七年",
+      "locator": "卷214 · 后妃传 · 孝钦显皇后传；咸丰四年、六年、七年",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷214#孝欽顯皇后",
       "originalText": "四年，封懿嬪。六年三月庚辰，穆宗生，進懿妃。七年，進懿貴妃。",
       "modernChinese": "咸丰四年，封为懿嫔。六年三月庚辰日，穆宗出生，晋为懿妃。七年，晋为懿贵妃。",
@@ -20069,7 +19898,6 @@
     "AUD26-024": {
       "id": "AUD26-024",
       "documentId": "AUD_ZENG",
-      "chapter": "正文",
       "locator": "正文第四段；检索“是用傳檄遠近”",
       "url": "https://zh.wikisource.org/wiki/討粵匪檄",
       "originalText": "是用傳檄遠近，咸使聞知。倘有血性男子，號召義旅，助我征剿者，本部堂引為心腹，酌給口糧。",
@@ -20079,8 +19907,7 @@
     "AUD26-025": {
       "id": "AUD26-025",
       "documentId": "AUD_YUNG",
-      "chapter": "Chapter X · My Visit to the Taipings",
-      "locator": "Chapter X, numbered proposals, item 6",
+      "locator": "Chapter X · My Visit to the Taipings · Chapter X, numbered proposals, item 6",
       "url": "https://en.wikisource.org/wiki/My_life_in_China_and_America/10_My_Visit_to_the_Taipings",
       "originalText": "To establish an educational system of graded schools for the people, making the Bible one of the text books.",
       "modernChinese": "为民众建立分级学校教育制度，并将《圣经》列为教材之一。",
@@ -20089,8 +19916,7 @@
     "AUD26-026": {
       "id": "AUD26-026",
       "documentId": "book-qing",
-      "chapter": "卷128 · 河渠志",
-      "locator": "咸丰五年；网页正文137行",
+      "locator": "卷128 · 河渠志 · 咸丰五年；网页正文137行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷128",
       "originalText": "咸豐五年，河復決銅瓦廂，東注大清河入海。",
       "modernChinese": "咸丰五年，黄河再次在铜瓦厢决口，向东流入大清河后入海。",
@@ -20099,8 +19925,7 @@
     "AUD26-027": {
       "id": "AUD26-027",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年三月癸未；正文290行",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年三月癸未；正文290行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "癸未，江北官軍克復江浦，道員溫紹原復官。",
       "modernChinese": "癸未日，江北清军收复江浦，道员温绍原恢复官职。",
@@ -20109,8 +19934,7 @@
     "AUD26-028": {
       "id": "AUD26-028",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰八年八月壬申；正文295行",
+      "locator": "卷20 · 文宗本纪 · 咸丰八年八月壬申；正文295行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "壬申，江北軍在浦口失利，奪德興阿、鞠殿華職。",
       "modernChinese": "壬申日，江北清军在浦口失利，德兴阿、鞠殿华被革职。",
@@ -20119,8 +19943,7 @@
     "AUD26-029": {
       "id": "AUD26-029",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰九年十一月丁丑；正文316行",
+      "locator": "卷20 · 文宗本纪 · 咸丰九年十一月丁丑；正文316行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "丁丑，賊陷浦口，總兵周天培死之，予世職。",
       "modernChinese": "丁丑日，太平军攻陷浦口，总兵周天培在此事中死亡，朝廷赐予世职。",
@@ -20129,8 +19952,7 @@
     "AUD26-030": {
       "id": "AUD26-030",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年五月壬午朔；正文128行",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年五月壬午朔；正文128行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "五月壬午朔，官軍復寧波、鎮海。",
       "modernChinese": "农历五月初一壬午日，清军收复宁波、镇海。",
@@ -20139,8 +19961,7 @@
     "AUD26-031": {
       "id": "AUD26-031",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年五月辛亥；正文128行",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年五月辛亥；正文128行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "辛亥，彭玉麟、曾國荃等軍克秣陵關諸隘，進偪金陵。",
       "modernChinese": "辛亥日，彭玉麟、曾国荃等军队攻克秣陵关各处关隘，进逼南京。",
@@ -20149,8 +19970,7 @@
     "AUD26-032": {
       "id": "AUD26-032",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；同治三年九月；繁体显示正文351行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；同治三年九月；繁体显示正文351行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "席寶田追剿湖州逃寇，大殲於廣昌白水嶺，擒偽干王洪仁玕、偽卹王洪仁政及偽昭王黃文英，皆伏誅。",
       "modernChinese": "席宝田追击从湖州撤出的太平军，在广昌白水岭大败其部，俘获干王洪仁玕、恤王洪仁政及昭王黄文英，三人后来均被处死。",
@@ -20159,8 +19979,7 @@
     "AUD26-033": {
       "id": "AUD26-033",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰十一年四月段；正文247行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰十一年四月段；正文247行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "寇越衢州陷龍游，連陷湯谿、金華，紹興、寧波皆大震。",
       "modernChinese": "太平军越过衢州攻陷龙游，又接连攻陷汤溪、金华，绍兴、宁波均受到震动。",
@@ -20169,8 +19988,7 @@
     "AUD26-034": {
       "id": "AUD26-034",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰十一年江西战况；正文251行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰十一年江西战况；正文251行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "一曰李侍賢，連陷浮梁、景德等處。",
       "modernChinese": "其中一支是李侍贤（李世贤）部，接连攻陷浮梁、景德镇等地。",
@@ -20179,8 +19997,7 @@
     "AUD26-035": {
       "id": "AUD26-035",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传；咸丰十年；正文131行",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传；咸丰十年；正文131行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "李秀成大會群賊建平，分道援江寧，江南大營复潰，常州、蘇州相繼失，咸豐十年閏三月也。",
       "modernChinese": "李秀成在建平会合各部，分路援救南京，江南大营再次溃败，常州、苏州相继失守，这是咸丰十年闰三月的事。",
@@ -20189,8 +20006,7 @@
     "AUD26-036": {
       "id": "AUD26-036",
       "documentId": "book-qing",
-      "chapter": "卷21 · 穆宗本纪一",
-      "locator": "同治元年四月丙子；正文127行",
+      "locator": "卷21 · 穆宗本纪一 · 同治元年四月丙子；正文127行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
       "originalText": "丙子，台灣會匪陷彰化。",
       "modernChinese": "丙子日，台湾会党攻陷彰化。",
@@ -20199,8 +20015,7 @@
     "AUD26-037": {
       "id": "AUD26-037",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰六年三月庚辰；正文246行",
+      "locator": "卷20 · 文宗本纪 · 咸丰六年三月庚辰；正文246行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "庚辰，穆宗生母懿嬪那拉氏晉封懿妃。",
       "modernChinese": "庚辰日，穆宗的生母懿嫔那拉氏晋封为懿妃。",
@@ -20209,8 +20024,7 @@
     "AUD26-038": {
       "id": "AUD26-038",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；同治三年七月；繁体显示正文348行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；同治三年七月；繁体显示正文348行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "初，秀全幼子自江寧出亡，悍黨衛至州城；至是城克，偽昭王黃文英等挾之走寧國。",
       "modernChinese": "此前洪秀全幼子从南京出逃，其部下护送他到湖州城；湖州被攻克后，昭王黄文英等带着他前往宁国。",
@@ -20219,8 +20033,7 @@
     "AUD26-039": {
       "id": "AUD26-039",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰六年三月甲子；正文246行",
+      "locator": "卷20 · 文宗本纪 · 咸丰六年三月甲子；正文246行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "甲子，江南賊再陷揚州，奪托明阿、雷以諴職，授德興阿欽差大臣，少詹事翁同書副之。",
       "modernChinese": "甲子日，太平军再次攻陷扬州，托明阿、雷以諴被革职，德兴阿任钦差大臣，少詹事翁同书任副手。",
@@ -20229,8 +20042,7 @@
     "AUD26-040": {
       "id": "AUD26-040",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰九年五月；正文309行",
+      "locator": "卷20 · 文宗本纪 · 咸丰九年五月；正文309行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "夷船即時出口。",
       "modernChinese": "外国舰船随即退出河口。",
@@ -20239,8 +20051,7 @@
     "AUD26-041": {
       "id": "AUD26-041",
       "documentId": "AUD_YUNG",
-      "chapter": "Chapter X · My Visit to the Taipings",
-      "locator": "Chapter X, discussion of proposals; text lines 152–154",
+      "locator": "Chapter X · My Visit to the Taipings · Chapter X, discussion of proposals; text lines 152–154",
       "url": "https://en.wikisource.org/wiki/My_life_in_China_and_America/10_My_Visit_to_the_Taipings",
       "originalText": "He said he was well aware of the importance of these measures, but nothing could be done until they returned, as it required the consent of the majority to any measure before it could be carried out.",
       "modernChinese": "他说，他很清楚这些措施的重要性，但在其他诸王回来之前，什么都不能做，因为任何措施都需要多数人同意才能实行。",
@@ -20249,8 +20060,7 @@
     "AUD26-042": {
       "id": "AUD26-042",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰四年二月；网页正文143行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰四年二月；网页正文143行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "靜海寇復竄踞阜城。",
       "modernChinese": "驻静海的太平军又转移到阜城并驻守。",
@@ -20259,8 +20069,7 @@
     "AUD26-043": {
       "id": "AUD26-043",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰五年正月追述；151行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰五年正月追述；151行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "縣自三年秋陷於賊，至是始復。",
       "modernChinese": "上海县自咸丰三年秋被起事者占领，到此时才收复。",
@@ -20269,8 +20078,7 @@
     "AUD26-044": {
       "id": "AUD26-044",
       "documentId": "book-qing",
-      "chapter": "卷422 · 雷以諴传",
-      "locator": "雷以諴传；226行",
+      "locator": "卷422 · 雷以諴传 · 雷以諴传；226行",
       "url": "https://zh.wikisource.org/zh/清史稿/卷422",
       "originalText": "以諴在江北，用幕客錢江策，創收釐捐。",
       "modernChinese": "雷以諴在江北采用幕僚钱江的建议，创设厘捐。",
@@ -20279,8 +20087,7 @@
     "AUD26-045": {
       "id": "AUD26-045",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰六年；163行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰六年；163行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "秀清命四偽丞相李秀成、陳玉成、陳仕章、涂鎮興往援。",
       "modernChinese": "杨秀清命李秀成、陈玉成、陈仕章、涂镇兴四名丞相前往救援。",
@@ -20289,8 +20096,7 @@
     "AUD26-046": {
       "id": "AUD26-046",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年七月甲午后；274行",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年七月甲午后；274行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "湖北官軍攻剿黃梅大勝",
       "modernChinese": "湖北清军在黄梅作战获胜。",
@@ -20299,8 +20105,7 @@
     "AUD26-047": {
       "id": "AUD26-047",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰七年九月庚寅；278行",
+      "locator": "卷20 · 文宗本纪 · 咸丰七年九月庚寅；278行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "庚寅，湖北賊陷舒城。",
       "modernChinese": "庚寅日，来自湖北的起事军队攻陷舒城。",
@@ -20309,8 +20114,7 @@
     "AUD26-048": {
       "id": "AUD26-048",
       "documentId": "book-qing",
-      "chapter": "卷154 · 邦交志",
-      "locator": "英吉利·咸丰八年冬十月；174行",
+      "locator": "卷154 · 邦交志 · 英吉利·咸丰八年冬十月；174行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7154",
       "originalText": "冬十月，定通商稅則。",
       "modernChinese": "冬季农历十月，确定通商税则。",
@@ -20319,8 +20123,7 @@
     "AUD26-049": {
       "id": "AUD26-049",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传；130行",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传；130行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "國籓由宿松、石牌規安慶",
       "modernChinese": "曾国藩由宿松、石牌方向谋取安庆。",
@@ -20329,8 +20132,7 @@
     "AUD26-050": {
       "id": "AUD26-050",
       "documentId": "book-qing",
-      "chapter": "卷405 · 曾国藩、胡林翼等",
-      "locator": "曾国藩传；130行",
+      "locator": "卷405 · 曾国藩、胡林翼等 · 曾国藩传；130行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7405",
       "originalText": "多隆阿等既大破賊小池，复太湖、潛山",
       "modernChinese": "多隆阿等在小池打败太平军后，收复太湖和潜山。",
@@ -20339,8 +20141,7 @@
     "AUD26-051": {
       "id": "AUD26-051",
       "documentId": "book-qing",
-      "chapter": "卷435 · 列传",
-      "locator": "华尔传；咸丰十年；117行",
+      "locator": "卷435 · 列传 · 华尔传；咸丰十年；117行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7435",
       "originalText": "咸豐十年，粵匪陷松江，煦令募西兵數十為前驅",
       "modernChinese": "咸丰十年，太平军攻陷松江，吴煦命招募数十名西方士兵充当前队。",
@@ -20349,8 +20150,7 @@
     "AUD26-052": {
       "id": "AUD26-052",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；咸丰十一年二月；233行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；咸丰十一年二月；233行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "遂抵英山，入蘄水，襲陷黃州。",
       "modernChinese": "随后到达英山，进入蕲水，攻陷黄州。",
@@ -20359,8 +20159,7 @@
     "AUD26-053": {
       "id": "AUD26-053",
       "documentId": "book-qing",
-      "chapter": "卷456 · 列传",
-      "locator": "马如龙传；同治元年；繁体显示页136行",
+      "locator": "卷456 · 列传 · 马如龙传；同治元年；繁体显示页136行",
       "url": "https://zh.wikisource.org/zh-hans/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7456",
       "originalText": "如龍自稱三世效忠，願反正。",
       "modernChinese": "马如龙自称三代效忠朝廷，愿意归顺清廷。",
@@ -20369,8 +20168,7 @@
     "AUD26-054": {
       "id": "AUD26-054",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；193行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；193行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "秀全乃封玉成英王",
       "modernChinese": "洪秀全于是封陈玉成为英王。",
@@ -20379,8 +20177,7 @@
     "AUD26-055": {
       "id": "AUD26-055",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；193行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；193行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "即進封偽爵為忠王榮千歲。",
       "modernChinese": "随即晋封李秀成为忠王荣千岁。",
@@ -20389,7 +20186,6 @@
     "AUD26-056": {
       "id": "AUD26-056",
       "documentId": "SD",
-      "chapter": "正文",
       "locator": "军事库·三、北伐军高唐、冯官屯之战；16行",
       "url": "https://shandong-chorography.org/database/a/section/17/article/382/",
       "originalText": "29日袭占高唐州(今高唐县)",
@@ -20399,7 +20195,6 @@
     "AUD26-057": {
       "id": "AUD26-057",
       "documentId": "C_GESONG",
-      "chapter": "正文",
       "locator": "馆藏说明正文40行",
       "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252606.shtml",
       "originalText": "本书是太平天国癸好三年刻本，为国内孤本。",
@@ -20409,7 +20204,6 @@
     "AUD26-058": {
       "id": "AUD26-058",
       "documentId": "R2S_NOTE",
-      "chapter": "正文",
       "locator": "国博大清宝钞馆藏说明正文38行",
       "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210610_250285.shtml",
       "originalText": "准足制钱五百文",
@@ -20419,7 +20213,6 @@
     "AUD26-059": {
       "id": "AUD26-059",
       "documentId": "R2S_CUSTOMS",
-      "chapter": "正文",
       "locator": "第3节·洋关制度形成经过；9行",
       "url": "https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html",
       "originalText": "小刀会占领上海县城",
@@ -20429,7 +20222,6 @@
     "AUD26-060": {
       "id": "AUD26-060",
       "documentId": "R2S_CUSTOMS",
-      "chapter": "正文",
       "locator": "第3节；9行",
       "url": "https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html",
       "originalText": "海关工作陷于停顿",
@@ -20439,7 +20231,6 @@
     "AUD26-061": {
       "id": "AUD26-061",
       "documentId": "R2S_CUSTOMS",
-      "chapter": "正文",
       "locator": "第3节；9行",
       "url": "https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html",
       "originalText": "组成关税管理委员会",
@@ -20449,7 +20240,6 @@
     "AUD26-062": {
       "id": "AUD26-062",
       "documentId": "R2S_CUSTOMS",
-      "chapter": "正文",
       "locator": "第3节；9行",
       "url": "https://kab.sww.sh.gov.cn/xxgk/003006/003006004/20180813/b97efec8-1862-4836-b676-68fa6cee4ad1.html",
       "originalText": "任命李泰国为中国海关第一任总税务司",
@@ -20459,7 +20249,6 @@
     "AUD26-063": {
       "id": "AUD26-063",
       "documentId": "R2S_FZC",
-      "chapter": "正文",
       "locator": "大事记·咸丰二年(1852)；100行",
       "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm",
       "originalText": "美以美会在仓山设学塾",
@@ -20469,7 +20258,6 @@
     "AUD26-064": {
       "id": "AUD26-064",
       "documentId": "R2S_FZC",
-      "chapter": "正文",
       "locator": "大事记·咸丰三年(1853)；102行",
       "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm",
       "originalText": "屈臣氏西药房在大岭顶开业",
@@ -20479,7 +20267,6 @@
     "AUD26-065": {
       "id": "AUD26-065",
       "documentId": "R2S_FZC",
-      "chapter": "正文",
       "locator": "大事记·咸丰九年(1859)；111行",
       "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm",
       "originalText": "建立美华书局，置一部印刷机",
@@ -20489,7 +20276,6 @@
     "AUD26-066": {
       "id": "AUD26-066",
       "documentId": "R2S_FZC",
-      "chapter": "正文",
       "locator": "大事记·咸丰九年(1859)；112行",
       "url": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E4%BB%93%E5%B1%B1%E5%8C%BA%E5%BF%97/epub/ops/7.htm",
       "originalText": "建太茂女校",
@@ -20499,7 +20285,6 @@
     "AUD26-067": {
       "id": "AUD26-067",
       "documentId": "R2S_PHOTO",
-      "chapter": "正文",
       "locator": "馆藏号33.1986；页面61行",
       "url": "https://www.moma.org/collection/works/44337",
       "originalText": "Felice Beato. Entrance to Treasury, Canton. April 1860",
@@ -20509,7 +20294,6 @@
     "AUD26-068": {
       "id": "AUD26-068",
       "documentId": "R2S_PEKING",
-      "chapter": "正文",
       "locator": "馆藏号569913i；Lettering字段44行",
       "url": "https://wellcomecollection.org/works/gjsrqedh",
       "originalText": "Panorama of Pekin",
@@ -20519,7 +20303,6 @@
     "AUD26-069": {
       "id": "AUD26-069",
       "documentId": "R2S_SCHOOL",
-      "chapter": "正文",
       "locator": "同文三馆创办情况；44行",
       "url": "https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html",
       "originalText": "上海同文馆（1863-1905年）的创办人是南洋通商大臣李鸿章",
@@ -20529,7 +20312,6 @@
     "AUD26-070": {
       "id": "AUD26-070",
       "documentId": "R2S_SCHOOL",
-      "chapter": "正文",
       "locator": "同文三馆创办情况；44行",
       "url": "https://www.chinawriter.com.cn/n1/2023/0404/c442005-32656994.html",
       "originalText": "广东同文馆（1864-1905年）的创办人是两广总督毛鸿宾",
@@ -20539,7 +20321,6 @@
     "AUD26-071": {
       "id": "AUD26-071",
       "documentId": "C_LIUHE",
-      "chapter": "正文",
       "locator": "正文第2段；4行",
       "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_13442.html",
       "originalText": "1857年1月，由英国传教士主编的《六合丛谈》在上海创刊",
@@ -20549,7 +20330,6 @@
     "AUD26-072": {
       "id": "AUD26-072",
       "documentId": "R2S_SHMED",
-      "chapter": "正文",
       "locator": "正文第3段；15行",
       "url": "https://www.ccphistory.org.cn/shds/shkyws/content/48e27cf1-55cd-4d1e-838a-a87a3ae54427.html",
       "originalText": "1851年5、6、7月间，上海伤寒广泛流行",
@@ -20559,7 +20339,6 @@
     "AUD26-073": {
       "id": "AUD26-073",
       "documentId": "R2S_SHGOV",
-      "chapter": "正文",
       "locator": "馆藏说明39行",
       "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml",
       "originalText": "1854年，英、法、美三国在租界成立“工部局”",
@@ -20569,7 +20348,6 @@
     "AUD26-074": {
       "id": "AUD26-074",
       "documentId": "R2S_SHGOV",
-      "chapter": "正文",
       "locator": "馆藏说明39行",
       "url": "https://www.chnmuseum.cn/zp/zpml/gmww/202112/t20211206_252601.shtml",
       "originalText": "1863年上海英美租界合并为“公共租界”。",
@@ -20579,7 +20357,6 @@
     "AUD26-075": {
       "id": "AUD26-075",
       "documentId": "AUD_HAIGUO",
-      "chapter": "重刻海国图志叙",
       "locator": "重刻海国图志叙；6行",
       "url": "https://www.shidianguji.com/book/CADAL02087089/chapter/1lcnlq4y1i1be",
       "originalText": "续增四十卷，成于咸丰二年，通为一百卷。",
@@ -20589,7 +20366,6 @@
     "AUD26-076": {
       "id": "AUD26-076",
       "documentId": "C_SH_NEWS",
-      "chapter": "正文",
       "locator": "虹口区广中街道举办老报刊收藏展；正文末段，网页第8行",
       "url": "https://www.shhk.gov.cn/xwzx/002005/20090414/69584193-b16c-40c9-a2d5-50eef01106d7.html",
       "originalText": "1861年11月创刊的《上海新报》",
@@ -20599,7 +20375,6 @@
     "AUD26-077": {
       "id": "AUD26-077",
       "documentId": "V316_NCDN",
-      "chapter": "正文",
       "locator": "《字林西报》（The North-China Daily News）1935年9月15日刊；文物故事/简介第二段，第52行",
       "url": "https://sswgw.org.cn/wwdc/xgww/5685.htm",
       "originalText": "至1864年7月1日，该报刊扩充为独立出版的日报，由《字林西报》（The North-China Daily News）继承。",
@@ -20609,7 +20384,6 @@
     "AUD26-078": {
       "id": "AUD26-078",
       "documentId": "R2S_FZ",
-      "chapter": "正文",
       "locator": "清·大事记；咸丰八年(1858年)条，第280行",
       "url": "https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html",
       "originalText": "三月，福州南台市民反对官府发行铁钱，包围总督衙门",
@@ -20619,7 +20393,6 @@
     "AUD26-079": {
       "id": "AUD26-079",
       "documentId": "R2S_FZ",
-      "chapter": "正文",
       "locator": "清·大事记；咸丰九年(1859年)条，第283行",
       "url": "https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html",
       "originalText": "《福州府差报》(THe　Foochow　Courier)在福州创刊。",
@@ -20629,7 +20402,6 @@
     "AUD26-080": {
       "id": "AUD26-080",
       "documentId": "R2S_TEA",
-      "chapter": "正文",
       "locator": "福州茶志｜大事记；大事记咸丰八年条，第208行",
       "url": "https://fz.fjdsfzw.org.cn/wap/2021-05-31/content_104774.html",
       "originalText": "咸丰八年（1858），长乐黄石村的林天河创办“东昇”号，生产茉莉花茶。",
@@ -20639,7 +20411,6 @@
     "AUD26-081": {
       "id": "AUD26-081",
       "documentId": "R2S_HOSP",
-      "chapter": "正文",
       "locator": "上海公济医院历史；正文医院建立段，第20行",
       "url": "https://www.shhk.gov.cn/xwzx/002008/002008040/20230112/191e163f-bdad-49ec-a55a-02c03a28926c.html",
       "originalText": "1864年1月1日医院正式运行",
@@ -20649,7 +20420,6 @@
     "AUD26-082": {
       "id": "AUD26-082",
       "documentId": "R2S_SHIP",
-      "chapter": "正文",
       "locator": "第一章 招商局与近代台湾（1895年之前）；第一节，第7行",
       "url": "https://1872.cmhk.com/shuyuan/285.html",
       "originalText": "1862年，美国在上海开设了第一家外资专业轮船公司——旗昌轮船公司。",
@@ -20659,7 +20429,6 @@
     "AUD26-083": {
       "id": "AUD26-083",
       "documentId": "R2S_STEAM",
-      "chapter": "正文",
       "locator": "阶段详情：近代机械工业；苏州洋炮局段，第35行",
       "url": "https://museum.cmes.org/machinery/detail/d34432ca70bc4a0ab65da2899caed56a",
       "originalText": "创设于1863年4月，是李鸿章所部淮军中的一个随军修械所",
@@ -20669,7 +20438,6 @@
     "AUD26-084": {
       "id": "AUD26-084",
       "documentId": "R2S_STEAM",
-      "chapter": "正文",
       "locator": "阶段详情：近代机械工业；苏州洋炮局段，第35行",
       "url": "https://museum.cmes.org/machinery/detail/d34432ca70bc4a0ab65da2899caed56a",
       "originalText": "1864年1月6日随军移驻苏州，更名苏州洋炮局。",
@@ -20679,7 +20447,6 @@
     "AUD26-085": {
       "id": "AUD26-085",
       "documentId": "R2S_STEAM",
-      "chapter": "正文",
       "locator": "阶段详情：近代机械工业；安庆内军械所段，第28行",
       "url": "https://museum.cmes.org/machinery/detail/d34432ca70bc4a0ab65da2899caed56a",
       "originalText": "1862年4月30日试制成功中国第一台小型蒸汽机",
@@ -20689,7 +20456,6 @@
     "AUD26-086": {
       "id": "AUD26-086",
       "documentId": "R2S_INS",
-      "chapter": "正文",
       "locator": "近代上海保险业；激流中交融段，第53行",
       "url": "https://www.isc-org.cn/bxsh/4937.jhtml",
       "originalText": "从1863年祥泰、履泰、太平、沙逊、汇隆5家洋行在上海始设保家行以来",
@@ -20699,7 +20465,6 @@
     "AUD26-087": {
       "id": "AUD26-087",
       "documentId": "R2S_HANKOU",
-      "chapter": "正文",
       "locator": "汉口旧领事馆；汉口第一个外国领事馆段，第107行",
       "url": "https://www.whda.org.cn/dawh/whjy/202512/t20251223_2699332.shtml",
       "originalText": "4月27日，英国单方面公布“汉口、九江辟为商埠，设置领事”。",
@@ -20709,7 +20474,6 @@
     "AUD26-088": {
       "id": "AUD26-088",
       "documentId": "C_HAIGUO",
-      "chapter": "正文",
       "locator": "马琼：历年学术发言；2024年发言《〈海国图志〉之“地球正背面图”研究》，第53行",
       "url": "https://www.chnmuseum.cn/yj/yjxshjl/hy/ytyjyth_1/ytyjzk/202607/t20260717_280927.shtml",
       "originalText": "一百卷本则于咸丰二年（1852年），刻于高邮。",
@@ -20719,7 +20483,6 @@
     "AUD26-089": {
       "id": "AUD26-089",
       "documentId": "C_CANTON_OPERA2",
-      "chapter": "正文",
       "locator": "红船子弟闯江湖（粤剧专题）；粤伶起义成飞虎·清廷禁演十五载，第51行",
       "url": "https://paper.people.com.cn/rmrbhwb/html/2013-09/06/content_1294832.htm",
       "originalText": "火烧琼花会馆，禁演粤剧达15年之久。",
@@ -20729,7 +20492,6 @@
     "AUD26-090": {
       "id": "AUD26-090",
       "documentId": "C_CANTON_OPERA2",
-      "chapter": "正文",
       "locator": "红船子弟闯江湖（粤剧专题）；粤伶起义成飞虎·清廷禁演十五载，第51行",
       "url": "https://paper.people.com.cn/rmrbhwb/html/2013-09/06/content_1294832.htm",
       "originalText": "清政府禁令稍弛，本地班乘机再度兴起。",
@@ -20739,7 +20501,6 @@
     "AUD26-091": {
       "id": "AUD26-091",
       "documentId": "R2S_NOVEL",
-      "chapter": "正文",
       "locator": "魏秀仁与《花月痕》；正文第51行；第48—49行记咸丰八年坐馆写作",
       "url": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/mdrj/201009/t20100908_129485.htm",
       "originalText": "作者先是在太原完成了小说第二回至第四十四回的初稿",
@@ -20749,8 +20510,7 @@
     "AUD26-092": {
       "id": "AUD26-092",
       "documentId": "book-qing",
-      "chapter": "卷401 · 列传",
-      "locator": "向榮傳；咸豐元年春，第133行",
+      "locator": "卷401 · 列传 · 向榮傳；咸豐元年春，第133行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7401",
       "originalText": "榮移兵往剿，賊以大黃江、牛排嶺為犄角。咸豐元年春，攻大黃江，賊分出誘戰",
       "modernChinese": "向荣调兵进攻，太平军以大黄江、牛排岭互为支援。咸丰元年春，清军进攻大黄江，太平军分兵出战诱敌。",
@@ -20759,7 +20519,6 @@
     "AUD26-093": {
       "id": "AUD26-093",
       "documentId": "AUD_HONG_SELF",
-      "chapter": "正文",
       "locator": "洪仁玕親書自述；第16—20行，己未年段",
       "url": "https://www.shidianguji.com/zh/book/7563165387521523738/chapter/1lu47kx6vq4ga",
       "originalText": "於三月十三日到天京，蒙我恩封福爵，廿九日封義爵，加主將。",
@@ -20769,7 +20528,6 @@
     "AUD26-094": {
       "id": "AUD26-094",
       "documentId": "AUD_HONG_SELF",
-      "chapter": "正文",
       "locator": "洪仁玕親書自述；第20行，紧接抵京段",
       "url": "https://www.shidianguji.com/zh/book/7563165387521523738/chapter/1lu47kx6vq4ga",
       "originalText": "四月初一日改封開朝精忠軍師，頂天扶朝綱干王",
@@ -20779,7 +20537,6 @@
     "AUD26-095": {
       "id": "AUD26-095",
       "documentId": "AUD_YOUNG_SELF",
-      "chapter": "正文",
       "locator": "洪天贵福亲书自述（2）；第33行",
       "url": "https://www.sohu.com/a/454147635_788167",
       "originalText": "本年四月十九夜四更老子病死。二十四日众臣尊我登位，名叫幼天王。",
@@ -20789,8 +20546,7 @@
     "AUD26-096": {
       "id": "AUD26-096",
       "documentId": "AUD_YIWU21",
-      "chapter": "卷二十一·恭亲王等奏",
-      "locator": "卷二十一；同治二年十月己卯恭亲王等又奏，第21行",
+      "locator": "卷二十一·恭亲王等奏 · 卷二十一；同治二年十月己卯恭亲王等又奏，第21行",
       "url": "https://www.shidianguji.com/zh/book/CADAL02023802/chapter/1lm5coj7t6g4u",
       "originalText": "迨阿思本到後，果執合同十三條之説，謂爲不應盡廢",
       "modernChinese": "等到阿思本抵达后，果然坚持十三条合同的说法，认为不应该全部废除。",
@@ -20799,8 +20555,7 @@
     "AUD26-097": {
       "id": "AUD26-097",
       "documentId": "AUD_YIWU21",
-      "chapter": "卷二十一·恭亲王等奏",
-      "locator": "卷二十一；同治二年十月己卯恭亲王等奏，第17行",
+      "locator": "卷二十一·恭亲王等奏 · 卷二十一；同治二年十月己卯恭亲王等奏，第17行",
       "url": "https://www.shidianguji.com/zh/book/CADAL02023802/chapter/1lm5coj7t6g4u",
       "originalText": "今曾國藩旣有早爲疏遠之議，曾國荃又有不藉彼戰攻之語",
       "modernChinese": "曾国藩已经提出及早与其疏远的意见，曾国荃也认为无须依靠他们作战。",
@@ -20809,8 +20564,7 @@
     "AUD26-098": {
       "id": "AUD26-098",
       "documentId": "book-jishi",
-      "chapter": "卷51",
-      "locator": "太平天国之兴亡；同治元年追叙咸丰十年七月，第126行；简体显示版",
+      "locator": "卷51 · 太平天国之兴亡；同治元年追叙咸丰十年七月，第126行；简体显示版",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B7%E4%BA%94%E5%8D%81%E4%B8%80",
       "originalText": "咸丰十年七月，太平军攻上海，巡抚薛焕击走之",
       "modernChinese": "咸丰十年七月，太平军进攻上海，巡抚薛焕将其击退。",
@@ -20819,7 +20573,6 @@
     "AUD26-099": {
       "id": "AUD26-099",
       "documentId": "AUD_JIANG",
-      "chapter": "正文",
       "locator": "第（9）条，第218行",
       "url": "https://zh.wikisource.org/zh-hans/評清史稿邦交志",
       "originalText": "是年正月法国教士闪蒲德林（Pere Auguste Chapdelaine）在广西西林遇害。",
@@ -20829,7 +20582,6 @@
     "AUD26-100": {
       "id": "AUD26-100",
       "documentId": "AUD_J46",
-      "chapter": "正文",
       "locator": "咸豐六年段，第113行",
       "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷四十六",
       "originalText": "是年九月，有亞羅船自外海入省河，所載皆華人而詭張英旗。巡河武弁指爲匪，登艇索犯",
@@ -20839,7 +20591,6 @@
     "AUD26-101": {
       "id": "AUD26-101",
       "documentId": "AUD_J46",
-      "chapter": "正文",
       "locator": "咸豐七年冬段，第114行",
       "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷四十六",
       "originalText": "七年，冬十二月，英法同盟軍陷廣州。",
@@ -20849,7 +20600,6 @@
     "AUD26-102": {
       "id": "AUD26-102",
       "documentId": "TAIPING_WAR",
-      "chapter": "正文",
       "locator": "李秀成自述附录，第162行",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
       "originalText": "李昭寿与张乐行、龚得树有交，特通文报与张乐行，接得文件，当即复文，已肯来投",
@@ -20859,7 +20609,6 @@
     "AUD26-103": {
       "id": "AUD26-103",
       "documentId": "TAIPING_WAR",
-      "chapter": "正文",
       "locator": "李秀成自述附录，第163行",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
       "originalText": "彼军粮断，成天豫由外包来，我领军由内攻出，两面合攻，清军速退",
@@ -20869,7 +20618,6 @@
     "AUD26-104": {
       "id": "AUD26-104",
       "documentId": "AUD_J55",
-      "chapter": "正文",
       "locator": "平靖滇回；咸豐五年段，第115行",
       "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷五十五",
       "originalText": "雲南回民杜文秀起蒙化，襲據大理府",
@@ -20879,7 +20627,6 @@
     "AUD26-105": {
       "id": "AUD26-105",
       "documentId": "AUD_DPM_YN",
-      "chapter": "正文",
       "locator": "云南回民起义词条，第153行",
       "url": "https://www.dpm.org.cn/lemmas/241756.html",
       "originalText": "咸丰六年始，回民纷纷起义，形成以杜文秀为首，以大理为中心，活动于云南西部的一支起义军",
@@ -20889,7 +20636,6 @@
     "AUD26-106": {
       "id": "AUD26-106",
       "documentId": "AUD_YANTIAN",
-      "chapter": "正文",
       "locator": "正文首段，第22行",
       "url": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11735094.html",
       "originalText": "改浔州为秀州，府城为秀京，国号“大成”，年号洪德。",
@@ -20899,7 +20645,6 @@
     "AUD26-107": {
       "id": "AUD26-107",
       "documentId": "AUD_TIANRI",
-      "chapter": "正文",
       "locator": "刊印题记；网页第112行",
       "url": "https://zh.wikisource.org/wiki/太平天日",
       "originalText": "太平天囯壬戌十二年欽遵 㫖准刷印銅板頒行",
@@ -20909,7 +20654,6 @@
     "AUD26-108": {
       "id": "AUD26-108",
       "documentId": "AUD_WENCHAO",
-      "chapter": "正文",
       "locator": "天历诏；网页第498行",
       "url": "https://www.shidianguji.com/book/CADAL02025530/chapter/1m0qnl0yfmvjm",
       "originalText": "七月二十七日是东王升天节",
@@ -20919,7 +20663,6 @@
     "AUD26-109": {
       "id": "AUD26-109",
       "documentId": "C_SHENGPING",
-      "chapter": "正文",
       "locator": "清宫内廷的庞大演戏机构昇平署；五月二十四日堂交，网页第67行",
       "url": "https://m.bjnews.com.cn/detail/163936886714614.html",
       "originalText": "传精忠庙会首，并三庆班、四喜班、双奎班掌班程椿、袁双喜、张发祥",
@@ -20929,7 +20672,6 @@
     "AUD26-110": {
       "id": "AUD26-110",
       "documentId": "C_SHENGPING",
-      "chapter": "正文",
       "locator": "昇平署曾挑选外边艺人进宫当差；网页第86行",
       "url": "https://m.bjnews.com.cn/detail/163936886714614.html",
       "originalText": "十一年（1861）上，又选了艺人二十名。",
@@ -20939,7 +20681,6 @@
     "AUD26-111": {
       "id": "AUD26-111",
       "documentId": "C_SHENGPING",
-      "chapter": "正文",
       "locator": "昇平署曾挑选外边艺人进宫当差；网页第86行",
       "url": "https://m.bjnews.com.cn/detail/163936886714614.html",
       "originalText": "直到同治二年（1863）始将他们一并裁退。",
@@ -20949,7 +20690,6 @@
     "AUD26-112": {
       "id": "AUD26-112",
       "documentId": "AUD_HK_SERIAL",
-      "chapter": "正文",
       "locator": "创刊号〈题词〉转录；网页1634—1636行",
       "url": "https://chiculture.org.hk/sc/school-program/4091",
       "originalText": "创论通遐迩，宏词贯古今。",
@@ -20959,7 +20699,6 @@
     "AUD26-113": {
       "id": "AUD26-113",
       "documentId": "AUD_HK_SERIAL",
-      "chapter": "正文",
       "locator": "末号〈遐迩贯珍告止序〉转录；网页1646—1649行",
       "url": "https://chiculture.org.hk/sc/school-program/4091",
       "originalText": "然究其告止之由，非因刊刷乏资",
@@ -20969,7 +20708,6 @@
     "AUD26-114": {
       "id": "AUD26-114",
       "documentId": "SD2",
-      "chapter": "正文",
       "locator": "镇压捻军；网页第17行",
       "url": "https://shandong-chorography.org/database/a/section/12/article/233/",
       "originalText": "捻党首领 张乐行等组织起义，响应北伐军",
@@ -20979,7 +20717,6 @@
     "AUD26-115": {
       "id": "AUD26-115",
       "documentId": "SD2",
-      "chapter": "正文",
       "locator": "镇压捻军；网页第17行",
       "url": "https://shandong-chorography.org/database/a/section/12/article/233/",
       "originalText": "捻军赵浩然部在山东菏泽的关李家庄， 第二次与僧格林沁部大战",
@@ -20989,7 +20726,6 @@
     "AUD26-116": {
       "id": "AUD26-116",
       "documentId": "R2S_DAI",
-      "chapter": "正文",
       "locator": "戴潮春事件；网页第26行",
       "url": "https://daap.ly.gov.tw/tw/daap/125-3997.html",
       "originalText": "1863年8月，新任臺灣道丁曰健率援軍由滬尾",
@@ -20999,7 +20735,6 @@
     "AUD26-117": {
       "id": "AUD26-117",
       "documentId": "AUD_AQ",
-      "chapter": "正文",
       "locator": "安庆概况；网页第10行",
       "url": "https://tzcjj.anqing.gov.cn/zspt/2003708301.html",
       "originalText": "清咸丰十一年（1861）曾国藩创办的安庆内军械所",
@@ -21009,7 +20744,6 @@
     "AUD26-118": {
       "id": "AUD26-118",
       "documentId": "AUD_MATH",
-      "chapter": "正文",
       "locator": "19世纪中日接受西方数学的过程；网页第25行",
       "url": "https://www.edu.cn/expert_1163/20100203/t20100203_447230.shtml",
       "originalText": "1859年，中国数学家李善兰(1811～1882)和苏格兰传教士伟烈亚力(Alexander Wyle，1815～1889)翻译了",
@@ -21019,7 +20753,6 @@
     "AUD26-119": {
       "id": "AUD26-119",
       "documentId": "AUD_TUSHAN",
-      "chapter": "正文",
       "locator": "徐家汇源寻源之旅：解读土山湾；网页第46行",
       "url": "https://whlyj.sh.gov.cn/gqfc/20230302/2e61154ff6b148d5ae3a64aa5164f279.html",
       "originalText": "1864年土山湾孤儿院成立",
@@ -21029,7 +20762,6 @@
     "AUD26-120": {
       "id": "AUD26-120",
       "documentId": "R2S_GIRLS",
-      "chapter": "正文",
       "locator": "论中国教会女子高等教育的早期发展；网页第5行第一节",
       "url": "https://xzx.shnu.edu.cn/9e/ff/c18438a499455/page.htm",
       "originalText": "公理会建立的贝满女子中学（该校始创于1864年",
@@ -21039,7 +20771,6 @@
     "AUD26-121": {
       "id": "AUD26-121",
       "documentId": "R2S_LAW",
-      "chapter": "正文",
       "locator": "王宏斌《“政体”“国体”词义之嬗变与近代社会思潮之变迁》；注②，网页第147行",
       "url": "https://bnuhh.bnu.edu.cn/sxll/104161.html",
       "originalText": "[美]惠顿著、丁韪良译:《万国公法》卷1,清同治甲子年(1864)刻本",
@@ -21049,7 +20780,6 @@
     "AUD26-122": {
       "id": "AUD26-122",
       "documentId": "TAIPING_WAR",
-      "chapter": "正文",
       "locator": "李秀成自述附录；网页第168行",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
       "originalText": "陈玉成自宿松之败，仍回太湖与我会议",
@@ -21059,8 +20789,7 @@
     "AUD26-123": {
       "id": "AUD26-123",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；网页第190行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；网页第190行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "徒以陳玉成往來江北，句結捻匪，擾廬州、浦口、三河等處，迭挫我師。",
       "modernChinese": "陈玉成往来江北，与捻军联合，在庐州、浦口、三河等地活动，多次挫败清军。",
@@ -21069,8 +20798,7 @@
     "AUD26-124": {
       "id": "AUD26-124",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰十年十一月甲寅；网页第335行",
+      "locator": "卷20 · 文宗本纪 · 咸丰十年十一月甲寅；网页第335行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "官文、胡林翼奏陳玉成圖犯懷、桐，多隆阿會合李續宜迎剿，大敗之",
       "modernChinese": "官文、胡林翼上奏，陈玉成计划进攻怀宁、桐城，多隆阿联合李续宜迎击并使其大败。",
@@ -21079,8 +20807,7 @@
     "AUD26-125": {
       "id": "AUD26-125",
       "documentId": "book-qing",
-      "chapter": "卷20 · 文宗本纪",
-      "locator": "咸丰六年十一月辛未；网页第259行",
+      "locator": "卷20 · 文宗本纪 · 咸丰六年十一月辛未；网页第259行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷20",
       "originalText": "英人在廣東以查船構釁，放砲攻城。",
       "modernChinese": "英方在广东因查船争端引发冲突，炮击城池。",
@@ -21089,8 +20816,7 @@
     "AUD26-126": {
       "id": "AUD26-126",
       "documentId": "book-qing",
-      "chapter": "卷475 · 洪秀全等",
-      "locator": "洪秀全传；网页第181行",
+      "locator": "卷475 · 洪秀全等 · 洪秀全传；网页第181行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7475",
       "originalText": "江北大營遂失陷。",
       "modernChinese": "江北大营于是失陷。",
@@ -21099,7 +20825,6 @@
     "AUD26-127": {
       "id": "AUD26-127",
       "documentId": "AUD_XINHUI",
-      "chapter": "正文",
       "locator": "红匪之乱，第1段；识典古籍正文第10行",
       "url": "https://www.shidianguji.com/mid-page/7571949861505155082",
       "originalText": "东莞贼何六，首扰石龙墟，陈开等亦在佛山倡乱，而省城北李文茂、甘先等聚众佛岭市，进逼会城",
@@ -21109,8 +20834,7 @@
     "AUD26-128": {
       "id": "AUD26-128",
       "documentId": "book-qing",
-      "chapter": "卷406 · 胡林翼等",
-      "locator": "卷406·骆秉章传，咸丰九年段；电子正文第137行",
+      "locator": "卷406 · 胡林翼等 · 卷406·骆秉章传，咸丰九年段；电子正文第137行",
       "url": "https://zh.wikisource.org/wiki/清史稿/卷406",
       "originalText": "乃由全州竄廣西，啟江尾追，劉長佑繼進，敗之於大榕口，又敗之桂林，賊竄慶遠。",
       "modernChinese": "石达开所部由全州进入广西，萧启江随后追击，刘长佑继续进军，在大榕口和桂林击败其部，石达开所部转往庆远。",
@@ -21119,8 +20843,7 @@
     "AUD26-129": {
       "id": "AUD26-129",
       "documentId": "book-qing",
-      "chapter": "卷415 · 列传",
-      "locator": "卷415·李成谋传，咸丰十年段；电子正文第178行",
+      "locator": "卷415 · 列传 · 卷415·李成谋传，咸丰十年段；电子正文第178行",
       "url": "https://zh.wikisource.org/zh-hans/清史稿/卷415",
       "originalText": "十年，进攻池州，拔殷家汇，毁城外贼垒，破枞阳伪城，加提督衔。",
       "modernChinese": "咸丰十年，李成谋进攻池州，攻取殷家汇，摧毁城外太平军营垒，攻破枞阳太平军城防，获加提督衔。",
@@ -21129,7 +20852,6 @@
     "AUD26-130": {
       "id": "AUD26-130",
       "documentId": "C_SH_OPERA",
-      "chapter": "正文",
       "locator": "正文论上海营业性茶园段，网页第36行；参考注[2]见第38行",
       "url": "https://www.sass.org.cn/_t31/2006/0112/c1282a33937/page.htm",
       "originalText": "1851年，上海第一家营业性戏园“三雅园”在县署西首（今南市四牌楼附近）顾姓巨族家中开张。",
@@ -21139,7 +20861,6 @@
     "AUD26-131": {
       "id": "AUD26-131",
       "documentId": "AUD_CIXI_ARCH",
-      "chapter": "正文",
       "locator": "论文第23页右栏内务府奏折；档内口传谕旨",
       "url": "https://www.dpm.org.cn/Uploads/pdf/1540/T00023_00.pdf",
       "originalText": "兰贵人、丽贵人著于五月初九日进内，",
@@ -21149,7 +20870,6 @@
     "AUD26-132": {
       "id": "AUD26-132",
       "documentId": "AUD_DOG_ALT",
-      "chapter": "正文",
       "locator": "正文第104行展品图注",
       "url": "https://news.ifeng.com/c/8CO8O1bPSEZ",
       "originalText": "任熊《狗》轴 1854年 纸本水墨 纵64厘米 横32厘米 中央美术学院美术馆藏",
@@ -21159,7 +20879,6 @@
     "AUD26-133": {
       "id": "AUD26-133",
       "documentId": "AUD_HUANG_ED",
-      "chapter": "正文",
       "locator": "前言（节选）正文第126行",
       "url": "https://www.sohu.com/a/1025652769_121124384",
       "originalText": "咸丰七年初次汇刻，定名《韵珊外集倚晴楼七种曲》",
@@ -21169,7 +20888,6 @@
     "AUD26-134": {
       "id": "AUD26-134",
       "documentId": "AUD_ZHANG_BOOK",
-      "chapter": "正文",
       "locator": "第167页，第二节第1小节；PDF第5页",
       "url": "https://journal.kci.go.kr/clsyn/archive/articlePdf?artiId=ART001688551",
       "originalText": "咸豐九年(1859)，他在武昌設局，首刊《讀史兵略》",
@@ -21179,7 +20897,6 @@
     "AUD26-135": {
       "id": "AUD26-135",
       "documentId": "AUD_ZHANG_BOOK",
-      "chapter": "正文",
       "locator": "正文官书局表，第304行安慶/金陵書局/江南書局条",
       "url": "https://journal.kci.go.kr/clsyn/archive/articlePdf?artiId=ART001688551",
       "originalText": "同治三年（1864）遷金陵，光緒初易名江南書局",
@@ -21189,7 +20906,6 @@
     "AUD26-136": {
       "id": "AUD26-136",
       "documentId": "AUD_SH_TONGZHI",
-      "chapter": "正文",
       "locator": "文件第464页，租界段第一段",
       "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf",
       "originalText": "上海法国筹防公司成立，后改名上海法租界公董局，法租界由此完全独立。",
@@ -21199,7 +20915,6 @@
     "AUD26-137": {
       "id": "AUD26-137",
       "documentId": "AUD_ZJ_CUSTOMS",
-      "chapter": "正文",
       "locator": "正文第24行",
       "url": "https://www.jsw.com.cn/2024/0524/1848970.shtml",
       "originalText": "1861年，清政府在镇江开埠的同时，镇江海关也就正式设立。",
@@ -21209,7 +20924,6 @@
     "AUD26-138": {
       "id": "AUD26-138",
       "documentId": "AUD_XU_PRINT",
-      "chapter": "正文",
       "locator": "第146页，1.3节，PDF文本第95、111行",
       "url": "https://www.lis.ac.cn/EN/article/downloadArticleFile.do?attachType=PDF&id=9458",
       "originalText": "太平天国在天京设有诏书衙、镌刻衙、刷书衙、删书衙、宣诏衙等。",
@@ -21219,7 +20933,6 @@
     "AUD26-139": {
       "id": "AUD26-139",
       "documentId": "AUD_JIANG_DRAMA",
-      "chapter": "正文",
       "locator": "第一节1小节，PDF文本43行",
       "url": "https://yangtze.silkroadinfo.org.cn/2016/8/8/20140507002223513.pdf",
       "originalText": "1860 年，太平军攻陷苏州，由于战争移民的缘故，昆曲的活动逐渐移至上海",
@@ -21229,8 +20942,7 @@
     "AUD26-140": {
       "id": "AUD26-140",
       "documentId": "book-qing",
-      "chapter": "卷408 · 李续宾等",
-      "locator": "李續賓傳，咸豐六至七年，正文139行",
+      "locator": "卷408 · 李续宾等 · 李續賓傳，咸豐六至七年，正文139行",
       "url": "https://zh.wikisource.org/wiki/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7408",
       "originalText": "九江賊首林啟榮堅守苦戰。續賓復用攻武昌法，濬長壕三十里。",
       "modernChinese": "九江太平军将领林启荣坚守苦战，李续宾又采用攻武昌的办法，挖掘长壕。",
@@ -21239,7 +20951,6 @@
     "AUD26-141": {
       "id": "AUD26-141",
       "documentId": "AUD_CHINA_DIP",
-      "chapter": "正文",
       "locator": "对外关系，第46文件页（零起页45）第1542—1543行",
       "url": "https://ivantsoi.myds.me/web/schoolebook/pdf/011056.pdf",
       "originalText": "英国侵华海军司令何伯及其政治助手巴夏礼一行自上海率舰队执行这一使命。",
@@ -21249,7 +20960,6 @@
     "AUD26-142": {
       "id": "AUD26-142",
       "documentId": "AUD_CHINA_DIP",
-      "chapter": "正文",
       "locator": "对外关系，第46文件页（零起页45）第1565—1566行",
       "url": "https://ivantsoi.myds.me/web/schoolebook/pdf/011056.pdf",
       "originalText": "蒙时雍等复照宾汉，全面拒绝英方的要求",
@@ -21259,7 +20969,6 @@
     "AUD26-143": {
       "id": "AUD26-143",
       "documentId": "AUD_KEPPEL",
-      "chapter": "正文",
       "locator": "Vol. III, Chapter LXVI, p. 2；网页正文191、193—195行",
       "url": "https://dev.gutenberg.org/cache/epub/76810/pg76810-images.html",
       "originalText": "on which day I had the honour of leading the boats of the Fleet in an attack on a strong force of the Imperialist junks posted in two divisions in well-selected positions in the Fatshan Creek.",
@@ -21269,7 +20978,6 @@
     "AUD26-144": {
       "id": "AUD26-144",
       "documentId": "CHRON",
-      "chapter": "正文",
       "locator": "1857年5月19日条；网页489—490行",
       "url": "https://www.heroicprince.com/grandhall/taiping",
       "originalText": "陈玉成会合捻军，分五路向鄂东蕲水进军",
@@ -21279,7 +20987,6 @@
     "AUD26-145": {
       "id": "AUD26-145",
       "documentId": "CHRON",
-      "chapter": "正文",
       "locator": "1857年7月18日条；网页497—498行",
       "url": "https://www.heroicprince.com/grandhall/taiping",
       "originalText": "陈玉成大破李续宾援军于蕲州望天畈附近。",
@@ -21289,7 +20996,6 @@
     "AUD26-146": {
       "id": "AUD26-146",
       "documentId": "AUD_HU_LETTERS",
-      "chapter": "正文",
       "locator": "第033通；网页219—230、290—291行",
       "url": "https://www.hunantoday.cn/news/xhn/201804/14491064.html",
       "originalText": "弟军新失，断无不望兄来援之理之势。",
@@ -21299,8 +21005,7 @@
     "AUD26-147": {
       "id": "AUD26-147",
       "documentId": "AUD_LIXUYI",
-      "chapter": "卷408 · 李续宾等",
-      "locator": "李续宜传，咸丰七年段；正文第7行",
+      "locator": "卷408 · 李续宾等 · 李续宜传，咸丰七年段；正文第7行",
       "url": "https://www.shidianguji.com/zh/book/LS0025/chapter/1kt95vf7q10rr",
       "originalText": "移屯蘄水。遇援賊於月山，誘至山角，發礮擊之，潰，直擣其巢，焚屯聚數十處，破僞城五。",
       "modernChinese": "清军移驻蕲水，遇太平军援兵于月山，交战后太平军溃退，清军进攻其据点。",
@@ -21309,7 +21014,6 @@
     "AUD26-148": {
       "id": "AUD26-148",
       "documentId": "TAIPING_WAR",
-      "chapter": "正文",
       "locator": "李秀成自述附录；网页167行，枞杨会商段",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
       "originalText": "择日约齐到安省枞杨会计，各处将臣俱依约而来，此是八年九月中。那时陈玉成由罗田麻城败转不约而到，各誓一心，订约会战。",
@@ -21319,7 +21023,6 @@
     "AUD26-149": {
       "id": "AUD26-149",
       "documentId": "AUD_HUANG_ED",
-      "chapter": "正文",
       "locator": "前言第一节；网页113行",
       "url": "https://www.sohu.com/a/1025652769_121124384",
       "originalText": "咸丰十一年，太平军攻克海盐，倚晴楼毁于战火之中",
@@ -21329,7 +21032,6 @@
     "AUD26-150": {
       "id": "AUD26-150",
       "documentId": "AUD_GU_LETTER",
-      "chapter": "正文",
       "locator": "同治十一年十一月二十一日致顾承家书；正文24行",
       "url": "https://wenhui.whb.cn/zhuzhan/dushu/20190713/276743.html",
       "originalText": "任渭长为姚梅伯画摘句图一百二十页，分为六册",
@@ -21339,7 +21041,6 @@
     "AUD26-151": {
       "id": "AUD26-151",
       "documentId": "AUD_REN_ALT",
-      "chapter": "正文",
       "locator": "艺术简介；网页37行",
       "url": "https://www.huajia.cc/painter/hj.php?id=103982",
       "originalText": "咸丰五年(1855)作《四梅图》轴藏中国美术馆",
@@ -21349,7 +21050,6 @@
     "AUD26-152": {
       "id": "AUD26-152",
       "documentId": "AUD_YU_EPID",
-      "chapter": "正文",
       "locator": "正文第二部分；网页58行引南京清军营中记录",
       "url": "https://www.aisixiang.com/data/120180.html",
       "originalText": "疾疫大行，兄病而弟染，朝笑而夕僵，十幕而五不常爨。",
@@ -21359,7 +21059,6 @@
     "AUD26-153": {
       "id": "AUD26-153",
       "documentId": "AUD_MIAO_TABLE",
-      "chapter": "正文",
       "locator": "第四部分附录·十八年起义年表，1855条；正文131行",
       "url": "https://www.yuncunzhai.com/book/179976.jhtml",
       "originalText": "3月15日，张秀眉率领农民起义军，分兵三路，一路进攻台拱厅城",
@@ -21369,7 +21068,6 @@
     "AUD26-154": {
       "id": "AUD26-154",
       "documentId": "AUD_JIANG_MIAO",
-      "chapter": "正文",
       "locator": "《苗叛纪略》；纸本第36页；PDF正文1016行",
       "url": "https://www.krzzjn.com/uploadfile/2020/0915/20200915112409385.pdf",
       "originalText": "殊有寇魁姜应芳、龙海宽等，统带上游潘老旺、张秀眉诸逆，执牛耳以为盟，附赘尾而创霸。",
@@ -21379,7 +21077,6 @@
     "AUD26-155": {
       "id": "AUD26-155",
       "documentId": "AUD_ZHENJIANG",
-      "chapter": "正文",
       "locator": "天京破围战；网页35行",
       "url": "https://gj.bpglunyang.com/home/devent/detail.html?id=1146",
       "originalText": "镇江守将吴如孝会同秦日纲等内外夹击",
@@ -21389,7 +21086,6 @@
     "AUD26-156": {
       "id": "AUD26-156",
       "documentId": "R2S_OPERA1",
-      "chapter": "正文",
       "locator": "馆藏说明正文第2自然段，咸丰二年条",
       "url": "https://www.dpm.org.cn/ancient/text/141471.html",
       "originalText": "咸丰二年（1852年）六月初九日同乐园早膳承应戏",
@@ -21399,7 +21095,6 @@
     "AUD26-157": {
       "id": "AUD26-157",
       "documentId": "R2S_OPERA1",
-      "chapter": "正文",
       "locator": "馆藏说明正文第2自然段，咸丰九年条",
       "url": "https://www.dpm.org.cn/ancient/text/141471.html",
       "originalText": "咸丰九年（1859年）六月初九日同乐园承应",
@@ -21409,7 +21104,6 @@
     "AUD26-158": {
       "id": "AUD26-158",
       "documentId": "R2S_OPERA2",
-      "chapter": "正文",
       "locator": "馆藏说明正文第2自然段，咸丰五年条",
       "url": "https://www.dpm.org.cn/ancient/text/159492.html",
       "originalText": "咸丰五年（1855年）十一月初二日重华宫承应戏",

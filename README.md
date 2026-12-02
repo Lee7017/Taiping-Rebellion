@@ -8,11 +8,11 @@
 - 自动播放固定每月 3 秒，跳过无变化月份；通过时间尺或年月下拉框跳转。
 - 全景、主线、人物志三个视角，地图分类筛选及月份未定开关。
 - 点击地图事件或事件列表打开详情；点击带虚线下划线的正文打开史料原文及译文；查看馆藏定位到相应段落。
-- 事件和史料可在资料库编辑；浏览器保存当前格式的数据，JSON 导入导出仅支持当前结构。将需要提交的完整导出保存为 events.json，再执行 python3 sync_json.py 同步 data.js。浏览器修改不会自动写回 GitHub。
+- 事件和史料可在资料库编辑；浏览器保存当前格式的数据；已有第 6 版浏览器本地数据会自动合并出处字段并迁移至第 7 版，原始旧版缓存保留。JSON 导入导出仅支持当前结构。将需要提交的完整导出保存为 events.json，再执行 python3 sync_json.py 同步 data.js。浏览器修改不会自动写回 GitHub。
 
 ## 数据模型
 
-events.json 是唯一正式数据库（schemaVersion: 6），data.js 是自动生成的浏览器镜像。period 为时间轴范围配置。
+events.json 是唯一正式数据库（schemaVersion: 7），data.js 是自动生成的浏览器镜像。period 为时间轴范围配置。
 
 | 集合 | 主要字段 |
 | --- | --- |
@@ -23,9 +23,9 @@ events.json 是唯一正式数据库（schemaVersion: 6），data.js 是自动�
 | persons | id, name |
 | factions | id, name |
 | documents | id, title, author, category, language, edition, url, rights, notes |
-| passages | id, documentId, chapter, locator, url, originalText, modernChinese, notes |
+| passages | id, documentId, locator, url, originalText, modernChinese, notes |
 
-事件人物关联 participants 使用 personId，可选 role；历史脉络及势力均通过 ID 多选关联。事件标签实时计算。references 只接受 passageId、supports、claim 及可选 personIds；没有原文不能建立引用。事件只引用原文，原文只关联文献。同一文献的同一版本使用一个编号；卷章、具体出处网址及页码由原文记录。文献目录可实时判断是否有原文，不再维护全文收录状态。没有原文的文献可保留在目录，但不算事件证据。
+事件人物关联 participants 使用 personId，可选 role；历史脉络及势力均通过 ID 多选关联。事件标签实时计算。references 只接受 passageId、supports、claim 及可选 personIds；没有原文不能建立引用。事件只引用原文，原文只关联文献。同一文献的同一版本使用一个编号；原文的卷、章、页码等统一记录于 locator（出处位置），具体网址记录于 url。史料库按文献直接展示全部原文段落，不再按卷章分组。文献目录可实时判断是否有原文，不再维护全文收录状态。没有原文的文献可保留在目录，但不算事件证据。
 
 时间包含 originalText、calendar、type、certainty、start、end、notes；非公历已换算日期需要换算依据。保留原始纪年、日期精度和不确定区间，不得将不确定发生时间当作持续事件。
 
