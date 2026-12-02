@@ -61,7 +61,11 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- . ':!_site'
+          python3 - <<'PY'
+          import pathlib, subprocess
+          files = sorted(str(p.relative_to('_site')) for p in pathlib.Path('_site').rglob('*') if p.is_file())
+          subprocess.run(['git', 'add', '--', *files], check=True)
+          PY
           if ! git diff --cached --quiet; then
             git commit -m 'Import verified Taiping Atlas v3.11 sources'
             git push origin HEAD:main
