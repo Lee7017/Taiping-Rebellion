@@ -3134,10 +3134,10 @@
       "category": "历史文献",
       "language": "classical_chinese",
       "edition": "维基文库繁体电子转录本，oldid=7912990（实体底本未核）",
-      "url": "https://zh.wikisource.org/w/index.php?title=討粵匪檄&oldid=7912990",
+      "url": "https://zh.wikisource.org/wiki/討粵匪檄",
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。"
+      "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。；网页底部显示版本 oldid=7912990，固定链接直接访问失败，已打开对应正文及核对版本号。"
     },
     "AUD_YUNG": {
       "id": "AUD_YUNG",
@@ -3150,6 +3150,18 @@
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
       "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。"
+    },
+    "AUD_Q128": {
+      "id": "AUD_Q128",
+      "title": "《清史稿》卷一百二十八·河渠志",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷128",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本（实体底本未核）",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史原著节选；电子转录参见来源页面。",
+      "notes": "2026-12-02查阅网页正文。"
     }
   },
   "events": [
@@ -6629,7 +6641,8 @@
       "sources": [
         "Q",
         "H",
-        "RIVER"
+        "RIVER",
+        "AUD_Q128"
       ],
       "notes": "",
       "time": {
@@ -6646,7 +6659,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q128",
+          "passageId": "AUD26-026",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明咸丰五年铜瓦厢决口及河道改向。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -6972,7 +6994,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-039",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明江北清军遭受挫折、扬州失陷及清廷调整统将。"
+        }
+      ],
       "personNames": [
         "秦日纲",
         "陈玉成",
@@ -8573,7 +8604,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-027",
+          "supports": [
+            "event"
+          ],
+          "claim": "江北清军在1858年收复江浦。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -9052,7 +9092,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-028",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记江北军在浦口失利并处分统将。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "陈玉成"
@@ -9499,7 +9548,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-040",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方奏报外国舰船退出大沽口。"
+        }
+      ],
       "personNames": [
         "僧格林沁",
         "何伯"
@@ -9734,7 +9792,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-029",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军再次控制浦口。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "陈玉成"
@@ -10073,7 +10140,8 @@
       "after": "各部协调为五月的天京解围提供条件。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -10089,7 +10157,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "AUD26-035",
+          "supports": [
+            "event"
+          ],
+          "claim": "李秀成在建平会合各部、分路救援天京。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "李世贤"
@@ -11393,7 +11470,8 @@
       "after": "清军需要兼顾皖南、江西与安庆，战线负担加重。",
       "sources": [
         "CHRON",
-        "Q2"
+        "Q2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -11409,7 +11487,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-034",
+          "supports": [
+            "event"
+          ],
+          "claim": "李世贤部曾攻占景德镇、浮梁。"
+        }
+      ],
       "personNames": [
         "李世贤"
       ],
@@ -11448,7 +11535,8 @@
       "after": "浙江内地成为后期政权的重要活动区域，与杭州、宁波战局相连。",
       "sources": [
         "CHRON",
-        "Q2"
+        "Q2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -11464,7 +11552,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-033",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军占领金华。"
+        }
+      ],
       "personNames": [
         "李世贤"
       ],
@@ -12196,7 +12293,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-030",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记载收复宁波、镇海。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -12302,7 +12408,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-031",
+          "supports": [
+            "event"
+          ],
+          "claim": "曾国荃等军队向天京推进。"
+        }
+      ],
       "personNames": [
         "曾国荃"
       ],
@@ -14057,7 +14172,8 @@
       "after": "太平天国核心政治人物基本退出历史舞台，部分武装抵抗仍延续。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -14074,7 +14190,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-032",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪仁玕被俘并被处死。"
+        }
+      ],
       "personNames": [
         "洪仁玕"
       ],
@@ -17133,6 +17258,14 @@
             "event"
           ],
           "claim": "容闳自述提出分级学校教育建议；不证明具体访问年份及建议最终是否被采纳。"
+        },
+        {
+          "sourceId": "AUD_YUNG",
+          "passageId": "AUD26-041",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪仁玕表示改革建议需经多数人同意，暂不能实行。"
         }
       ],
       "personNames": [
@@ -17500,7 +17633,8 @@
       "after": "官府调兵应对，冲突延续至次年及更晚。",
       "sources": [
         "R2S_DAI",
-        "R2S_DAI2"
+        "R2S_DAI2",
+        "Q2"
       ],
       "notes": "",
       "time": {
@@ -17517,7 +17651,16 @@
         "conversionBasis": "立法机构档案：戴潮春事件；据文献所载公历日期。"
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-036",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明同治元年台湾会党攻占彰化。"
+        }
+      ],
       "personNames": [
         "戴潮春"
       ],
@@ -19338,7 +19481,8 @@
       "sources": [
         "QGS_ARCH",
         "V316_CIXI_TONGSHI",
-        "AUD_Q214"
+        "AUD_Q214",
+        "Q"
       ],
       "time": {
         "type": "instant",
@@ -19363,6 +19507,14 @@
             "event"
           ],
           "claim": "生穆宗后晋懿妃。"
+        },
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-037",
+          "supports": [
+            "event"
+          ],
+          "claim": "懿嫔那拉氏晋封懿妃。"
         }
       ],
       "personNames": [
@@ -20936,7 +21088,8 @@
       "after": "湖州成为天京陷落后太平天国余部暂时维持组织的据点。",
       "sources": [
         "MLS_006",
-        "MLS_007"
+        "MLS_007",
+        "Q475"
       ],
       "time": {
         "type": "instant",
@@ -20951,7 +21104,16 @@
         "originalText": "1864-08",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-038",
+          "supports": [
+            "event"
+          ],
+          "claim": "天京余部护送幼天王转入湖州。"
+        }
+      ],
       "notes": "8月为余部陆续会合的阶段。",
       "personNames": [
         "洪天贵福",
@@ -22388,7 +22550,7 @@
       "locator": "咸丰三年五月；王懿德奏",
       "originalText": "王懿德奏海澄會匪陷同安、安谿、廈門，嚴飭之。",
       "modernChinese": "王懿德上奏，海澄会党攻陷同安、安溪、厦门，朝廷严令处理。",
-      "notes": "奏报时间非必然为攻陷当日。",
+      "notes": "奏报时间非必然为攻陷当日。；2026-12-02复核：来源网页正文第188行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-002": {
@@ -22397,7 +22559,7 @@
       "locator": "咸丰五年正月戊寅",
       "originalText": "戊寅，吉爾杭阿奏克復上海縣城。",
       "modernChinese": "戊寅日，吉尔杭阿上奏收复上海县城。",
-      "notes": "记奏报日，不能直接等同实际攻克日。",
+      "notes": "记奏报日，不能直接等同实际攻克日。；2026-12-02复核：来源网页正文第223行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-003": {
@@ -22406,7 +22568,7 @@
       "locator": "咸丰七年十二月庚申",
       "originalText": "庚申，英人入廣東省城，劫總督葉名琛以去。",
       "modernChinese": "庚申日，英方人员进入广东省城，将总督叶名琛带走。",
-      "notes": "不证明被带往印度的后续行程。",
+      "notes": "不证明被带往印度的后续行程。；2026-12-02复核：来源网页正文第282行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-004": {
@@ -22415,7 +22577,7 @@
       "locator": "咸丰八年二月庚午",
       "originalText": "官軍克復秣陵關，進圍金陵",
       "modernChinese": "清军收复秣陵关，进而包围南京。",
-      "notes": "支持围困重新加强，但不能证明公历一月已经发生；农历二月为较晚记录。",
+      "notes": "支持围困重新加强，但不能证明公历一月已经发生；农历二月为较晚记录。；2026-12-02复核：来源网页正文第288行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-005": {
@@ -22424,7 +22586,7 @@
       "locator": "咸丰八年四月乙卯",
       "originalText": "乙卯，英、法兵船入大沽，官軍退守。",
       "modernChinese": "乙卯日，英国和法国军舰进入大沽，清军退守。",
-      "notes": "只证明该次战事的清军退守。",
+      "notes": "只证明该次战事的清军退守。；2026-12-02复核：来源网页正文第291行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-006": {
@@ -22433,7 +22595,7 @@
       "locator": "咸丰八年四月己酉",
       "originalText": "己酉，安徽賊陷麻城",
       "modernChinese": "己酉日，来自安徽的太平军攻陷麻城。",
-      "notes": "原文采用清方称谓；部队身份仍可交叉核查。",
+      "notes": "原文采用清方称谓；部队身份仍可交叉核查。；2026-12-02复核：来源网页正文第291行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-007": {
@@ -22442,7 +22604,7 @@
       "locator": "咸丰八年九月辛巳",
       "originalText": "官文、胡林翼奏李續賓、都興阿分路克復桐城、潛山",
       "modernChinese": "官文、胡林翼上奏，李续宾、都兴阿分路收复桐城和潜山。",
-      "notes": "奏报并记两城，不单独证明各城攻克日期。",
+      "notes": "奏报并记两城，不单独证明各城攻克日期。；2026-12-02复核：来源网页正文第296行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-008": {
@@ -22451,7 +22613,7 @@
       "locator": "咸丰十年七月戊戌",
       "originalText": "戊戌，大沽砲台失守",
       "modernChinese": "戊戌日，大沽炮台失守。",
-      "notes": "不证明后续占领天津的日期。",
+      "notes": "不证明后续占领天津的日期。；2026-12-02复核：来源网页正文第330行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-009": {
@@ -22460,7 +22622,7 @@
       "locator": "咸丰三年五月戊申",
       "originalText": "戊申，始制銀鈔。",
       "modernChinese": "戊申日，开始制作银钞。",
-      "notes": "仅证制作银钞，不单独证明官票实际发行日或具体制度。",
+      "notes": "仅证制作银钞，不单独证明官票实际发行日或具体制度。；2026-12-02复核：来源网页正文第188行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-010": {
@@ -22469,7 +22631,7 @@
       "locator": "咸丰三年五月辛未",
       "originalText": "辛未，始鑄當十大錢。",
       "modernChinese": "辛未日，开始铸造当十大钱。",
-      "notes": "只证当十大钱开始铸造，不涵盖其余面值。",
+      "notes": "只证当十大钱开始铸造，不涵盖其余面值。；2026-12-02复核：来源网页正文第188行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-011": {
@@ -22478,7 +22640,7 @@
       "locator": "咸丰十一年十二月戊午",
       "originalText": "粵匪陷寧波、鎮海暨紹興各屬。",
       "modernChinese": "太平军攻陷宁波、镇海以及绍兴所属各地。",
-      "notes": "本纪列农历十二月，现有公历1861年12月需核对奏报、实际占领日期。",
+      "notes": "本纪列农历十二月，现有公历1861年12月需核对奏报、实际占领日期。；2026-12-02复核：来源网页正文第123行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-012": {
@@ -22487,7 +22649,7 @@
       "locator": "咸丰十一年十二月丁丑",
       "originalText": "兩淮粵匪陷杭州，瑞昌、王有齡死之。",
       "modernChinese": "两淮的太平军攻陷杭州，瑞昌、王有龄在此事中死亡。",
-      "notes": "不直接证明李秀成的具体行动及公历日期。",
+      "notes": "不直接证明李秀成的具体行动及公历日期。；2026-12-02复核：来源网页正文第123行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-013": {
@@ -22496,7 +22658,7 @@
       "locator": "同治元年四月己卯",
       "originalText": "上海官軍復青浦。",
       "modernChinese": "上海方面的清军收复青浦。",
-      "notes": "不证明此前各次攻守。",
+      "notes": "不证明此前各次攻守。；2026-12-02复核：来源网页正文第127行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-014": {
@@ -22505,7 +22667,7 @@
       "locator": "同治元年六月庚申",
       "originalText": "西安、同州漢、回械鬥，燒殺渭北村鎮。",
       "modernChinese": "西安、同州的汉民与回民发生械斗，渭北村镇遭到焚烧，人员遭到杀害。",
-      "notes": "记述械斗扩大，不证明起事的全部动因及起始月份。",
+      "notes": "记述械斗扩大，不证明起事的全部动因及起始月份。；2026-12-02复核：来源网页正文第129行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-015": {
@@ -22514,7 +22676,7 @@
       "locator": "同治元年九月甲子",
       "originalText": "粵酋李秀成大舉援金陵。",
       "modernChinese": "太平军将领李秀成大举援救南京。",
-      "notes": "只证援救行动，战斗结局需另证。",
+      "notes": "只证援救行动，战斗结局需另证。；2026-12-02复核：来源网页正文第133行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-016": {
@@ -22523,7 +22685,7 @@
       "locator": "同治元年四月己未",
       "originalText": "令李鴻章裁製華爾常勝軍。",
       "modernChinese": "命李鸿章整顿、节制华尔的常胜军。",
-      "notes": "证明当时已经使用常胜军名称，不证明命名日。",
+      "notes": "证明当时已经使用常胜军名称，不证明命名日。；2026-12-02复核：来源网页正文第127行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-017": {
@@ -22532,7 +22694,7 @@
       "locator": "左宗棠传；同治二年正月",
       "originalText": "二年正月，益澧及高連升、熊建益、王德榜、餘佩玉等克金華、紹興，浙東諸郡縣皆定。",
       "modernChinese": "同治二年正月，蒋益澧及高连升、熊建益、王德榜、余佩玉等攻克金华、绍兴，浙东各郡县平定。",
-      "notes": "清方传记并记两城，准确公历日期须另证。",
+      "notes": "清方传记并记两城，准确公历日期须另证。；2026-12-02复核：来源网页正文第123行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-018": {
@@ -22541,7 +22703,7 @@
       "locator": "李鸿章传；同治二年常熟解围后",
       "originalText": "遂解常熟圍，進复太倉、崑山。",
       "modernChinese": "于是解除常熟之围，进而收复太仓、昆山。",
-      "notes": "保留网页混用字形“复”，未对照纸本；不证明常胜军直接攻占的细节。",
+      "notes": "保留网页混用字形“复”，未对照纸本；不证明常胜军直接攻占的细节。；2026-12-02复核：来源网页正文第121行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-019": {
@@ -22550,7 +22712,7 @@
       "locator": "李鸿章传；同治元年四月",
       "originalText": "四月，賊悉眾戰敗南路軍，嘉定、奉賢再陷，華爾棄青浦走保松江。",
       "modernChinese": "四月，太平军集中兵力打败南路军，嘉定、奉贤再次失陷，华尔放弃青浦退守松江。",
-      "notes": "与青浦反复易手的叙述相关。",
+      "notes": "与青浦反复易手的叙述相关。；2026-12-02复核：来源网页正文第120行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-020": {
@@ -22559,7 +22721,7 @@
       "locator": "洪秀全传；咸丰元年",
       "originalText": "咸豐元年，秀全僭號偽天王",
       "modernChinese": "咸丰元年，洪秀全自称天王。",
-      "notes": "原文“僭號偽”系清方立场；仅支持称号与年份，不证具体日期。",
+      "notes": "原文“僭號偽”系清方立场；仅支持称号与年份，不证具体日期。；2026-12-02复核：来源网页正文第117行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-021": {
@@ -22568,7 +22730,7 @@
       "locator": "洪秀全传；咸丰元年四月",
       "originalText": "四月，秀全自大林逸出走象州，犯桂平新墟。",
       "modernChinese": "四月，洪秀全从大林脱出前往象州，进至桂平新墟。",
-      "notes": "清方措辞；具体公历日期仍待核。",
+      "notes": "清方措辞；具体公历日期仍待核。；2026-12-02复核：来源网页正文第117行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-022": {
@@ -22577,7 +22739,7 @@
       "locator": "曾国藩传；咸丰十年冬",
       "originalText": "國籓駐祁門，本資餉江西，及景德失，議者爭言取徽州通浙米。",
       "modernChinese": "曾国藩驻扎祁门，原本依赖江西供应军饷；景德镇失守后，有人主张夺取徽州以打通浙江粮米供应。",
-      "notes": "仅证明驻祁门及其补给形势，不证明进驻当日。",
+      "notes": "仅证明驻祁门及其补给形势，不证明进驻当日。；2026-12-02复核：来源网页正文第132行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-023": {
@@ -22586,7 +22748,7 @@
       "locator": "孝钦显皇后传；咸丰四年、六年、七年",
       "originalText": "四年，封懿嬪。六年三月庚辰，穆宗生，進懿妃。七年，進懿貴妃。",
       "modernChinese": "咸丰四年，封为懿嫔。六年三月庚辰日，穆宗出生，晋为懿妃。七年，晋为懿贵妃。",
-      "notes": "本传前文另记入宫为咸丰元年、懿贵人，与现有QG_004不同，须核档。",
+      "notes": "本传前文另记入宫为咸丰元年、懿贵人，与现有QG_004不同，须核档。；2026-12-02复核：来源网页正文第779行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-024": {
@@ -22595,7 +22757,7 @@
       "locator": "正文第四段；检索“是用傳檄遠近”",
       "originalText": "是用傳檄遠近，咸使聞知。倘有血性男子，號召義旅，助我征剿者，本部堂引為心腹，酌給口糧。",
       "modernChinese": "因此向远近各地传发檄文，使大家都知晓。如果有热血男子号召义勇、帮助我征讨，我将把他们当作亲信，酌情供给口粮。",
-      "notes": "只证明檄文发布意图与征募动员；具体发布日另证。",
+      "notes": "只证明檄文发布意图与征募动员；具体发布日另证。；2026-12-02复核：来源网页正文第122行，原文逐字匹配（网页行号可能随页面更新变化）。",
       "kind": "excerpt"
     },
     "AUD26-025": {
@@ -22604,7 +22766,151 @@
       "locator": "Chapter X, numbered proposals, item 6",
       "originalText": "To establish an educational system of graded schools for the people, making the Bible one of the text books.",
       "modernChinese": "为民众建立分级学校教育制度，并将《圣经》列为教材之一。",
-      "notes": "作者自述建议；章首称1859年秋计划访问，与项目所列1860年存在时间问题，不据此判定实际访问年份。",
+      "notes": "作者自述建议；章首称1859年秋计划访问，与项目所列1860年存在时间问题，不据此判定实际访问年份。；2026-12-02复核：来源网页正文第149行，原文逐字匹配（网页行号可能随页面更新变化）。",
+      "kind": "excerpt"
+    },
+    "AUD26-026": {
+      "id": "AUD26-026",
+      "sourceId": "AUD_Q128",
+      "locator": "咸丰五年；网页正文137行",
+      "originalText": "咸豐五年，河復決銅瓦廂，東注大清河入海。",
+      "modernChinese": "咸丰五年，黄河再次在铜瓦厢决口，向东流入大清河后入海。",
+      "notes": "不证明具体公历日。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-027": {
+      "id": "AUD26-027",
+      "sourceId": "Q",
+      "locator": "咸丰八年三月癸未；正文290行",
+      "originalText": "癸未，江北官軍克復江浦，道員溫紹原復官。",
+      "modernChinese": "癸未日，江北清军收复江浦，道员温绍原恢复官职。",
+      "notes": "只证明清军收复江浦；不能证明项目所列二月的推进起点。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-028": {
+      "id": "AUD26-028",
+      "sourceId": "Q",
+      "locator": "咸丰八年八月壬申；正文295行",
+      "originalText": "壬申，江北軍在浦口失利，奪德興阿、鞠殿華職。",
+      "modernChinese": "壬申日，江北清军在浦口失利，德兴阿、鞠殿华被革职。",
+      "notes": "不单独证明太平军具体统将。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-029": {
+      "id": "AUD26-029",
+      "sourceId": "Q",
+      "locator": "咸丰九年十一月丁丑；正文316行",
+      "originalText": "丁丑，賊陷浦口，總兵周天培死之，予世職。",
+      "modernChinese": "丁丑日，太平军攻陷浦口，总兵周天培在此事中死亡，朝廷赐予世职。",
+      "notes": "本纪记农历十一月，项目公历十一月需进一步核对；不证具体太平军将领。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-030": {
+      "id": "AUD26-030",
+      "sourceId": "Q2",
+      "locator": "同治元年五月壬午朔；正文128行",
+      "originalText": "五月壬午朔，官軍復寧波、鎮海。",
+      "modernChinese": "农历五月初一壬午日，清军收复宁波、镇海。",
+      "notes": "不证明外军具体作用；本纪农历五月与项目公历五月须另核。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-031": {
+      "id": "AUD26-031",
+      "sourceId": "Q2",
+      "locator": "同治元年五月辛亥；正文128行",
+      "originalText": "辛亥，彭玉麟、曾國荃等軍克秣陵關諸隘，進偪金陵。",
+      "modernChinese": "辛亥日，彭玉麟、曾国荃等军队攻克秣陵关各处关隘，进逼南京。",
+      "notes": "只能证明进逼，不证明合围完成的确切日期。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-032": {
+      "id": "AUD26-032",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；同治三年九月；繁体显示正文351行",
+      "originalText": "席寶田追剿湖州逃寇，大殲於廣昌白水嶺，擒偽干王洪仁玕、偽卹王洪仁政及偽昭王黃文英，皆伏誅。",
+      "modernChinese": "席宝田追击从湖州撤出的太平军，在广昌白水岭大败其部，俘获干王洪仁玕、恤王洪仁政及昭王黄文英，三人后来均被处死。",
+      "notes": "原文以清方立场称偽；合记被俘与处死，不证处死日、地点；繁体显示页 https://zh.wikisource.org/zh-hant/清史稿/卷475 。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-033": {
+      "id": "AUD26-033",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰十一年四月段；正文247行",
+      "originalText": "寇越衢州陷龍游，連陷湯谿、金華，紹興、寧波皆大震。",
+      "modernChinese": "太平军越过衢州攻陷龙游，又接连攻陷汤溪、金华，绍兴、宁波均受到震动。",
+      "notes": "不证明具体统将和公历攻克日。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-034": {
+      "id": "AUD26-034",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰十一年江西战况；正文251行",
+      "originalText": "一曰李侍賢，連陷浮梁、景德等處。",
+      "modernChinese": "其中一支是李侍贤（李世贤）部，接连攻陷浮梁、景德镇等地。",
+      "notes": "史籍作李侍贤；不证明项目所列月份。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-035": {
+      "id": "AUD26-035",
+      "sourceId": "Q405",
+      "locator": "曾国藩传；咸丰十年；正文131行",
+      "originalText": "李秀成大會群賊建平，分道援江寧，江南大營复潰，常州、蘇州相繼失，咸豐十年閏三月也。",
+      "modernChinese": "李秀成在建平会合各部，分路援救南京，江南大营再次溃败，常州、苏州相继失守，这是咸丰十年闰三月的事。",
+      "notes": "原文混用字形复；该句合记数事，不能直接认定会商发生在闰三月或证明李世贤参会。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-036": {
+      "id": "AUD26-036",
+      "sourceId": "Q2",
+      "locator": "同治元年四月丙子；正文127行",
+      "originalText": "丙子，台灣會匪陷彰化。",
+      "modernChinese": "丙子日，台湾会党攻陷彰化。",
+      "notes": "不直接证明戴潮春为领导者；须补人名史料。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-037": {
+      "id": "AUD26-037",
+      "sourceId": "Q",
+      "locator": "咸丰六年三月庚辰；正文246行",
+      "originalText": "庚辰，穆宗生母懿嬪那拉氏晉封懿妃。",
+      "modernChinese": "庚辰日，穆宗的生母懿嫔那拉氏晋封为懿妃。",
+      "notes": "与后妃传相互印证，公历换算未核。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-038": {
+      "id": "AUD26-038",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；同治三年七月；繁体显示正文348行",
+      "originalText": "初，秀全幼子自江寧出亡，悍黨衛至州城；至是城克，偽昭王黃文英等挾之走寧國。",
+      "modernChinese": "此前洪秀全幼子从南京出逃，其部下护送他到湖州城；湖州被攻克后，昭王黄文英等带着他前往宁国。",
+      "notes": "只证明幼天王到湖州及撤离，不证明洪仁玕、黄文金会合；繁体显示页 https://zh.wikisource.org/zh-hant/清史稿/卷475 。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-039": {
+      "id": "AUD26-039",
+      "sourceId": "Q",
+      "locator": "咸丰六年三月甲子；正文246行",
+      "originalText": "甲子，江南賊再陷揚州，奪托明阿、雷以諴職，授德興阿欽差大臣，少詹事翁同書副之。",
+      "modernChinese": "甲子日，太平军再次攻陷扬州，托明阿、雷以諴被革职，德兴阿任钦差大臣，少詹事翁同书任副手。",
+      "notes": "只证明扬州失陷及清方换将，不直接证明江北大营已被摧毁。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-040": {
+      "id": "AUD26-040",
+      "sourceId": "Q",
+      "locator": "咸丰九年五月；正文309行",
+      "originalText": "夷船即時出口。",
+      "modernChinese": "外国舰船随即退出河口。",
+      "notes": "上下文为僧格林沁奏报大沽口战事；仅节选退出结果，不证公历日期或完整经过。；2026-12-02直接查阅对应网页正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-041": {
+      "id": "AUD26-041",
+      "sourceId": "AUD_YUNG",
+      "locator": "Chapter X, discussion of proposals; text lines 152–154",
+      "originalText": "He said he was well aware of the importance of these measures, but nothing could be done until they returned, as it required the consent of the majority to any measure before it could be carried out.",
+      "modernChinese": "他说，他很清楚这些措施的重要性，但在其他诸王回来之前，什么都不能做，因为任何措施都需要多数人同意才能实行。",
+      "notes": "前文的He指干王；只能证明当时未能立即实行，不证明所有建议最终永远未被采纳。；2026-12-02直接查阅对应网页正文。",
       "kind": "excerpt"
     }
   },
@@ -22938,6 +23244,14 @@
           "order": 214,
           "sourceIds": [
             "AUD_Q214"
+          ]
+        },
+        "v128": {
+          "id": "v128",
+          "title": "卷128 · 河渠志",
+          "order": 128,
+          "sourceIds": [
+            "AUD_Q128"
           ]
         }
       }
