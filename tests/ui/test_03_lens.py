@@ -6,7 +6,7 @@ import pytest
 def test_lens(browser, root, out, errors, width, height):
     lens=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
     lens.on('pageerror',lambda e:errors.append(str(e)))
-    lens.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
+    lens.goto((root/'index.html').as_uri(),wait_until='load')
     lens.evaluate("setPlaying(false)")
     pairs=lens.evaluate("""()=>{const f=[...document.getElementById('mainFaction').options].find(o=>o.value).value;
       const s=[...document.getElementById('mainStory').options].find(o=>o.value).value;

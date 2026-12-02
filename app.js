@@ -41,8 +41,7 @@ function progressMarkup(e){return e.time.type==='duration'&&state(e)?`<span clas
 function getEvent(id){return data.events.find(e=>e.id===id)}
 function save(){rulerCountsKey=null;try{localStorage.setItem(storeKey,JSON.stringify(data));storageOK=true}catch(e){storageOK=false}updateStorage()}
 function updateStorage(){$('storage').textContent=storageOK?'浏览器本地保存 · 建议导出备份':'本地存储不可用 · 请导出备份'}
-function schedulePlayback(){clearTimeout(timer);if(playing)timer=setTimeout(()=>step(1,true),3000)}
-function setPlaying(value,{deferTimer=false}={}){if(value)window.EventSidebar?.showList({reset:true});playing=value;$('play').textContent=playing?'❚❚ 暂停':'▶ 播放';$('live').classList.toggle('on',playing);$('status').textContent=playing?'自动播放中':'已暂停';if(deferTimer)clearTimeout(timer);else schedulePlayback()}
+function setPlaying(value){if(value)window.EventSidebar?.showList({reset:true});playing=value;$('play').textContent=playing?'❚❚ 暂停':'▶ 播放';$('live').classList.toggle('on',playing);$('status').textContent=playing?'自动播放中':'已暂停';clearTimeout(timer);if(playing)timer=setTimeout(()=>step(1,true),3000)}
 function step(dir,auto=false){let j=index+dir;while(j>=0&&j<months.length&&!changeCount(months[j]))j+=dir;if(j<0||j>=months.length){if(auto)setPlaying(false);return}go(j,false);if(auto)setPlaying(true)}
 function go(j,pause=true){if(pause)setPlaying(false);window.EventSidebar?.showList({reset:true});index=Math.min(months.length-1,Math.max(0,j));selected=null;yearSelected=false;render();}
 function focus(id,jump=false){const e=getEvent(id);if(!e)return;setPlaying(false);if(jump&&!inMode(e)){if(viewMode==='people'&&peopleOf(e).length)personFilter='';else if(viewMode==='main'&&isMain(e)){mainFaction='';mainStory='';}else {viewMode='all';personFilter='';mainFaction='';mainStory=''}}if(jump){let w=T.windowOf(e.time),j=w?months.findIndex(m=>m>=w.startMonth&&m<=w.endMonth):-1;if(j>=0)index=j;filters.clear()}
@@ -271,4 +270,4 @@ $('query').oninput=renderLibrary;$('libThread').onchange=renderLibrary;$('libYea
 // Keyboard navigation outside form inputs.
 window.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(document.activeElement.tagName))return;if(e.code==='Space'){e.preventDefault();setPlaying(!playing)}else if(e.key==='ArrowRight'){setPlaying(false);step(1)}else if(e.key==='ArrowLeft'){setPlaying(false);step(-1)}});
 const sourceUI=S.mount({data:()=>data,save, pause:()=>setPlaying(false),view:id=>{if($('editor').open)$('editor').close();if($('library').open)$('library').close();focus(id,true)},refresh:()=>{const scroller=$('eventDetailPage').querySelector('.reading-pane'),top=scroller.scrollTop;renderDetail();scroller.scrollTop=top;if($('library').open)renderLibrary()}});$('sourceBtn').onclick=()=>sourceUI.open();
-validate(data);initMap();render();setPlaying(!document.documentElement.classList.contains('ink-intro-pending'));
+validate(data);initMap();render();setPlaying(true);

@@ -5,7 +5,7 @@ import pytest
 def test_motion(browser, root, out, errors, settle_page):
     m=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='no-preference')
     m.on('pageerror',lambda e:errors.append(str(e)))
-    m.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
+    m.goto((root/'index.html').as_uri(),wait_until='load')
     m.evaluate("""() => {
       setPlaying(false); window.motionEvents=[];
       for(const name of ['transitionrun','animationstart'])document.addEventListener(name,e=>motionEvents.push({el:e.target,kind:name,prop:e.propertyName||e.animationName,pseudo:e.pseudoElement||''}),true);

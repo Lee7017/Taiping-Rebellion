@@ -6,7 +6,7 @@ import pytest
 def test_visual(browser, root, out, errors, width, height):
     visual=browser.new_page(viewport={'width':width,'height':height},reduced_motion='reduce')
     visual.on('pageerror',lambda e:errors.append(str(e)))
-    visual.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
+    visual.goto((root/'index.html').as_uri(),wait_until='load')
     visual.evaluate("setPlaying(false);focus('E001',true)")
     def fits(selector):
         assert visual.locator(selector).evaluate("""e=>{const r=e.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&r.width>0}"""), (width,selector)

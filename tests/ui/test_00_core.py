@@ -5,7 +5,7 @@ import pytest
 def test_core(browser, root, out, errors, settle_page):
     page = browser.new_page(viewport={'width':1440,'height':1000}, device_scale_factor=1)
     page.on('pageerror',lambda e:errors.append(str(e)))
-    page.goto((root/'index.html').as_uri()+'?intro=0',wait_until='load')
+    page.goto((root/'index.html').as_uri(),wait_until='load')
     page.evaluate("setPlaying(false)")
     page.evaluate("focus('E004',true)")
     assert page.locator('#detail .detail-title').inner_text()=='永安建制'
