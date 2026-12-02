@@ -7,17 +7,83 @@ const clamp=x=>Math.max(0,Math.min(1,x));
 function smooth(a,b,x){const t=clamp((x-a)/(b-a));return t*t*(3-2*t);}
 function hash(x,y){let n=Math.imul(x,374761393)+Math.imul(y,668265263);n=Math.imul(n^(n>>>13),1274126177);return ((n^(n>>>16))>>>0)/4294967295;}
 function noise(x,y){const i=Math.floor(x),j=Math.floor(y),u=smooth(0,1,x-i),v=smooth(0,1,y-j);return (hash(i,j)*(1-u)+hash(i+1,j)*u)*(1-v)+(hash(i,j+1)*(1-u)+hash(i+1,j+1)*u)*v;}
-// A restrained, dark paper surface, baked once rather than animated noise.
-function paperTexture(){
-  const tile=document.createElement('canvas');tile.width=tile.height=256;
-  const ctx=tile.getContext('2d'),im=ctx.createImageData(256,256),d=im.data;
-  for(let y=0;y<256;y++)for(let x=0;x<256;x++){
-    const i=(y*256+x)*4;
-    const broad=noise(x/42+12,y/42+29),fibre=noise(x/1.8+3,y/12+8);
-    const v=Math.round(16+8*(broad-.5)+5*(fibre-.5)+3*(hash(x+43,y+82)-.5));
-    d[i]=v+1;d[i+1]=v;d[i+2]=Math.max(0,v-1);d[i+3]=255;
+// Full-bleed, non-repeating aged paper. The low contrast surface stays dark
+// enough for the poem but has visibly different broad and fine-scale texture.
+function paperTexture(w,h){
+  const tile=document.createElement('canvas'),scale=Math.min(1,700/Math.max(w,h));
+  tile.width=Math.max(1,Math.round(w*scale));tile.height=Math.max(1,Math.round(h*scale));
+  const ctx=tile.getContext('2d'),W=tile.width,H=tile.height,im=ctx.createImageData(W,H),d=im.data;
+  const unit=Math.min(W,H);
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
+    const i=(y*W+x)*4,nx=x/unit,ny=y/unit;
+    const cloud=noise(nx*3.8+12,ny*4.5+29);
+    const stain=noise(nx*9+71,ny*10+13);
+    const fibre=noise((x+y*.23)/1.4+3,(y-x*.08)/11+8);
+    const crease=1-smooth(.015,.09,Math.abs(noise(nx*6+ny*1.8+15,ny*1.5+4)-.51));
+    const v=Math.round(25+19*(cloud-.5)+9*(stain-.5)+10*(fibre-.5)+5*(hash(x+43,y+82)-.5)-7*crease);
+    d[i]=Math.max(0,v+2);d[i+1]=Math.max(0,v);d[i+2]=Math.max(0,v-3);d[i+3]=255;
   }
-  ctx.putImageData(im,0,0);return tile.toDataURL();
+  ctx.putImageData(im,0,0);
+  // A few intermittent paper fibres / old scratches, not a grid or repeated tile.
+  ctx.lineCap='round';
+  for(let k=0;k<Math.round(W*H/430);k++){
+    const x=hash(k+31,41)*W,y=hash(k+31,59)*H,l=(.004+.026*hash(k,72))*unit;
+    ctx.strokeStyle=hash(k,13)>.5?'rgba(110,96,73,.12)':'rgba(0,0,0,.23)';
+    ctx.lineWidth=.45+.65*hash(k,19);ctx.beginPath();ctx.moveTo(x,y);
+    ctx.quadraticCurveTo(x+l*.15,y+l*.53,x+l*.38,y+l);ctx.stroke();
+  }
+  return tile.toDataURL();
+}
+// A separate ink impression and stationary foil remnants around the real
+// outline. Both are baked once per resize; the glyph animation stays intact.
+function surfaceLayers(mask,w,h,cell){
+  const stamp=document.createElement('canvas');stamp.width=w;stamp.height=h;
+  const sc=stamp.getContext('2d'),im=sc.createImageData(w,h);
+  for(let i=3;i<mask.length;i+=4)im.data[i]=mask[i];
+  sc.putImageData(im,0,0);
+  const ink=document.createElement('canvas');ink.width=w;ink.height=h;
+  const ic=ink.getContext('2d');
+  // Offset, diffuse black ink around the calligraphy, with larger worn patches.
+  ic.filter='blur('+Math.max(1,cell*.047)+'px)';ic.globalAlpha=.85;
+  ic.drawImage(stamp,-cell*.032,cell*.039);
+  ic.filter='blur('+Math.max(2,cell*.14)+'px)';ic.globalAlpha=.72;
+  ic.drawImage(stamp,cell*.075,-cell*.035);
+  ic.filter='none';ic.globalAlpha=1;
+  for(let k=0;k<16;k++){
+    const col=k%4,row=Math.floor(k/4);
+    const x=w/2+(1.5-col)*1.4*cell+(hash(k,31)-.5)*cell*.8;
+    const y=h/2+(row*1.85-2.75)*cell+(hash(k,41)-.5)*cell*.8;
+    ic.save();ic.translate(x,y);ic.rotate((hash(k,91)-.5)*1.5);
+    const rx=cell*(.28+.38*hash(k,11)),ry=cell*(.40+.50*hash(k,19));
+    ic.scale(rx,ry);const g=ic.createRadialGradient(-.12,.1,.05,0,0,1);
+    g.addColorStop(0,'rgba(0,0,0,.45)');g.addColorStop(.5,'rgba(0,0,0,.23)');g.addColorStop(1,'rgba(0,0,0,0)');
+    ic.fillStyle=g;ic.fillRect(-1,-1,2,2);ic.restore();
+  }
+  const foil=document.createElement('canvas');foil.width=w;foil.height=h;
+  const fc=foil.getContext('2d'),edges=Array.from({length:28},()=>[]);
+  const at=(x,y)=>x>=0&&x<w&&y>=0&&y<h?mask[(y*w+x)*4+3]:0;
+  for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){
+    if(at(x,y)<180||Math.min(at(x-1,y),at(x+1,y),at(x,y-1),at(x,y+1))>40)continue;
+    const col=Math.max(0,Math.min(3,Math.round(1.5-(x+.5-w/2)/(1.4*cell))));
+    const row=Math.max(0,Math.min(6,Math.round((y+.5-h/2)/(1.04*cell)+3)));
+    edges[col*7+row].push([x,y]);
+  }
+  for(let g=0;g<28;g++){
+    const points=edges[g];if(!points.length)continue;
+    for(let k=0;k<7;k++){
+      const seed=g*19+k,[x,y]=points[Math.floor(hash(seed,163)*points.length)];
+      const angle=hash(seed,197)*Math.PI*2,dist=cell*(.022+.065*hash(seed,211));
+      const px=x+Math.cos(angle)*dist,py=y+Math.sin(angle)*dist;
+      if(at(Math.round(px),Math.round(py))>0)continue;
+      const r=Math.max(.55,cell*(.006+.012*hash(seed,223)));
+      fc.fillStyle=hash(seed,239)>.65?'rgba(179,137,70,.62)':'rgba(112,78,37,.54)';
+      fc.beginPath();fc.moveTo(px-r,py-r*.3);fc.lineTo(px+r*.6,py-r*.7);
+      fc.lineTo(px+r,py+r*.35);fc.lineTo(px-r*.3,py+r*.65);fc.closePath();fc.fill();
+    }
+  }
+  // Clip the fragments to empty pixels of the original outline.
+  fc.globalCompositeOperation='destination-out';fc.drawImage(stamp,0,0);
+  return {ink:ink.toDataURL(),foil:foil.toDataURL()};
 }
 // Quintic ease-in-out: zero speed and acceleration at both ends.
 function ease(a,b,x){const u=clamp((x-a)/(b-a));return u*u*u*(10+u*(-15+6*u));}
@@ -105,6 +171,7 @@ function prepare(ctx,w,h,paths){
     ctx.restore();
   }
   const mask=ctx.getImageData(0,0,w,h).data, frame=ctx.createImageData(w,h),d=frame.data;
+  const surface=surfaceLayers(mask,w,h,cell);
   const growth=strokeGrowth(mask,w,h,cell,colGap,rowGap);
   const offsets=[],alphas=[],fields=[],glyphs=[],retreat=[];
   const edgeStep=Math.max(1,Math.round(cell*.018));
@@ -142,7 +209,7 @@ function prepare(ctx,w,h,paths){
     glyphs.push(growth.owner[i/4]);retreat.push(fade);
   }
   ctx.clearRect(0,0,w,h);
-  return {frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),glyphs:Uint8Array.from(glyphs),retreat:Float32Array.from(retreat),phase:'initial'};
+  return {surface,frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),glyphs:Uint8Array.from(glyphs),retreat:Float32Array.from(retreat),phase:'initial'};
 }
 function playInkIntro(options={}){
   current?.stop('replaced');
@@ -155,7 +222,11 @@ function playInkIntro(options={}){
   host.style.cssText='position:fixed;inset:0;z-index:2147483647;isolation:isolate;overflow:hidden;pointer-events:auto;touch-action:none;';
   const shade=document.createElement('div');
   shade.style.cssText='position:absolute;inset:0;background:#101010;opacity:1;';
-  shade.style.backgroundImage='radial-gradient(ellipse at center, transparent 12%, rgba(0,0,0,.35) 100%), url("'+paperTexture()+'")';
+  shade.style.backgroundSize='100% 100%';
+  const ink=document.createElement('span'),foil=document.createElement('span');
+  ink.dataset.inkSurface='';foil.dataset.inkFoil='';
+  for(const layer of [ink,foil])layer.style.cssText='position:absolute;inset:0;display:block;pointer-events:none;background-size:100% 100%;background-repeat:no-repeat;opacity:0;';
+  shade.append(ink,foil);
   const canvas=document.createElement('canvas');
   canvas.style.cssText='position:absolute;inset:0;display:block;width:100%;height:100%;opacity:1;';
   host.append(shade,canvas);document.body.append(host);
@@ -165,6 +236,8 @@ function playInkIntro(options={}){
   function render(t){
     last=t;const time=3*clamp(t/duration);
     shade.style.opacity=String(1-ease(2.38,3,time));
+    ink.style.opacity=String(.30+.70*ease(.12,1.42,time));
+    foil.style.opacity=String(.82*ease(.45,1.59,time)*(1-ease(2.15,2.92,time)));
     if(!prepared)return;
     const phase=time<.20?'initial':time<1.59?'appear':time<2.15?'hold':'retreat';
     if((phase==='initial'||phase==='hold')&&prepared.phase===phase)return;
@@ -184,7 +257,13 @@ function playInkIntro(options={}){
     const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;
     const scale=Math.min(devicePixelRatio||1,1.5,1400/w,1000/h);
     canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));
-    try{prepared=prepare(ctx,canvas.width,canvas.height,paths);render(last);}
+    try{
+      prepared=prepare(ctx,canvas.width,canvas.height,paths);
+      shade.style.backgroundImage='radial-gradient(ellipse at 52% 46%, transparent 20%, rgba(0,0,0,.48) 100%), url("'+paperTexture(canvas.width,canvas.height)+'")';
+      ink.style.backgroundImage='url("'+prepared.surface.ink+'")';
+      foil.style.backgroundImage='url("'+prepared.surface.foil+'")';
+      render(last);
+    }
     catch(e){console.error('Ink intro:',e);stop('render-error');}
   }
   function stop(reason){

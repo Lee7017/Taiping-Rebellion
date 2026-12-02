@@ -67,6 +67,27 @@ def test_intro(browser, root, out, width, height):
     assert min(stats['counts'])>12, (width,stats)
     assert stats['range']>25, (width,stats)
     assert intro.evaluate("!playing && index===0")
+    # Check the non-text surface separately: real texture contrast, dark ink,
+    # and sparse static foil fragments, with the original glyph canvas untouched.
+    surface=intro.evaluate("""async () => {
+        const shade=document.querySelector('[data-ink-intro] > div');
+        const ink=shade.querySelector('[data-ink-surface]'),foil=shade.querySelector('[data-ink-foil]');
+        async function stats(el){
+            const src=getComputedStyle(el).backgroundImage.match(/url\\("?(data:image[^")]+)"?\\)/)[1];
+            const img=new Image();img.src=src;await img.decode();
+            const c=document.createElement('canvas');c.width=img.width;c.height=img.height;
+            const ctx=c.getContext('2d');ctx.drawImage(img,0,0);
+            const d=ctx.getImageData(0,0,c.width,c.height).data;
+            let lo=255,hi=0,visible=0;
+            for(let i=0;i<d.length;i+=4){if(d[i+3]>20){visible++;lo=Math.min(lo,d[i+1]);hi=Math.max(hi,d[i+1]);}}
+            return {lo,hi,visible,total:c.width*c.height,opacity:+getComputedStyle(el).opacity};
+        }
+        return {paper:await stats(shade),ink:await stats(ink),foil:await stats(foil)};
+    }""")
+    assert surface['paper']['hi']-surface['paper']['lo']>=18, (width,surface)
+    assert surface['ink']['visible']>100 and surface['ink']['opacity']>.9, (width,surface)
+    assert 0<surface['foil']['visible']<surface['foil']['total']*.005 and surface['foil']['opacity']>.7, (width,surface)
+    print(f'Ink surface {width}: {surface}',flush=True)
     intro.screenshot(path=str(out/('00-ink-intro.png' if width==1440 else '00-ink-intro-mobile.png')),animations='disabled')
     # Include compact review copies in CI logs; full PNGs are retained as artifacts.
     import base64
