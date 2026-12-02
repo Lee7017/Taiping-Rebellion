@@ -26,7 +26,15 @@ with sync_playwright() as p:
     assert fold.get_attribute('open') is not None
     assert '俱受東王節制' in fold.inner_text()
     assert '洪秀全' in fold.inner_text()
-    assert '7912976' in fold.inner_text()
+    assert '7912976' not in fold.inner_text()
+    assert '维基文库电子转录本' not in fold.inner_text()
+    assert '在线出处' not in fold.inner_text()
+    assert fold.locator('.sl-event-attribution').first.inner_text().strip().startswith('查看馆藏')
+    fold.locator('[data-sl-open="TY_YONGAN_EDICT"]').click()
+    page.locator('[data-tab="info"]').click()
+    assert '7912976' in page.locator('#slReader').inner_text()
+    page.evaluate("document.getElementById('sourceLibrary').close()")
+    fold.locator('summary').first.click() if fold.get_attribute('open') is None else None
     assert '原文定位' not in fold.inner_text()
     fold.scroll_into_view_if_needed()
     page.screenshot(path=str(out/'02-source-expanded.png'),full_page=True,animations='disabled')
@@ -135,6 +143,40 @@ with sync_playwright() as p:
     assert page.evaluate("getEvent('QG_002').time.start.month===10&&getEvent('QG_002').time.start.day===11")
     assert page.evaluate("Object.keys(data.sources).every(id=>data.events.some(e=>e.sources.includes(id)||e.citations.some(c=>c.sourceId===id)||(e.personReferences||[]).some(r=>r.sourceId===id)))")
     page.screenshot(path=str(out/'09-map-undetermined-visible.png'),full_page=True,animations='disabled')
+    page.evaluate("changeMode('all');focus('E001',true)")
+    assert page.locator('main > aside').count()==1
+    assert page.locator('#eventDetailPage').is_visible() and not page.locator('#eventListPage').is_visible()
+    assert page.locator('#eventPanelTitle').inner_text()=='事件详情'
+    assert page.locator('[data-tag-mode="main"]').count()==1
+    assert page.locator('[data-tag-mode="people"]').count()==1
+    assert all(not t.startswith('#') for t in page.locator('#detail .subtag').all_text_contents())
+    month=page.evaluate("currentMonth()")
+    page.screenshot(path=str(out/'10-unified-event-detail.png'),full_page=True,animations='disabled')
+    page.locator('#eventBack').click()
+    assert page.locator('#eventListPage').is_visible() and not page.locator('#eventDetailPage').is_visible()
+    assert page.locator('#eventPanelTitle').inner_text()=='事件列表'
+    assert page.evaluate("currentMonth()")==month
+    page.screenshot(path=str(out/'11-unified-event-list.png'),full_page=True,animations='disabled')
+    page.locator('#eventList [data-event="E001"]').click()
+    assert page.locator('#eventDetailPage').is_visible()
+    page.locator('#detail [data-faction="太平天国"]').click()
+    assert page.locator('#eventListPage').is_visible() and page.evaluate("viewMode==='main'&&mainFaction==='太平天国'")
+    page.locator('#chronicleClose').click()
+    assert page.locator('#chronicleSidebar').evaluate("(e)=>e.classList.contains('collapsed')")
+    page.locator('#toggleChronicle').click()
+    assert page.locator('#eventListPage').is_visible()
+    page.evaluate("changeMode('all');focus('E001',true)")
+    page.locator('#eventBack').click()
+    page.locator('#mapMarkers .bubble[data-pin="E001"]').click()
+    assert page.locator('#eventDetailPage').is_visible()
+    page.set_viewport_size({'width':390,'height':844})
+    page.evaluate("focus('E001',true)")
+    assert page.locator('#eventDetailPage').is_visible()
+    page.screenshot(path=str(out/'12-unified-mobile-detail.png'),full_page=True,animations='disabled')
+    page.locator('#eventBack').click()
+    assert page.locator('#eventListPage').is_visible()
+    page.locator('#chronicleClose').click()
+    assert not page.locator('#chronicleSidebar').is_visible()
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()

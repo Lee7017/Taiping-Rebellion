@@ -70,7 +70,7 @@ function syncMain(){const names=[...new Set(data.events.filter(isMain).flatMap(e
 function matching(){return data.events.filter(e=>inMode(e)&&(!filters.size||filters.has(categoryOf(e))))}
 function syncPeople(){let names=[...new Set(data.events.flatMap(e=>e.personNames||[]))].sort((a,b)=>a.localeCompare(b,'zh-Hans-CN'));if(personFilter&&!names.includes(personFilter))personFilter='';const sel=$('personFilter');let key=JSON.stringify(names);if(sel.dataset.key!==key){sel.innerHTML='<option value="">全部人物</option>'+names.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');sel.dataset.key=key}sel.value=personFilter;$('viewMode').value=viewMode;document.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===viewMode);b.setAttribute('aria-pressed',String(b.dataset.mode===viewMode))});$('personFilterWrap').hidden=true;$('searchBtn').textContent=viewMode==='people'?'人物事件':viewMode==='main'?'主线事件':'全部事件';syncMain()}
 function anchorIntoScope(){for(let d=0;d<months.length;d++){const a=index-d,b=index+d;if(a>=0&&changeCount(months[a])){if(a!==index){index=a;selected=null;yearSelected=false;}return}if(b<months.length&&changeCount(months[b])){if(b!==index){index=b;selected=null;yearSelected=false;}return}}}
-function changeMode(mode,name=''){setPlaying(false);viewMode=mode;personFilter=mode==='people'?name:'';mainFaction=mode==='main'?name:'';mainStory='';selected=null;yearSelected=false;filters.clear();anchorIntoScope();render();if($('library').open){$('libMain').value='';renderLibrary()}}
+function changeMode(mode,name=''){setPlaying(false);window.EventSidebar?.showList({reset:true});viewMode=mode;personFilter=mode==='people'?name:'';mainFaction=mode==='main'?name:'';mainStory='';selected=null;yearSelected=false;filters.clear();anchorIntoScope();render();if($('library').open){$('libMain').value='';renderLibrary()}}
 $('viewMode').onchange=e=>changeMode(e.target.value);$('personFilter').onchange=e=>changeMode('people',e.target.value);$('mainFaction').onchange=e=>{setPlaying(false);mainFaction=e.target.value;selected=null;yearSelected=false;anchorIntoScope();render()};$('mainStory').onchange=e=>{setPlaying(false);mainStory=e.target.value;selected=null;yearSelected=false;anchorIntoScope();render()};document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>changeMode(b.dataset.mode));
 function monthEvents(m=currentMonth()){return matching().filter(e=>state(e,m)).sort(order)}
 function changeCount(m){let prev=months[months.indexOf(m)-1];return matching().filter(e=>{let a=state(e,m),b=prev?state(e,prev):null;return a==='new'||(a!==b&&(a!==null||b!=='new'))}).length}
@@ -79,11 +79,11 @@ function progressMarkup(e){return e.time.type==='duration'&&state(e)?`<span clas
 function getEvent(id){return data.events.find(e=>e.id===id)}
 function save(){S.rebuildBooks(data);migrateMainline(data);normalizeTaxonomy(data);rulerCountsKey=null;try{localStorage.setItem(storeKey,JSON.stringify(data));storageOK=true}catch(e){storageOK=false}updateStorage()}
 function updateStorage(){$('storage').textContent=(storageOK?'浏览器本地保存 · 建议导出备份':'本地存储不可用 · 请导出备份')+(original.events.some(e=>isSupplement(e.id)&&!data.events.some(v=>v.id===e.id))?' · 历史补编未全部收录，可点击补入':'')}
-function setPlaying(value){playing=value;$('play').textContent=playing?'❚❚ 暂停':'▶ 播放';$('live').classList.toggle('on',playing);$('status').textContent=playing?'自动播放中':'已暂停';clearTimeout(timer);if(playing)timer=setTimeout(()=>step(1,true),3000)}
+function setPlaying(value){if(value)window.EventSidebar?.showList({reset:true});playing=value;$('play').textContent=playing?'❚❚ 暂停':'▶ 播放';$('live').classList.toggle('on',playing);$('status').textContent=playing?'自动播放中':'已暂停';clearTimeout(timer);if(playing)timer=setTimeout(()=>step(1,true),3000)}
 function step(dir,auto=false){let j=index+dir;while(j>=0&&j<months.length&&!changeCount(months[j]))j+=dir;if(j<0||j>=months.length){if(auto)setPlaying(false);return}go(j,false);if(auto)setPlaying(true)}
-function go(j,pause=true){if(pause)setPlaying(false);index=Math.min(months.length-1,Math.max(0,j));selected=null;yearSelected=false;render();}
+function go(j,pause=true){if(pause)setPlaying(false);window.EventSidebar?.showList({reset:true});index=Math.min(months.length-1,Math.max(0,j));selected=null;yearSelected=false;render();}
 function focus(id,jump=false){const e=getEvent(id);if(!e)return;setPlaying(false);if(jump&&!inMode(e)){if(viewMode==='people'&&(e.personNames||[]).length)personFilter='';else if(viewMode==='main'&&isMain(e)){mainFaction='';mainStory='';}else {viewMode='all';personFilter='';mainFaction='';mainStory=''}}if(jump){let w=T.windowOf(e.time),j=w?months.findIndex(m=>m>=w.startMonth&&m<=w.endMonth):-1;if(j>=0)index=j;filters.clear()}
- selected=id;yearSelected=!state(e);let p=data.places[e.placeId];
+ selected=id;yearSelected=!state(e);let p=data.places[e.placeId];window.EventSidebar?.showDetail({resetList:jump});
  render();if(project(p)){let q=project(p),px=offsetX+q[0]*scale,py=offsetY+q[1]*scale;let v=$('viewport');if(px<20||px>v.clientWidth-20||py<20||py>v.clientHeight-20){offsetX=v.clientWidth/2-q[0]*scale;offsetY=v.clientHeight/2-q[1]*scale;renderMap()}}}
 function render(){syncPeople();let m=currentMonth(),[y,mm]=m.split('-').map(Number),arr=monthEvents();if(!selected||!getEvent(selected)||(!yearSelected&&!arr.some(e=>e.id===selected))){selected=(arr.find(e=>state(e)==='new')||arr[0])?.id||null;yearSelected=false}
  $('monthCount').textContent=`${arr.length} 条展示纪事`;$('monthTitle').textContent=`${y} 年 ${mm} 月`;$('monthSummary').textContent=`${arr.filter(e=>state(e)==='new').length} 条本月发生 · ${arr.length} 条展示事件 · ${arr.filter(isMain).length} 条主线`;
@@ -93,7 +93,7 @@ function render(){syncPeople();let m=currentMonth(),[y,mm]=m.split('-').map(Numb
  renderDetail();renderLegend();renderTimeline();renderMap();}
 function renderDetail(){
  let e=getEvent(selected);
- if(!e){$('detail').innerHTML='<div class="empty"><strong>还没有选中事件</strong><span>点地图上的圆点，或左侧当月的条目，这里会展开它的前因、经过与后果。</span></div>';return}
+ if(!e){$('detail').innerHTML='<div class="empty"><strong>还没有选中事件</strong><span>点地图上的圆点，或事件列表中的条目，这里会展开它的前因、经过与后果。</span></div>';return}
  let p=data.places[e.placeId],c=safeColor(colors(e));
  let related=data.events.filter(v=>inMode(v)&&(viewMode==='people'&&personFilter||v.threadId===e.threadId)).sort(order),i=related.findIndex(v=>v.id===e.id),
      links=[['上一条',related[i-1]],['下一条',related[i+1]]].filter(v=>v[1]);
@@ -107,23 +107,19 @@ function renderDetail(){
   ['地点',`<b>${esc(historicalPlace)}</b>${p.modern&&p.modern!==historicalPlace?`<span class="fact-sub">${esc(p.modern)}</span>`:''}`]
  ];
  const prog=progressMarkup(e);
- const chip=(kind,n,label)=>`<button type="button" class="subtag" data-${kind}="${esc(n)}">#${esc(label||n)}</button>`;
- const tagRows=[];
- if(isMain(e)){
-  if(m.factions.length)tagRows.push(['势力',m.factions.map(n=>chip('faction',n)).join('')]);
-  if(m.storylines?.length)tagRows.push(['脉络',(m.storylines||[]).map(n=>chip('story',n,data.mainlineStorylines[n]?.name||n)).join('')||'<span class="tag-none">未录入</span>']);
- }
- if(e.personNames?.length)tagRows.push(['人物',e.personNames.map(n=>chip('person',n)).join('')]);
+ const chip=(kind,n,label,role='')=>`<button type="button" class="subtag" data-${kind}="${esc(n)}">${esc(label||n)}${role?`<small>${esc(role)}</small>`:''}</button>`;
+ const tagRow=(name,items)=>items?`<div class="tag-row"><span class="tag-key">${name}</span><div class="tag-list">${items}</div></div>`:'';
+ const tagGroup=(mode,title,icon,content)=>`<section class="detail-tag-group"><button type="button" class="tag-primary" data-tag-mode="${mode}"><span class="tag-primary-icon" aria-hidden="true">${icon}</span><strong>${title}</strong><span class="tag-primary-arrow" aria-hidden="true">›</span></button>${content?`<div class="tag-children">${content}</div>`:''}</section>`;
+ const mainTags=isMain(e)?tagGroup('main','主线','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 7v10M6 12h5a6 6 0 0 0 6-6"/><circle cx="6" cy="4" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="17" cy="4" r="2"/></svg>',tagRow('势力',(m.factions||[]).map(n=>chip('faction',n)).join(''))+tagRow('脉络',(m.storylines||[]).map(n=>chip('story',n,data.mainlineStorylines[n]?.name||n)).join(''))):'';
+ const personTags=e.personNames?.length?tagGroup('people','人物志','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M17 14a5 5 0 0 1 4 5v1"/></svg>',`<div class="tag-list person-tags">${e.personNames.map(n=>chip('person',n,n,e.personRoles?.[n]||'')).join('')}</div>`):'';
  const scenes=[['一','前因',e.before],['二','经过',e.event],['三','后果',e.after]].filter(s=>s[2]&&String(s[2]).trim());
  $('detail').innerHTML=`<div class="detail-body" style="--c:${c}">
   <div class="detail-head">
-   <div class="detail-kicker"><i></i><span class="kicker-text">${esc(data.categories[categoryOf(e)].name)} · ${esc(e.subcategory||thread(e))}</span>${mainBadge(e)}</div>
+   <div class="detail-kicker"><i></i><span class="kicker-text">${esc(data.categories[categoryOf(e)].name)} · ${esc(e.subcategory||thread(e))}</span></div>
    <h2 class="detail-title">${esc(e.title)}</h2>
   </div>
   <dl class="detail-facts">${facts.map(([k,v])=>`<div class="fact"><dt>${k}</dt><dd>${v}</dd></div>`).join('')}${prog?`<div class="fact"><dt>展示</dt><dd class="fact-progress">${prog}</dd></div>`:''}</dl>
-  ${tagRows.length?`<div class="detail-tags">${tagRows.map(([k,v])=>`<div class="tag-row"><span class="tag-key">${k}</span><div class="tag-list">${v}</div></div>`).join('')}</div>`:''}
-
-  ${e.personRoles&&Object.keys(e.personRoles).length?`<div class="person-roles">${Object.entries(e.personRoles).map(([n,r])=>`<div>${esc(n)} · ${esc(r)}</div>`).join('')}</div>`:''}
+  ${mainTags||personTags?`<div class="detail-tags">${mainTags}${personTags}</div>`:''}
   ${scenes.length?`<section class="scenes">${scenes.map(([no,h,t])=>`<article class="scene"><span class="scene-no">${no}</span><h3>${h}</h3><p>${esc(t)}</p></article>`).join('')}</section>`:''}
   ${sourceUI.detail(e)}
   <section class="related"><h3>${viewMode==='people'&&personFilter?esc(personFilter)+' · 前后事迹':'同一历史脉络'}</h3><div class="related-list">${links.map(([s,v])=>`<button type="button" class="rel-item" data-related="${esc(v.id)}"><span class="rel-top"><span class="rel-kind">${s}</span><span class="rel-date">${esc(labelDate(v))}</span></span><span class="rel-title">${esc(v.title)}</span></button>`).join('')||'<p class="rel-none">暂无其他事件</p>'}</div></section>
@@ -131,6 +127,7 @@ function renderDetail(){
   <div class="detail-actions"><button type="button" id="detailEdit">编辑此事件</button><button type="button" id="detailLocate" class="solid">定位 / 放大</button></div>
  </div>`;
  sourceUI.bindDetail($('detail'));
+ $('detail').querySelectorAll('[data-tag-mode]').forEach(b=>b.onclick=()=>changeMode(b.dataset.tagMode));
  $('detail').querySelectorAll('[data-faction]').forEach(b=>b.onclick=()=>changeMode('main',b.dataset.faction));
  $('detail').querySelectorAll('[data-story]').forEach(b=>b.onclick=()=>{changeMode('main');mainStory=b.dataset.story;selected=null;render()});
  $('detail').querySelectorAll('[data-person]').forEach(b=>b.onclick=()=>changeMode('people',b.dataset.person));

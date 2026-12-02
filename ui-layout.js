@@ -1,38 +1,20 @@
-/* Presentation only: no event, filter, playback or map state is read or changed. */
+/* Presentation only: one event sidebar with list and detail pages. */
 (()=>{
- const main=document.querySelector('main'), narrow=matchMedia('(max-width: 900px)');
- const panels=[
-  {key:'chronicle',label:'当月纪事',el:document.getElementById('chronicleSidebar'),toggle:document.getElementById('toggleChronicle')},
-  {key:'detail',label:'事件详情',el:document.getElementById('detailSidebar'),toggle:document.getElementById('toggleDetail')}
- ].map(p=>({...p,heading:p.el.querySelector('.panel-heading')}));
- // 窄屏抽屉打开时给 main 加遮罩层，桌面不加
- function syncScrim(){main.classList.toggle('panel-open',narrow.matches&&panels.some(p=>!p.el.classList.contains('collapsed')));}
- function setPanel(p,open){
-  p.el.classList.toggle('collapsed',!open);
-  main.classList.toggle(p.key+'-closed',!open);
-  p.toggle.setAttribute('aria-expanded',String(open));
-  p.toggle.setAttribute('aria-label',(open?'收起':'展开')+p.label);
-  syncScrim();
- }
- function setOthersClosed(except){if(!narrow.matches)return;for(const p of panels)if(p!==except)setPanel(p,false);}
- for(const p of panels){
-  // 图标按钮：开→关，关→开；窄屏下同时只开一侧
-  p.toggle.addEventListener('click',()=>{const open=p.el.classList.contains('collapsed');if(open)setOthersClosed(p);setPanel(p,open);});
-  // 标题条与标题右侧那个箭头仍然只负责“收起”
-  p.heading.addEventListener('click',()=>setPanel(p,false));
-  setPanel(p,!narrow.matches);
- }
- narrow.addEventListener('change',e=>{for(const p of panels)setPanel(p,!e.matches);syncScrim();});
- // 窄屏：点遮罩（main 本身，抽屉与地图都不在命中范围）即收起
- main.addEventListener('click',e=>{if(!narrow.matches||e.target!==main)return;for(const p of panels)setPanel(p,false);});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&narrow.matches&&main.classList.contains('panel-open'))for(const p of panels)setPanel(p,false);});
- // 点地图上的事件气泡时，自动展开右侧「事件详情」栏；窄屏下顺手收起左侧「当月纪事」，避免两块挤在一起。
- document.addEventListener('click',e=>{
-  if(!(e.target instanceof Element)||!e.target.closest('.bubble'))return;
-  const detail=panels.find(p=>p.key==='detail');
-  setOthersClosed(detail);
-  setPanel(detail,true);
- });
+ const main=document.querySelector('main'),narrow=matchMedia('(max-width: 900px)');
+ const panel=document.getElementById('chronicleSidebar'),toggle=document.getElementById('toggleChronicle'),close=document.getElementById('chronicleClose'),back=document.getElementById('eventBack'),title=document.getElementById('eventPanelTitle'),list=document.getElementById('eventListPage'),detail=document.getElementById('eventDetailPage'),listScroll=list.querySelector('.chronicle-scroll'),detailScroll=detail.querySelector('.reading-pane');
+ let scrollTop=0;
+ function syncScrim(){main.classList.toggle('panel-open',narrow.matches&&!panel.classList.contains('collapsed'))}
+ function setOpen(open){panel.classList.toggle('collapsed',!open);main.classList.toggle('chronicle-closed',!open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',(open?'收起':'展开')+'事件栏');syncScrim()}
+ function showList({reset=false,open=false}={}){if(reset)scrollTop=0;panel.dataset.page='list';list.hidden=false;detail.hidden=true;back.hidden=true;title.textContent='事件列表';listScroll.scrollTop=scrollTop;if(open)setOpen(true)}
+ function showDetail({resetList=false}={}){if(resetList)scrollTop=0;else if(panel.dataset.page==='list')scrollTop=listScroll.scrollTop;panel.dataset.page='detail';list.hidden=true;detail.hidden=false;back.hidden=false;title.textContent='事件详情';detailScroll.scrollTop=0;setOpen(true)}
+ window.EventSidebar={showList,showDetail,setOpen};
+ toggle.addEventListener('click',()=>setOpen(panel.classList.contains('collapsed')));
+ close.addEventListener('click',()=>setOpen(false));
+ back.addEventListener('click',()=>showList({open:true}));
+ setOpen(!narrow.matches);
+ narrow.addEventListener('change',e=>setOpen(!e.matches));
+ main.addEventListener('click',e=>{if(narrow.matches&&e.target===main)setOpen(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&narrow.matches&&main.classList.contains('panel-open')&&!document.querySelector('dialog[open]'))setOpen(false)});
  const manage=document.getElementById('manageToggle'),actions=document.getElementById('manageActions');
  function setMenu(open){manage.setAttribute('aria-expanded',String(open));actions.classList.toggle('menu-open',open);}
  manage.addEventListener('click',()=>setMenu(!actions.classList.contains('menu-open')));
