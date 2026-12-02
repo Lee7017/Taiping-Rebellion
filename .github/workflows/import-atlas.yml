@@ -69,6 +69,7 @@ jobs:
           path: ~/.local/share/fonts/atlas-cjk
           key: atlas-noto-cjk-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.image }}
       - name: Download Chinese fonts on cache miss
+        timeout-minutes: 5
         if: steps.fonts-cache.outputs.cache-hit != 'true'
         shell: bash
         run: |
@@ -76,12 +77,27 @@ jobs:
           tmp="$(mktemp -d)"
           trap 'rm -rf "$tmp"' EXIT
           cd "$tmp"
-          # Refresh apt metadata only if the existing package index is unusable.
-          if ! apt-get download fonts-noto-cjk; then
-            sudo apt-get update -qq
-            apt-get download fonts-noto-cjk
+          # Resolve the same signed Ubuntu package from local metadata, but
+          # bypass the slow default Azure mirror and bound every network attempt.
+          if ! apt-cache show fonts-noto-cjk | grep '^Filename:' > /dev/null; then
+            timeout 45s sudo apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=10 -o Acquire::https::Timeout=10 update -qq
           fi
-          dpkg-deb -x ./fonts-noto-cjk_*.deb extracted
+          metadata="$(apt-cache show fonts-noto-cjk)"
+          file="$(awk '/^Filename:/ && !seen++ {print $2}' <<< "$metadata")"
+          checksum="$(awk '/^SHA256:/ && !seen++ {print $2}' <<< "$metadata")"
+          test -n "$file" && test -n "$checksum"
+          downloaded=false
+          for mirror in https://archive.ubuntu.com/ubuntu https://mirrors.kernel.org/ubuntu https://azure.archive.ubuntu.com/ubuntu; do
+            echo "Downloading verified Noto CJK package from $mirror"
+            if curl --fail --location --silent --show-error --connect-timeout 8 --max-time 75 --speed-limit 32768 --speed-time 12 --output fonts.deb "$mirror/$file" &&
+               printf '%s  fonts.deb\n' "$checksum" | sha256sum --check --status; then
+              downloaded=true
+              break
+            fi
+            rm -f fonts.deb
+          done
+          test "$downloaded" = true
+          dpkg-deb -x fonts.deb extracted
           mkdir -p "$HOME/.local/share/fonts/atlas-cjk"
           cp -a extracted/usr/share/fonts/. "$HOME/.local/share/fonts/atlas-cjk/"
       - name: Register and verify Chinese fonts
