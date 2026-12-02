@@ -3186,6 +3186,42 @@
       "collectionStatus": "excerpt",
       "rights": "公共领域历史文献必要节引；转录未校影印底本。",
       "notes": "2026-12-02实际打开网页正文核对。"
+    },
+    "AUD_HONG_SELF": {
+      "id": "AUD_HONG_SELF",
+      "title": "洪仁玕亲书自述",
+      "author": "洪仁玕",
+      "url": "https://www.shidianguji.com/zh/book/7563165387521523738/chapter/1lu47kx6vq4ga",
+      "category": "当事人自述",
+      "language": "classical_chinese",
+      "edition": "識典古籍电子转录《干王洪仁玕親筆文書》；底本未核",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史文献节选；仅收原著文字，非现代评注。",
+      "notes": "己未年、三月十三日到京及四月初一封王段；转录存在疑字，保留所引字形。"
+    },
+    "AUD_YOUNG_SELF": {
+      "id": "AUD_YOUNG_SELF",
+      "title": "洪天贵福亲书自述（2）",
+      "author": "洪天贵福",
+      "url": "https://www.sohu.com/a/454147635_788167",
+      "category": "当事人自述",
+      "language": "classical_chinese",
+      "edition": "2021-03-05叙拉古之惑转载的电子转录；底本未核",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史文献节选；仅收原著文字，非现代评注。",
+      "notes": "与同页南昌府、巡抚衙门供词可相互核对；仅引历史自述。"
+    },
+    "AUD_YIWU21": {
+      "id": "AUD_YIWU21",
+      "title": "《籌辦夷務始末》同治朝卷二十一",
+      "author": "寶鋆等修；恭亲王等奏",
+      "url": "https://www.shidianguji.com/zh/book/CADAL02023802/chapter/1lm5coj7t6g4u",
+      "category": "奏折汇编",
+      "language": "classical_chinese",
+      "edition": "識典古籍电子转录；同治二年十月己卯",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史文献节选；仅收原著文字，非现代评注。",
+      "notes": "网页有若干疑似转录讹字；所引片段保留字形，待校影印本。"
     }
   },
   "events": [
@@ -3271,7 +3307,8 @@
       "after": "清军未能迅速结束起义，太平军继续寻找外线发展机会。",
       "sources": [
         "EARLY",
-        "Q"
+        "Q",
+        "Q401"
       ],
       "notes": "",
       "time": {
@@ -3287,7 +3324,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q401",
+          "passageId": "AUD26-092",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持咸丰元年春大黄江一带交战；史书写作“大黃江”，不单独证明公历2月。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -9534,7 +9580,8 @@
       "event": "洪仁玕抵达首都并很快获得重用。",
       "after": "他带来的制度改革设想为太平天国后期政治注入新的内容。",
       "sources": [
-        "T"
+        "T",
+        "AUD_HONG_SELF"
       ],
       "notes": "",
       "time": {
@@ -9550,7 +9597,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HONG_SELF",
+          "passageId": "AUD26-093",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪仁玕自述抵京并先后受封；原日期未转公历，结合上文己未年为1859年。"
+        }
+      ],
       "personNames": [
         "洪仁玕"
       ],
@@ -9587,7 +9643,8 @@
       "after": "但改革能力受到战事、财政和旧制度的限制。",
       "sources": [
         "T",
-        "H"
+        "H",
+        "AUD_HONG_SELF"
       ],
       "notes": "",
       "time": {
@@ -9603,7 +9660,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HONG_SELF",
+          "passageId": "AUD26-094",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持受封干王；太平天国历法日期与公历月份需另行换算，不直接证明具体总理政务权限。"
+        }
+      ],
       "personNames": [
         "洪仁玕"
       ],
@@ -10807,7 +10873,8 @@
       "after": "清方和外国势力的利益逐渐靠拢，苏南战局将面临新的对手。",
       "sources": [
         "Q",
-        "H"
+        "H",
+        "J51"
       ],
       "notes": "",
       "time": {
@@ -10823,7 +10890,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "J51",
+          "passageId": "AUD26-098",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持攻上海而未能占领；农历七月与项目公历月份需换算。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -13929,7 +14005,8 @@
       "after": "年幼继承人难以逆转首都的军事与财政困境。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "AUD_YOUNG_SELF"
       ],
       "notes": "",
       "time": {
@@ -13945,7 +14022,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_YOUNG_SELF",
+          "passageId": "AUD26-095",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持父死后继位及称号；原文使用太平天国历法，未另换算公历；病死为其本人供述，不作死因定论。"
+        }
+      ],
       "personNames": [
         "洪天贵福"
       ],
@@ -21540,7 +21626,8 @@
       "event": "舰队抵达后，李泰国与阿思本方面提出的指挥安排受到清方大员反对，曾国藩、李鸿章要求解散。",
       "after": "购舰计划未能按原来设想为清军提供战力，海关人事与外交问题随之变化。",
       "sources": [
-        "MLS_008"
+        "MLS_008",
+        "AUD_YIWU21"
       ],
       "time": {
         "type": "instant",
@@ -21554,7 +21641,24 @@
         "originalText": "1863",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_YIWU21",
+          "passageId": "AUD26-096",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持阿思本抵达后双方对原合同的争议。"
+        },
+        {
+          "sourceId": "AUD_YIWU21",
+          "passageId": "AUD26-097",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持曾氏反对继续依靠外籍舰队；同段后文李鸿章来函亦主张裁撤。"
+        }
+      ],
       "notes": "地图标注京师交涉地。",
       "personNames": [
         "李泰国",
@@ -23866,6 +23970,69 @@
       "originalText": "作者先是在太原完成了小说第二回至第四十四回的初稿",
       "modernChinese": "作者先是在太原完成了小说第二回至第四十四回的初稿",
       "notes": "现代研究或馆藏说明短引，不是清代原件。支持1858年写作主体初稿，不能证明全书当年完成。",
+      "kind": "excerpt"
+    },
+    "AUD26-092": {
+      "id": "AUD26-092",
+      "sourceId": "Q401",
+      "locator": "向榮傳；咸豐元年春，第133行",
+      "originalText": "榮移兵往剿，賊以大黃江、牛排嶺為犄角。咸豐元年春，攻大黃江，賊分出誘戰",
+      "modernChinese": "向荣调兵进攻，太平军以大黄江、牛排岭互为支援。咸丰元年春，清军进攻大黄江，太平军分兵出战诱敌。",
+      "notes": "2026-12-02核对电子正文；支持咸丰元年春大黄江一带交战；史书写作“大黃江”，不单独证明公历2月。",
+      "kind": "excerpt"
+    },
+    "AUD26-093": {
+      "id": "AUD26-093",
+      "sourceId": "AUD_HONG_SELF",
+      "locator": "洪仁玕親書自述；第16—20行，己未年段",
+      "originalText": "於三月十三日到天京，蒙我恩封福爵，廿九日封義爵，加主將。",
+      "modernChinese": "三月十三日抵达天京，蒙恩封为福爵，二十九日封为义爵，加主将职。",
+      "notes": "2026-12-02核对电子正文；洪仁玕自述抵京并先后受封；原日期未转公历，结合上文己未年为1859年。",
+      "kind": "excerpt"
+    },
+    "AUD26-094": {
+      "id": "AUD26-094",
+      "sourceId": "AUD_HONG_SELF",
+      "locator": "洪仁玕親書自述；第20行，紧接抵京段",
+      "originalText": "四月初一日改封開朝精忠軍師，頂天扶朝綱干王",
+      "modernChinese": "四月初一日改封为开朝精忠军师、顶天扶朝纲干王。",
+      "notes": "2026-12-02核对电子正文；支持受封干王；太平天国历法日期与公历月份需另行换算，不直接证明具体总理政务权限。",
+      "kind": "excerpt"
+    },
+    "AUD26-095": {
+      "id": "AUD26-095",
+      "sourceId": "AUD_YOUNG_SELF",
+      "locator": "洪天贵福亲书自述（2）；第33行",
+      "originalText": "本年四月十九夜四更老子病死。二十四日众臣尊我登位，名叫幼天王。",
+      "modernChinese": "这一年四月十九日夜间，父亲病逝。二十四日众臣拥戴我即位，称为幼天王。",
+      "notes": "2026-12-02核对电子正文；支持父死后继位及称号；原文使用太平天国历法，未另换算公历；病死为其本人供述，不作死因定论。",
+      "kind": "excerpt"
+    },
+    "AUD26-096": {
+      "id": "AUD26-096",
+      "sourceId": "AUD_YIWU21",
+      "locator": "卷二十一；同治二年十月己卯恭亲王等又奏，第21行",
+      "originalText": "迨阿思本到後，果執合同十三條之説，謂爲不應盡廢",
+      "modernChinese": "等到阿思本抵达后，果然坚持十三条合同的说法，认为不应该全部废除。",
+      "notes": "2026-12-02核对电子正文；支持阿思本抵达后双方对原合同的争议。",
+      "kind": "excerpt"
+    },
+    "AUD26-097": {
+      "id": "AUD26-097",
+      "sourceId": "AUD_YIWU21",
+      "locator": "卷二十一；同治二年十月己卯恭亲王等奏，第17行",
+      "originalText": "今曾國藩旣有早爲疏遠之議，曾國荃又有不藉彼戰攻之語",
+      "modernChinese": "曾国藩已经提出及早与其疏远的意见，曾国荃也认为无须依靠他们作战。",
+      "notes": "2026-12-02核对电子正文；支持曾氏反对继续依靠外籍舰队；同段后文李鸿章来函亦主张裁撤。",
+      "kind": "excerpt"
+    },
+    "AUD26-098": {
+      "id": "AUD26-098",
+      "sourceId": "J51",
+      "locator": "太平天国之兴亡；同治元年追叙咸丰十年七月，第126行；简体显示版",
+      "originalText": "咸丰十年七月，太平军攻上海，巡抚薛焕击走之",
+      "modernChinese": "咸丰十年七月，太平军进攻上海，巡抚薛焕将其击退。",
+      "notes": "2026-12-02核对电子正文；支持攻上海而未能占领；农历七月与项目公历月份需换算。",
       "kind": "excerpt"
     }
   },
@@ -26496,6 +26663,54 @@
           "order": 0,
           "sourceIds": [
             "AUD_HAIGUO"
+          ]
+        }
+      }
+    },
+    "source:AUD_HONG_SELF": {
+      "id": "source:AUD_HONG_SELF",
+      "title": "洪仁玕亲书自述",
+      "author": "洪仁玕",
+      "category": "当事人自述",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_HONG_SELF"
+          ]
+        }
+      }
+    },
+    "source:AUD_YOUNG_SELF": {
+      "id": "source:AUD_YOUNG_SELF",
+      "title": "洪天贵福亲书自述（2）",
+      "author": "洪天贵福",
+      "category": "当事人自述",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_YOUNG_SELF"
+          ]
+        }
+      }
+    },
+    "source:AUD_YIWU21": {
+      "id": "source:AUD_YIWU21",
+      "title": "《籌辦夷務始末》同治朝卷二十一",
+      "author": "寶鋆等修；恭亲王等奏",
+      "category": "奏折汇编",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "卷二十一·恭亲王等奏",
+          "order": 0,
+          "sourceIds": [
+            "AUD_YIWU21"
           ]
         }
       }
