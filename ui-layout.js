@@ -1,7 +1,7 @@
 /* Presentation only: one event sidebar with list and detail pages. */
 (()=>{
  const main=document.querySelector('main'),narrow=matchMedia('(max-width: 900px)');
- const panel=document.getElementById('chronicleSidebar'),toggle=document.getElementById('toggleChronicle'),close=document.getElementById('chronicleClose'),back=document.getElementById('eventBack'),title=document.getElementById('eventPanelTitle'),list=document.getElementById('eventListPage'),detail=document.getElementById('eventDetailPage'),listScroll=list.querySelector('.chronicle-scroll'),detailScroll=detail.querySelector('.reading-pane');
+ const panel=document.getElementById('chronicleSidebar'),toggle=document.getElementById('toggleChronicle'),back=document.getElementById('eventBack'),title=document.getElementById('eventPanelTitle'),list=document.getElementById('eventListPage'),detail=document.getElementById('eventDetailPage'),listScroll=list.querySelector('.chronicle-scroll'),detailScroll=detail.querySelector('.reading-pane');
  let scrollTop=0;
  function syncScrim(){main.classList.toggle('panel-open',narrow.matches&&!panel.classList.contains('collapsed'))}
  function setOpen(open){panel.classList.toggle('collapsed',!open);main.classList.toggle('chronicle-closed',!open);toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',(open?'收起':'展开')+'事件栏');syncScrim()}
@@ -9,7 +9,6 @@
  function showDetail({resetList=false}={}){if(resetList)scrollTop=0;else if(panel.dataset.page==='list')scrollTop=listScroll.scrollTop;panel.dataset.page='detail';list.hidden=true;detail.hidden=false;back.hidden=false;title.textContent='事件详情';detailScroll.scrollTop=0;setOpen(true)}
  window.EventSidebar={showList,showDetail,setOpen};
  toggle.addEventListener('click',()=>setOpen(panel.classList.contains('collapsed')));
- close.addEventListener('click',()=>setOpen(false));
  back.addEventListener('click',()=>showList({open:true}));
  setOpen(!narrow.matches);
  narrow.addEventListener('change',e=>setOpen(!e.matches));
