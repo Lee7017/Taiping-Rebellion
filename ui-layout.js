@@ -64,13 +64,13 @@
    l3.querySelectorAll('[data-story]').forEach(b=>b.classList.toggle('is-on',(b.dataset.story||'')===mainStory));
   }
   function openPop(){pop.hidden=false;trig.setAttribute('aria-expanded','true');}
-  function closePop(){pop.hidden=true;trig.setAttribute('aria-expanded','false');cur2=cur3=null;l2.hidden=l3.hidden=true;l2.innerHTML=l3.innerHTML='';}
+  function closePop(){pop.hidden=true;trig.setAttribute('aria-expanded','false');cur2=cur3=null;l2.hidden=l3.hidden=true;}
 
   /* 二级：人物志=人名列表；主线=势力列表（首项“全部势力”，每行带右箭头） */
   function buildL2(which){
-   if(!which){cur2=cur3=null;l2.hidden=l3.hidden=true;l2.innerHTML=l3.innerHTML='';return;}
+   if(!which){cur2=cur3=null;l2.hidden=l3.hidden=true;return;}
    if(which===cur2&&!l2.hidden)return;
-   cur2=which;cur3=null;l3.hidden=true;l3.innerHTML='';
+   cur2=which;cur3=null;l3.hidden=true;
    if(which==='people'){
     const names=[...pSel.options].filter(o=>o.value).map(o=>o.value);
     l2.innerHTML=`<input class="lens-search" type="search" placeholder="搜索人物（${names.length}）" aria-label="搜索人物">`
