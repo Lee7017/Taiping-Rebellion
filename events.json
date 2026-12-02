@@ -4946,7 +4946,8 @@
         "T",
         "N",
         "Q",
-        "PERS_WEST"
+        "PERS_WEST",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -4962,7 +4963,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-028",
+          "supports": [
+            "event"
+          ],
+          "claim": "西征军攻安庆、九江、湖口并围攻南昌。"
+        }
+      ],
       "personNames": [
         "胡以晃",
         "赖汉英"
@@ -5067,7 +5077,8 @@
       "sources": [
         "N",
         "Q",
-        "PERS_WEST"
+        "PERS_WEST",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -5083,7 +5094,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-028",
+          "supports": [
+            "event"
+          ],
+          "claim": "西征军攻安庆、九江、湖口并围攻南昌。"
+        }
+      ],
       "personNames": [
         "胡以晃",
         "赖汉英"
@@ -5125,7 +5145,8 @@
       "sources": [
         "N",
         "Q",
-        "PERS_WEST"
+        "PERS_WEST",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -5141,7 +5162,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-028",
+          "supports": [
+            "event"
+          ],
+          "claim": "西征军攻安庆、九江、湖口并围攻南昌。"
+        }
+      ],
       "personNames": [
         "赖汉英",
         "江忠源",
@@ -5191,7 +5221,8 @@
       "sources": [
         "N",
         "Q",
-        "PERS_NORTH"
+        "PERS_NORTH",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -5207,7 +5238,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-029",
+          "supports": [
+            "event"
+          ],
+          "claim": "北伐军进入河南。"
+        }
+      ],
       "personNames": [
         "林凤祥",
         "李开芳"
@@ -5250,7 +5290,8 @@
       "sources": [
         "N",
         "Q",
-        "PERS_NORTH"
+        "PERS_NORTH",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -5266,7 +5307,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-030",
+          "supports": [
+            "event"
+          ],
+          "claim": "北伐军围攻怀庆未克。"
+        }
+      ],
       "personNames": [
         "林凤祥",
         "李开芳"
@@ -5742,7 +5792,8 @@
       "after": "依赖地方人际网络、军饷和将领的武装成为清方重要力量。",
       "sources": [
         "Q",
-        "H"
+        "H",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -5758,7 +5809,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "V315-031",
+          "supports": [
+            "event"
+          ],
+          "claim": "湘军水陆军的组建。"
+        }
+      ],
       "personNames": [
         "曾国藩"
       ],
@@ -5800,7 +5860,8 @@
       "sources": [
         "N",
         "SD",
-        "PERS_NORTH3"
+        "PERS_NORTH3",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -5816,7 +5877,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-034",
+          "supports": [
+            "event"
+          ],
+          "claim": "援军攻取临清后败退。"
+        }
+      ],
       "personNames": [
         "曾立昌",
         "陈仕保",
@@ -5860,7 +5930,8 @@
       "sources": [
         "N",
         "SD",
-        "PERS_NORTH3"
+        "PERS_NORTH3",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -5876,7 +5947,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-034",
+          "supports": [
+            "event"
+          ],
+          "claim": "援军攻取临清后败退。"
+        }
+      ],
       "personNames": [
         "曾立昌",
         "陈仕保",
@@ -6053,7 +6133,8 @@
       "sources": [
         "N",
         "SD",
-        "PERS_NORTH2"
+        "PERS_NORTH2",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -6069,7 +6150,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-035",
+          "supports": [
+            "event"
+          ],
+          "claim": "北伐军转入连镇。"
+        }
+      ],
       "personNames": [
         "林凤祥",
         "僧格林沁"
@@ -6180,7 +6270,8 @@
       "after": "湘军对长江水运和湖北省城的争夺随即加强。",
       "sources": [
         "T",
-        "Q"
+        "Q",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -6196,7 +6287,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "V315-032",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军再次攻占武昌。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -7673,7 +7773,8 @@
       "sources": [
         "Q",
         "H",
-        "PERS_WC"
+        "PERS_WC",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -7689,7 +7790,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "V315-033",
+          "supports": [
+            "event"
+          ],
+          "claim": "湘军收复武昌、汉阳。"
+        }
+      ],
       "personNames": [
         "韦俊",
         "石达开"
@@ -8268,7 +8378,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-036",
+          "supports": [
+            "event"
+          ],
+          "claim": "湘军攻克湖口。"
+        }
+      ],
       "personNames": [
         "李续宾",
         "彭玉麟",
@@ -8384,7 +8503,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-037",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军攻陷和州。"
+        }
+      ],
       "personNames": [
         "李秀成"
       ],
@@ -8483,7 +8611,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-038",
+          "supports": [
+            "event"
+          ],
+          "claim": "清军收复镇江。"
+        }
+      ],
       "personNames": [
         "和春",
         "张国梁"
@@ -8524,7 +8661,8 @@
       "event": "张乐行等与太平军在霍邱、六安一带加强联合作战。",
       "after": "皖北与皖中战场相互牵动，清军难以集中对付单一势力。",
       "sources": [
-        "NI"
+        "NI",
+        "Q404"
       ],
       "notes": "",
       "time": {
@@ -8539,7 +8677,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q404",
+          "passageId": "V315-052",
+          "supports": [
+            "event"
+          ],
+          "claim": "太平军与捻军建立联系。"
+        }
+      ],
       "personNames": [
         "张乐行"
       ],
@@ -10298,7 +10445,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "V315-039",
+          "supports": [
+            "event"
+          ],
+          "claim": "江南大营败退。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "和春",
@@ -10808,7 +10964,8 @@
       "sources": [
         "O",
         "Q",
-        "PERS_DPM_SENG"
+        "PERS_DPM_SENG",
+        "Q404"
       ],
       "notes": "",
       "time": {
@@ -10824,7 +10981,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q404",
+          "passageId": "V315-051",
+          "supports": [
+            "event"
+          ],
+          "claim": "八里桥战事与清军失利。"
+        }
+      ],
       "personNames": [
         "僧格林沁"
       ],
@@ -10864,7 +11030,8 @@
       "after": "朝廷政治中心暂时分裂，奕訢的外交地位上升。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "Q404"
       ],
       "notes": "",
       "time": {
@@ -10880,7 +11047,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q404",
+          "passageId": "V315-050",
+          "supports": [
+            "event"
+          ],
+          "claim": "咸丰帝赴热河及圆明园被毁。"
+        }
+      ],
       "personNames": [
         "咸丰帝",
         "奕訢"
@@ -10927,7 +11103,8 @@
       "after": "清宫文化遗产遭到不可逆破坏，事件成为近代中国历史的重要创伤。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "Q404"
       ],
       "notes": "",
       "time": {
@@ -10943,7 +11120,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q404",
+          "passageId": "V315-050",
+          "supports": [
+            "event"
+          ],
+          "claim": "咸丰帝赴热河及圆明园被毁。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -11037,7 +11223,8 @@
       "after": "湘军祁门方向受到威胁，皖南战事与安庆保卫战相互影响。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -11053,7 +11240,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-040",
+          "supports": [
+            "event"
+          ],
+          "claim": "李世贤部攻陷徽州。"
+        }
+      ],
       "personNames": [
         "李世贤"
       ],
@@ -12674,7 +12870,8 @@
       "after": "常胜军出现指挥权调整，次年由戈登接任。",
       "sources": [
         "Q2",
-        "H"
+        "H",
+        "Q411"
       ],
       "notes": "",
       "time": {
@@ -12690,7 +12887,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q411",
+          "passageId": "V315-043",
+          "supports": [
+            "event"
+          ],
+          "claim": "华尔在慈溪战事中死亡。"
+        }
+      ],
       "personNames": [
         "华尔"
       ],
@@ -12962,7 +13168,8 @@
       "after": "淮军与常胜军协作加强，苏州方向的清方反攻加速。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "Q411"
       ],
       "notes": "",
       "time": {
@@ -12978,7 +13185,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q411",
+          "passageId": "V315-044",
+          "supports": [
+            "event"
+          ],
+          "claim": "戈登接掌常胜军。"
+        }
+      ],
       "personNames": [
         "戈登"
       ],
@@ -13022,7 +13238,8 @@
       "after": "捻军失去早期盟主，但其他部众仍继续作战，运动未告结束。",
       "sources": [
         "NI",
-        "Q2"
+        "Q2",
+        "Q404"
       ],
       "notes": "",
       "time": {
@@ -13038,7 +13255,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q404",
+          "passageId": "V315-042",
+          "supports": [
+            "event"
+          ],
+          "claim": "张乐行被俘处死。"
+        }
+      ],
       "personNames": [
         "张乐行"
       ],
@@ -13205,7 +13431,8 @@
       "after": "从天京事变后分离的主要军事力量至此瓦解。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "Q425"
       ],
       "notes": "",
       "time": {
@@ -13221,7 +13448,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q425",
+          "passageId": "V315-041",
+          "supports": [
+            "event"
+          ],
+          "claim": "石达开被押送成都处死。"
+        }
+      ],
       "personNames": [
         "石达开"
       ],
@@ -13855,7 +14091,8 @@
       "after": "太平天国后期领导层进一步瓦解，自述也成为后世研究的重要史料。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -13871,7 +14108,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "V315-045",
+          "supports": [
+            "event"
+          ],
+          "claim": "李秀成被审讯和处死。"
+        }
+      ],
       "personNames": [
         "李秀成"
       ],
@@ -13927,7 +14173,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-048",
+          "supports": [
+            "event"
+          ],
+          "claim": "中俄交换西北分界条约。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -13967,7 +14222,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-046",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪仁玕被俘。"
+        }
+      ],
       "personNames": [
         "洪仁玕",
         "洪天贵福"
@@ -14031,7 +14295,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-047",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪天贵福被俘及处死。"
+        }
+      ],
       "personNames": [
         "洪天贵福"
       ],
@@ -14143,7 +14416,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-049",
+          "supports": [
+            "event"
+          ],
+          "claim": "迪化一带起事及乌鲁木齐满城失守。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -21009,7 +21291,8 @@
       "after": "浙江重要据点失去，余部继续转战，幼天王等最终在江西被俘。",
       "sources": [
         "MLS_007",
-        "MLS_006"
+        "MLS_006",
+        "Q2"
       ],
       "time": {
         "type": "instant",
@@ -21025,7 +21308,16 @@
         "originalText": "1864-08-28",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-053",
+          "supports": [
+            "event"
+          ],
+          "claim": "湖州落入清军控制。"
+        }
+      ],
       "notes": "",
       "personNames": [
         "黄文金",
@@ -22130,6 +22422,240 @@
       "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
       "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
       "kind": "excerpt"
+    },
+    "V315-028": {
+      "id": "V315-028",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "楊秀清遣偽豫王胡以晃陷安慶，又遣偽丞相賴漢英、石祥禎攻九江、湖口，進圍南昌。",
+      "modernChinese": "杨秀清派伪豫王胡以晃攻陷安庆，又派伪丞相赖汉英、石祥祯进攻九江、湖口，进而围攻南昌。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-029": {
+      "id": "V315-029",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "楊秀清遣偽丞相吉文元由浦口竄亳州，偕林鳳祥陷永城，犯開封。",
+      "modernChinese": "杨秀清派伪丞相吉文元从浦口进至亳州，与林凤祥一同攻陷永城，进犯开封。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-030": {
+      "id": "V315-030",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "鳳祥等自汜水敗退，犯鄭州、滎陽。六月，圍懷慶，以地道攻城，不克。",
+      "modernChinese": "林凤祥等从汜水败退，进犯郑州、荥阳。农历六月，围攻怀庆，借地道攻城，未能攻下。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-031": {
+      "id": "V315-031",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "募水陸萬人，水軍以褚汝航、楊載福、彭玉麟領之，陸軍以塔齊布、羅澤南領之。",
+      "modernChinese": "招募水陆军一万人，水军由褚汝航、杨载福、彭玉麟率领，陆军由塔齐布、罗泽南率领。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-032": {
+      "id": "V315-032",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "賊自岳州陷常德，旋北走，武昌再失。",
+      "modernChinese": "叛军从岳州攻陷常德，随即向北进军，武昌再次失守。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-033": {
+      "id": "V315-033",
+      "sourceId": "Q405",
+      "locator": "曾国藩传",
+      "originalText": "而國籓前所遣援湖北諸軍，久之再克武漢，直下九江，李續賓八千人軍城東。",
+      "modernChinese": "曾国藩此前派去支援湖北的诸军，经过一段时间再次攻克武昌、汉阳，直抵九江，李续宾率八千人驻扎城东。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-034": {
+      "id": "V315-034",
+      "sourceId": "Q",
+      "locator": "咸丰四年三月",
+      "originalText": "丁巳，賊陷臨清。越十日，官軍復之，潰匪南竄，勝保追擊。",
+      "modernChinese": "丁巳日，叛军攻陷临清。过了十天，官军收复临清，溃败的叛军向南逃走，胜保追击。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-035": {
+      "id": "V315-035",
+      "sourceId": "Q",
+      "locator": "咸丰四年四月",
+      "originalText": "阜城賊竄連鎮，僧格林沁追擊圍之。",
+      "modernChinese": "阜城的叛军转移到连镇，僧格林沁追击并将其围困。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-036": {
+      "id": "V315-036",
+      "sourceId": "Q",
+      "locator": "咸丰七年十月",
+      "originalText": "官文、胡林翼奏，李續賓等水陸齊進，攻克江西湖口縣城。",
+      "modernChinese": "官文、胡林翼上奏，李续宾等水陆并进，攻克江西湖口县城。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-037": {
+      "id": "V315-037",
+      "sourceId": "Q",
+      "locator": "咸丰七年十一月",
+      "originalText": "安徽賊陷和州、霍山。",
+      "modernChinese": "安徽叛军攻陷和州、霍山。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-038": {
+      "id": "V315-038",
+      "sourceId": "Q",
+      "locator": "咸丰七年十一月",
+      "originalText": "和春奏同張國樑克復鎮江",
+      "modernChinese": "和春上奏，与张国梁一同收复镇江。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-039": {
+      "id": "V315-039",
+      "sourceId": "Q",
+      "locator": "咸丰十年闰三月",
+      "originalText": "和春等奏陳玉成率眾突犯大營，城賊出而合犯，官軍力不能支，退守鎮江。",
+      "modernChinese": "和春等上奏，陈玉成率众突然进攻大营，城中叛军出城合攻，官军无力抵挡，退守镇江。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-040": {
+      "id": "V315-040",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "侍賢率寇四萬出廣德攻陷徽州，署皖南道李元度潰走開化。",
+      "modernChinese": "李世贤率四万太平军从广德出发，攻陷徽州，署皖南道李元度溃退至开化。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-041": {
+      "id": "V315-041",
+      "sourceId": "Q425",
+      "locator": "刘蓉传",
+      "originalText": "蓉親往受俘，檻送成都誅之，被旨嘉獎。",
+      "modernChinese": "刘蓉亲自前往接受俘虏，将石达开押送成都处死，受到谕旨嘉奖。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-042": {
+      "id": "V315-042",
+      "sourceId": "Q404",
+      "locator": "僧格林沁传",
+      "originalText": "西洋寨捻首李勤邦投誠，誘擒張洛行及其子張憙以獻，磔之。",
+      "modernChinese": "西洋寨捻军首领李勤邦投降，诱捕张洛行及其子张憙献给清军，二人被处以凌迟。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-043": {
+      "id": "V315-043",
+      "sourceId": "Q411",
+      "locator": "李鸿章传",
+      "originalText": "初，美人華爾所將兵名常勝軍，慈谿之役，歿於陣，其副白齊文懷異志，閉松江城索餉。",
+      "modernChinese": "起初，美国人华尔所统率的军队名为常胜军，慈溪战役中阵亡。副手白齐文心怀异志，关闭松江城索饷。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-044": {
+      "id": "V315-044",
+      "sourceId": "Q411",
+      "locator": "李鸿章传",
+      "originalText": "鴻章裁其軍，易以英將戈登，常勝軍始復聽節制，命出海攻福山，不克而還。",
+      "modernChinese": "李鸿章整顿其军，更换英国将领戈登为统帅，常胜军才恢复听从节制。受命出海进攻福山，未能攻克而返回。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-045": {
+      "id": "V315-045",
+      "sourceId": "Q475",
+      "locator": "洪秀全传",
+      "originalText": "國藩親訊秀成等，供讞成，駢誅於市。",
+      "modernChinese": "曾国藩亲自审讯李秀成等人，供词审理完毕，在市中一同处死。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-046": {
+      "id": "V315-046",
+      "sourceId": "Q2",
+      "locator": "同治三年十月",
+      "originalText": "席寶田軍獲賊酋洪仁玕等。",
+      "modernChinese": "席宝田军俘获叛军首领洪仁玕等人。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-047": {
+      "id": "V315-047",
+      "sourceId": "Q2",
+      "locator": "同治三年十月",
+      "originalText": "戊寅，獲洪福瑱於石城，誅之。",
+      "modernChinese": "戊寅日，在石城捕获洪福瑱（洪天贵福），将其处死。",
+      "notes": "本纪合记被俘与处死；捕获地与处死地并非同一地点。",
+      "kind": "excerpt"
+    },
+    "V315-048": {
+      "id": "V315-048",
+      "sourceId": "Q2",
+      "locator": "同治三年",
+      "originalText": "乙酉，明誼與俄使換分界約，科布多城卡外蒙古，阿爾泰淖爾烏梁海均屬俄。",
+      "modernChinese": "乙酉日，明谊和俄国使臣交换分界条约，科布多城卡外蒙古地、阿尔泰淖尔乌梁海均归俄国。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-049": {
+      "id": "V315-049",
+      "sourceId": "Q2",
+      "locator": "同治三年",
+      "originalText": "乙亥，回匪陷烏魯木齊滿城及綏來，都統平瑞等死之。",
+      "modernChinese": "乙亥日，回民起事者攻陷乌鲁木齐满城及绥来，都统平瑞等人死亡。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-050": {
+      "id": "V315-050",
+      "sourceId": "Q404",
+      "locator": "僧格林沁传",
+      "originalText": "文宗先幸熱河，圓明園被毀，詔褫僧格林沁爵、職，仍留欽差大臣。",
+      "modernChinese": "咸丰帝此前赴热河，圆明园被毁，朝廷下诏剥夺僧格林沁爵位、官职，仍让他留任钦差大臣。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-051": {
+      "id": "V315-051",
+      "sourceId": "Q404",
+      "locator": "僧格林沁传",
+      "originalText": "戰於通州八里橋，敗績。瑞麟又敗於安定門外，聯軍遂入京。",
+      "modernChinese": "在通州八里桥交战，清军大败。瑞麟又在安定门外战败，联军于是进入北京。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V315-052": {
+      "id": "V315-052",
+      "sourceId": "Q404",
+      "locator": "僧格林沁传",
+      "originalText": "前此粵、捻各樹旗幟，近年彼此相通，聯爲一氣。",
+      "modernChinese": "此前太平军与捻军各树旗帜，近年来彼此往来，联合起来。",
+      "notes": "咸丰十年奏疏追述此前两军联系。",
+      "kind": "excerpt"
+    },
+    "V315-053": {
+      "id": "V315-053",
+      "sourceId": "Q2",
+      "locator": "同治三年",
+      "originalText": "癸酉，蘇、浙官軍會克湖州及安吉。",
+      "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
+      "notes": "",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 1,
@@ -22264,6 +22790,14 @@
       "author": "赵尔巽等编纂",
       "category": "史籍",
       "chapters": {
+        "overview": {
+          "id": "overview",
+          "title": "全书书目",
+          "order": -1,
+          "sourceIds": [
+            "H"
+          ]
+        },
         "v20": {
           "id": "v20",
           "title": "卷20 · 文宗本纪",
@@ -22543,22 +23077,6 @@
           "order": 0,
           "sourceIds": [
             "N"
-          ]
-        }
-      }
-    },
-    "source:H": {
-      "id": "source:H",
-      "title": "《中国近代史》与《清史稿》相关章节",
-      "author": "赵尔巽等编纂",
-      "category": "史籍",
-      "chapters": {
-        "text": {
-          "id": "text",
-          "title": "正文",
-          "order": 0,
-          "sourceIds": [
-            "H"
           ]
         }
       }

@@ -1069,5 +1069,239 @@
     "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
     "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
     "kind": "excerpt"
+  },
+  "V315-028": {
+    "id": "V315-028",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "楊秀清遣偽豫王胡以晃陷安慶，又遣偽丞相賴漢英、石祥禎攻九江、湖口，進圍南昌。",
+    "modernChinese": "杨秀清派伪豫王胡以晃攻陷安庆，又派伪丞相赖汉英、石祥祯进攻九江、湖口，进而围攻南昌。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-029": {
+    "id": "V315-029",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "楊秀清遣偽丞相吉文元由浦口竄亳州，偕林鳳祥陷永城，犯開封。",
+    "modernChinese": "杨秀清派伪丞相吉文元从浦口进至亳州，与林凤祥一同攻陷永城，进犯开封。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-030": {
+    "id": "V315-030",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "鳳祥等自汜水敗退，犯鄭州、滎陽。六月，圍懷慶，以地道攻城，不克。",
+    "modernChinese": "林凤祥等从汜水败退，进犯郑州、荥阳。农历六月，围攻怀庆，借地道攻城，未能攻下。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-031": {
+    "id": "V315-031",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "募水陸萬人，水軍以褚汝航、楊載福、彭玉麟領之，陸軍以塔齊布、羅澤南領之。",
+    "modernChinese": "招募水陆军一万人，水军由褚汝航、杨载福、彭玉麟率领，陆军由塔齐布、罗泽南率领。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-032": {
+    "id": "V315-032",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "賊自岳州陷常德，旋北走，武昌再失。",
+    "modernChinese": "叛军从岳州攻陷常德，随即向北进军，武昌再次失守。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-033": {
+    "id": "V315-033",
+    "sourceId": "Q405",
+    "locator": "曾国藩传",
+    "originalText": "而國籓前所遣援湖北諸軍，久之再克武漢，直下九江，李續賓八千人軍城東。",
+    "modernChinese": "曾国藩此前派去支援湖北的诸军，经过一段时间再次攻克武昌、汉阳，直抵九江，李续宾率八千人驻扎城东。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-034": {
+    "id": "V315-034",
+    "sourceId": "Q",
+    "locator": "咸丰四年三月",
+    "originalText": "丁巳，賊陷臨清。越十日，官軍復之，潰匪南竄，勝保追擊。",
+    "modernChinese": "丁巳日，叛军攻陷临清。过了十天，官军收复临清，溃败的叛军向南逃走，胜保追击。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-035": {
+    "id": "V315-035",
+    "sourceId": "Q",
+    "locator": "咸丰四年四月",
+    "originalText": "阜城賊竄連鎮，僧格林沁追擊圍之。",
+    "modernChinese": "阜城的叛军转移到连镇，僧格林沁追击并将其围困。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-036": {
+    "id": "V315-036",
+    "sourceId": "Q",
+    "locator": "咸丰七年十月",
+    "originalText": "官文、胡林翼奏，李續賓等水陸齊進，攻克江西湖口縣城。",
+    "modernChinese": "官文、胡林翼上奏，李续宾等水陆并进，攻克江西湖口县城。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-037": {
+    "id": "V315-037",
+    "sourceId": "Q",
+    "locator": "咸丰七年十一月",
+    "originalText": "安徽賊陷和州、霍山。",
+    "modernChinese": "安徽叛军攻陷和州、霍山。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-038": {
+    "id": "V315-038",
+    "sourceId": "Q",
+    "locator": "咸丰七年十一月",
+    "originalText": "和春奏同張國樑克復鎮江",
+    "modernChinese": "和春上奏，与张国梁一同收复镇江。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-039": {
+    "id": "V315-039",
+    "sourceId": "Q",
+    "locator": "咸丰十年闰三月",
+    "originalText": "和春等奏陳玉成率眾突犯大營，城賊出而合犯，官軍力不能支，退守鎮江。",
+    "modernChinese": "和春等上奏，陈玉成率众突然进攻大营，城中叛军出城合攻，官军无力抵挡，退守镇江。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-040": {
+    "id": "V315-040",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "侍賢率寇四萬出廣德攻陷徽州，署皖南道李元度潰走開化。",
+    "modernChinese": "李世贤率四万太平军从广德出发，攻陷徽州，署皖南道李元度溃退至开化。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-041": {
+    "id": "V315-041",
+    "sourceId": "Q425",
+    "locator": "刘蓉传",
+    "originalText": "蓉親往受俘，檻送成都誅之，被旨嘉獎。",
+    "modernChinese": "刘蓉亲自前往接受俘虏，将石达开押送成都处死，受到谕旨嘉奖。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-042": {
+    "id": "V315-042",
+    "sourceId": "Q404",
+    "locator": "僧格林沁传",
+    "originalText": "西洋寨捻首李勤邦投誠，誘擒張洛行及其子張憙以獻，磔之。",
+    "modernChinese": "西洋寨捻军首领李勤邦投降，诱捕张洛行及其子张憙献给清军，二人被处以凌迟。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-043": {
+    "id": "V315-043",
+    "sourceId": "Q411",
+    "locator": "李鸿章传",
+    "originalText": "初，美人華爾所將兵名常勝軍，慈谿之役，歿於陣，其副白齊文懷異志，閉松江城索餉。",
+    "modernChinese": "起初，美国人华尔所统率的军队名为常胜军，慈溪战役中阵亡。副手白齐文心怀异志，关闭松江城索饷。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-044": {
+    "id": "V315-044",
+    "sourceId": "Q411",
+    "locator": "李鸿章传",
+    "originalText": "鴻章裁其軍，易以英將戈登，常勝軍始復聽節制，命出海攻福山，不克而還。",
+    "modernChinese": "李鸿章整顿其军，更换英国将领戈登为统帅，常胜军才恢复听从节制。受命出海进攻福山，未能攻克而返回。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-045": {
+    "id": "V315-045",
+    "sourceId": "Q475",
+    "locator": "洪秀全传",
+    "originalText": "國藩親訊秀成等，供讞成，駢誅於市。",
+    "modernChinese": "曾国藩亲自审讯李秀成等人，供词审理完毕，在市中一同处死。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-046": {
+    "id": "V315-046",
+    "sourceId": "Q2",
+    "locator": "同治三年十月",
+    "originalText": "席寶田軍獲賊酋洪仁玕等。",
+    "modernChinese": "席宝田军俘获叛军首领洪仁玕等人。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-047": {
+    "id": "V315-047",
+    "sourceId": "Q2",
+    "locator": "同治三年十月",
+    "originalText": "戊寅，獲洪福瑱於石城，誅之。",
+    "modernChinese": "戊寅日，在石城捕获洪福瑱（洪天贵福），将其处死。",
+    "notes": "本纪合记被俘与处死；捕获地与处死地并非同一地点。",
+    "kind": "excerpt"
+  },
+  "V315-048": {
+    "id": "V315-048",
+    "sourceId": "Q2",
+    "locator": "同治三年",
+    "originalText": "乙酉，明誼與俄使換分界約，科布多城卡外蒙古，阿爾泰淖爾烏梁海均屬俄。",
+    "modernChinese": "乙酉日，明谊和俄国使臣交换分界条约，科布多城卡外蒙古地、阿尔泰淖尔乌梁海均归俄国。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-049": {
+    "id": "V315-049",
+    "sourceId": "Q2",
+    "locator": "同治三年",
+    "originalText": "乙亥，回匪陷烏魯木齊滿城及綏來，都統平瑞等死之。",
+    "modernChinese": "乙亥日，回民起事者攻陷乌鲁木齐满城及绥来，都统平瑞等人死亡。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-050": {
+    "id": "V315-050",
+    "sourceId": "Q404",
+    "locator": "僧格林沁传",
+    "originalText": "文宗先幸熱河，圓明園被毀，詔褫僧格林沁爵、職，仍留欽差大臣。",
+    "modernChinese": "咸丰帝此前赴热河，圆明园被毁，朝廷下诏剥夺僧格林沁爵位、官职，仍让他留任钦差大臣。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-051": {
+    "id": "V315-051",
+    "sourceId": "Q404",
+    "locator": "僧格林沁传",
+    "originalText": "戰於通州八里橋，敗績。瑞麟又敗於安定門外，聯軍遂入京。",
+    "modernChinese": "在通州八里桥交战，清军大败。瑞麟又在安定门外战败，联军于是进入北京。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V315-052": {
+    "id": "V315-052",
+    "sourceId": "Q404",
+    "locator": "僧格林沁传",
+    "originalText": "前此粵、捻各樹旗幟，近年彼此相通，聯爲一氣。",
+    "modernChinese": "此前太平军与捻军各树旗帜，近年来彼此往来，联合起来。",
+    "notes": "咸丰十年奏疏追述此前两军联系。",
+    "kind": "excerpt"
+  },
+  "V315-053": {
+    "id": "V315-053",
+    "sourceId": "Q2",
+    "locator": "同治三年",
+    "originalText": "癸酉，蘇、浙官軍會克湖州及安吉。",
+    "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
+    "notes": "",
+    "kind": "excerpt"
   }
 }

@@ -37,6 +37,14 @@
     "author": "赵尔巽等编纂",
     "category": "史籍",
     "chapters": {
+      "overview": {
+        "id": "overview",
+        "title": "全书书目",
+        "order": -1,
+        "sourceIds": [
+          "H"
+        ]
+      },
       "v20": {
         "id": "v20",
         "title": "卷20 · 文宗本纪",
@@ -316,22 +324,6 @@
         "order": 0,
         "sourceIds": [
           "N"
-        ]
-      }
-    }
-  },
-  "source:H": {
-    "id": "source:H",
-    "title": "《中国近代史》与《清史稿》相关章节",
-    "author": "赵尔巽等编纂",
-    "category": "史籍",
-    "chapters": {
-      "text": {
-        "id": "text",
-        "title": "正文",
-        "order": 0,
-        "sourceIds": [
-          "H"
         ]
       }
     }
