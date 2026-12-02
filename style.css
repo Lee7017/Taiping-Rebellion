@@ -980,12 +980,6 @@ fieldset>.form-grid+.form-grid{margin-top:0}
   }
   #jumpMonth{border-left:1px solid var(--line)}
 }
-/* 极窄屏（≤340px）：标题居中会压到左上角图例，图例下移一行给标题让位 */
-@media(max-width:340px){
-  .legend-dock{top:36px;max-height:calc(100% - 90px)}
-  .map-caption h2{font-size:var(--fs-2)}
-  .map-caption{padding:2px 8px}
-}
 
 /* v3.12: monthly uncertainty changes fill only, never element opacity. */
 .bubble.month-undetermined,.event-row.month-undetermined,.bubble.month-undetermined:hover,.event-row.month-undetermined:hover,.pin.month-undetermined{background:color-mix(in srgb,var(--c,var(--ink)) 50%,transparent)}
@@ -1064,7 +1058,12 @@ fieldset>.form-grid+.form-grid{margin-top:0}
 .map-toggle-track::after{content:'';position:absolute;left:2px;top:2px;width:10px;height:10px;background:#fff;border-radius:50%;transition:transform .15s}
 #showUndetermined[aria-pressed=true] .map-toggle-track{background:#64755e}
 #showUndetermined[aria-pressed=true] .map-toggle-track::after{transform:translateX(12px)}
-@media(max-width:900px){.legend-dock{top:36px;max-height:calc(100% - 90px)}#showUndetermined.map-month-toggle{font-size:var(--fs-1);min-height:28px;padding:2px 3px}.map-toggle-track{width:24px}#showUndetermined[aria-pressed=true] .map-toggle-track::after{transform:translateX(10px)}}
+/* 窄屏：图例和底图出处同排靠边，避免在地图顶部留空行。 */
+@media(max-width:900px){
+  .legend-dock{top:var(--s2);left:var(--s2);max-width:100px;max-height:calc(100% - 64px)}
+  .map-caption{top:var(--s2);left:auto;right:var(--s2);transform:none;max-width:calc(100% - 124px);padding:2px 8px}
+  .map-caption h2{white-space:normal;overflow-wrap:anywhere;text-align:right}
+  #showUndetermined.map-month-toggle{font-size:var(--fs-1);min-height:28px;padding:2px 3px}.map-toggle-track{width:24px}#showUndetermined[aria-pressed=true] .map-toggle-track::after{transform:translateX(10px)}}
 
 /* v3.17 — a single, two-page event sidebar. */
 main{--left-width:clamp(336px,27vw,400px);grid-template-columns:var(--left-width) minmax(0,1fr);grid-template-areas:"chronicle map"}
