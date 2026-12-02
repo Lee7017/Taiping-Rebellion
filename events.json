@@ -1844,9 +1844,9 @@
       "author": "马琼",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "edition": "2024年发言，国博网页汇编",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "C_JIHE": {
@@ -1949,12 +1949,12 @@
       "id": "C_CANTON_OPERA2",
       "title": "人民日报海外版：粤剧红船子弟",
       "url": "https://paper.people.com.cn/rmrbhwb/html/2013-09/06/content_1294832.htm",
-      "author": "",
+      "author": "人民日报海外版（本次未核个人署名）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "edition": "2013-09-06",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "记载1861年禁令稍弛。"
     },
     "C_HUANG_DRAMA": {
@@ -2093,12 +2093,12 @@
       "id": "C_SH_NEWS",
       "title": "上海虹口区政府：近代中文报刊",
       "url": "https://www.shhk.gov.cn/xwzx/002005/20090414/69584193-b16c-40c9-a2d5-50eef01106d7.html",
-      "author": "",
+      "author": "上海虹口区政府网站（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "edition": "2009-04-14",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "记《上海新报》1861年11月创刊；另有12月说。"
     },
     "C_SH_NEWS_ALT": {
@@ -2201,12 +2201,12 @@
       "id": "R2S_FZ",
       "title": "福州史志：大事记",
       "url": "https://fz.fjdsfzw.org.cn/wap/2010-06-13/content_8613.html",
-      "author": "",
+      "author": "福州地方志编纂者（网页未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "2010-06-13在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "咸丰二年至同治二年各年条。"
     },
     "R2S_FZC": {
@@ -2225,12 +2225,12 @@
       "id": "R2S_TEA",
       "title": "福州史志：福州茶叶贸易历史",
       "url": "https://fz.fjdsfzw.org.cn/wap/2021-05-31/content_104774.html",
-      "author": "",
+      "author": "中共福州市委党史和地方志研究室",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "2021-05-31在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "R2S_SHGOV": {
@@ -2273,24 +2273,24 @@
       "id": "R2S_SHIP",
       "title": "招商局历史博物馆：近代航运史",
       "url": "https://1872.cmhk.com/shuyuan/285.html",
-      "author": "",
+      "author": "招商局历史博物馆（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "R2S_INS": {
       "id": "R2S_INS",
       "title": "中国保险学会：近代上海保险业",
       "url": "https://www.isc-org.cn/bxsh/4937.jhtml",
-      "author": "",
+      "author": "中国保险学会（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "R2S_PORT": {
@@ -2309,12 +2309,12 @@
       "id": "R2S_HANKOU",
       "title": "武汉市档案馆：汉口旧领事馆",
       "url": "https://www.whda.org.cn/dawh/whjy/202512/t20251223_2699332.shtml",
-      "author": "",
+      "author": "武汉市档案馆（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "R2S_ZJ": {
@@ -2357,12 +2357,12 @@
       "id": "R2S_HOSP",
       "title": "上海虹口区：上海公济医院历史",
       "url": "https://www.shhk.gov.cn/xwzx/002008/002008040/20230112/191e163f-bdad-49ec-a55a-02c03a28926c.html",
-      "author": "",
+      "author": "上海虹口微信公众号（区政府转载）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "2023-01-12在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "开院日期有异说。"
     },
     "R2S_REN": {
@@ -2441,12 +2441,12 @@
       "id": "R2S_STEAM",
       "title": "中国机械工程数字博物馆：近代机械工业",
       "url": "https://museum.cmes.org/machinery/detail/d34432ca70bc4a0ab65da2899caed56a",
-      "author": "",
+      "author": "中国机械工程数字博物馆（未署个人）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "在线版",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "R2S_EDU": {
@@ -2657,12 +2657,12 @@
       "id": "R2S_NOVEL",
       "title": "福州市政府：魏秀仁与《花月痕》",
       "url": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/mdrj/201009/t20100908_129485.htm",
-      "author": "",
+      "author": "福州晚报（政府网站转载，个人署名未核）",
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
-      "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅收书目和事实摘要，不复制现代全文",
+      "edition": "2010-09-08",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": ""
     },
     "Q412": {
@@ -3095,12 +3095,12 @@
       "id": "V316_NCDN",
       "title": "宋庆龄故居纪念馆：《字林西报》",
       "url": "https://sswgw.org.cn/wwdc/xgww/5685.htm",
-      "author": "",
+      "author": "上海孙中山故居纪念馆",
       "category": "历史研究",
       "language": "modern_chinese",
-      "edition": "",
-      "collectionStatus": "indexed",
-      "rights": "书目及链接",
+      "edition": "在线馆藏著录",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
       "notes": "1864年7月1日起独立出版。"
     },
     "V316_SHNEWS": {
@@ -14845,6 +14845,14 @@
             "event"
           ],
           "claim": "《海国图志》百卷本于咸丰二年完成。"
+        },
+        {
+          "sourceId": "C_HAIGUO",
+          "passageId": "AUD26-088",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持百卷本刊刻时间及地点，补充此前左宗棠序所证成书年份。"
         }
       ],
       "personNames": [
@@ -15237,7 +15245,16 @@
         "E042",
         "CULT_018"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_CANTON_OPERA2",
+          "passageId": "AUD26-089",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持禁演及会馆焚毁，未直接证明红船被查封。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -15733,7 +15750,16 @@
       "relatedEventIds": [
         "CULT_009"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_CANTON_OPERA2",
+          "passageId": "AUD26-090",
+          "supports": [
+            "event"
+          ],
+          "claim": "上文记1861年，支持禁令松动及本地班恢复活动。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -15897,7 +15923,16 @@
       "relatedEventIds": [
         "CULT_012"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_SH_NEWS",
+          "passageId": "AUD26-076",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1861年11月创刊；不单独证明11月19日或创办者。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17042,7 +17077,16 @@
         "R2_006",
         "R2_007"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZ",
+          "passageId": "AUD26-078",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持农历三月抗议铁钱及包围总督衙门。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17079,7 +17123,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_TEA",
+          "passageId": "AUD26-080",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持年份、地点、创办者及产品。"
+        }
+      ],
       "personNames": [
         "林天河"
       ],
@@ -17272,7 +17325,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_FZ",
+          "passageId": "AUD26-079",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1859年福州创刊；保留原网页英文大小写。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -17693,7 +17755,16 @@
       "relatedEventIds": [
         "E073"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_HANKOU",
+          "passageId": "AUD26-087",
+          "supports": [
+            "event"
+          ],
+          "claim": "上文明确为1861年，支持英方公布汉口开埠；不单独证明清方章程名称。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -17765,7 +17836,8 @@
       "event": "至1861年夏九江已经开埠通商。",
       "after": "九江逐步成为江西货物进入长江贸易网络的节点。",
       "sources": [
-        "R2S_PORT"
+        "R2S_PORT",
+        "R2S_HANKOU"
       ],
       "notes": "至夏季已开埠。",
       "time": {
@@ -17784,7 +17856,16 @@
         "R2_029",
         "R2_030"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_HANKOU",
+          "passageId": "AUD26-087",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1861年英方公布九江开埠，不单独证明正式开关日期。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -17830,7 +17911,16 @@
       "relatedEventIds": [
         "E100"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_STEAM",
+          "passageId": "AUD26-085",
+          "supports": [
+            "event"
+          ],
+          "claim": "上下文记徐寿、华蘅芳主持，支持试制日期；现代研究将其视作模型。"
+        }
+      ],
       "personNames": [
         "徐寿",
         "华蘅芳"
@@ -17891,7 +17981,16 @@
         "R2_029",
         "R2_031"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_SHIP",
+          "passageId": "AUD26-082",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1862年在上海开办；未直接证明长江具体航线。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18088,7 +18187,16 @@
       "relatedEventIds": [
         "E107"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_STEAM",
+          "passageId": "AUD26-083",
+          "supports": [
+            "event"
+          ],
+          "claim": "该段主语为松江洋炮局，支持创设日期和性质。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -18132,7 +18240,16 @@
       "relatedEventIds": [
         "R2_033"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_INS",
+          "passageId": "AUD26-086",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1863年多家洋行在上海设保家行。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18357,7 +18474,16 @@
         "R2_037",
         "E124"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_STEAM",
+          "passageId": "AUD26-084",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持迁移、日期和更名。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -18400,7 +18526,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_HOSP",
+          "passageId": "AUD26-081",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持医院开始运行年份及该文所述日期；其他日期异说待查。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18572,7 +18707,16 @@
         "conversionBasis": "宋庆龄故居纪念馆：《字林西报》；据文献所载公历日期。"
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "V316_NCDN",
+          "passageId": "AUD26-077",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持独立出版日期及报纸承继关系；不是1864年原报正文。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -18761,7 +18905,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "R2S_NOVEL",
+          "passageId": "AUD26-091",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1858年写作主体初稿，不能证明全书当年完成。"
+        }
+      ],
       "personNames": [
         "魏秀仁"
       ],
@@ -23569,6 +23722,150 @@
       "originalText": "续增四十卷，成于咸丰二年，通为一百卷。",
       "modernChinese": "又增补四十卷，咸丰二年完成，合计一百卷。",
       "notes": "左宗棠1875年重刻序，电子转录为简体；只证百卷成书年份，不单独证高邮刊刻。；2026-12-02打开所列网页正文核对。",
+      "kind": "excerpt"
+    },
+    "AUD26-076": {
+      "id": "AUD26-076",
+      "sourceId": "C_SH_NEWS",
+      "locator": "虹口区广中街道举办老报刊收藏展；正文末段，网页第8行",
+      "originalText": "1861年11月创刊的《上海新报》",
+      "modernChinese": "1861年11月创刊的《上海新报》",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持1861年11月创刊；不单独证明11月19日或创办者。",
+      "kind": "excerpt"
+    },
+    "AUD26-077": {
+      "id": "AUD26-077",
+      "sourceId": "V316_NCDN",
+      "locator": "《字林西报》（The North-China Daily News）1935年9月15日刊；文物故事/简介第二段，第52行",
+      "originalText": "至1864年7月1日，该报刊扩充为独立出版的日报，由《字林西报》（The North-China Daily News）继承。",
+      "modernChinese": "至1864年7月1日，该报刊扩充为独立出版的日报，由《字林西报》（The North-China Daily News）继承。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持独立出版日期及报纸承继关系；不是1864年原报正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-078": {
+      "id": "AUD26-078",
+      "sourceId": "R2S_FZ",
+      "locator": "清·大事记；咸丰八年(1858年)条，第280行",
+      "originalText": "三月，福州南台市民反对官府发行铁钱，包围总督衙门",
+      "modernChinese": "三月，福州南台市民反对官府发行铁钱，包围总督衙门",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持农历三月抗议铁钱及包围总督衙门。",
+      "kind": "excerpt"
+    },
+    "AUD26-079": {
+      "id": "AUD26-079",
+      "sourceId": "R2S_FZ",
+      "locator": "清·大事记；咸丰九年(1859年)条，第283行",
+      "originalText": "《福州府差报》(THe　Foochow　Courier)在福州创刊。",
+      "modernChinese": "《福州府差报》(THe　Foochow　Courier)在福州创刊。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持1859年福州创刊；保留原网页英文大小写。",
+      "kind": "excerpt"
+    },
+    "AUD26-080": {
+      "id": "AUD26-080",
+      "sourceId": "R2S_TEA",
+      "locator": "福州茶志｜大事记；大事记咸丰八年条，第208行",
+      "originalText": "咸丰八年（1858），长乐黄石村的林天河创办“东昇”号，生产茉莉花茶。",
+      "modernChinese": "咸丰八年（1858），长乐黄石村的林天河创办“东昇”号，生产茉莉花茶。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持年份、地点、创办者及产品。",
+      "kind": "excerpt"
+    },
+    "AUD26-081": {
+      "id": "AUD26-081",
+      "sourceId": "R2S_HOSP",
+      "locator": "上海公济医院历史；正文医院建立段，第20行",
+      "originalText": "1864年1月1日医院正式运行",
+      "modernChinese": "1864年1月1日医院正式运行",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持医院开始运行年份及该文所述日期；其他日期异说待查。",
+      "kind": "excerpt"
+    },
+    "AUD26-082": {
+      "id": "AUD26-082",
+      "sourceId": "R2S_SHIP",
+      "locator": "第一章 招商局与近代台湾（1895年之前）；第一节，第7行",
+      "originalText": "1862年，美国在上海开设了第一家外资专业轮船公司——旗昌轮船公司。",
+      "modernChinese": "1862年，美国在上海开设了第一家外资专业轮船公司——旗昌轮船公司。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持1862年在上海开办；未直接证明长江具体航线。",
+      "kind": "excerpt"
+    },
+    "AUD26-083": {
+      "id": "AUD26-083",
+      "sourceId": "R2S_STEAM",
+      "locator": "阶段详情：近代机械工业；苏州洋炮局段，第35行",
+      "originalText": "创设于1863年4月，是李鸿章所部淮军中的一个随军修械所",
+      "modernChinese": "创设于1863年4月，是李鸿章所部淮军中的一个随军修械所",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。该段主语为松江洋炮局，支持创设日期和性质。",
+      "kind": "excerpt"
+    },
+    "AUD26-084": {
+      "id": "AUD26-084",
+      "sourceId": "R2S_STEAM",
+      "locator": "阶段详情：近代机械工业；苏州洋炮局段，第35行",
+      "originalText": "1864年1月6日随军移驻苏州，更名苏州洋炮局。",
+      "modernChinese": "1864年1月6日随军移驻苏州，更名苏州洋炮局。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持迁移、日期和更名。",
+      "kind": "excerpt"
+    },
+    "AUD26-085": {
+      "id": "AUD26-085",
+      "sourceId": "R2S_STEAM",
+      "locator": "阶段详情：近代机械工业；安庆内军械所段，第28行",
+      "originalText": "1862年4月30日试制成功中国第一台小型蒸汽机",
+      "modernChinese": "1862年4月30日试制成功中国第一台小型蒸汽机",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。上下文记徐寿、华蘅芳主持，支持试制日期；现代研究将其视作模型。",
+      "kind": "excerpt"
+    },
+    "AUD26-086": {
+      "id": "AUD26-086",
+      "sourceId": "R2S_INS",
+      "locator": "近代上海保险业；激流中交融段，第53行",
+      "originalText": "从1863年祥泰、履泰、太平、沙逊、汇隆5家洋行在上海始设保家行以来",
+      "modernChinese": "从1863年祥泰、履泰、太平、沙逊、汇隆5家洋行在上海始设保家行以来",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持1863年多家洋行在上海设保家行。",
+      "kind": "excerpt"
+    },
+    "AUD26-087": {
+      "id": "AUD26-087",
+      "sourceId": "R2S_HANKOU",
+      "locator": "汉口旧领事馆；汉口第一个外国领事馆段，第107行",
+      "originalText": "4月27日，英国单方面公布“汉口、九江辟为商埠，设置领事”。",
+      "modernChinese": "4月27日，英国单方面公布“汉口、九江辟为商埠，设置领事”。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。上文明确为1861年，支持英方公布汉口开埠；不单独证明清方章程名称。",
+      "kind": "excerpt"
+    },
+    "AUD26-088": {
+      "id": "AUD26-088",
+      "sourceId": "C_HAIGUO",
+      "locator": "马琼：历年学术发言；2024年发言《〈海国图志〉之“地球正背面图”研究》，第53行",
+      "originalText": "一百卷本则于咸丰二年（1852年），刻于高邮。",
+      "modernChinese": "一百卷本则于咸丰二年（1852年），刻于高邮。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持百卷本刊刻时间及地点，补充此前左宗棠序所证成书年份。",
+      "kind": "excerpt"
+    },
+    "AUD26-089": {
+      "id": "AUD26-089",
+      "sourceId": "C_CANTON_OPERA2",
+      "locator": "红船子弟闯江湖（粤剧专题）；粤伶起义成飞虎·清廷禁演十五载，第51行",
+      "originalText": "火烧琼花会馆，禁演粤剧达15年之久。",
+      "modernChinese": "火烧琼花会馆，禁演粤剧达15年之久。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持禁演及会馆焚毁，未直接证明红船被查封。",
+      "kind": "excerpt"
+    },
+    "AUD26-090": {
+      "id": "AUD26-090",
+      "sourceId": "C_CANTON_OPERA2",
+      "locator": "红船子弟闯江湖（粤剧专题）；粤伶起义成飞虎·清廷禁演十五载，第51行",
+      "originalText": "清政府禁令稍弛，本地班乘机再度兴起。",
+      "modernChinese": "清政府禁令稍弛，本地班乘机再度兴起。",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。上文记1861年，支持禁令松动及本地班恢复活动。",
+      "kind": "excerpt"
+    },
+    "AUD26-091": {
+      "id": "AUD26-091",
+      "sourceId": "R2S_NOVEL",
+      "locator": "魏秀仁与《花月痕》；正文第51行；第48—49行记咸丰八年坐馆写作",
+      "originalText": "作者先是在太原完成了小说第二回至第四十四回的初稿",
+      "modernChinese": "作者先是在太原完成了小说第二回至第四十四回的初稿",
+      "notes": "现代研究或馆藏说明短引，不是清代原件。支持1858年写作主体初稿，不能证明全书当年完成。",
       "kind": "excerpt"
     }
   },
