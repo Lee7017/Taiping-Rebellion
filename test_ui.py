@@ -82,6 +82,7 @@ with sync_playwright() as p:
     for selector in ['.event-row.month-undetermined','#mapMarkers .bubble.month-undetermined','#mapMarkers .pin.month-undetermined']:
         el=page.locator(selector).first
         assert el.count(), selector
+        page.wait_for_function("s=>{const e=document.querySelector(s);return e&&getComputedStyle(e).opacity==='1'}",arg=selector)
         style=el.evaluate("(e)=>({background:getComputedStyle(e).backgroundColor,opacity:getComputedStyle(e).opacity})")
         assert ('0.5' in style['background'] or '50%' in style['background']) and style['opacity']=='1', (selector,style)
     page.wait_for_timeout(400)
