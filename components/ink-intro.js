@@ -1,4 +1,4 @@
-/* Three-second, four-column weathered gold-foil intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
+/* Three-second, stroke-constrained gold-foil growth intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
 (() => {
 'use strict';
 const lines=['九州生气恃风雷','万马齐喑究可哀','我劝天公重抖擞','不拘一格降人才'];
@@ -19,7 +19,79 @@ function paperTexture(){
   }
   ctx.putImageData(im,0,0);return tile.toDataURL();
 }
-const lineTimes=[[.24,.94],[.54,1.17],[.76,1.40],[1.03,1.59]];
+// Quintic ease-in-out: zero speed and acceleration at both ends.
+function ease(a,b,x){const u=clamp((x-a)/(b-a));return u*u*u*(10+u*(-15+6*u));}
+const glyphStarts=Array.from({length:28},(_,i)=>.20+.031*i+.020*Math.floor(i/7));
+// Precompute a multi-source distance field inside each glyph. The front follows
+// connected stroke pixels and cannot jump through empty space or another glyph.
+function strokeGrowth(mask,w,h,cell,colGap,rowGap){
+  const count=w*h,owner=new Int8Array(count);owner.fill(-1);
+  const pixels=[];
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const i=y*w+x;if(!mask[i*4+3])continue;
+    const col=Math.max(0,Math.min(3,Math.round(1.5-(x+.5-w/2)/colGap)));
+    const row=Math.max(0,Math.min(6,Math.round((y+.5-h/2)/rowGap+3)));
+    owner[i]=col*7+row;pixels.push(i);
+  }
+  const steps=[-1,1,-w,w,-w-1,-w+1,w-1,w+1];
+  const queue=new Uint32Array(pixels.length),depth=new Uint16Array(count);
+  let head=0,tail=0;
+  for(const i of pixels){
+    const id=owner[i];
+    if(owner[i-1]!==id||owner[i+1]!==id||owner[i-w]!==id||owner[i+w]!==id){
+      depth[i]=1;queue[tail++]=i;
+    }
+  }
+  while(head<tail){
+    const i=queue[head++];
+    for(let k=0;k<4;k++){const j=i+steps[k];if(owner[j]===owner[i]&&!depth[j]){
+      depth[j]=depth[i]+1;queue[tail++]=j;
+    }}
+  }
+  // Select deep interior seeds in separated regions of each character.
+  const tile=Math.max(3,Math.round(cell*.35)),stride=Math.ceil(w/tile),tiles=Math.ceil(h/tile)*stride;
+  const picks=new Map(),minDepth=Math.max(1,Math.round(cell*.016));
+  for(const i of pixels){
+    if(depth[i]<minDepth)continue;
+    const x=i%w,y=Math.floor(i/w),key=owner[i]*tiles+Math.floor(y/tile)*stride+Math.floor(x/tile);
+    const score=depth[i]+.25*hash(x+53,y+97);
+    if(!picks.has(key)||score>picks.get(key).score)picks.set(key,{i,score});
+  }
+  const distance=new Uint16Array(count);
+  for(const {i} of picks.values())distance[i]=1;
+  // Every detached dot or thin stroke needs a source of its own.
+  const seen=new Uint8Array(count);
+  for(const first of pixels){
+    if(seen[first])continue;
+    head=0;tail=1;queue[0]=first;seen[first]=1;
+    let best=first,hasSeed=false;
+    while(head<tail){
+      const i=queue[head++];hasSeed=hasSeed||distance[i]===1;
+      if(depth[i]>depth[best])best=i;
+      for(const delta of steps){const j=i+delta;if(owner[j]===owner[i]&&!seen[j]){
+        seen[j]=1;queue[tail++]=j;
+      }}
+    }
+    if(!hasSeed)distance[best]=1;
+  }
+  head=0;tail=0;
+  for(const i of pixels)if(distance[i])queue[tail++]=i;
+  const extent=new Uint16Array(28);
+  while(head<tail){
+    const i=queue[head++],glyph=owner[i];
+    extent[glyph]=Math.max(extent[glyph],distance[i]);
+    for(const delta of steps){const j=i+delta;if(owner[j]===glyph&&!distance[j]){
+      distance[j]=distance[i]+1;queue[tail++]=j;
+    }}
+  }
+  const field=new Float32Array(count);
+  for(const i of pixels){
+    const glyph=owner[i],x=i%w,y=Math.floor(i/w);
+    const travel=(distance[i]-1)/Math.max(1,extent[glyph]-1);
+    field[i]=clamp(.94*travel+.06*noise(x/cell*9+11,y/cell*9+23));
+  }
+  return {field,owner};
+}
 function prepare(ctx,w,h,paths){
   const cell=Math.min(w/7.1,h/10.1),colGap=1.40*cell,rowGap=1.04*cell;
   ctx.clearRect(0,0,w,h);
@@ -33,16 +105,15 @@ function prepare(ctx,w,h,paths){
     ctx.restore();
   }
   const mask=ctx.getImageData(0,0,w,h).data, frame=ctx.createImageData(w,h),d=frame.data;
-  const offsets=[],alphas=[],fields=[],columns=[],retreat=[];
+  const growth=strokeGrowth(mask,w,h,cell,colGap,rowGap);
+  const offsets=[],alphas=[],fields=[],glyphs=[],retreat=[];
   const edgeStep=Math.max(1,Math.round(cell*.018));
   const alphaAt=(x,y)=>x>=0&&x<w&&y>=0&&y<h?mask[(y*w+x)*4+3]:0;
   for(let y=0;y<h;y++)for(let x=0;x<w;x++){
     const i=(y*w+x)*4,a=mask[i+3];if(!a)continue;
-    // Broad, coherent variation rather than high-frequency dissolving speckles.
     const nx=x/cell,ny=y/cell;
     const col=Math.max(0,Math.min(3,Math.round(1.5-(x+.5-w/2)/colGap)));
     const edge=1-Math.min(alphaAt(x-edgeStep,y),alphaAt(x+edgeStep,y),alphaAt(x,y-edgeStep),alphaAt(x,y+edgeStep))/255;
-    const f=clamp(.55*noise(nx*2.8,ny*2.8)+.24*noise(nx*8+17,ny*8+17)+.10*noise(nx*21,ny*21)+.11*edge);
     // Uneven, directional abrasion is strongest on the stroke perimeter.
     const fibre=noise((nx+ny*.29)*56+col*13,(ny-nx*.15)*9+47);
     const wear=noise(nx*13+col*9,ny*13+82);
@@ -67,11 +138,11 @@ function prepare(ctx,w,h,paths){
     d[i]=Math.round(lo[0]+(hi[0]-lo[0])*k);
     d[i+1]=Math.round(lo[1]+(hi[1]-lo[1])*k);
     d[i+2]=Math.round(lo[2]+(hi[2]-lo[2])*k);
-    offsets.push(i+3);alphas.push(Math.round(a*coverage));fields.push(f);
-    columns.push(col);retreat.push(fade);
+    offsets.push(i+3);alphas.push(Math.round(a*coverage));fields.push(growth.field[i/4]);
+    glyphs.push(growth.owner[i/4]);retreat.push(fade);
   }
   ctx.clearRect(0,0,w,h);
-  return {frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),columns:Uint8Array.from(columns),retreat:Float32Array.from(retreat),phase:'initial'};
+  return {frame,offsets:Uint32Array.from(offsets),alphas:Uint8Array.from(alphas),fields:Float32Array.from(fields),glyphs:Uint8Array.from(glyphs),retreat:Float32Array.from(retreat),phase:'initial'};
 }
 function playInkIntro(options={}){
   current?.stop('replaced');
@@ -93,16 +164,16 @@ function playInkIntro(options={}){
   const result=new Promise(r=>resolve=r);
   function render(t){
     last=t;const time=3*clamp(t/duration);
-    shade.style.opacity=String(1-smooth(2.38,3,time));
+    shade.style.opacity=String(1-ease(2.38,3,time));
     if(!prepared)return;
-    const phase=time<.24?'initial':time<1.59?'appear':time<2.15?'hold':'retreat';
+    const phase=time<.20?'initial':time<1.59?'appear':time<2.15?'hold':'retreat';
     if((phase==='initial'||phase==='hold')&&prepared.phase===phase)return;
-    const {frame,offsets,alphas,fields,columns,retreat}=prepared,d=frame.data;
-    // A short black beat, uneven overlapping phrases, a genuine still hold.
-    const progress=lineTimes.map(([a,b])=>-.18+1.36*smooth(a,b,time));
-    const loss=-.18+1.36*smooth(2.15,2.86,time);
+    const {frame,offsets,alphas,fields,glyphs,retreat}=prepared,d=frame.data;
+    // Each glyph has its own eased front: slow start, quick growth, slow finish.
+    const progress=glyphStarts.map(a=>-.10+1.20*ease(a,a+.46,time));
+    const loss=-.18+1.36*ease(2.15,2.86,time);
     for(let k=0;k<offsets.length;k++){
-      const born=phase==='hold'||phase==='retreat'?1:smooth(fields[k]-.16,fields[k]+.16,progress[columns[k]]);
+      const born=phase==='hold'||phase==='retreat'?1:smooth(fields[k]-.085,fields[k]+.085,progress[glyphs[k]]);
       const gone=phase==='retreat'?smooth(retreat[k]-.14,retreat[k]+.14,loss):0;
       d[offsets[k]]=Math.round(alphas[k]*born*(1-gone));
     }
