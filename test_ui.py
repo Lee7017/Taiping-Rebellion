@@ -15,7 +15,14 @@ with sync_playwright() as p:
     intro.goto((root/'index.html').as_uri(),wait_until='load')
     intro.locator('[data-ink-intro]').wait_for(state='attached')
     assert intro.evaluate("!playing && index===0")
+    assert intro.evaluate("Object.keys(window.AtlasInkGlyphs).length===28")
     intro.wait_for_timeout(1000)
+    assert intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(16, 16, 16)'
+    assert intro.locator('[data-ink-intro] canvas').evaluate("""c=>{
+        const d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;
+        for(let i=0;i<d.length;i+=4)if(d[i+3]>200&&d[i]>185&&d[i]<215&&d[i+1]>180)return true;
+        return false;
+    }""")
     intro.screenshot(path=str(out/'00-ink-intro.png'),animations='disabled')
     intro.locator('[data-ink-intro]').wait_for(state='detached',timeout=7000)
     assert intro.evaluate("playing && index===0 && !document.querySelector('main').inert")
