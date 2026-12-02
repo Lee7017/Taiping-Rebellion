@@ -30,7 +30,7 @@ def test_intro(browser, root, out, width, height):
     assert all(v>0 for v in full), (width,full)
     intro.clock.run_for(40)
     assert glyph_alpha()==full, (width,'entrance animation is not permitted')
-    intro.clock.fast_forward(1000)
+    intro.clock.fast_forward(700)
     assert glyph_alpha()==full, (width,'the first second must remain still')
     assert intro.locator('[data-ink-intro] > div').evaluate("e=>getComputedStyle(e).backgroundColor")=='rgb(16, 16, 16)'
     stats=intro.locator('[data-ink-intro] canvas').evaluate("""c=>{
@@ -86,11 +86,11 @@ def test_intro(browser, root, out, width, height):
     def opacity():
         return float(host.evaluate("e=>getComputedStyle(e).opacity"))
     still_image=intro.screenshot(animations='disabled')
-    intro.clock.fast_forward(400)
+    intro.clock.fast_forward(200)
     assert opacity()==1 and glyph_alpha()==full
     assert intro.screenshot(animations='disabled')==still_image
     values=[]
-    for i in range(7):
+    for i in range(10):
         intro.clock.fast_forward(200)
         values.append(opacity())
         assert glyph_alpha()==full, (width,'canvas was redrawn during exit')
@@ -99,13 +99,13 @@ def test_intro(browser, root, out, width, height):
             getComputedStyle(e.firstElementChild).opacity==='1' &&
             getComputedStyle(e.querySelector('[data-ink-surface]')).opacity==='1' &&
             getComputedStyle(e.querySelector('[data-ink-foil]')).opacity==='0.82'""")
-        if i in (1,3,5):
+        if i in (1,4,8):
             intro.screenshot(path=str(out/f'00-ink-exit-{width}-{i}.png'),animations='disabled')
             preview=base64.b64encode(intro.screenshot(type='jpeg',quality=68,animations='disabled')).decode('ascii')
             for off in range(0,len(preview),2000):
                 print(f'INK_EXIT_{width}_{i}_{off:06d}:{preview[off:off+2000]}',flush=True)
     assert all(0<b<a<1 for a,b in zip(values,values[1:])), (width,values)
-    assert max(a-b for a,b in zip(values,values[1:]))<.23, (width,values)
+    assert max(a-b for a,b in zip(values,values[1:]))<.16, (width,values)
     assert values[-1]<.05, (width,values)
     print(f'Crossfade {width}: {values}',flush=True)
     intro.clock.fast_forward(200)

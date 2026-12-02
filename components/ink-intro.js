@@ -188,8 +188,9 @@ function playInkIntro(options={}){
     if(start===null)start=now;
     const t=Math.min(duration,(now-start)/1000);
     // One composited layer, no Canvas redraw, filters or independent fades.
-    // Hold the complete still for half the duration, then crossfade smoothly.
-    if(t>duration/2)host.style.opacity=String(1-smooth(duration/2,duration,t));
+    // One second of stillness, then a two-second crossfade (at 3s total).
+    const hold=duration/3;
+    if(t>hold)host.style.opacity=String(1-smooth(hold,duration,t));
     if(t>=duration)stop('finished');else raf=requestAnimationFrame(tick);
   }
   if(!done)raf=requestAnimationFrame(tick);
