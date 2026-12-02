@@ -1303,5 +1303,32 @@
     "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
     "notes": "",
     "kind": "excerpt"
+  },
+  "V316-AIGUN": {
+    "id": "V316-AIGUN",
+    "sourceId": "AIGUN",
+    "locator": "第一条",
+    "originalText": "黑龙江、松花江左岸，由额尔古讷河至松花江海口，作为俄罗斯国所属之地；右岸顺江流至乌苏里河，作为大清国所属之地；由乌苏里河往彼至海所有之地，此地如同接连两国交界明定之间地方，作为大清国、俄罗斯国共管之地。",
+    "modernChinese": "黑龙江、松花江左岸，从额尔古讷河到松花江入海口归俄国；右岸沿江至乌苏里河归清朝；乌苏里河以东直到大海的土地，在两国确定边界之前由中俄共管。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V316-QG013": {
+    "id": "V316-QG013",
+    "sourceId": "Q",
+    "locator": "咸丰五年七月",
+    "originalText": "庚午，皇太后崩。",
+    "modernChinese": "庚午日，皇太后去世。",
+    "notes": "",
+    "kind": "excerpt"
+  },
+  "V316-HU": {
+    "id": "V316-HU",
+    "sourceId": "V316_HU",
+    "locator": "遗折",
+    "originalText": "今年六月由太湖回鄂，具折請假，蒙大行皇帝天恩，賞假兩月，在署調理。",
+    "modernChinese": "今年六月从太湖返回湖北，上奏请假，承蒙先帝恩准给假两个月，在官署调养。",
+    "notes": "",
+    "kind": "excerpt"
   }
 }

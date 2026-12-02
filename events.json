@@ -1678,14 +1678,14 @@
     "AIGUN": {
       "id": "AIGUN",
       "title": "《瑷珲条约》",
-      "url": "https://zh.wikisource.org/zh-hans/%E6%84%9B%E7%90%BF%E6%A2%9D%E7%B4%84",
+      "url": "https://zh.wikisource.org/zh-hans/瑷珲条约",
       "author": "签约双方",
       "category": "条约",
       "language": "classical_chinese",
-      "edition": "维基文库电子转录本",
-      "collectionStatus": "indexed",
+      "edition": "《咸丰条约》卷2，13—14页；维基文库转录",
+      "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "条约文本节选。"
+      "notes": ""
     },
     "UK_TJ": {
       "id": "UK_TJ",
@@ -3180,6 +3180,78 @@
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
       "collectionStatus": "excerpt",
       "notes": "1852年。"
+    },
+    "V316_CIXI": {
+      "id": "V316_CIXI",
+      "title": "中国哲学书电子化计划：慈禧太后",
+      "url": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=51116",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1852年五月初九入宫。"
+    },
+    "V316_CIXI_TONGSHI": {
+      "id": "V316_CIXI_TONGSHI",
+      "title": "《中国通史》第十一卷·慈禧太后",
+      "url": "https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/db4fff14981bb1d247f5fa3491362180.md",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "咸丰六年三月二十三日生载淳，晋懿妃。"
+    },
+    "V316_HU": {
+      "id": "V316_HU",
+      "title": "《胡林翼遗折》",
+      "url": "https://zh.wikisource.org/zh-hant/胡林翼遺折",
+      "author": "胡林翼",
+      "category": "奏折",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "遗折署咸丰十一年八月二十六日。"
+    },
+    "V316_CUSTOMS": {
+      "id": "V316_CUSTOMS",
+      "title": "《中国通史》第十一卷·海关、关税和子口税",
+      "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/814d77a98ddfe704a8049d4206acab7d.md",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1853年9月7日上海县城被占，9月9日公布海关停顿期间临时规则。"
+    },
+    "V316_NCDN": {
+      "id": "V316_NCDN",
+      "title": "宋庆龄故居纪念馆：《字林西报》",
+      "url": "https://sswgw.org.cn/wwdc/xgww/5685.htm",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1864年7月1日起独立出版。"
+    },
+    "V316_SHNEWS": {
+      "id": "V316_SHNEWS",
+      "title": "吴跃龙：中文报纸版面编排流变述略",
+      "url": "https://www.xwpx.com/article/2013/0509/article_26384.html",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "记创刊日为1861年11月19日。"
     }
   },
   "calibration": {
@@ -9062,7 +9134,8 @@
       "after": "黑龙江以北等地的归属被改变，乌苏里江以东问题后来再由北京条约处理。",
       "sources": [
         "Q",
-        "O"
+        "O",
+        "AIGUN"
       ],
       "notes": "",
       "time": {
@@ -9079,7 +9152,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AIGUN",
+          "passageId": "V316-AIGUN",
+          "supports": [
+            "event"
+          ],
+          "claim": "条约第一条规定黑龙江及乌苏里江相关土地归属。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -15828,20 +15910,23 @@
       "after": "中文商业报纸逐渐成为城市社会获取新闻与商业资讯的渠道。",
       "sources": [
         "C_SH_NEWS",
-        "C_SH_NEWS_ALT"
+        "C_SH_NEWS_ALT",
+        "V316_SHNEWS"
       ],
-      "notes": "创刊月份有11月、12月两种记载。",
+      "notes": "另有1861年12月创刊之说；此处采用吴跃龙所载11月19日。",
       "time": {
-        "originalText": "1861年",
-        "calendar": "gregorian",
         "type": "instant",
-        "certainty": "certain",
+        "calendar": "gregorian",
+        "certainty": "disputed",
         "start": {
           "year": 1861,
-          "precision": "year"
+          "month": 11,
+          "precision": "day",
+          "day": 19
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1861年11月19日",
+        "conversionBasis": "吴跃龙：中文报纸版面编排流变述略；据文献所载公历日期。"
       },
       "relatedEventIds": [
         "CULT_012"
@@ -16293,16 +16378,18 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰二年六月初九（农历；公历月份待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1852,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 25
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰二年六月初九",
+        "conversionBasis": "故宫博物院：《万年甲子》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
       "citations": [],
@@ -16539,21 +16626,22 @@
       "event": "海关尝试迁移征税地点，但遭外国商人与领事抵制。",
       "after": "关税管理危机成为次年引入外籍税务人员的背景。",
       "sources": [
-        "R2S_CUSTOMS"
+        "R2S_CUSTOMS",
+        "V316_CUSTOMS"
       ],
       "notes": "",
       "time": {
-        "originalText": "1853年秋",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1853,
-          "precision": "season",
-          "season": "autumn"
+          "month": 9,
+          "precision": "month"
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1853年9月",
+        "conversionBasis": "《中国通史》第十一卷·海关、关税和子口税；据文献所载公历日期。"
       },
       "relatedEventIds": [
         "E028",
@@ -16783,16 +16871,18 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰五年十一月初二（农历；公历月待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1855,
-          "precision": "year"
+          "month": 12,
+          "precision": "day",
+          "day": 10
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰五年十一月初二",
+        "conversionBasis": "故宫博物院：《万民感仰》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
       "citations": [],
@@ -17780,16 +17870,17 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "1862年",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1862,
-          "precision": "year"
+          "month": 4,
+          "precision": "month"
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1862年4月",
+        "conversionBasis": "立法机构档案：戴潮春事件；据文献所载公历日期。"
       },
       "relatedEventIds": [],
       "citations": [],
@@ -18338,20 +18429,23 @@
       "event": "航运商业日报扩大业务并改名《字林西报》，独立发行。",
       "after": "英文日报持续记录上海贸易与社会生活。",
       "sources": [
-        "R2S_NEWS"
+        "R2S_NEWS",
+        "V316_NCDN"
       ],
       "notes": "",
       "time": {
-        "originalText": "1864年",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1864,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 1
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1864年7月1日",
+        "conversionBasis": "宋庆龄故居纪念馆：《字林西报》；据文献所载公历日期。"
       },
       "relatedEventIds": [],
       "citations": [],
@@ -18581,16 +18675,18 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰九年六月初九（农历；公历月待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1859,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 8
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰九年六月初九",
+        "conversionBasis": "故宫博物院：《万年甲子》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [
         "R2_003"
@@ -18764,21 +18860,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1851,
-          "month": 9,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1851,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 11
         },
-        "originalText": "咸丰元年闰八月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰元年闰八月庚子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -18815,21 +18908,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1851,
-          "month": 10,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1851,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 16
         },
-        "originalText": "咸丰元年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰元年九月丙子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -18865,19 +18955,22 @@
       "event": "1852年，叶赫那拉氏入宫，初获兰贵人封号。",
       "after": "慈禧由此开始宫廷生活，后来逐级晋封。",
       "sources": [
-        "QGS_CIXI"
+        "QGS_CIXI",
+        "V316_CIXI"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1852,
-          "precision": "year"
+          "month": 6,
+          "precision": "day",
+          "day": 26
         },
         "end": null,
-        "originalText": "1852年",
-        "conversionBasis": ""
+        "originalText": "咸丰二年五月初九",
+        "conversionBasis": "中国哲学书电子化计划：慈禧太后；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [],
@@ -18917,21 +19010,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1852,
           "month": 4,
-          "precision": "month"
+          "precision": "day",
+          "day": 20
         },
-        "end": {
-          "year": 1852,
-          "month": 5,
-          "precision": "month"
-        },
-        "originalText": "咸丰2年三月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰二年三月壬子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19209,21 +19299,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1854,
-          "month": 1,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1854,
           "month": 2,
-          "precision": "month"
+          "precision": "day",
+          "day": 2
         },
-        "originalText": "咸丰4年正月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰四年正月乙巳",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19333,21 +19420,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 6,
-          "precision": "month"
+          "precision": "day",
+          "day": 24
         },
-        "end": {
-          "year": 1855,
-          "month": 7,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年五月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年五月壬申",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19391,21 +19475,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 21
         },
-        "end": {
-          "year": 1855,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年七月庚午",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19416,6 +19497,14 @@
             "event"
           ],
           "claim": "尊皇贵太妃为康慈皇太后。"
+        },
+        {
+          "sourceId": "Q",
+          "passageId": "V316-QG013",
+          "supports": [
+            "event"
+          ],
+          "claim": "康慈皇太后去世。"
         }
       ],
       "personNames": [
@@ -19454,21 +19543,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
-          "month": 8,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1855,
           "month": 9,
-          "precision": "month"
+          "precision": "day",
+          "day": 1
         },
-        "originalText": "咸丰5年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年七月辛巳",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19517,21 +19603,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 23
         },
-        "end": {
-          "year": 1855,
-          "month": 11,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年九月癸酉",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19570,21 +19653,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 16
         },
-        "end": {
-          "year": 1855,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年十月丁酉",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19624,19 +19704,22 @@
       "event": "生育皇子载淳后，懿嫔很快晋封懿妃。",
       "after": "宫廷名位进一步提高，后续又晋封贵妃。",
       "sources": [
-        "QGS_ARCH"
+        "QGS_ARCH",
+        "V316_CIXI_TONGSHI"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1856,
-          "precision": "year"
+          "month": 4,
+          "precision": "day",
+          "day": 27
         },
         "end": null,
-        "originalText": "1856年",
-        "conversionBasis": ""
+        "originalText": "咸丰六年三月二十三日",
+        "conversionBasis": "《中国通史》第十一卷·慈禧太后；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [],
@@ -19678,21 +19761,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1856,
-          "month": 9,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1856,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 2
         },
-        "originalText": "咸丰6年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰六年九月戊午",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19846,21 +19926,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1857,
-          "month": 11,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1857,
           "month": 12,
-          "precision": "month"
+          "precision": "day",
+          "day": 6
         },
-        "originalText": "咸丰7年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰七年十月戊辰",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -19903,21 +19980,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 21
         },
-        "end": {
-          "year": 1861,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年七月壬寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20085,21 +20159,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 9,
-          "precision": "month"
+          "precision": "day",
+          "day": 18
         },
-        "end": {
-          "year": 1861,
-          "month": 10,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年八月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年八月庚午",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20150,19 +20221,22 @@
       "event": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
       "after": "胡林翼去世后，湖北军政面临人事更替。",
       "sources": [
-        "Q406"
+        "Q406",
+        "V316_HU"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1861,
-          "precision": "year"
+          "month": 9,
+          "precision": "day",
+          "day": 30
         },
         "end": null,
-        "originalText": "1861年",
-        "conversionBasis": ""
+        "originalText": "咸丰十一年八月二十六日",
+        "conversionBasis": "《胡林翼遗折》；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20173,6 +20247,14 @@
             "event"
           ],
           "claim": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。"
+        },
+        {
+          "sourceId": "V316_HU",
+          "passageId": "V316-HU",
+          "supports": [
+            "event"
+          ],
+          "claim": "胡林翼病中请假调养，临终作遗折。"
         }
       ],
       "personNames": [
@@ -20216,21 +20298,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 3
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月丙辰朔",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20284,21 +20363,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 12
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月乙丑",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20341,21 +20417,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 20
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月癸酉",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20411,21 +20484,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1862,
-          "month": 6,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1862,
           "month": 7,
-          "precision": "month"
+          "precision": "day",
+          "day": 19
         },
-        "originalText": "同治元年六月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治元年六月甲戌",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20536,21 +20606,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1862,
-          "month": 5,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1862,
           "month": 6,
-          "precision": "month"
+          "precision": "day",
+          "day": 19
         },
-        "originalText": "同治元年五月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治元年五月甲辰",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20594,21 +20661,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1863,
           "month": 7,
-          "precision": "month"
+          "precision": "day",
+          "day": 18
         },
-        "end": {
-          "year": 1863,
-          "month": 8,
-          "precision": "month"
-        },
-        "originalText": "同治2年六月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治二年六月戊寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -20652,21 +20716,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1863,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 23
         },
-        "end": {
-          "year": 1863,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "同治2年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治二年七月甲寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -22654,6 +22715,33 @@
       "locator": "同治三年",
       "originalText": "癸酉，蘇、浙官軍會克湖州及安吉。",
       "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V316-AIGUN": {
+      "id": "V316-AIGUN",
+      "sourceId": "AIGUN",
+      "locator": "第一条",
+      "originalText": "黑龙江、松花江左岸，由额尔古讷河至松花江海口，作为俄罗斯国所属之地；右岸顺江流至乌苏里河，作为大清国所属之地；由乌苏里河往彼至海所有之地，此地如同接连两国交界明定之间地方，作为大清国、俄罗斯国共管之地。",
+      "modernChinese": "黑龙江、松花江左岸，从额尔古讷河到松花江入海口归俄国；右岸沿江至乌苏里河归清朝；乌苏里河以东直到大海的土地，在两国确定边界之前由中俄共管。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V316-QG013": {
+      "id": "V316-QG013",
+      "sourceId": "Q",
+      "locator": "咸丰五年七月",
+      "originalText": "庚午，皇太后崩。",
+      "modernChinese": "庚午日，皇太后去世。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V316-HU": {
+      "id": "V316-HU",
+      "sourceId": "V316_HU",
+      "locator": "遗折",
+      "originalText": "今年六月由太湖回鄂，具折請假，蒙大行皇帝天恩，賞假兩月，在署調理。",
+      "modernChinese": "今年六月从太湖返回湖北，上奏请假，承蒙先帝恩准给假两个月，在官署调养。",
       "notes": "",
       "kind": "excerpt"
     }
@@ -25182,6 +25270,102 @@
           "order": 0,
           "sourceIds": [
             "TY_TAO_HU"
+          ]
+        }
+      }
+    },
+    "source:V316_CIXI": {
+      "id": "source:V316_CIXI",
+      "title": "中国哲学书电子化计划：慈禧太后",
+      "author": "",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_CIXI"
+          ]
+        }
+      }
+    },
+    "source:V316_CIXI_TONGSHI": {
+      "id": "source:V316_CIXI_TONGSHI",
+      "title": "《中国通史》第十一卷·慈禧太后",
+      "author": "",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_CIXI_TONGSHI"
+          ]
+        }
+      }
+    },
+    "source:V316_HU": {
+      "id": "source:V316_HU",
+      "title": "胡林翼遗折",
+      "author": "胡林翼",
+      "category": "奏折",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_HU"
+          ]
+        }
+      }
+    },
+    "source:V316_CUSTOMS": {
+      "id": "source:V316_CUSTOMS",
+      "title": "《中国通史》第十一卷·海关、关税和子口税",
+      "author": "",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_CUSTOMS"
+          ]
+        }
+      }
+    },
+    "source:V316_NCDN": {
+      "id": "source:V316_NCDN",
+      "title": "宋庆龄故居纪念馆：《字林西报》",
+      "author": "",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_NCDN"
+          ]
+        }
+      }
+    },
+    "source:V316_SHNEWS": {
+      "id": "source:V316_SHNEWS",
+      "title": "吴跃龙：中文报纸版面编排流变述略",
+      "author": "",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "V316_SHNEWS"
           ]
         }
       }

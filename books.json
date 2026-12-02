@@ -2432,5 +2432,101 @@
         ]
       }
     }
+  },
+  "source:V316_CIXI": {
+    "id": "source:V316_CIXI",
+    "title": "中国哲学书电子化计划：慈禧太后",
+    "author": "",
+    "category": "历史研究",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_CIXI"
+        ]
+      }
+    }
+  },
+  "source:V316_CIXI_TONGSHI": {
+    "id": "source:V316_CIXI_TONGSHI",
+    "title": "《中国通史》第十一卷·慈禧太后",
+    "author": "",
+    "category": "历史研究",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_CIXI_TONGSHI"
+        ]
+      }
+    }
+  },
+  "source:V316_HU": {
+    "id": "source:V316_HU",
+    "title": "胡林翼遗折",
+    "author": "胡林翼",
+    "category": "奏折",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_HU"
+        ]
+      }
+    }
+  },
+  "source:V316_CUSTOMS": {
+    "id": "source:V316_CUSTOMS",
+    "title": "《中国通史》第十一卷·海关、关税和子口税",
+    "author": "",
+    "category": "历史研究",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_CUSTOMS"
+        ]
+      }
+    }
+  },
+  "source:V316_NCDN": {
+    "id": "source:V316_NCDN",
+    "title": "宋庆龄故居纪念馆：《字林西报》",
+    "author": "",
+    "category": "历史研究",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_NCDN"
+        ]
+      }
+    }
+  },
+  "source:V316_SHNEWS": {
+    "id": "source:V316_SHNEWS",
+    "title": "吴跃龙：中文报纸版面编排流变述略",
+    "author": "",
+    "category": "历史研究",
+    "chapters": {
+      "text": {
+        "id": "text",
+        "title": "正文",
+        "order": 0,
+        "sourceIds": [
+          "V316_SHNEWS"
+        ]
+      }
+    }
   }
 }

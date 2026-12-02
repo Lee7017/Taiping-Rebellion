@@ -32,7 +32,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "R2_002",
@@ -60,7 +69,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_REN"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "绘画摄影",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_003",
@@ -76,19 +106,30 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰二年六月初九（农历；公历月份待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1852,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 25
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰二年六月初九",
+        "conversionBasis": "故宫博物院：《万年甲子》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "R2_004",
@@ -116,7 +157,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": []
     },
     {
       "id": "R2_005",
@@ -146,7 +196,22 @@
       "relatedEventIds": [
         "E031"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_006",
@@ -177,7 +242,22 @@
         "E031",
         "R2_005"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_007",
@@ -212,7 +292,20 @@
         "R2_005",
         "R2_006"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_008",
@@ -240,7 +333,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "R2_009",
@@ -252,27 +354,44 @@
       "event": "海关尝试迁移征税地点，但遭外国商人与领事抵制。",
       "after": "关税管理危机成为次年引入外籍税务人员的背景。",
       "sources": [
-        "R2S_CUSTOMS"
+        "R2S_CUSTOMS",
+        "V316_CUSTOMS"
       ],
       "notes": "",
       "time": {
-        "originalText": "1853年秋",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1853,
-          "precision": "season",
-          "season": "autumn"
+          "month": 9,
+          "precision": "month"
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1853年9月",
+        "conversionBasis": "《中国通史》第十一卷·海关、关税和子口税；据文献所载公历日期。"
       },
       "relatedEventIds": [
         "E028",
         "R2_010"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "小刀会",
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_010",
@@ -304,7 +423,22 @@
       "relatedEventIds": [
         "R2_009"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_011",
@@ -336,7 +470,22 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_012",
@@ -364,7 +513,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_DOG"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "绘画摄影",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_013",
@@ -392,7 +562,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "任熊"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "任熊"
+          ],
+          "sourceId": "R2S_PLUM"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "绘画摄影",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_014",
@@ -408,19 +599,30 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰五年十一月初二（农历；公历月待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1855,
-          "precision": "year"
+          "month": 12,
+          "precision": "day",
+          "day": 10
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰五年十一月初二",
+        "conversionBasis": "故宫博物院：《万民感仰》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "R2_015",
@@ -449,7 +651,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "R2_016",
@@ -480,7 +691,16 @@
       "relatedEventIds": [
         "R2_015"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "R2_017",
@@ -511,7 +731,16 @@
         "R2_006",
         "R2_007"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "R2_018",
@@ -539,7 +768,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "林天河"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "林天河"
+          ],
+          "sourceId": "R2S_TEA"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_019",
@@ -567,7 +817,31 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "胡林翼"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "胡林翼"
+          ],
+          "sourceId": "R2S_BOOK"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [],
+        "storylines": [
+          "qing_command"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "R2_020",
@@ -595,7 +869,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "R2_021",
@@ -624,7 +907,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": []
     },
     {
       "id": "R2_022",
@@ -652,7 +944,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "R2_023",
@@ -683,7 +984,33 @@
       "relatedEventIds": [
         "R2_010"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "李泰国"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李泰国"
+          ],
+          "sourceId": "R2S_CUSTOMS"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "R2_024",
@@ -732,6 +1059,33 @@
           ],
           "claim": "该段原文支持所述创作及作者表达。"
         }
+      ],
+      "personNames": [
+        "石达开"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "石达开"
+          ],
+          "sourceId": "R2S_SHI"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_writings",
+          "stone"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -761,7 +1115,30 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "贝亚托"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "贝亚托"
+          ],
+          "sourceId": "R2S_PHOTO"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "绘画摄影",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_026",
@@ -791,7 +1168,30 @@
       "relatedEventIds": [
         "E092"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "贝亚托"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "贝亚托"
+          ],
+          "sourceId": "R2S_PEKING"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "绘画摄影",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_027",
@@ -821,7 +1221,34 @@
       "relatedEventIds": [
         "E143"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "容闳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "容闳"
+          ],
+          "sourceId": "R2S_YUNG"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国",
+          "清政府"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "R2_028",
@@ -852,7 +1279,20 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_029",
@@ -884,7 +1324,22 @@
       "relatedEventIds": [
         "E073"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_030",
@@ -916,7 +1371,22 @@
       "relatedEventIds": [
         "R2_029"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_031",
@@ -947,7 +1417,22 @@
         "R2_029",
         "R2_030"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_032",
@@ -979,7 +1464,38 @@
       "relatedEventIds": [
         "E100"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "徐寿",
+        "华蘅芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "徐寿"
+          ],
+          "sourceId": "R2S_STEAM"
+        },
+        {
+          "names": [
+            "华蘅芳"
+          ],
+          "sourceId": "R2S_STEAM"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [],
+        "storylines": [
+          "arsenal"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "科学技术",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "R2_033",
@@ -1010,7 +1526,16 @@
         "R2_029",
         "R2_031"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": []
     },
     {
       "id": "R2_034",
@@ -1041,7 +1566,22 @@
       "relatedEventIds": [
         "R2_011"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_035",
@@ -1058,19 +1598,43 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "1862年",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1862,
-          "precision": "year"
+          "month": 4,
+          "precision": "month"
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1862年4月",
+        "conversionBasis": "立法机构档案：戴潮春事件；据文献所载公历日期。"
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "戴潮春"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "戴潮春"
+          ],
+          "sourceId": "R2S_DAI"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "地方团练"
+        ],
+        "storylines": []
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_036",
@@ -1101,7 +1665,16 @@
       "relatedEventIds": [
         "E113"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": []
     },
     {
       "id": "R2_037",
@@ -1132,7 +1705,22 @@
       "relatedEventIds": [
         "E107"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "淮军"
+        ],
+        "storylines": [
+          "arsenal"
+        ]
+      },
+      "category": "military",
+      "subcategory": "军队建设",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_038",
@@ -1162,7 +1750,16 @@
       "relatedEventIds": [
         "R2_033"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": []
     },
     {
       "id": "R2_039",
@@ -1195,7 +1792,22 @@
         "R2_011",
         "R2_034"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "shanghai_customs"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_040",
@@ -1226,7 +1838,30 @@
       "relatedEventIds": [
         "R2_035"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "丁曰健"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "丁曰健"
+          ],
+          "sourceId": "R2S_DAI"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_041",
@@ -1267,6 +1902,40 @@
           ],
           "claim": "赫德接掌总税务司。"
         }
+      ],
+      "personNames": [
+        "李泰国",
+        "赫德"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李泰国"
+          ],
+          "sourceId": "R2S_CUSTOMS"
+        },
+        {
+          "names": [
+            "赫德"
+          ],
+          "sourceId": "R2S_CUSTOMS"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府",
+          "英法等外国势力"
+        ],
+        "storylines": [
+          "foreign_aid"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1299,7 +1968,22 @@
         "R2_037",
         "E124"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "arsenal"
+        ]
+      },
+      "category": "military",
+      "subcategory": "军队建设",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_043",
@@ -1328,7 +2012,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "R2_044",
@@ -1356,7 +2049,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "R2_045",
@@ -1388,7 +2090,16 @@
         "E113",
         "R2_036"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": []
     },
     {
       "id": "R2_046",
@@ -1419,7 +2130,22 @@
         "E132",
         "R2_019"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "湘军"
+        ],
+        "storylines": [
+          "reconstruction"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_047",
@@ -1431,23 +2157,35 @@
       "event": "航运商业日报扩大业务并改名《字林西报》，独立发行。",
       "after": "英文日报持续记录上海贸易与社会生活。",
       "sources": [
-        "R2S_NEWS"
+        "R2S_NEWS",
+        "V316_NCDN"
       ],
       "notes": "",
       "time": {
-        "originalText": "1864年",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "gregorian",
         "certainty": "certain",
         "start": {
           "year": 1864,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 1
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1864年7月1日",
+        "conversionBasis": "宋庆龄故居纪念馆：《字林西报》；据文献所载公历日期。"
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "R2_048",
@@ -1479,7 +2217,30 @@
         "E095",
         "E113"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "丁韪良"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "丁韪良"
+          ],
+          "sourceId": "R2S_LAW"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_049",
@@ -1510,7 +2271,22 @@
         "E016",
         "CULT_007"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "R2_050",
@@ -1541,7 +2317,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "张秀眉"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张秀眉"
+          ],
+          "sourceId": "R2S_MIAO"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "military",
+      "subcategory": "起事与结盟",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_051",
@@ -1569,7 +2366,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "魏秀仁"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "魏秀仁"
+          ],
+          "sourceId": "R2S_NOVEL"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_052",
@@ -1585,21 +2403,32 @@
       ],
       "notes": "",
       "time": {
-        "originalText": "咸丰九年六月初九（农历；公历月待核）",
-        "calendar": "gregorian",
         "type": "instant",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1859,
-          "precision": "year"
+          "month": 7,
+          "precision": "day",
+          "day": 8
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "咸丰九年六月初九",
+        "conversionBasis": "故宫博物院：《万年甲子》（总本）；按清代农历及干支日换算为公历。"
       },
       "relatedEventIds": [
         "R2_003"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "R2_053",
@@ -1629,7 +2458,37 @@
       "relatedEventIds": [
         "R2_050"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "张秀眉",
+        "姜应芳"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "张秀眉"
+          ],
+          "sourceId": "R2S_DONG"
+        },
+        {
+          "names": [
+            "姜应芳"
+          ],
+          "sourceId": "R2S_DONG"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "military",
+      "subcategory": "起事与结盟",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "R2_054",
@@ -1657,7 +2516,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": []
     }
   ],
   "threads": {
@@ -2458,6 +3326,30 @@
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
       "notes": "民国时期编纂。"
+    },
+    "V316_CUSTOMS": {
+      "id": "V316_CUSTOMS",
+      "title": "《中国通史》第十一卷·海关、关税和子口税",
+      "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/814d77a98ddfe704a8049d4206acab7d.md",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1853年9月7日上海县城被占，9月9日公布海关停顿期间临时规则。"
+    },
+    "V316_NCDN": {
+      "id": "V316_NCDN",
+      "title": "宋庆龄故居纪念馆：《字林西报》",
+      "url": "https://sswgw.org.cn/wwdc/xgww/5685.htm",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1864年7月1日起独立出版。"
     }
   },
   "passages": {

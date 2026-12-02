@@ -114,6 +114,27 @@ with sync_playwright() as p:
     page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('Q401')")
     assert page.locator('#slChapter').input_value()=='v401'
     assert '狡悍為諸賊冠' in page.locator('#slReader').inner_text()
+    page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('C_HAIGUO')")
+    page.locator('[data-tab="events"]').click()
+    assert '海国图志' in page.locator('#slReader').inner_text()
+    page.evaluate("document.getElementById('sourceLibrary').close();sourceUI.open('AIGUN')")
+    assert '额尔古讷河' in page.locator('#slReader').inner_text()
+    page.locator('[data-tab="events"]').click()
+    assert '瑷珲条约' in page.locator('#slReader').inner_text()
+    page.evaluate("document.getElementById('sourceLibrary').close();changeMode('all');focus('E138',true)")
+    assert page.locator('#mapMarkers .month-undetermined').count()>0
+    n=page.locator('#eventList .month-undetermined').count()
+    assert n>0
+    page.locator('#showUndetermined').click()
+    assert page.locator('#showUndetermined').get_attribute('aria-pressed')=='false'
+    assert page.locator('#mapMarkers .month-undetermined').count()==0
+    assert page.locator('#eventList .month-undetermined').count()==n
+    page.screenshot(path=str(out/'08-map-undetermined-hidden.png'),full_page=True,animations='disabled')
+    page.locator('#showUndetermined').click()
+    assert page.locator('#mapMarkers .month-undetermined').count()>0
+    assert page.evaluate("getEvent('QG_002').time.start.month===10&&getEvent('QG_002').time.start.day===11")
+    assert page.evaluate("Object.keys(data.sources).every(id=>data.events.some(e=>e.sources.includes(id)||e.citations.some(c=>c.sourceId===id)||(e.personReferences||[]).some(r=>r.sourceId===id)))")
+    page.screenshot(path=str(out/'09-map-undetermined-visible.png'),full_page=True,animations='disabled')
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()

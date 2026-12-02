@@ -30,7 +30,16 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "CULT_002",
@@ -70,6 +79,21 @@
           ],
           "claim": "教材使用五言诗传播宗教观念；此段为1852年本。"
         }
+      ],
+      "personNames": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线"
       ]
     },
     {
@@ -98,7 +122,28 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "魏源"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "魏源"
+          ],
+          "sourceId": "C_HAIGUO"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "CULT_004",
@@ -140,6 +185,34 @@
           ],
           "claim": "序文明确记载壬子年到上海相约续译。"
         }
+      ],
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_JIHE"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_JIHE"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -184,6 +257,32 @@
           ],
           "claim": "诗篇采用日期和城中传闻展开纪事。"
         }
+      ],
+      "personNames": [
+        "金和"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "金和"
+          ],
+          "sourceId": "C_JINHE"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -227,6 +326,32 @@
           ],
           "claim": "诗末以讽刺语气描写清军返回。"
         }
+      ],
+      "personNames": [
+        "金和"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "金和"
+          ],
+          "sourceId": "C_JINHE"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -259,7 +384,33 @@
         "CULT_002",
         "E016"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "杨秀清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "杨秀清"
+          ],
+          "sourceId": "C_TP_PRINT"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "CULT_008",
@@ -299,6 +450,32 @@
           ],
           "claim": "词中以钟山、空城、莫愁舟写战乱江宁。"
         }
+      ],
+      "personNames": [
+        "蒋春霖"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "蒋春霖"
+          ],
+          "sourceId": "C_JIANG_MULAN"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -331,7 +508,22 @@
         "E042",
         "CULT_018"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "secret_societies"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "CULT_010",
@@ -372,6 +564,34 @@
           ],
           "claim": "序文交代1852年续译工作的开端。"
         }
+      ],
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_JIHE"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_JIHE"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -403,7 +623,28 @@
       "relatedEventIds": [
         "CULT_019"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "黄燮清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "黄燮清"
+          ],
+          "sourceId": "C_HUANG_DRAMA"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "CULT_012",
@@ -435,7 +676,16 @@
         "CULT_014",
         "CULT_021"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "CULT_013",
@@ -476,6 +726,34 @@
           ],
           "claim": "序言讨论代数、微分和变数。"
         }
+      ],
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_CALCULUS"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_CALCULUS"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -507,7 +785,35 @@
         "CULT_004",
         "CULT_013"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "李善兰",
+        "伟烈亚力"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "李善兰"
+          ],
+          "sourceId": "C_CALCULUS_STUDY"
+        },
+        {
+          "names": [
+            "伟烈亚力"
+          ],
+          "sourceId": "C_CALCULUS_STUDY"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "人物志"
+      ]
     },
     {
       "id": "CULT_015",
@@ -548,6 +854,30 @@
           ],
           "claim": "词开篇写芦花、秋水与水乡人家。"
         }
+      ],
+      "personNames": [
+        "蒋春霖"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "蒋春霖"
+          ],
+          "sourceId": "C_SHUIYUN"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -579,7 +909,22 @@
         "E085",
         "CULT_001"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "CULT_017",
@@ -611,7 +956,18 @@
         "CULT_022",
         "CULT_023"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "CULT_018",
@@ -642,7 +998,22 @@
       "relatedEventIds": [
         "CULT_009"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "secret_societies"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "CULT_019",
@@ -672,7 +1043,33 @@
       "relatedEventIds": [
         "CULT_011"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [
+        "黄燮清"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "黄燮清"
+          ],
+          "sourceId": "C_HUANG_CHRON"
+        }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "war_life"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "CULT_020",
@@ -712,6 +1109,27 @@
           ],
           "claim": "《经死哀》开头描写催捐差役和家属的悲哀。"
         }
+      ],
+      "personNames": [
+        "郑珍"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "郑珍"
+          ],
+          "sourceId": "C_ZHENG_STUDY"
+        }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -725,25 +1143,37 @@
       "after": "中文商业报纸逐渐成为城市社会获取新闻与商业资讯的渠道。",
       "sources": [
         "C_SH_NEWS",
-        "C_SH_NEWS_ALT"
+        "C_SH_NEWS_ALT",
+        "V316_SHNEWS"
       ],
-      "notes": "创刊月份有11月、12月两种记载。",
+      "notes": "另有1861年12月创刊之说；此处采用吴跃龙所载11月19日。",
       "time": {
-        "originalText": "1861年",
-        "calendar": "gregorian",
         "type": "instant",
-        "certainty": "certain",
+        "calendar": "gregorian",
+        "certainty": "disputed",
         "start": {
           "year": 1861,
-          "precision": "year"
+          "month": 11,
+          "precision": "day",
+          "day": 19
         },
         "end": null,
-        "conversionBasis": ""
+        "originalText": "1861年11月19日",
+        "conversionBasis": "吴跃龙：中文报纸版面编排流变述略；据文献所载公历日期。"
       },
       "relatedEventIds": [
         "CULT_012"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": []
     },
     {
       "id": "CULT_022",
@@ -774,7 +1204,16 @@
         "CULT_017",
         "CULT_023"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "CULT_023",
@@ -805,7 +1244,16 @@
         "CULT_017",
         "CULT_022"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "戏曲演出",
+      "tags": []
     },
     {
       "id": "CULT_024",
@@ -846,6 +1294,32 @@
           ],
           "claim": "开篇强调保存真实、去除虚假。"
         }
+      ],
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_WENYU"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -892,6 +1366,32 @@
           ],
           "claim": "诗句表达奔波与抱负未成的情绪。"
         }
+      ],
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_HONG_ARCHIVE"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_writings"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -923,7 +1423,22 @@
       "relatedEventIds": [
         "CULT_007"
       ],
-      "citations": []
+      "citations": [],
+      "personNames": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_governance"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "出版译介",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "CULT_027",
@@ -963,6 +1478,32 @@
           ],
           "claim": "研究引录旧诗中的生灵之句。"
         }
+      ],
+      "personNames": [
+        "洪仁玕"
+      ],
+      "personReferences": [
+        {
+          "names": [
+            "洪仁玕"
+          ],
+          "sourceId": "C_HONG_POEM"
+        }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国"
+        ],
+        "storylines": [
+          "taiping_writings"
+        ]
+      },
+      "category": "culture",
+      "subcategory": "诗词文学",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     }
   ],
@@ -1326,6 +1867,18 @@
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
       "notes": "引用《郑子尹年谱》咸丰十一年作品目录。"
+    },
+    "V316_SHNEWS": {
+      "id": "V316_SHNEWS",
+      "title": "吴跃龙：中文报纸版面编排流变述略",
+      "url": "https://www.xwpx.com/article/2013/0509/article_26384.html",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "记创刊日为1861年11月19日。"
     }
   },
   "passages": {

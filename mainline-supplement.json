@@ -52,8 +52,17 @@
           "湘军",
           "地方团练",
           "太平天国"
+        ],
+        "storylines": [
+          "militia"
         ]
-      }
+      },
+      "category": "military",
+      "subcategory": "军队建设",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_002",
@@ -95,8 +104,17 @@
           "湘军",
           "清政府",
           "太平天国"
+        ],
+        "storylines": [
+          "militia"
         ]
-      }
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_003",
@@ -140,8 +158,17 @@
           "捻军",
           "太平天国",
           "清政府"
+        ],
+        "storylines": [
+          "nian"
         ]
-      }
+      },
+      "category": "military",
+      "subcategory": "起事与结盟",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_004",
@@ -183,8 +210,17 @@
         "factions": [
           "太平天国",
           "清政府"
+        ],
+        "storylines": [
+          "east"
         ]
-      }
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_005",
@@ -227,8 +263,17 @@
           "清政府",
           "英法等外国势力",
           "太平天国"
+        ],
+        "storylines": [
+          "foreign_aid"
         ]
-      }
+      },
+      "category": "politics",
+      "subcategory": "外交",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_006",
@@ -274,8 +319,17 @@
           "湘军",
           "淮军",
           "清政府"
+        ],
+        "storylines": [
+          "court"
         ]
-      }
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     },
     {
       "id": "ML_007",
@@ -288,7 +342,8 @@
       "after": "浙江重要据点失去，余部继续转战，幼天王等最终在江西被俘。",
       "sources": [
         "MLS_007",
-        "MLS_006"
+        "MLS_006",
+        "Q2"
       ],
       "time": {
         "type": "instant",
@@ -304,7 +359,16 @@
         "originalText": "1864-08-28",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "V315-053",
+          "supports": [
+            "event"
+          ],
+          "claim": "湖州落入清军控制。"
+        }
+      ],
       "notes": "",
       "personNames": [
         "黄文金",
@@ -324,8 +388,17 @@
           "湘军",
           "淮军",
           "清政府"
+        ],
+        "storylines": [
+          "court"
         ]
-      }
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "主线",
+        "人物志"
+      ]
     }
   ],
   "sources": {
@@ -436,6 +509,18 @@
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
       "notes": "民国时期编纂。"
+    },
+    "Q2": {
+      "title": "《清史稿》卷二十一·穆宗本纪一",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷21",
+      "id": "Q2",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "民国时期编纂。"
     }
   },
   "passages": {
@@ -446,6 +531,15 @@
       "originalText": "詔在籍侍郎曾國籓督辦團練。",
       "modernChinese": "下诏命在原籍的侍郎曾国藩督办团练。",
       "notes": "本纪记咸丰二年十一月，现有事件记公历1853年1月21日，所指谕旨时间可能不同。",
+      "kind": "excerpt"
+    },
+    "V315-053": {
+      "id": "V315-053",
+      "sourceId": "Q2",
+      "locator": "同治三年",
+      "originalText": "癸酉，蘇、浙官軍會克湖州及安吉。",
+      "modernChinese": "癸酉日，江苏、浙江官军会合攻克湖州和安吉。",
+      "notes": "",
       "kind": "excerpt"
     }
   },

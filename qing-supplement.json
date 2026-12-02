@@ -36,7 +36,17 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": []
     },
     {
       "id": "QG_002",
@@ -51,21 +61,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1851,
-          "month": 9,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1851,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 11
         },
-        "originalText": "咸丰元年闰八月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰元年闰八月庚子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -79,7 +86,15 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": []
     },
     {
       "id": "QG_003",
@@ -94,21 +109,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1851,
-          "month": 10,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1851,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 16
         },
-        "originalText": "咸丰元年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰元年九月丙子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -122,7 +134,17 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": []
     },
     {
       "id": "QG_004",
@@ -134,19 +156,22 @@
       "event": "1852年，叶赫那拉氏入宫，初获兰贵人封号。",
       "after": "慈禧由此开始宫廷生活，后来逐级晋封。",
       "sources": [
-        "QGS_CIXI"
+        "QGS_CIXI",
+        "V316_CIXI"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1852,
-          "precision": "year"
+          "month": 6,
+          "precision": "day",
+          "day": 26
         },
         "end": null,
-        "originalText": "1852年",
-        "conversionBasis": ""
+        "originalText": "咸丰二年五月初九",
+        "conversionBasis": "中国哲学书电子化计划：慈禧太后；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [],
@@ -161,6 +186,16 @@
           ],
           "sourceId": "QGS_CIXI"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -176,21 +211,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1852,
           "month": 4,
-          "precision": "month"
+          "precision": "day",
+          "day": 20
         },
-        "end": {
-          "year": 1852,
-          "month": 5,
-          "precision": "month"
-        },
-        "originalText": "咸丰2年三月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰二年三月壬子",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -204,7 +236,17 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "personal",
+      "subcategory": "出生与去世",
+      "tags": []
     },
     {
       "id": "QG_006",
@@ -266,6 +308,22 @@
           ],
           "sourceId": "Q412"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国",
+          "清政府"
+        ],
+        "storylines": [
+          "militia"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -315,6 +373,21 @@
           ],
           "sourceId": "Q"
         }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_regency"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -353,7 +426,17 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": []
     },
     {
       "id": "QG_009",
@@ -392,6 +475,16 @@
           ],
           "sourceId": "QGS_ARCH"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -407,21 +500,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1854,
-          "month": 1,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1854,
           "month": 2,
-          "precision": "month"
+          "precision": "day",
+          "day": 2
         },
-        "originalText": "咸丰4年正月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰四年正月乙巳",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -435,7 +525,19 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_011",
@@ -488,6 +590,22 @@
           ],
           "sourceId": "Q"
         }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府",
+          "湘军"
+        ],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -503,21 +621,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 6,
-          "precision": "month"
+          "precision": "day",
+          "day": 24
         },
-        "end": {
-          "year": 1855,
-          "month": 7,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年五月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年五月壬申",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -531,7 +646,22 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府",
+          "地方团练"
+        ],
+        "storylines": [
+          "militia"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_013",
@@ -546,21 +676,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 21
         },
-        "end": {
-          "year": 1855,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年七月庚午",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -571,6 +698,14 @@
             "event"
           ],
           "claim": "尊皇贵太妃为康慈皇太后。"
+        },
+        {
+          "sourceId": "Q",
+          "passageId": "V316-QG013",
+          "supports": [
+            "event"
+          ],
+          "claim": "康慈皇太后去世。"
         }
       ],
       "personNames": [
@@ -584,6 +719,16 @@
           ],
           "sourceId": "Q"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "personal",
+      "subcategory": "出生与去世",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -599,21 +744,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
-          "month": 8,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1855,
           "month": 9,
-          "precision": "month"
+          "precision": "day",
+          "day": 1
         },
-        "originalText": "咸丰5年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年七月辛巳",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -637,6 +779,16 @@
           ],
           "sourceId": "Q"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -652,21 +804,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 23
         },
-        "end": {
-          "year": 1855,
-          "month": 11,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年九月癸酉",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -680,7 +829,17 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "QG_016",
@@ -695,21 +854,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1855,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 16
         },
-        "end": {
-          "year": 1855,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰5年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰五年十月丁酉",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -723,7 +879,21 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "reconstruction"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_017",
@@ -735,19 +905,22 @@
       "event": "生育皇子载淳后，懿嫔很快晋封懿妃。",
       "after": "宫廷名位进一步提高，后续又晋封贵妃。",
       "sources": [
-        "QGS_ARCH"
+        "QGS_ARCH",
+        "V316_CIXI_TONGSHI"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1856,
-          "precision": "year"
+          "month": 4,
+          "precision": "day",
+          "day": 27
         },
         "end": null,
-        "originalText": "1856年",
-        "conversionBasis": ""
+        "originalText": "咸丰六年三月二十三日",
+        "conversionBasis": "《中国通史》第十一卷·慈禧太后；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [],
@@ -762,6 +935,18 @@
           ],
           "sourceId": "QGS_ARCH"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -777,21 +962,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1856,
-          "month": 9,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1856,
           "month": 10,
-          "precision": "month"
+          "precision": "day",
+          "day": 2
         },
-        "originalText": "咸丰6年九月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰六年九月戊午",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -805,7 +987,15 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": []
     },
     {
       "id": "QG_019",
@@ -844,6 +1034,16 @@
           ],
           "sourceId": "QGS_CIXI"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -897,6 +1097,21 @@
           ],
           "sourceId": "Q"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "湘军"
+        ],
+        "storylines": [
+          "militia"
+        ]
+      },
+      "category": "personal",
+      "subcategory": "个人经历",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -912,21 +1127,18 @@
         "Q"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1857,
-          "month": 11,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1857,
           "month": 12,
-          "precision": "month"
+          "precision": "day",
+          "day": 6
         },
-        "originalText": "咸丰7年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰七年十月戊辰",
+        "conversionBasis": "《清史稿》卷二十·文宗本纪；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -940,7 +1152,21 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_022",
@@ -955,21 +1181,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 21
         },
-        "end": {
-          "year": 1861,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年七月壬寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1042,6 +1265,21 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_regency"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1097,6 +1335,16 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "culture",
+      "subcategory": "教育学术",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -1112,21 +1360,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 9,
-          "precision": "month"
+          "precision": "day",
+          "day": 18
         },
-        "end": {
-          "year": 1861,
-          "month": 10,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年八月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年八月庚午",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1150,6 +1395,21 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_regency"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1162,19 +1422,22 @@
       "event": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
       "after": "胡林翼去世后，湖北军政面临人事更替。",
       "sources": [
-        "Q406"
+        "Q406",
+        "V316_HU"
       ],
       "time": {
         "type": "instant",
-        "calendar": "gregorian",
+        "calendar": "reign",
         "certainty": "certain",
         "start": {
           "year": 1861,
-          "precision": "year"
+          "month": 9,
+          "precision": "day",
+          "day": 30
         },
         "end": null,
-        "originalText": "1861年",
-        "conversionBasis": ""
+        "originalText": "咸丰十一年八月二十六日",
+        "conversionBasis": "《胡林翼遗折》；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1185,6 +1448,14 @@
             "event"
           ],
           "claim": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。"
+        },
+        {
+          "sourceId": "V316_HU",
+          "passageId": "V316-HU",
+          "supports": [
+            "event"
+          ],
+          "claim": "胡林翼病中请假调养，临终作遗折。"
         }
       ],
       "personNames": [
@@ -1198,6 +1469,21 @@
           ],
           "sourceId": "Q406"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_command"
+        ]
+      },
+      "category": "personal",
+      "subcategory": "出生与去世",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1213,21 +1499,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 3
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月丙辰朔",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1251,6 +1534,21 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_regency"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1266,21 +1564,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 12
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月乙丑",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1294,7 +1589,21 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "finance"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_028",
@@ -1309,21 +1618,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1861,
           "month": 11,
-          "precision": "month"
+          "precision": "day",
+          "day": 20
         },
-        "end": {
-          "year": 1861,
-          "month": 12,
-          "precision": "month"
-        },
-        "originalText": "咸丰11年十月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "咸丰十一年十月癸酉",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1347,6 +1653,23 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府",
+          "湘军"
+        ],
+        "storylines": [
+          "militia",
+          "qing_command"
+        ]
+      },
+      "category": "military",
+      "subcategory": "军事行动",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1362,21 +1685,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1862,
-          "month": 6,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1862,
           "month": 7,
-          "precision": "month"
+          "precision": "day",
+          "day": 19
         },
-        "originalText": "同治元年六月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治元年六月甲戌",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1390,7 +1710,21 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "reconstruction"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "法律与司法",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_030",
@@ -1443,6 +1777,21 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "qing_command"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "法律与司法",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     },
     {
@@ -1458,21 +1807,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1862,
-          "month": 5,
-          "precision": "month"
-        },
-        "end": {
-          "year": 1862,
           "month": 6,
-          "precision": "month"
+          "precision": "day",
+          "day": 19
         },
-        "originalText": "同治元年五月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治元年五月甲辰",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1486,7 +1832,22 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "清政府",
+          "湘军"
+        ],
+        "storylines": [
+          "qing_command"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_032",
@@ -1501,21 +1862,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1863,
           "month": 7,
-          "precision": "month"
+          "precision": "day",
+          "day": 18
         },
-        "end": {
-          "year": 1863,
-          "month": 8,
-          "precision": "month"
-        },
-        "originalText": "同治2年六月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治二年六月戊寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1529,7 +1887,22 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府",
+          "湘军"
+        ],
+        "storylines": [
+          "reconstruction"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_033",
@@ -1544,21 +1917,18 @@
         "Q2"
       ],
       "time": {
-        "type": "uncertainRange",
+        "type": "instant",
         "calendar": "reign",
-        "certainty": "approximate",
+        "certainty": "certain",
         "start": {
           "year": 1863,
           "month": 8,
-          "precision": "month"
+          "precision": "day",
+          "day": 23
         },
-        "end": {
-          "year": 1863,
-          "month": 9,
-          "precision": "month"
-        },
-        "originalText": "同治2年七月",
-        "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
+        "end": null,
+        "originalText": "同治二年七月甲寅",
+        "conversionBasis": "《清史稿》卷二十一·穆宗本纪一；按清代农历及干支日换算为公历。"
       },
       "notes": "",
       "citations": [
@@ -1582,6 +1952,16 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "政务与制度",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -1631,6 +2011,18 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "none",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": []
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "人物志"
       ]
     },
     {
@@ -1670,7 +2062,22 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "太平天国",
+          "清政府"
+        ],
+        "storylines": [
+          "reconstruction"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "医疗与民生",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_036",
@@ -1709,7 +2116,22 @@
         }
       ],
       "personNames": [],
-      "relatedEventIds": []
+      "relatedEventIds": [],
+      "mainline": {
+        "relation": "context",
+        "factions": [
+          "清政府"
+        ],
+        "storylines": [
+          "finance",
+          "reconstruction"
+        ]
+      },
+      "category": "economy",
+      "subcategory": "财政与商贸",
+      "tags": [
+        "主线"
+      ]
     },
     {
       "id": "QG_037",
@@ -1769,6 +2191,24 @@
           ],
           "sourceId": "Q2"
         }
+      ],
+      "mainline": {
+        "relation": "direct",
+        "factions": [
+          "太平天国",
+          "清政府",
+          "湘军"
+        ],
+        "storylines": [
+          "militia",
+          "qing_command"
+        ]
+      },
+      "category": "politics",
+      "subcategory": "官职与权力",
+      "tags": [
+        "主线",
+        "人物志"
       ]
     }
   ],
@@ -1844,6 +2284,42 @@
       "collectionStatus": "indexed",
       "rights": "仅保存出处与摘要",
       "notes": "馆方资料。"
+    },
+    "V316_CIXI": {
+      "id": "V316_CIXI",
+      "title": "中国哲学书电子化计划：慈禧太后",
+      "url": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=51116",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "1852年五月初九入宫。"
+    },
+    "V316_CIXI_TONGSHI": {
+      "id": "V316_CIXI_TONGSHI",
+      "title": "《中国通史》第十一卷·慈禧太后",
+      "url": "https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/db4fff14981bb1d247f5fa3491362180.md",
+      "author": "",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "",
+      "collectionStatus": "indexed",
+      "rights": "书目及链接",
+      "notes": "咸丰六年三月二十三日生载淳，晋懿妃。"
+    },
+    "V316_HU": {
+      "id": "V316_HU",
+      "title": "《胡林翼遗折》",
+      "url": "https://zh.wikisource.org/zh-hant/胡林翼遺折",
+      "author": "胡林翼",
+      "category": "奏折",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "遗折署咸丰十一年八月二十六日。"
     }
   },
   "passages": {
@@ -2141,6 +2617,24 @@
       "locator": "咸丰5年九月；检索句：發內帑十萬兩續賑直隸、山東災",
       "originalText": "發內帑十萬兩續賑直隸、山東災民。",
       "modernChinese": "从内帑拨十万两银继续救济直隶、山东灾民。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V316-QG013": {
+      "id": "V316-QG013",
+      "sourceId": "Q",
+      "locator": "咸丰五年七月",
+      "originalText": "庚午，皇太后崩。",
+      "modernChinese": "庚午日，皇太后去世。",
+      "notes": "",
+      "kind": "excerpt"
+    },
+    "V316-HU": {
+      "id": "V316-HU",
+      "sourceId": "V316_HU",
+      "locator": "遗折",
+      "originalText": "今年六月由太湖回鄂，具折請假，蒙大行皇帝天恩，賞假兩月，在署調理。",
+      "modernChinese": "今年六月从太湖返回湖北，上奏请假，承蒙先帝恩准给假两个月，在官署调养。",
       "notes": "",
       "kind": "excerpt"
     }

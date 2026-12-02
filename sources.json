@@ -470,14 +470,14 @@
   "AIGUN": {
     "id": "AIGUN",
     "title": "《瑷珲条约》",
-    "url": "https://zh.wikisource.org/zh-hans/%E6%84%9B%E7%90%BF%E6%A2%9D%E7%B4%84",
+    "url": "https://zh.wikisource.org/zh-hans/瑷珲条约",
     "author": "签约双方",
     "category": "条约",
     "language": "classical_chinese",
-    "edition": "维基文库电子转录本",
-    "collectionStatus": "indexed",
+    "edition": "《咸丰条约》卷2，13—14页；维基文库转录",
+    "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "条约文本节选。"
+    "notes": ""
   },
   "UK_TJ": {
     "id": "UK_TJ",
@@ -1972,5 +1972,77 @@
     "rights": "历史原著为公共领域；电子转录参见来源页面。",
     "collectionStatus": "excerpt",
     "notes": "1852年。"
+  },
+  "V316_CIXI": {
+    "id": "V316_CIXI",
+    "title": "中国哲学书电子化计划：慈禧太后",
+    "url": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=51116",
+    "author": "",
+    "category": "历史研究",
+    "language": "modern_chinese",
+    "edition": "",
+    "collectionStatus": "indexed",
+    "rights": "书目及链接",
+    "notes": "1852年五月初九入宫。"
+  },
+  "V316_CIXI_TONGSHI": {
+    "id": "V316_CIXI_TONGSHI",
+    "title": "《中国通史》第十一卷·慈禧太后",
+    "url": "https://szzy.7lue.cn/read/29da71229b2ec3c409269745e15bcb8e/db4fff14981bb1d247f5fa3491362180.md",
+    "author": "",
+    "category": "历史研究",
+    "language": "modern_chinese",
+    "edition": "",
+    "collectionStatus": "indexed",
+    "rights": "书目及链接",
+    "notes": "咸丰六年三月二十三日生载淳，晋懿妃。"
+  },
+  "V316_HU": {
+    "id": "V316_HU",
+    "title": "《胡林翼遗折》",
+    "url": "https://zh.wikisource.org/zh-hant/胡林翼遺折",
+    "author": "胡林翼",
+    "category": "奏折",
+    "language": "classical_chinese",
+    "edition": "维基文库电子转录本",
+    "collectionStatus": "excerpt",
+    "rights": "历史原著为公共领域；电子转录参见来源页面。",
+    "notes": "遗折署咸丰十一年八月二十六日。"
+  },
+  "V316_CUSTOMS": {
+    "id": "V316_CUSTOMS",
+    "title": "《中国通史》第十一卷·海关、关税和子口税",
+    "url": "https://szzy.7lue.cn/read/2d5ee2a71bbbbca268b6559e2fa7c888/814d77a98ddfe704a8049d4206acab7d.md",
+    "author": "",
+    "category": "历史研究",
+    "language": "modern_chinese",
+    "edition": "",
+    "collectionStatus": "indexed",
+    "rights": "书目及链接",
+    "notes": "1853年9月7日上海县城被占，9月9日公布海关停顿期间临时规则。"
+  },
+  "V316_NCDN": {
+    "id": "V316_NCDN",
+    "title": "宋庆龄故居纪念馆：《字林西报》",
+    "url": "https://sswgw.org.cn/wwdc/xgww/5685.htm",
+    "author": "",
+    "category": "历史研究",
+    "language": "modern_chinese",
+    "edition": "",
+    "collectionStatus": "indexed",
+    "rights": "书目及链接",
+    "notes": "1864年7月1日起独立出版。"
+  },
+  "V316_SHNEWS": {
+    "id": "V316_SHNEWS",
+    "title": "吴跃龙：中文报纸版面编排流变述略",
+    "url": "https://www.xwpx.com/article/2013/0509/article_26384.html",
+    "author": "",
+    "category": "历史研究",
+    "language": "modern_chinese",
+    "edition": "",
+    "collectionStatus": "indexed",
+    "rights": "书目及链接",
+    "notes": "记创刊日为1861年11月19日。"
   }
 }
