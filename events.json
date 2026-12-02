@@ -1,130 +1,8 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "period": {
     "start": "1851-01",
     "end": "1864-11"
-  },
-  "threads": {
-    "rise": {
-      "name": "金田至定都",
-      "color": "#b04832",
-      "description": "从广西起事到长江中下游建立政权"
-    },
-    "north": {
-      "name": "北伐孤军",
-      "color": "#8154a3",
-      "description": "北进、援军失败与孤军覆灭"
-    },
-    "west": {
-      "name": "西征与长江争夺",
-      "color": "#316e9a",
-      "description": "湘军、太平军争夺中游与安庆"
-    },
-    "court": {
-      "name": "天京政局与保卫",
-      "color": "#a16a28",
-      "description": "建都、内讧、重组与都城覆灭"
-    },
-    "east": {
-      "name": "苏浙沪战局",
-      "color": "#1e8279",
-      "description": "东进、列强介入和江南反攻"
-    },
-    "qing": {
-      "name": "清廷与地方军",
-      "color": "#555d75",
-      "description": "清方组织、继承与权力转移"
-    },
-    "foreign": {
-      "name": "列强与条约",
-      "color": "#a13569",
-      "description": "第二次鸦片战争、边界和条约"
-    },
-    "nian": {
-      "name": "捻军",
-      "color": "#677a35",
-      "description": "淮北联合与跨省作战"
-    },
-    "local": {
-      "name": "会党与地方起义",
-      "color": "#ba6b3a",
-      "description": "小刀会、广东红兵与大成国"
-    },
-    "southwest": {
-      "name": "西南西北动荡",
-      "color": "#527b51",
-      "description": "云南与西北的地方起事（非同一组织）"
-    },
-    "stone": {
-      "name": "翼王转战",
-      "color": "#7a6152",
-      "description": "石达开离京后的独立征战"
-    },
-    "reform": {
-      "name": "制度与社会",
-      "color": "#297f9c",
-      "description": "财政、教育、经济、河患和制度"
-    },
-    "diplomacy": {
-      "name": "天京对外交涉",
-      "color": "#a13569",
-      "description": "列强与太平天国交涉"
-    },
-    "culture_poetry": {
-      "name": "文化 · 诗词与文学",
-      "color": "#8b527f",
-      "description": "诗词创作、纪事文学及文学观念；同类不等于直接因果"
-    },
-    "culture_opera": {
-      "name": "文化 · 戏曲与演出",
-      "color": "#a37518",
-      "description": "戏班、戏园、剧本刊刻与演出环境"
-    },
-    "culture_print": {
-      "name": "文化 · 出版与译介",
-      "color": "#427b9f",
-      "description": "书籍刊印、知识传播及报刊"
-    },
-    "economy": {
-      "name": "经济 · 货币与商贸",
-      "color": "#927039",
-      "description": "财政货币、商业与港口；类别相同不代表直接因果"
-    },
-    "livelihood": {
-      "name": "民生 · 医疗与社会",
-      "color": "#90745e",
-      "description": "疫病、医疗与生活；类别相同不代表直接因果"
-    },
-    "art": {
-      "name": "文化 · 绘画与摄影",
-      "color": "#a05b75",
-      "description": "艺术创作、摄影与美术教育；类别相同不代表直接因果"
-    },
-    "science": {
-      "name": "科技 · 机器与工程",
-      "color": "#386f86",
-      "description": "科学技术与工程试制；类别相同不代表直接因果"
-    },
-    "education": {
-      "name": "教育 · 学堂与人才",
-      "color": "#58754a",
-      "description": "教育及知识传承；类别相同不代表直接因果"
-    },
-    "qing_court": {
-      "name": "清廷 · 皇室与中枢",
-      "color": "#6b527c",
-      "description": "宫廷个人经历、皇位继承与中枢人事"
-    },
-    "qing_officials": {
-      "name": "清廷 · 督抚与官员",
-      "color": "#4f6878",
-      "description": "官员任免、仕途、奏议及奖惩"
-    },
-    "qing_admin": {
-      "name": "清廷 · 政务与民生",
-      "color": "#94794a",
-      "description": "行政、赋役、救济、司法及善后措施"
-    }
   },
   "places": {
     "jintian": {
@@ -3242,7 +3120,6 @@
     {
       "id": "E001",
       "sequence": 1,
-      "threadId": "rise",
       "placeId": "jintian",
       "title": "金田起义",
       "before": "桂平一带的拜上帝会在乡村矛盾与官府压力下集中力量。",
@@ -3301,21 +3178,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E147",
       "sequence": 147,
-      "threadId": "rise",
       "placeId": "dahuang",
       "title": "大湟江口争夺",
       "before": "金田起义使广西官府调集军队，试图将起义限制在桂平附近。",
@@ -3346,20 +3222,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E002",
       "sequence": 2,
-      "threadId": "rise",
       "placeId": "dongxiang",
       "title": "洪秀全称天王",
       "before": "金田起事后，需要明确最高权力和组织秩序。",
@@ -3399,22 +3274,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise",
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise",
+        "taiping_governance"
       ]
     },
     {
       "id": "E148",
       "sequence": 148,
-      "threadId": "rise",
       "placeId": "xiangzhou",
       "title": "太平军进入象州",
       "before": "武宣东乡成为暂时的政治与军事据点，但外部围剿仍在继续。",
@@ -3454,20 +3328,19 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E149",
       "sequence": 149,
-      "threadId": "rise",
       "placeId": "jintian",
       "title": "太平军返回桂平地区",
       "before": "象州方向发展受清军阻碍，太平军需要重新调整部署。",
@@ -3498,20 +3371,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E003",
       "sequence": 3,
-      "threadId": "rise",
       "placeId": "yongan",
       "title": "太平军占领永安",
       "before": "起义部队在广西辗转，迫切需要稳定的据点。",
@@ -3565,21 +3437,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E004",
       "sequence": 4,
-      "threadId": "rise",
       "placeId": "yongan",
       "title": "永安建制",
       "before": "永安驻守为建立制度提供机会。",
@@ -3664,22 +3535,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise",
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise",
+        "taiping_governance"
       ]
     },
     {
       "id": "E005",
       "sequence": 5,
-      "threadId": "rise",
       "placeId": "yongan",
       "title": "永安围困结束",
       "before": "清军围攻造成补给困难，固守越来越难。",
@@ -3746,21 +3616,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E006",
       "sequence": 6,
-      "threadId": "rise",
       "placeId": "guilin",
       "title": "桂林之围",
       "before": "永安之后，太平军试图夺取广西省城作为依托。",
@@ -3814,21 +3683,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E007",
       "sequence": 7,
-      "threadId": "rise",
       "placeId": "quanzhou",
       "title": "南王冯云山去世",
       "before": "北上过程中，太平军在全州一带遭遇清军。",
@@ -3879,21 +3747,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E008",
       "sequence": 8,
-      "threadId": "rise",
       "placeId": "quanzhou",
       "title": "发布讨清檄文",
       "before": "向外省扩展需要吸引新的参加者。",
@@ -3949,21 +3816,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E009",
       "sequence": 9,
-      "threadId": "rise",
       "placeId": "chenzhou",
       "title": "太平军进入郴州",
       "before": "北上使太平军进入湖南矿区和人口较密集地区。",
@@ -4003,20 +3869,19 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E010",
       "sequence": 10,
-      "threadId": "rise",
       "placeId": "changsha",
       "title": "长沙之战与西王之死",
       "before": "太平军试图攻取湖南省城。",
@@ -4066,21 +3931,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E011",
       "sequence": 11,
-      "threadId": "rise",
       "placeId": "yuezhou",
       "title": "岳州落入太平军之手",
       "before": "长沙未下，战争重心转向洞庭湖与长江。",
@@ -4130,21 +3994,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E012",
       "sequence": 12,
-      "threadId": "rise",
       "placeId": "hanyang",
       "title": "太平军进入汉阳",
       "before": "洞庭湖方向的发展使武汉三镇成为重要目标。",
@@ -4195,21 +4058,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E013",
       "sequence": 13,
-      "threadId": "rise",
       "placeId": "wuchang",
       "title": "武昌失守",
       "before": "太平军已在汉阳、汉口建立优势。",
@@ -4250,20 +4112,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E014",
       "sequence": 14,
-      "threadId": "rise",
       "placeId": "anqing",
       "title": "初占安庆",
       "before": "武昌之后，太平军选择沿长江向东发展。",
@@ -4316,21 +4177,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E015",
       "sequence": 15,
-      "threadId": "rise",
       "placeId": "nanjing",
       "title": "攻占江宁",
       "before": "太平军沿江东下，清廷未能阻止其接近江宁。",
@@ -4394,21 +4254,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E016",
       "sequence": 16,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "定都天京",
       "before": "占领江宁后，流动起义需要政治与行政中心。",
@@ -4467,22 +4326,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court",
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court",
+        "taiping_governance"
       ]
     },
     {
       "id": "E017",
       "sequence": 17,
-      "threadId": "qing",
       "placeId": "nanjing",
       "title": "江南大营形成",
       "before": "天京建立使清廷面临东南财政和战略危机。",
@@ -4523,20 +4381,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing",
+        "court"
       ]
     },
     {
       "id": "E018",
       "sequence": 18,
-      "threadId": "rise",
       "placeId": "zhenjiang",
       "title": "太平军控制镇江",
       "before": "首都需要保障长江下游的联系。",
@@ -4591,21 +4449,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E019",
       "sequence": 19,
-      "threadId": "rise",
       "placeId": "yangzhou",
       "title": "太平军占扬州",
       "before": "天京周边仍需要建立江北屏障。",
@@ -4661,21 +4518,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "rise"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "rise"
       ]
     },
     {
       "id": "E020",
       "sequence": 20,
-      "threadId": "diplomacy",
       "placeId": "nanjing",
       "title": "英国使团访天京",
       "before": "通商口岸列强希望了解新政权及其对贸易的态度。",
@@ -4725,21 +4581,20 @@
         "factions": [
           "太平天国",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "diplomacy"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "diplomacy"
       ]
     },
     {
       "id": "E021",
       "sequence": 21,
-      "threadId": "north",
       "placeId": "yangzhou",
       "title": "北伐开始",
       "before": "定都后，太平天国试图将战争推向清廷政治中心。",
@@ -4794,21 +4649,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E022",
       "sequence": 22,
-      "threadId": "west",
       "placeId": "nanjing",
       "title": "西征开始",
       "before": "天京需要长江中游的物资和防御纵深。",
@@ -4862,21 +4716,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E029",
       "sequence": 29,
-      "threadId": "local",
       "placeId": "xiamen",
       "title": "厦门小刀会起事",
       "before": "闽南会党网络在清廷危机中活跃。",
@@ -4924,21 +4777,21 @@
         "factions": [
           "清政府",
           "小刀会"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "E023",
       "sequence": 23,
-      "threadId": "west",
       "placeId": "anqing",
       "title": "安庆成为西征支点",
       "before": "北伐与西征同时开展，江上补给至关重要。",
@@ -4991,21 +4844,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E024",
       "sequence": 24,
-      "threadId": "west",
       "placeId": "nanchang",
       "title": "南昌之围",
       "before": "西征军希望控制江西省城和鄱阳湖周边。",
@@ -5066,21 +4918,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E025",
       "sequence": 25,
-      "threadId": "north",
       "placeId": "kaifeng",
       "title": "北伐军抵河南",
       "before": "北伐军深入清方控制区，黄河成为北上的主要障碍。",
@@ -5134,21 +4985,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E026",
       "sequence": 26,
-      "threadId": "north",
       "placeId": "huaiqing",
       "title": "怀庆之围",
       "before": "渡过黄河后，北伐军试图取得北方坚固据点。",
@@ -5201,21 +5051,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E027",
       "sequence": 27,
-      "threadId": "north",
       "placeId": "linming",
       "title": "北伐军进入直隶",
       "before": "怀庆久攻未果，北伐军继续北上。",
@@ -5276,21 +5125,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E028",
       "sequence": 28,
-      "threadId": "local",
       "placeId": "shanghai",
       "title": "上海小刀会起义",
       "before": "通商后的上海社会矛盾与天地会组织发展交织。",
@@ -5332,21 +5180,21 @@
           "清政府",
           "小刀会",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "E031",
       "sequence": 31,
-      "threadId": "reform",
       "placeId": "yangzhou",
       "title": "厘金逐渐推广",
       "before": "传统田赋和盐课难以承担急剧扩大的军费。",
@@ -5374,20 +5222,20 @@
       "personNames": [],
       "mainline": {
         "relation": "direct",
-        "factions": [],
-        "storylines": [
-          "finance"
-        ]
+        "factions": []
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "reform",
+        "finance"
       ]
     },
     {
       "id": "E030",
       "sequence": 30,
-      "threadId": "north",
       "placeId": "jinghai",
       "title": "北伐军抵静海",
       "before": "北伐军逼近天津，京师防务日益紧张。",
@@ -5449,21 +5297,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E138",
       "sequence": 138,
-      "threadId": "reform",
       "placeId": "nanjing",
       "title": "《天朝田亩制度》",
       "before": "太平天国建都后面临土地、生产与社会组织的制度设计。",
@@ -5502,20 +5349,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "reform",
+        "taiping_governance"
       ]
     },
     {
       "id": "E032",
       "sequence": 32,
-      "threadId": "west",
       "placeId": "luzhou",
       "title": "庐州失守",
       "before": "太平军在皖中发展，威胁清方安徽治理中心。",
@@ -5571,21 +5418,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E033",
       "sequence": 33,
-      "threadId": "north",
       "placeId": "jinghai",
       "title": "北伐军南撤",
       "before": "寒冷、物资短缺和清军压力使静海一带难以久驻。",
@@ -5629,21 +5475,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E034",
       "sequence": 34,
-      "threadId": "qing",
       "placeId": "changsha",
       "title": "湘军初具规模",
       "before": "绿营难以有效控制战局，地方团练受到清廷重用。",
@@ -5695,21 +5540,21 @@
           "清政府",
           "湘军",
           "地方团练"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "militia"
       ]
     },
     {
       "id": "E035",
       "sequence": 35,
-      "threadId": "north",
       "placeId": "linqing",
       "title": "北伐援军抵临清",
       "before": "天京希望解救陷入北方困境的北伐军。",
@@ -5764,21 +5609,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E036",
       "sequence": 36,
-      "threadId": "north",
       "placeId": "linqing",
       "title": "北伐援军失败",
       "before": "援军在山东遭遇清方反击，继续北上困难。",
@@ -5834,21 +5678,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E037",
       "sequence": 37,
-      "threadId": "west",
       "placeId": "jinggang",
       "title": "靖港战事",
       "before": "湘军初次出省作战前，湖南战场仍处于激烈争夺中。",
@@ -5899,21 +5742,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E038",
       "sequence": 38,
-      "threadId": "west",
       "placeId": "xiangtan",
       "title": "湘潭战事",
       "before": "太平军与湘军同时争夺湖南水陆要地。",
@@ -5964,21 +5806,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E039",
       "sequence": 39,
-      "threadId": "north",
       "placeId": "lianzhen",
       "title": "北伐军据连镇",
       "before": "北伐主力南撤后仍希望等待天京援兵。",
@@ -6037,21 +5878,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E040",
       "sequence": 40,
-      "threadId": "north",
       "placeId": "gaotang",
       "title": "李开芳进入高唐",
       "before": "主力固守连镇，北伐军一部分在山东寻求接应。",
@@ -6100,21 +5940,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E041",
       "sequence": 41,
-      "threadId": "west",
       "placeId": "wuchang",
       "title": "太平军再次取得武昌",
       "before": "长江中游反复易手，双方都需要武汉枢纽。",
@@ -6155,20 +5994,19 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E042",
       "sequence": 42,
-      "threadId": "local",
       "placeId": "foshan",
       "title": "广东红兵起事",
       "before": "珠江三角洲会党、乡村经济和地方权力矛盾激化。",
@@ -6216,21 +6054,21 @@
         "relation": "context",
         "factions": [
           "广东红兵 / 大成国"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "E043",
       "sequence": 43,
-      "threadId": "west",
       "placeId": "wuchang",
       "title": "湘军收复武昌",
       "before": "湘军在湖南取得进展后进入湖北。",
@@ -6283,21 +6121,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E044",
       "sequence": 44,
-      "threadId": "west",
       "placeId": "tianjiazhen",
       "title": "田家镇战事",
       "before": "清方水师试图取得长江中游通行优势。",
@@ -6365,21 +6202,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E045",
       "sequence": 45,
-      "threadId": "west",
       "placeId": "huko",
       "title": "湖口之战",
       "before": "湘军沿江发展后深入九江附近，双方围绕鄱阳湖水路作战。",
@@ -6435,21 +6271,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E046",
       "sequence": 46,
-      "threadId": "local",
       "placeId": "shanghai",
       "title": "上海小刀会失败",
       "before": "上海县城长期遭到围困，外援和物资日益不足。",
@@ -6490,21 +6325,21 @@
         "factions": [
           "清政府",
           "小刀会"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "E047",
       "sequence": 47,
-      "threadId": "north",
       "placeId": "lianzhen",
       "title": "连镇失守",
       "before": "北伐军被长期孤立，援军已无力抵达。",
@@ -6563,21 +6398,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E048",
       "sequence": 48,
-      "threadId": "west",
       "placeId": "wuchang",
       "title": "太平军第三次取得武昌",
       "before": "湖口胜利改善西征形势，长江中游重新成为进取方向。",
@@ -6619,20 +6453,19 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E049",
       "sequence": 49,
-      "threadId": "north",
       "placeId": "fengguantun",
       "title": "北伐结束",
       "before": "高唐等据点孤立，李开芳部已难以得到援助。",
@@ -6700,21 +6533,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "E050",
       "sequence": 50,
-      "threadId": "reform",
       "placeId": "tongwaxiang",
       "title": "黄河铜瓦厢决口",
       "before": "黄河长期泥沙淤积，堤防维护又受财政与战乱影响。",
@@ -6746,16 +6578,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "reform"
+      ]
     },
     {
       "id": "E051",
       "sequence": 51,
-      "threadId": "nian",
       "placeId": "zhihe",
       "title": "捻军会盟",
       "before": "淮北捻党力量分散，在清军压力下需要联合。",
@@ -6805,21 +6638,20 @@
         "factions": [
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E052",
       "sequence": 52,
-      "threadId": "local",
       "placeId": "xunzhou",
       "title": "大成国政权形成",
       "before": "广东红兵部分转入广西，依托西江流域继续反清。",
@@ -6861,21 +6693,21 @@
         "factions": [
           "太平天国",
           "广东红兵 / 大成国"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "E139",
       "sequence": 139,
-      "threadId": "west",
       "placeId": "luzhou",
       "title": "清军收复庐州",
       "before": "太平军取得庐州后，皖中战事并未停止。",
@@ -6917,20 +6749,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E053",
       "sequence": 53,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "天京外围反攻展开",
       "before": "江南、江北大营威胁首都，太平天国寻求解除围困。",
@@ -6974,21 +6805,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E054",
       "sequence": 54,
-      "threadId": "foreign",
       "placeId": "xilin",
       "title": "西林教案",
       "before": "法国传教士马赖在内地活动，引发当地冲突与司法争议。",
@@ -7029,21 +6859,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E055",
       "sequence": 55,
-      "threadId": "court",
       "placeId": "yangzhou",
       "title": "江北大营受挫",
       "before": "天京外围清军据点阻碍长江和运河交通。",
@@ -7091,21 +6921,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E056",
       "sequence": 56,
-      "threadId": "qing",
       "placeId": "beijing",
       "title": "载淳出生",
       "before": "咸丰帝此前缺少存活的皇子，继承安排关系清廷稳定。",
@@ -7155,18 +6984,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "personal",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing"
       ]
     },
     {
       "id": "E057",
       "sequence": 57,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "首次摧破江南大营",
       "before": "太平军在外围作战取得进展，清军围困力量被削弱。",
@@ -7222,21 +7052,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E150",
       "sequence": 150,
-      "threadId": "nian",
       "placeId": "zhihe",
       "title": "捻军与太平军开始联络",
       "before": "天京外围战事促使太平天国寻求淮北力量的协助。",
@@ -7284,21 +7113,20 @@
         "factions": [
           "太平天国",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E058",
       "sequence": 58,
-      "threadId": "southwest",
       "placeId": "menghua",
       "title": "杜文秀在蒙化起事",
       "before": "云南矿产争夺、地方偏袒与族群冲突不断扩大。",
@@ -7335,18 +7163,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "military",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "southwest"
       ]
     },
     {
       "id": "E059",
       "sequence": 59,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "天京事变爆发",
       "before": "诸王之间的权力矛盾在军事胜利后加剧。",
@@ -7403,21 +7232,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E060",
       "sequence": 60,
-      "threadId": "southwest",
       "placeId": "dali",
       "title": "大理政权建立",
       "before": "蒙化起事后，滇西反清力量不断扩大。",
@@ -7466,18 +7294,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "southwest"
       ]
     },
     {
       "id": "E061",
       "sequence": 61,
-      "threadId": "foreign",
       "placeId": "guangzhou",
       "title": "亚罗号事件",
       "before": "英方希望扩大通商利益，与清廷在外交、贸易及管辖权上持续争执。",
@@ -7508,20 +7337,20 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E062",
       "sequence": 62,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "韦昌辉被处死",
       "before": "天京事变导致内部暴力与权力重组。",
@@ -7578,21 +7407,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E063",
       "sequence": 63,
-      "threadId": "west",
       "placeId": "wuchang",
       "title": "武昌再次失守",
       "before": "天京内部危机影响太平军战场协调，清军持续反攻。",
@@ -7646,21 +7474,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E151",
       "sequence": 151,
-      "threadId": "west",
       "placeId": "jiujiang",
       "title": "九江守军击退清军",
       "before": "武昌失守后，九江成为太平军长江防线的重要环节。",
@@ -7702,21 +7529,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E152",
       "sequence": 152,
-      "threadId": "west",
       "placeId": "tongcheng",
       "title": "桐城解围",
       "before": "天京事变后，安徽战场的部队需要重新建立协作。",
@@ -7763,21 +7589,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E153",
       "sequence": 153,
-      "threadId": "west",
       "placeId": "shaowu",
       "title": "太平军进入邵武",
       "before": "江西方向的战事迫使部分太平军向福建扩展。",
@@ -7827,21 +7652,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E154",
       "sequence": 154,
-      "threadId": "nian",
       "placeId": "qishui",
       "title": "捻军与太平军在蕲水协作",
       "before": "皖北联络进一步发展，鄂东成为双方共同活动区域。",
@@ -7883,21 +7707,20 @@
           "太平天国",
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E065",
       "sequence": 65,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "石达开离开天京",
       "before": "天京事变后，洪秀全与翼王之间信任破裂。",
@@ -7947,21 +7770,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "personal",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E066",
       "sequence": 66,
-      "threadId": "foreign",
       "placeId": "foshan",
       "title": "珠江水域战事扩大",
       "before": "广州争端未能解决，英国继续使用军事压力。",
@@ -7992,20 +7814,20 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E155",
       "sequence": 155,
-      "threadId": "west",
       "placeId": "qizhou",
       "title": "蕲州方向清军受挫",
       "before": "陈玉成所部持续争夺长江中游附近的陆上节点。",
@@ -8047,21 +7869,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E156",
       "sequence": 156,
-      "threadId": "west",
       "placeId": "huangmei",
       "title": "黄梅战局反复",
       "before": "夏季鄂东战事使双方都希望掌握长江北岸交通。",
@@ -8102,21 +7923,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E157",
       "sequence": 157,
-      "threadId": "west",
       "placeId": "qishui",
       "title": "太平军在蕲水受挫",
       "before": "夏季争夺后，清方继续加强鄂东兵力。",
@@ -8157,21 +7977,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E140",
       "sequence": 140,
-      "threadId": "west",
       "placeId": "huko",
       "title": "湘军取得湖口",
       "before": "太平军在1855年湖口胜利后仍需防守这一水陆枢纽。",
@@ -8226,21 +8045,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E158",
       "sequence": 158,
-      "threadId": "nian",
       "placeId": "shucheng",
       "title": "舒城再次进入太平军控制",
       "before": "太平军与捻军的联系为皖中行动提供帮助。",
@@ -8281,21 +8099,20 @@
         "factions": [
           "太平天国",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E159",
       "sequence": 159,
-      "threadId": "west",
       "placeId": "hezhou",
       "title": "太平军控制和州",
       "before": "天京北岸的交通对首都安全仍然重要。",
@@ -8344,21 +8161,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E067",
       "sequence": 67,
-      "threadId": "foreign",
       "placeId": "guangzhou",
       "title": "英法联军攻占广州",
       "before": "英国、法国联合要求扩大在华权利，谈判未果。",
@@ -8388,20 +8204,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E068",
       "sequence": 68,
-      "threadId": "qing",
       "placeId": "zhenjiang",
       "title": "清军收复镇江",
       "before": "镇江长期争夺，天京事变后太平军防守力量削弱。",
@@ -8453,21 +8269,21 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "east"
       ]
     },
     {
       "id": "E064",
       "sequence": 64,
-      "threadId": "nian",
       "placeId": "huoqiu",
       "title": "捻军与太平军联系加强",
       "before": "淮北反清力量与天京都面临清军压力。",
@@ -8517,21 +8333,20 @@
           "太平天国",
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E069",
       "sequence": 69,
-      "threadId": "foreign",
       "placeId": "guangzhou",
       "title": "叶名琛被俘",
       "before": "广州失守后，原两广总督失去地方军事支持。",
@@ -8571,21 +8386,21 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E160",
       "sequence": 160,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "江南大营重新逼近天京",
       "before": "镇江失守后，清方重建对天京的外围压力。",
@@ -8629,21 +8444,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E161",
       "sequence": 161,
-      "threadId": "court",
       "placeId": "jiangpu",
       "title": "江北大营向江浦推进",
       "before": "江南大营对天京施压，清方希望在长江北岸形成配合。",
@@ -8674,20 +8488,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E162",
       "sequence": 162,
-      "threadId": "west",
       "placeId": "macheng",
       "title": "太平军进入麻城",
       "before": "陈玉成等需要在湖北与安徽之间保持外线活动。",
@@ -8728,21 +8541,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E070",
       "sequence": 70,
-      "threadId": "west",
       "placeId": "jiujiang",
       "title": "九江失守",
       "before": "湘军长期争夺江西和长江中游，太平军坚守九江。",
@@ -8802,21 +8614,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E071",
       "sequence": 71,
-      "threadId": "foreign",
       "placeId": "dagu",
       "title": "第一次大沽口战事",
       "before": "广州失守后，英法舰队北上要求清廷接受新的条约条件。",
@@ -8847,20 +8658,20 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E072",
       "sequence": 72,
-      "threadId": "foreign",
       "placeId": "aigun",
       "title": "《瑷珲条约》签订",
       "before": "俄国利用清朝同时面对内战和外国战争的困境，推动黑龙江边界重划。",
@@ -8902,16 +8713,17 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "foreign"
+      ]
     },
     {
       "id": "E073",
       "sequence": 73,
-      "threadId": "foreign",
       "placeId": "tianjin",
       "title": "《天津条约》陆续签订",
       "before": "大沽失守使清廷面临军事和外交压力。",
@@ -8969,20 +8781,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E163",
       "sequence": 163,
-      "threadId": "west",
       "placeId": "macheng",
       "title": "太平军离开麻城",
       "before": "清方在湖北方向持续增兵，太平军的外线据点难以维持。",
@@ -9033,21 +8845,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E141",
       "sequence": 141,
-      "threadId": "court",
       "placeId": "baiyang",
       "title": "白羊镇会商",
       "before": "天京事变后各路军队协作困难，清军围困持续。",
@@ -9094,21 +8905,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E074",
       "sequence": 74,
-      "threadId": "court",
       "placeId": "pukou",
       "title": "再破江北大营",
       "before": "天京仍受清军北岸威胁，太平军新一代将领逐渐承担主力。",
@@ -9156,21 +8966,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E164",
       "sequence": 164,
-      "threadId": "west",
       "placeId": "tongcheng",
       "title": "湘军进入桐城",
       "before": "九江失守后，湘军试图扩大安徽战场优势。",
@@ -9202,20 +9011,19 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E075",
       "sequence": 75,
-      "threadId": "west",
       "placeId": "sanhe",
       "title": "三河之战",
       "before": "湘军试图扩大战果，太平军必须保卫皖中与安庆的联系。",
@@ -9285,21 +9093,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E076",
       "sequence": 76,
-      "threadId": "foreign",
       "placeId": "shanghai",
       "title": "通商章程善后条约",
       "before": "天津条约之后，关税、贸易和海关具体规则仍待谈判。",
@@ -9330,20 +9137,20 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E165",
       "sequence": 165,
-      "threadId": "west",
       "placeId": "taihu",
       "title": "太湖一带战事",
       "before": "三河胜利后，太平军仍需保卫皖西与安庆方向。",
@@ -9375,20 +9182,19 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E142",
       "sequence": 142,
-      "threadId": "nian",
       "placeId": "luzhou",
       "title": "陈玉成与捻军在庐州联合作战",
       "before": "三河战事后，太平军与淮北地方反清力量继续协同。",
@@ -9429,21 +9235,20 @@
           "太平天国",
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E077",
       "sequence": 77,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "洪仁玕抵天京",
       "before": "天京事变后，洪秀全需要重建文政领导力量。",
@@ -9482,21 +9287,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E078",
       "sequence": 78,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "洪仁玕受封干王",
       "before": "太平天国高层人员不足，洪秀全希望借亲属与新知识加强行政。",
@@ -9536,21 +9340,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E079",
       "sequence": 79,
-      "threadId": "foreign",
       "placeId": "dagu",
       "title": "第二次大沽口战事",
       "before": "英法方面要求进京换约，清廷对外交安排和通行方式不满。",
@@ -9605,21 +9408,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E080",
       "sequence": 80,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "设东王升天节",
       "before": "天京事变造成的政治伤痕仍在，杨秀清旧部的情感与合法性问题难以回避。",
@@ -9658,22 +9461,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court",
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court",
+        "taiping_governance"
       ]
     },
     {
       "id": "E081",
       "sequence": 81,
-      "threadId": "stone",
       "placeId": "baoqing",
       "title": "石达开部在宝庆受挫",
       "before": "翼王离开天京后独立转战，试图在湘桂一带取得稳定基地。",
@@ -9723,21 +9525,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "stone"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "stone"
       ]
     },
     {
       "id": "E166",
       "sequence": 166,
-      "threadId": "stone",
       "placeId": "qingyuan",
       "title": "翼王部进入庆远府",
       "before": "石达开在湖南受挫后继续转战广西。",
@@ -9777,21 +9578,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "stone"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "stone"
       ]
     },
     {
       "id": "E167",
       "sequence": 167,
-      "threadId": "court",
       "placeId": "pukou",
       "title": "太平军再取浦口",
       "before": "江北据点数度易手，天京仍依赖北岸联络。",
@@ -9838,21 +9638,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E168",
       "sequence": 168,
-      "threadId": "west",
       "placeId": "susong",
       "title": "曾国藩进驻宿松",
       "before": "湘军在九江等地取胜后逐渐将安庆作为下一战略目标。",
@@ -9894,21 +9693,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E143",
       "sequence": 143,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "《资政新篇》提出",
       "before": "天京内部危机与长期战争迫使洪仁玕思考行政、经济和对外关系的调整。",
@@ -9965,22 +9763,21 @@
         "factions": [
           "太平天国",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "court",
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court",
+        "taiping_governance"
       ]
     },
     {
       "id": "E144",
       "sequence": 144,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "陈玉成与李秀成晋封王爵",
       "before": "天京事变后，军事领导层需要补充和重新安排。",
@@ -10026,21 +9823,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E169",
       "sequence": 169,
-      "threadId": "west",
       "placeId": "qianshan",
       "title": "潜山清方取得进展",
       "before": "清军准备进一步争夺安庆外围，太平军面临多线压力。",
@@ -10071,20 +9867,19 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E082",
       "sequence": 82,
-      "threadId": "east",
       "placeId": "hangzhou",
       "title": "杭州战事改变江南局势",
       "before": "天京再遭江南大营围困，太平军试图在浙江打开局面。",
@@ -10138,21 +9933,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E170",
       "sequence": 170,
-      "threadId": "east",
       "placeId": "langxi",
       "title": "建平会商",
       "before": "杭州方向行动牵动江南大营兵力，太平军准备解决天京围困。",
@@ -10199,21 +9993,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E083",
       "sequence": 83,
-      "threadId": "east",
       "placeId": "nanjing",
       "title": "第二次摧破江南大营",
       "before": "清军重建大营后持续威胁天京，太平军新主力寻求解除围困。",
@@ -10269,21 +10062,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E084",
       "sequence": 84,
-      "threadId": "east",
       "placeId": "changzhou",
       "title": "常州进入太平军控制",
       "before": "江南大营瓦解后，清军在苏南防线失去支撑。",
@@ -10343,21 +10135,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E085",
       "sequence": 85,
-      "threadId": "east",
       "placeId": "suzhou",
       "title": "苏州失守",
       "before": "苏南清军受江南大营败局影响，太平军继续向东发展。",
@@ -10412,21 +10203,20 @@
           "太平天国",
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E086",
       "sequence": 86,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "上海中外会防局出现",
       "before": "太平军向苏南扩展，上海商人和租界当局担忧城防。",
@@ -10468,21 +10258,20 @@
           "太平天国",
           "常胜军 / 洋枪队",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E171",
       "sequence": 171,
-      "threadId": "west",
       "placeId": "zongyang",
       "title": "清军取得枞阳",
       "before": "太平军东线取得胜利之际，湘军继续推进安庆外围。",
@@ -10514,20 +10303,19 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E087",
       "sequence": 87,
-      "threadId": "east",
       "placeId": "songjiang",
       "title": "洋枪队参与松江战事",
       "before": "上海防务力量试图建立县城与租界外围屏障。",
@@ -10568,22 +10356,21 @@
         "factions": [
           "太平天国",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east",
-          "foreign_aid"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east",
+        "foreign_aid"
       ]
     },
     {
       "id": "E172",
       "sequence": 172,
-      "threadId": "west",
       "placeId": "qimen",
       "title": "曾国藩移驻祁门",
       "before": "围攻安庆需要同时照应皖南和江西战局。",
@@ -10624,21 +10411,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E088",
       "sequence": 88,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "太平军进逼上海",
       "before": "苏州等地失守后，上海成为东进方向的关键城市。",
@@ -10670,20 +10456,19 @@
           "太平天国",
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E089",
       "sequence": 89,
-      "threadId": "foreign",
       "placeId": "dagu",
       "title": "大沽口再次失守",
       "before": "1859年受挫后，英法扩大远征规模，要求清廷履约。",
@@ -10725,21 +10510,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E090",
       "sequence": 90,
-      "threadId": "foreign",
       "placeId": "tongzhou",
       "title": "京畿战局恶化",
       "before": "天津方面的清军失利后，英法与清廷谈判仍陷于僵局。",
@@ -10791,21 +10576,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E091",
       "sequence": 91,
-      "threadId": "foreign",
       "placeId": "chengde",
       "title": "咸丰帝赴热河",
       "before": "京畿防御失败，清廷面临外国军队逼近。",
@@ -10863,21 +10648,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E092",
       "sequence": 92,
-      "threadId": "foreign",
       "placeId": "yuanmingyuan",
       "title": "圆明园遭焚毁",
       "before": "英法联军进入北京地区，战争与谈判压力持续升级。",
@@ -10917,20 +10702,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E093",
       "sequence": 93,
-      "threadId": "foreign",
       "placeId": "beijing",
       "title": "英法《北京条约》",
       "before": "清朝在京畿战事中失利，被迫接受进一步谈判条件。",
@@ -10981,21 +10766,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "E173",
       "sequence": 173,
-      "threadId": "west",
       "placeId": "huizhou",
       "title": "太平军进入徽州",
       "before": "安庆围困持续，太平军试图在皖南牵制清军。",
@@ -11047,21 +10832,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E094",
       "sequence": 94,
-      "threadId": "foreign",
       "placeId": "beijing",
       "title": "中俄《北京条约》",
       "before": "俄国在第二次鸦片战争期间利用调停和边界谈判扩大利益。",
@@ -11101,16 +10885,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "foreign"
+      ]
     },
     {
       "id": "E174",
       "sequence": 174,
-      "threadId": "west",
       "placeId": "anqing",
       "title": "早期解围努力受挫",
       "before": "安庆长期围困迫使太平军组织外线救援。",
@@ -11151,21 +10936,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E095",
       "sequence": 95,
-      "threadId": "reform",
       "placeId": "beijing",
       "title": "总理各国事务衙门设立",
       "before": "战后新条约要求更常态化的外交交涉，旧有礼部体制难以应付。",
@@ -11215,21 +10999,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "reform",
+        "foreign_war"
       ]
     },
     {
       "id": "E096",
       "sequence": 96,
-      "threadId": "nian",
       "placeId": "heze",
       "title": "曹州府一带捻军战事",
       "before": "捻军在山东、河南、安徽交界扩展，清廷调动北方军队镇压。",
@@ -11278,21 +11062,20 @@
           "太平天国",
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E175",
       "sequence": 175,
-      "threadId": "diplomacy",
       "placeId": "nanjing",
       "title": "英国舰队代表访问天京",
       "before": "第二次鸦片战争结束后，外国势力希望进一步进入长江贸易。",
@@ -11322,20 +11105,19 @@
         "factions": [
           "太平天国",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "diplomacy"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "diplomacy"
       ]
     },
     {
       "id": "E097",
       "sequence": 97,
-      "threadId": "west",
       "placeId": "anqing",
       "title": "安庆围困加深",
       "before": "九江失守后，湘军持续争夺安庆，天京急需维持沿江交通。",
@@ -11398,21 +11180,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E176",
       "sequence": 176,
-      "threadId": "west",
       "placeId": "huangzhou",
       "title": "太平军进入黄州",
       "before": "安庆压力促使陈玉成试图在湖北方向牵制清军。",
@@ -11453,21 +11234,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E177",
       "sequence": 177,
-      "threadId": "west",
       "placeId": "jingdezhen",
       "title": "太平军在景德镇取得进展",
       "before": "皖南与江西战事影响湘军的祁门指挥体系。",
@@ -11509,21 +11289,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E178",
       "sequence": 178,
-      "threadId": "east",
       "placeId": "jinhua",
       "title": "太平军取得金华",
       "before": "太平天国在苏南立足后继续向浙江内地扩张。",
@@ -11563,21 +11342,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E098",
       "sequence": 98,
-      "threadId": "qing",
       "placeId": "chengde",
       "title": "咸丰帝去世",
       "before": "皇帝自1860年离京后留在热河，健康与继承问题日益紧迫。",
@@ -11634,21 +11412,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "personal",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "qing_regency"
       ]
     },
     {
       "id": "E099",
       "sequence": 99,
-      "threadId": "west",
       "placeId": "anqing",
       "title": "安庆失守",
       "before": "湘军长期围困与太平军解围未果使守城日益困难。",
@@ -11717,21 +11495,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E101",
       "sequence": 101,
-      "threadId": "qing",
       "placeId": "beijing",
       "title": "辛酉政变",
       "before": "咸丰帝死后，两宫太后与赞襄政务大臣之间围绕最高权力发生冲突。",
@@ -11816,21 +11593,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "qing_regency"
       ]
     },
     {
       "id": "E102",
       "sequence": 102,
-      "threadId": "qing",
       "placeId": "beijing",
       "title": "改年号为同治",
       "before": "新权力格局形成后，需要重新确立幼帝统治的象征与制度安排。",
@@ -11870,20 +11647,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing",
+        "qing_regency"
       ]
     },
     {
       "id": "E103",
       "sequence": 103,
-      "threadId": "east",
       "placeId": "ningbo",
       "title": "太平军占领宁波",
       "before": "太平天国在苏南建立据点后，继续争取浙江沿海与内地。",
@@ -11925,21 +11702,20 @@
         "factions": [
           "太平天国",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E104",
       "sequence": 104,
-      "threadId": "east",
       "placeId": "hangzhou",
       "title": "杭州失守",
       "before": "浙江清军难以抵御太平军持续压力。",
@@ -11987,21 +11763,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E100",
       "sequence": 100,
-      "threadId": "reform",
       "placeId": "anqing",
       "title": "安庆内军械所兴办",
       "before": "湘军作战依赖兵器供应，清方逐渐意识到近代制造的重要性。",
@@ -12055,21 +11830,21 @@
         "factions": [
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "arsenal"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "reform",
+        "arsenal"
       ]
     },
     {
       "id": "E105",
       "sequence": 105,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "太平天国与英方谈判破裂",
       "before": "英方希望太平军远离上海、吴淞周边，保护租界与商业。",
@@ -12100,20 +11875,19 @@
           "太平天国",
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E106",
       "sequence": 106,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "洋枪队改称常胜军",
       "before": "上海防务逐渐形成中外合作的常设军事力量。",
@@ -12145,21 +11919,20 @@
           "太平天国",
           "清政府",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east",
-          "foreign_aid"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "east",
+        "foreign_aid"
       ]
     },
     {
       "id": "E107",
       "sequence": 107,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "李鸿章率淮军到上海",
       "before": "清廷需要兼顾苏南与上海防务，湘军体系开始向新的地方武装扩展。",
@@ -12221,21 +11994,20 @@
           "清政府",
           "湘军",
           "淮军"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E108",
       "sequence": 108,
-      "threadId": "east",
       "placeId": "ningbo",
       "title": "清方收复宁波",
       "before": "外国商贸利益与清方恢复港口控制的诉求相合。",
@@ -12267,20 +12039,19 @@
           "太平天国",
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E109",
       "sequence": 109,
-      "threadId": "east",
       "placeId": "qingpu",
       "title": "青浦战事",
       "before": "上海周边清军与常胜军试图扩大控制区域。",
@@ -12312,20 +12083,19 @@
           "太平天国",
           "清政府",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E110",
       "sequence": 110,
-      "threadId": "court",
       "placeId": "yuhuatai",
       "title": "湘军逼近天京",
       "before": "安庆失守后，长江上游清军获得向首都推进的条件。",
@@ -12367,21 +12137,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E111",
       "sequence": 111,
-      "threadId": "west",
       "placeId": "shouxian",
       "title": "陈玉成被俘",
       "before": "安庆失守后，陈玉成转战皖北，兵力和据点不断缩减。",
@@ -12446,21 +12215,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E114",
       "sequence": 114,
-      "threadId": "southwest",
       "placeId": "tongzhou2",
       "title": "陕西回民起事扩展",
       "before": "关中地方矛盾、团练冲突和社会不安逐渐激化。",
@@ -12491,16 +12259,17 @@
         "factions": [
           "清政府",
           "地方团练"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "southwest"
+      ]
     },
     {
       "id": "E112",
       "sequence": 112,
-      "threadId": "west",
       "placeId": "yanjin",
       "title": "陈玉成被处死",
       "before": "陈玉成被俘后，清方决定处死这位太平天国重要将领。",
@@ -12551,21 +12320,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "west"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "west"
       ]
     },
     {
       "id": "E113",
       "sequence": 113,
-      "threadId": "reform",
       "placeId": "beijing",
       "title": "京师同文馆创设",
       "before": "战后外交交涉需要能够翻译外文并了解外国事务的人员。",
@@ -12606,16 +12374,17 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": []
+        ]
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "reform"
+      ]
     },
     {
       "id": "E115",
       "sequence": 115,
-      "threadId": "east",
       "placeId": "cixi",
       "title": "华尔在浙江战事中死亡",
       "before": "常胜军由外国军官指挥，并参与江浙多地战争。",
@@ -12667,21 +12436,20 @@
           "太平天国",
           "常胜军 / 洋枪队",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E116",
       "sequence": 116,
-      "threadId": "court",
       "placeId": "yuhuatai",
       "title": "雨花台解围战",
       "before": "天京长期受到湘军压力，李秀成试图解除都城围困。",
@@ -12733,21 +12501,20 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E145",
       "sequence": 145,
-      "threadId": "southwest",
       "placeId": "kunming",
       "title": "马如龙等归附清廷",
       "before": "云南起义力量分属不同区域与首领，局势长期复杂。",
@@ -12785,18 +12552,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "southwest"
       ]
     },
     {
       "id": "E117",
       "sequence": 117,
-      "threadId": "east",
       "placeId": "jinhua",
       "title": "金华失守",
       "before": "左宗棠所部进入浙江后逐渐取得优势。",
@@ -12838,21 +12606,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E118",
       "sequence": 118,
-      "threadId": "east",
       "placeId": "shaoxing",
       "title": "绍兴失守",
       "before": "太平军在浙江的防线逐渐收缩，清方推进至绍兴。",
@@ -12894,21 +12661,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E119",
       "sequence": 119,
-      "threadId": "east",
       "placeId": "songjiang",
       "title": "戈登接掌常胜军",
       "before": "华尔死后，常胜军指挥权多次调整。",
@@ -12962,22 +12728,21 @@
           "淮军",
           "常胜军 / 洋枪队",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "east",
-          "foreign_aid"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east",
+        "foreign_aid"
       ]
     },
     {
       "id": "E120",
       "sequence": 120,
-      "threadId": "nian",
       "placeId": "zhihe",
       "title": "张乐行被俘遇害",
       "before": "清军围剿皖北捻军，张乐行部处境恶化。",
@@ -13028,21 +12793,20 @@
         "factions": [
           "清政府",
           "捻军"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "E121",
       "sequence": 121,
-      "threadId": "east",
       "placeId": "kunshan",
       "title": "昆山失守",
       "before": "清方在上海外围推进，试图切断苏州与东面的联系。",
@@ -13088,21 +12852,20 @@
           "清政府",
           "淮军",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E122",
       "sequence": 122,
-      "threadId": "stone",
       "placeId": "shimiand",
       "title": "翼王部在大渡河受困",
       "before": "石达开率部长期转战西南，始终未能取得稳固基地。",
@@ -13153,21 +12916,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "stone"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "stone"
       ]
     },
     {
       "id": "E123",
       "sequence": 123,
-      "threadId": "stone",
       "placeId": "chengdu",
       "title": "石达开遇害",
       "before": "大渡河困局使翼王部失去继续发展的条件。",
@@ -13217,21 +12979,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "stone"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "stone"
       ]
     },
     {
       "id": "E124",
       "sequence": 124,
-      "threadId": "east",
       "placeId": "suzhou",
       "title": "苏州失守",
       "before": "昆山等据点失守后，苏州长期承受淮军与常胜军压力。",
@@ -13286,21 +13047,20 @@
           "清政府",
           "淮军",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E125",
       "sequence": 125,
-      "threadId": "east",
       "placeId": "changle",
       "title": "无锡失守",
       "before": "苏州失守使苏南太平军防御体系进一步动摇。",
@@ -13353,21 +13113,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E126",
       "sequence": 126,
-      "threadId": "east",
       "placeId": "hangzhou",
       "title": "清军收复杭州",
       "before": "浙江多个城市此前失守，杭州被日益孤立。",
@@ -13418,21 +13177,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E127",
       "sequence": 127,
-      "threadId": "east",
       "placeId": "changzhou",
       "title": "常州失守",
       "before": "苏州、无锡等城市先后失去后，常州成为残存的苏南重要据点。",
@@ -13487,21 +13245,20 @@
           "太平天国",
           "清政府",
           "淮军"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "E128",
       "sequence": 128,
-      "threadId": "east",
       "placeId": "shanghai",
       "title": "常胜军解散",
       "before": "苏南清方战事取得决定性进展，常胜军的继续存在价值下降。",
@@ -13552,22 +13309,21 @@
           "太平天国",
           "清政府",
           "常胜军 / 洋枪队"
-        ],
-        "storylines": [
-          "east",
-          "foreign_aid"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east",
+        "foreign_aid"
       ]
     },
     {
       "id": "E129",
       "sequence": 129,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "洪秀全去世",
       "before": "天京在长期围困中面临粮食和政权危机。",
@@ -13617,21 +13373,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "personal",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E130",
       "sequence": 130,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "幼天王继位",
       "before": "洪秀全身亡后，太平天国需要延续统治合法性。",
@@ -13671,21 +13426,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E131",
       "sequence": 131,
-      "threadId": "southwest",
       "placeId": "kucha",
       "title": "新疆库车起事",
       "before": "清朝在东南与西北多线承压，新疆地方矛盾激化。",
@@ -13724,16 +13478,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "southwest"
+      ]
     },
     {
       "id": "E132",
       "sequence": 132,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "天京陷落",
       "before": "安庆与苏浙据点先后失去，首都长期遭围困，外援耗尽。",
@@ -13803,21 +13558,20 @@
         "factions": [
           "太平天国",
           "湘军"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E133",
       "sequence": 133,
-      "threadId": "court",
       "placeId": "nanjing",
       "title": "李秀成被处死",
       "before": "天京失守后，李秀成被清方俘获。",
@@ -13868,21 +13622,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E134",
       "sequence": 134,
-      "threadId": "foreign",
       "placeId": "kuldja",
       "title": "《勘分西北界约记》签订",
       "before": "中俄北京条约后，西北边界具体划分仍待处理。",
@@ -13921,16 +13674,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "foreign"
+      ]
     },
     {
       "id": "E135",
       "sequence": 135,
-      "threadId": "court",
       "placeId": "shicheng",
       "title": "幼天王与洪仁玕先后被俘",
       "before": "天京失守后，残余力量携幼主在江西活动。",
@@ -13987,21 +13741,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E136",
       "sequence": 136,
-      "threadId": "court",
       "placeId": "nanchang",
       "title": "洪天贵福被处死",
       "before": "幼天王在江西被俘后被押往省城。",
@@ -14052,21 +13805,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E137",
       "sequence": 137,
-      "threadId": "court",
       "placeId": "nanchang",
       "title": "洪仁玕被处死",
       "before": "洪仁玕在天京陷落后随残余力量活动并被俘。",
@@ -14108,21 +13860,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "E146",
       "sequence": 146,
-      "threadId": "southwest",
       "placeId": "urumqi",
       "title": "迪化一带发生起事",
       "before": "库车等地的动荡扩展至新疆多个中心。",
@@ -14160,16 +13911,17 @@
         "relation": "none",
         "factions": [
           "太平天国"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "southwest"
+      ]
     },
     {
       "id": "D001",
       "sequence": 21,
-      "threadId": "north",
       "placeId": "yangzhou",
       "title": "北伐 · 全程",
       "before": "定都后，太平天国试图将战争推向清廷政治中心。",
@@ -14262,21 +14014,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "north"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "north"
       ]
     },
     {
       "id": "D002",
       "sequence": 28,
-      "threadId": "local",
       "placeId": "shanghai",
       "title": "上海小刀会起义 · 全程",
       "before": "通商后的上海社会矛盾与天地会组织发展交织。",
@@ -14326,21 +14077,21 @@
         "factions": [
           "清政府",
           "小刀会"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "local",
+        "secret_societies"
       ]
     },
     {
       "id": "D003",
       "sequence": 61,
-      "threadId": "foreign",
       "placeId": "guangzhou",
       "title": "第二次鸦片战争 · 全程",
       "before": "英方希望扩大通商利益，与清廷在外交、贸易及管辖权上持续争执。",
@@ -14400,21 +14151,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_war"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_war"
       ]
     },
     {
       "id": "CULT_001",
       "sequence": 179,
-      "threadId": "culture_opera",
       "placeId": "shanghai",
       "title": "三雅园开张",
       "before": "开埠后的上海吸引各地商人和艺人，营业性娱乐逐渐形成固定场所。",
@@ -14444,16 +14195,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "CULT_002",
       "sequence": 180,
-      "threadId": "culture_poetry",
       "placeId": "jintian",
       "title": "《幼学诗》刊印",
       "before": "太平天国建立后，需要以易懂、易背的文字向儿童及信众传播教义和伦理。",
@@ -14494,20 +14246,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "taiping_governance"
       ]
     },
     {
       "id": "CULT_003",
       "sequence": 181,
-      "threadId": "culture_print",
       "placeId": "gaoyou",
       "title": "《海国图志》百卷本刊刻",
       "before": "鸦片战争促使魏源在既有世界地理资料基础上不断增订著作。",
@@ -14544,18 +14296,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "CULT_004",
       "sequence": 182,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "李善兰与伟烈亚力开始合作续译",
       "before": "明代徐光启、利玛窦只译出《几何原本》前六卷；其余九卷长期未有完整汉译。",
@@ -14613,18 +14366,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "CULT_005",
       "sequence": 183,
-      "threadId": "culture_poetry",
       "placeId": "nanjing",
       "title": "金和《痛定》纪事诗",
       "before": "江宁失守后，身在城中的金和经历了战时生活，并接触城内外消息。",
@@ -14679,21 +14433,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "war_life"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "war_life"
       ]
     },
     {
       "id": "CULT_006",
       "sequence": 184,
-      "threadId": "culture_poetry",
       "placeId": "nanjing",
       "title": "金和《六月初二日纪事一百韵》",
       "before": "金和对清军未能实现城中响应者所期待的攻城行动心存不满。",
@@ -14747,21 +14501,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "war_life"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "war_life"
       ]
     },
     {
       "id": "CULT_007",
       "sequence": 185,
-      "threadId": "culture_print",
       "placeId": "nanjing",
       "title": "《太平救世歌》刊行",
       "before": "建立都城前后，太平天国以刻印书籍传播教义和自身政治主张。",
@@ -14804,21 +14558,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print",
+        "taiping_governance"
       ]
     },
     {
       "id": "CULT_008",
       "sequence": 186,
-      "threadId": "culture_poetry",
       "placeId": "taizhou",
       "title": "蒋春霖作《木兰花慢》",
       "before": "太平军据有江宁后，一位熟人从南京来到苏北，向蒋春霖讲述沿江见闻。",
@@ -14869,21 +14623,21 @@
         "relation": "context",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "war_life"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "war_life"
       ]
     },
     {
       "id": "CULT_009",
       "sequence": 187,
-      "threadId": "culture_opera",
       "placeId": "foshan",
       "title": "粤剧红船遭查封、演出受限",
       "before": "粤剧演员李文茂率梨园弟子参加广东起义，戏班的组织和流动网络被清廷视为威胁。",
@@ -14916,20 +14670,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_opera",
+        "secret_societies"
       ]
     },
     {
       "id": "CULT_010",
       "sequence": 188,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《几何原本》后九卷译成并刊行",
       "before": "1852年起李善兰和伟烈亚力合作补译，须解决数学概念和中文术语表达。",
@@ -14986,18 +14740,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "CULT_011",
       "sequence": 189,
-      "threadId": "culture_opera",
       "placeId": "haiyan",
       "title": "黄燮清汇刻《倚晴楼七种曲》",
       "before": "黄燮清长期创作传奇与杂剧，此前部分剧本以单行本流传。",
@@ -15037,18 +14792,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_opera"
       ]
     },
     {
       "id": "CULT_012",
       "sequence": 190,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《六合丛谈》创刊",
       "before": "上海开埠后，墨海书馆等出版机构发展，中文读者有了新的知识传播渠道。",
@@ -15079,16 +14835,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "CULT_013",
       "sequence": 191,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《代微积拾级》译本刊行",
       "before": "数学汉译从几何扩展到代数及变化量的研究。",
@@ -15145,18 +14902,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "CULT_014",
       "sequence": 192,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《代数学》译本刊行",
       "before": "科学著作的翻译需要一套表达抽象数学运算的汉语术语。",
@@ -15203,18 +14961,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "CULT_015",
       "sequence": 193,
-      "threadId": "culture_poetry",
       "placeId": "qintong",
       "title": "蒋春霖作《满庭芳·黄叶人家》",
       "before": "江南战局再起，词人身处苏北海陵水乡，与来访乡人谈及战事和不能归乡的处境。",
@@ -15264,21 +15023,21 @@
       ],
       "mainline": {
         "relation": "context",
-        "factions": [],
-        "storylines": [
-          "war_life"
-        ]
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "war_life"
       ]
     },
     {
       "id": "CULT_016",
       "sequence": 194,
-      "threadId": "culture_opera",
       "placeId": "shanghai",
       "title": "苏州战乱推动昆曲活动向上海转移",
       "before": "太平军进占苏州，战争促使江南居民和演艺人员流向相对集中的城市。",
@@ -15310,20 +15069,20 @@
         "relation": "context",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "war_life"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_opera",
+        "war_life"
       ]
     },
     {
       "id": "CULT_017",
       "sequence": 195,
-      "threadId": "culture_opera",
       "placeId": "beijing",
       "title": "三庆、四喜等戏班入宫承应",
       "before": "咸丰帝喜爱戏曲，宫廷万寿庆典需要从民间吸纳表演人才。",
@@ -15356,16 +15115,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "CULT_018",
       "sequence": 196,
-      "threadId": "culture_opera",
       "placeId": "foshan",
       "title": "粤剧禁演限制有所松动",
       "before": "广东起义相关武装先后失势，长期禁演使地方艺人需要寻找其他演出机会。",
@@ -15397,20 +15157,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "secret_societies"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_opera",
+        "secret_societies"
       ]
     },
     {
       "id": "CULT_019",
       "sequence": 197,
-      "threadId": "culture_opera",
       "placeId": "haiyan",
       "title": "黄燮清倚晴楼毁于战火",
       "before": "浙江战事波及海盐，文人的居所和藏书、刻书设施面临破坏。",
@@ -15451,21 +15211,21 @@
         "relation": "context",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "war_life"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_opera",
+        "war_life"
       ]
     },
     {
       "id": "CULT_020",
       "sequence": 198,
-      "threadId": "culture_poetry",
       "placeId": "zunyi",
       "title": "郑珍作《经死哀》等纪事诗",
       "before": "贵州多年地方冲突与军费征收令民众承受经济压力，郑珍在遵义一带观察这些处境。",
@@ -15514,18 +15274,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry"
       ]
     },
     {
       "id": "CULT_021",
       "sequence": 199,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《上海新报》创办",
       "before": "上海商贸活动和城市人口增长，市场需要持续传播新闻和商业信息。",
@@ -15558,16 +15319,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "CULT_022",
       "sequence": 200,
-      "threadId": "culture_opera",
       "placeId": "beijing",
       "title": "清宫再次选调民间戏曲艺人",
       "before": "咸丰十年已从民间选调艺人，宫廷继续补充戏曲演出人员。",
@@ -15597,16 +15359,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "CULT_023",
       "sequence": 201,
-      "threadId": "culture_opera",
       "placeId": "beijing",
       "title": "清宫裁退此前选调的艺人",
       "before": "咸丰朝两次选调民间艺人后，宫廷演出管理发生调整。",
@@ -15636,16 +15399,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "CULT_024",
       "sequence": 202,
-      "threadId": "culture_poetry",
       "placeId": "nanjing",
       "title": "洪仁玕等发布《戒浮文巧言谕》",
       "before": "太平天国政权希望改变文章流于形式和套语的风气，使文字服务政令与实际事务。",
@@ -15697,21 +15461,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "taiping_governance"
       ]
     },
     {
       "id": "CULT_025",
       "sequence": 203,
-      "threadId": "culture_poetry",
       "placeId": "nanchang",
       "title": "洪仁玕被俘后留下《绝命诗》",
       "before": "天京陷落后洪仁玕辗转江西，10月被俘，太平天国政权已走向覆亡。",
@@ -15768,21 +15532,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_writings"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "taiping_writings"
       ]
     },
     {
       "id": "CULT_026",
       "sequence": 204,
-      "threadId": "culture_print",
       "placeId": "nanjing",
       "title": "《太平天日》铜版刊行",
       "before": "太平天国早期已经编纂讲述自身起源与洪秀全经历的文献。",
@@ -15814,20 +15578,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_print",
+        "taiping_governance"
       ]
     },
     {
       "id": "CULT_027",
       "sequence": 205,
-      "threadId": "culture_poetry",
       "placeId": "suian",
       "title": "洪仁玕在遂安城北吟诗",
       "before": "洪仁玕奉命出征，在行府途中将自己的政治抱负写入诗中。",
@@ -15878,21 +15642,21 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_writings"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "taiping_writings"
       ]
     },
     {
       "id": "R2_001",
       "sequence": 206,
-      "threadId": "livelihood",
       "placeId": "shanghai",
       "title": "上海伤寒流行",
       "before": "开埠后的城市人口往来增多，卫生条件有限。",
@@ -15924,16 +15688,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     {
       "id": "R2_002",
       "sequence": 207,
-      "threadId": "art",
       "placeId": "ningbo",
       "title": "任熊绘《大梅诗意图》",
       "before": "姚燮以诗歌创作见长，与画家任熊交往。",
@@ -15970,18 +15735,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "art"
       ]
     },
     {
       "id": "R2_003",
       "sequence": 208,
-      "threadId": "culture_opera",
       "placeId": "yuanmingyuan",
       "title": "同乐园演出《万年甲子》",
       "before": "清宫以礼仪戏曲祝颂皇室。",
@@ -16010,16 +15776,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "R2_004",
       "sequence": 209,
-      "threadId": "education",
       "placeId": "fujian",
       "title": "仓山设教会学塾",
       "before": "福州开埠后，传教团体逐步建立教育据点。",
@@ -16046,16 +15813,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "education"
+      ]
     },
     {
       "id": "R2_005",
       "sequence": 210,
-      "threadId": "economy",
       "placeId": "beijing",
       "title": "户部官票发行",
       "before": "镇压各地起义的军费上升，清廷财政承压。",
@@ -16086,20 +15854,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "finance"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "finance"
       ]
     },
     {
       "id": "R2_006",
       "sequence": 211,
-      "threadId": "economy",
       "placeId": "beijing",
       "title": "咸丰大钱开铸",
       "before": "国库不足以应付战时支出。",
@@ -16131,20 +15899,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "finance"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "finance"
       ]
     },
     {
       "id": "R2_007",
       "sequence": 212,
-      "threadId": "economy",
       "placeId": "beijing",
       "title": "大清宝钞开始发行",
       "before": "银票及大钱仍不能彻底解决财政困难。",
@@ -16178,20 +15946,20 @@
       "personNames": [],
       "mainline": {
         "relation": "context",
-        "factions": [],
-        "storylines": [
-          "finance"
-        ]
+        "factions": []
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "finance"
       ]
     },
     {
       "id": "R2_008",
       "sequence": 213,
-      "threadId": "livelihood",
       "placeId": "fujian",
       "title": "屈臣氏西药房开业",
       "before": "福州开埠后，西式医疗与商业活动进入城市。",
@@ -16218,16 +15986,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     {
       "id": "R2_009",
       "sequence": 214,
-      "threadId": "economy",
       "placeId": "shanghai",
       "title": "上海江海关业务陷入停顿",
       "before": "上海小刀会占领县城，原海关官员避入租界。",
@@ -16262,20 +16031,20 @@
         "factions": [
           "小刀会",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_010",
       "sequence": 215,
-      "threadId": "economy",
       "placeId": "shanghai",
       "title": "三国关税管理委员会成立",
       "before": "原江海关征税陷入困境，外国领事要求介入。",
@@ -16308,20 +16077,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_011",
       "sequence": 216,
-      "threadId": "foreign",
       "placeId": "shanghai",
       "title": "租界工部局成立",
       "before": "租界人口和管理需求增加，外国领事利用战乱扩大自治权。",
@@ -16354,20 +16123,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_012",
       "sequence": 217,
-      "threadId": "art",
       "placeId": "shanghai",
       "title": "任熊绘《狗》轴",
       "before": "任熊以人物、花鸟及动物画见长，在江浙沪活动。",
@@ -16404,18 +16173,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "art"
       ]
     },
     {
       "id": "R2_013",
       "sequence": 218,
-      "threadId": "art",
       "placeId": "shanghai",
       "title": "任熊作《四梅图》",
       "before": "梅花是传统文人绘画的重要题材。",
@@ -16452,18 +16222,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "art"
       ]
     },
     {
       "id": "R2_014",
       "sequence": 219,
-      "threadId": "culture_opera",
       "placeId": "beijing",
       "title": "重华宫演出《万民感仰》",
       "before": "清宫承应戏常以节庆、地方土产与祝颂为内容。",
@@ -16492,16 +16263,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "R2_015",
       "sequence": 220,
-      "threadId": "culture_print",
       "placeId": "hongkong",
       "title": "《遐迩贯珍》创刊",
       "before": "香港的中文读者需要接触海外新闻与新知识。",
@@ -16529,16 +16301,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "R2_016",
       "sequence": 221,
-      "threadId": "culture_print",
       "placeId": "hongkong",
       "title": "《遐迩贯珍》停刊",
       "before": "期刊自1853年起持续传播新闻及知识。",
@@ -16568,16 +16341,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "R2_017",
       "sequence": 222,
-      "threadId": "livelihood",
       "placeId": "fujian",
       "title": "福州南台民众反对铁钱",
       "before": "官府尝试以新的金属货币应付财政需求。",
@@ -16607,16 +16381,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     {
       "id": "R2_018",
       "sequence": 223,
-      "threadId": "economy",
       "placeId": "changle_fj",
       "title": "东昇号生产茉莉花茶",
       "before": "福州茶叶加工与出口市场发展。",
@@ -16653,18 +16428,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "economy"
       ]
     },
     {
       "id": "R2_019",
       "sequence": 224,
-      "threadId": "culture_print",
       "placeId": "wuchang",
       "title": "胡林翼设武昌书局",
       "before": "官府及幕府需要印刷文献、军事读物与地图。",
@@ -16701,21 +16477,21 @@
       ],
       "mainline": {
         "relation": "context",
-        "factions": [],
-        "storylines": [
-          "qing_command"
-        ]
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print",
+        "qing_command"
       ]
     },
     {
       "id": "R2_020",
       "sequence": 225,
-      "threadId": "culture_print",
       "placeId": "fujian",
       "title": "美华书局设机械印刷机",
       "before": "福州教会出版需求增长。",
@@ -16742,16 +16518,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "R2_021",
       "sequence": 226,
-      "threadId": "education",
       "placeId": "fujian",
       "title": "仓山太茂女校创设",
       "before": "教会教育逐渐扩展到女孩。",
@@ -16779,16 +16556,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "education"
+      ]
     },
     {
       "id": "R2_022",
       "sequence": 227,
-      "threadId": "culture_print",
       "placeId": "fujian",
       "title": "《福州府差报》创刊",
       "before": "通商口岸出现英文新闻与商业信息需求。",
@@ -16815,16 +16593,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "R2_023",
       "sequence": 228,
-      "threadId": "economy",
       "placeId": "shanghai",
       "title": "李泰国获任总税务司",
       "before": "上海外籍关税管理制度已运行数年。",
@@ -16866,21 +16645,21 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_024",
       "sequence": 229,
-      "threadId": "culture_poetry",
       "placeId": "qingyuan",
       "title": "石达开题《广西白龙洞题壁诗》",
       "before": "翼王部驻庆远期间，石达开与随员游览白龙洞。",
@@ -16940,22 +16719,22 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_writings",
-          "stone"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry",
+        "taiping_writings",
+        "stone"
       ]
     },
     {
       "id": "R2_025",
       "sequence": 230,
-      "threadId": "art",
       "placeId": "guangzhou",
       "title": "贝亚托摄影记录广州",
       "before": "摄影技术开始用于记录远东城市和殖民战争。",
@@ -16995,18 +16774,19 @@
         "relation": "none",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": []
+        ]
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "art"
       ]
     },
     {
       "id": "R2_026",
       "sequence": 231,
-      "threadId": "art",
       "placeId": "beijing",
       "title": "贝亚托拍摄北京城市全景",
       "before": "第二次鸦片战争期间，外国摄影师随军进入北方。",
@@ -17047,18 +16827,19 @@
         "relation": "none",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": []
+        ]
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "art"
       ]
     },
     {
       "id": "R2_027",
       "sequence": 232,
-      "threadId": "education",
       "placeId": "nanjing",
       "title": "容闳访问天京并提出新政建议",
       "before": "容闳留学归国后，希望推动教育及实业改革。",
@@ -17100,21 +16881,21 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "education",
+        "taiping_governance"
       ]
     },
     {
       "id": "R2_028",
       "sequence": 233,
-      "threadId": "livelihood",
       "placeId": "hangzhou",
       "title": "江南战乱期间霍乱流行",
       "before": "江南战争、人口流动及卫生条件恶化构成疫情背景。",
@@ -17144,20 +16925,20 @@
       "personNames": [],
       "mainline": {
         "relation": "context",
-        "factions": [],
-        "storylines": [
-          "war_life"
-        ]
+        "factions": []
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "livelihood",
+        "war_life"
       ]
     },
     {
       "id": "R2_029",
       "sequence": 234,
-      "threadId": "economy",
       "placeId": "hankou",
       "title": "汉口开埠通商",
       "before": "《天津条约》等改变长江沿线对外通商安排。",
@@ -17190,20 +16971,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_030",
       "sequence": 235,
-      "threadId": "economy",
       "placeId": "zhenjiang",
       "title": "镇江开埠通商",
       "before": "镇江位于长江与运河交汇区域，被条约列为通商口岸。",
@@ -17236,20 +17017,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_031",
       "sequence": 236,
-      "threadId": "economy",
       "placeId": "jiujiang",
       "title": "九江开埠通商",
       "before": "长江航运向外国商船开放，领事开始商办开埠。",
@@ -17281,20 +17062,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "economy",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_032",
       "sequence": 237,
-      "threadId": "science",
       "placeId": "anqing",
       "title": "徐寿、华蘅芳试制蒸汽机模型",
       "before": "安庆内军械所开展自行制造机器的尝试。",
@@ -17342,21 +17123,21 @@
       ],
       "mainline": {
         "relation": "context",
-        "factions": [],
-        "storylines": [
-          "arsenal"
-        ]
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "science",
+        "arsenal"
       ]
     },
     {
       "id": "R2_033",
       "sequence": 238,
-      "threadId": "economy",
       "placeId": "shanghai",
       "title": "旗昌轮船公司开办",
       "before": "长江开埠后，轮船运输出现新的商业机会。",
@@ -17386,16 +17167,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "economy"
+      ]
     },
     {
       "id": "R2_034",
       "sequence": 239,
-      "threadId": "foreign",
       "placeId": "shanghai",
       "title": "法租界退出联合市政管理",
       "before": "英美法租界联合管理中存在不同的利益。",
@@ -17427,20 +17209,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_035",
       "sequence": 240,
-      "threadId": "local",
       "placeId": "changhua",
       "title": "戴潮春事件爆发",
       "before": "台湾中部会党与地方团练、官府冲突加剧。",
@@ -17481,18 +17263,19 @@
         "relation": "none",
         "factions": [
           "地方团练"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "local"
       ]
     },
     {
       "id": "R2_036",
       "sequence": 241,
-      "threadId": "education",
       "placeId": "shanghai",
       "title": "上海同文馆设立",
       "before": "外交和通商事务增加，官府需要外语人才。",
@@ -17522,16 +17305,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "education"
+      ]
     },
     {
       "id": "R2_037",
       "sequence": 242,
-      "threadId": "science",
       "placeId": "songjiang",
       "title": "松江洋炮局创设",
       "before": "淮军需要修理及补充近代军械。",
@@ -17563,20 +17347,20 @@
         "relation": "direct",
         "factions": [
           "淮军"
-        ],
-        "storylines": [
-          "arsenal"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "science",
+        "arsenal"
       ]
     },
     {
       "id": "R2_038",
       "sequence": 243,
-      "threadId": "economy",
       "placeId": "shanghai",
       "title": "洋行在沪设立保家行",
       "before": "轮船和贸易扩张带来船货风险分担的需要。",
@@ -17605,16 +17389,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "economy"
+      ]
     },
     {
       "id": "R2_039",
       "sequence": 244,
-      "threadId": "foreign",
       "placeId": "shanghai",
       "title": "英美租界合并",
       "before": "法租界退出联合管理后，英美双方继续协商市政安排。",
@@ -17648,20 +17433,20 @@
         "relation": "context",
         "factions": [
           "英法等外国势力"
-        ],
-        "storylines": [
-          "shanghai_customs"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "foreign",
+        "shanghai_customs"
       ]
     },
     {
       "id": "R2_040",
       "sequence": 245,
-      "threadId": "local",
       "placeId": "zhujian",
       "title": "丁曰健赴台处理戴潮春事件",
       "before": "台湾中部起事延续，原有官兵未能迅速平息。",
@@ -17703,18 +17488,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "local"
       ]
     },
     {
       "id": "R2_041",
       "sequence": 246,
-      "threadId": "foreign",
       "placeId": "shanghai",
       "title": "赫德继任总税务司",
       "before": "李泰国与清廷在委托采购外国舰队及指挥权上产生争执。",
@@ -17774,21 +17560,21 @@
         "factions": [
           "清政府",
           "英法等外国势力"
-        ],
-        "storylines": [
-          "foreign_aid"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_aid"
       ]
     },
     {
       "id": "R2_042",
       "sequence": 247,
-      "threadId": "science",
       "placeId": "suzhou",
       "title": "松江洋炮局迁苏州",
       "before": "清军攻占苏州后，随军修械机构迁移。",
@@ -17821,20 +17607,20 @@
         "relation": "direct",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "arsenal"
         ]
       },
       "category": "military",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "science",
+        "arsenal"
       ]
     },
     {
       "id": "R2_043",
       "sequence": 248,
-      "threadId": "livelihood",
       "placeId": "shanghai",
       "title": "上海公病院开始运行",
       "before": "在沪侨民与慈善募资活动推动综合医院筹建。",
@@ -17862,16 +17648,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     {
       "id": "R2_044",
       "sequence": 249,
-      "threadId": "art",
       "placeId": "tushanwan",
       "title": "土山湾孤儿院与画馆",
       "before": "教会孤儿救助活动需要安置儿童并提供职业训练。",
@@ -17898,16 +17685,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "art"
+      ]
     },
     {
       "id": "R2_045",
       "sequence": 250,
-      "threadId": "education",
       "placeId": "guangzhou",
       "title": "广东同文馆创办",
       "before": "京师与上海设外语学堂后，两广官员推动类似教育。",
@@ -17938,16 +17726,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "education"
+      ]
     },
     {
       "id": "R2_046",
       "sequence": 251,
-      "threadId": "culture_print",
       "placeId": "nanjing",
       "title": "金陵书局设立",
       "before": "战后江宁需要恢复书籍供应与文化事业。",
@@ -17979,20 +17768,20 @@
         "relation": "context",
         "factions": [
           "湘军"
-        ],
-        "storylines": [
-          "reconstruction"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_print",
+        "reconstruction"
       ]
     },
     {
       "id": "R2_047",
       "sequence": 252,
-      "threadId": "culture_print",
       "placeId": "shanghai",
       "title": "《字林西报》独立发行",
       "before": "《北华捷报》及其商业航运副刊已积累读者。",
@@ -18022,16 +17811,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     {
       "id": "R2_048",
       "sequence": 253,
-      "threadId": "culture_print",
       "placeId": "beijing",
       "title": "《万国公法》中文译本刊行",
       "before": "涉外事务增加，清廷需要了解西方国际法规则。",
@@ -18074,18 +17864,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_print"
       ]
     },
     {
       "id": "R2_049",
       "sequence": 254,
-      "threadId": "culture_print",
       "placeId": "nanjing",
       "title": "天京设镌刻营与刷书衙",
       "before": "定都之后，政权需要批量印行政令与宗教教材。",
@@ -18117,20 +17908,20 @@
         "relation": "direct",
         "factions": [
           "太平天国"
-        ],
-        "storylines": [
-          "taiping_governance"
         ]
       },
       "category": "culture",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "culture_print",
+        "taiping_governance"
       ]
     },
     {
       "id": "R2_050",
       "sequence": 255,
-      "threadId": "southwest",
       "placeId": "taigong",
       "title": "张秀眉领导贵州苗民起义",
       "before": "台拱地区苗民提出减免赋税的要求，地方官府拒绝并镇压。",
@@ -18170,18 +17961,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "military",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "southwest"
       ]
     },
     {
       "id": "R2_051",
       "sequence": 256,
-      "threadId": "culture_poetry",
       "placeId": "taiyuan",
       "title": "魏秀仁创作《花月痕》主体",
       "before": "魏秀仁科举受挫后游幕山西，在太原知府家中授徒。",
@@ -18218,18 +18010,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "culture_poetry"
       ]
     },
     {
       "id": "R2_052",
       "sequence": 257,
-      "threadId": "culture_opera",
       "placeId": "yuanmingyuan",
       "title": "同乐园再次演出《万年甲子》",
       "before": "宫廷承应戏有沿用旧戏目的传统。",
@@ -18260,16 +18053,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     {
       "id": "R2_053",
       "sequence": 258,
-      "threadId": "southwest",
       "placeId": "tianzhu",
       "title": "侗族与苗族起义力量会合",
       "before": "贵州多地起事逐步出现联系。",
@@ -18317,18 +18111,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "military",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "southwest"
       ]
     },
     {
       "id": "R2_054",
       "sequence": 259,
-      "threadId": "education",
       "placeId": "beijing",
       "title": "贝满女子学校前身创办",
       "before": "教会在通商口岸积累了女子教育的经验，并向京师扩展。",
@@ -18355,16 +18150,17 @@
       "personNames": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "education"
+      ]
     },
     {
       "id": "QG_001",
       "sequence": 260,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "清廷减免旧欠钱粮及受灾地区赋税",
       "before": "新帝即位后面对历年积欠和地方灾情。",
@@ -18402,16 +18198,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_002",
       "sequence": 261,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "军机章京考试规则厘定",
       "before": "军机处需要选拔承办文书的人员。",
@@ -18449,16 +18246,17 @@
       "relatedEventIds": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_003",
       "sequence": 262,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "朝廷商议河运与海运并行漕粮",
       "before": "漕粮关系京师供给，河道运输面临困难。",
@@ -18498,16 +18296,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_004",
       "sequence": 263,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "慈禧入宫获封兰贵人",
       "before": "清宫按制度选纳秀女。",
@@ -18547,18 +18346,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_005",
       "sequence": 264,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "道光帝安葬慕陵",
       "before": "道光帝去世后，朝廷筹备陵寝礼仪。",
@@ -18598,16 +18398,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "personal",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     {
       "id": "QG_006",
       "sequence": 265,
-      "threadId": "qing_officials",
       "placeId": "changsha",
       "title": "左宗棠出任湖南巡抚幕僚",
       "before": "太平军进入湖南，湖南地方官府急需军政人才。",
@@ -18670,21 +18471,21 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "militia"
       ]
     },
     {
       "id": "QG_007",
       "sequence": 266,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "恭亲王奕訢进入军机处",
       "before": "北方战局紧张，朝廷调整中枢人员。",
@@ -18733,21 +18534,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court",
+        "qing_regency"
       ]
     },
     {
       "id": "QG_008",
       "sequence": 267,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "清廷减免多省灾赋",
       "before": "战事与地方灾害影响征收。",
@@ -18785,16 +18586,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_009",
       "sequence": 268,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "慈禧晋封懿嫔",
       "before": "她此前以兰贵人身份入宫。",
@@ -18831,18 +18633,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_010",
       "sequence": 269,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "内库拨银支援胜保军营",
       "before": "战争导致军饷支出增加。",
@@ -18880,20 +18683,20 @@
       "relatedEventIds": [],
       "mainline": {
         "relation": "direct",
-        "factions": [],
-        "storylines": [
-          "finance"
-        ]
+        "factions": []
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "finance"
       ]
     },
     {
       "id": "QG_011",
       "sequence": 270,
-      "threadId": "qing_officials",
       "placeId": "beijing",
       "title": "朝廷拒绝曾国藩所请的捐银入祀",
       "before": "曾国藩为杨健之孙捐银后请求杨健入祀乡贤祠。",
@@ -18947,21 +18750,21 @@
         "factions": [
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "finance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "finance"
       ]
     },
     {
       "id": "QG_012",
       "sequence": 271,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "清廷命整顿团练流弊",
       "before": "河南等地发生抗粮、抗官问题。",
@@ -19002,20 +18805,20 @@
         "factions": [
           "清政府",
           "地方团练"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "militia"
       ]
     },
     {
       "id": "QG_013",
       "sequence": 272,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "康慈皇太后去世",
       "before": "奕訢的生母此前为皇贵太妃。",
@@ -19071,18 +18874,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "personal",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_014",
       "sequence": 273,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "奕訢退出军机处",
       "before": "康慈皇太后去世后，宫廷人事发生变化。",
@@ -19130,18 +18934,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_015",
       "sequence": 274,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "内帑续赈直隶山东灾民",
       "before": "直隶、山东受灾，地方救济需要财力。",
@@ -19181,16 +18986,17 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_016",
       "sequence": 275,
-      "threadId": "qing_admin",
       "placeId": "luzhou",
       "title": "合肥获免三年额赋",
       "before": "庐州刚被清军收复，地方受战事影响。",
@@ -19230,20 +19036,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "reconstruction"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "reconstruction"
       ]
     },
     {
       "id": "QG_017",
       "sequence": 276,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "慈禧由懿嫔晋封懿妃",
       "before": "1856年她生下咸丰帝的皇长子载淳。",
@@ -19285,18 +19091,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_018",
       "sequence": 277,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "京师米价上涨并开设饭厂",
       "before": "粮价上涨使贫困居民生活困难。",
@@ -19334,16 +19141,17 @@
       "relatedEventIds": [],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "economy",
-      "tags": []
+      "tags": [],
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     {
       "id": "QG_019",
       "sequence": 278,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "慈禧晋封懿贵妃",
       "before": "她已生育皇长子并获晋封懿妃。",
@@ -19380,18 +19188,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_020",
       "sequence": 279,
-      "threadId": "qing_officials",
       "placeId": "changsha",
       "title": "曾国藩父丧获准回乡治丧",
       "before": "他此前承担湘军军务。",
@@ -19444,21 +19253,21 @@
         "relation": "direct",
         "factions": [
           "湘军"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "personal",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "militia"
       ]
     },
     {
       "id": "QG_021",
       "sequence": 280,
-      "threadId": "qing_admin",
       "placeId": "wuchang",
       "title": "胡林翼建议改定漕粮征收章程",
       "before": "湖北军费与漕粮征收紧密相关。",
@@ -19498,20 +19307,20 @@
         "relation": "direct",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "finance"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "finance"
       ]
     },
     {
       "id": "QG_022",
       "sequence": 281,
-      "threadId": "qing_court",
       "placeId": "chengde",
       "title": "八大臣获命赞襄政务",
       "before": "咸丰帝病重，继承人为年幼的载淳。",
@@ -19610,21 +19419,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court",
+        "qing_regency"
       ]
     },
     {
       "id": "QG_023",
       "sequence": 282,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "载淳就学由李鸿藻授读",
       "before": "皇长子年幼，需要接受宫廷教育。",
@@ -19677,18 +19486,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "culture",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court"
       ]
     },
     {
       "id": "QG_024",
       "sequence": 283,
-      "threadId": "qing_officials",
       "placeId": "chengde",
       "title": "董元醇奏请皇太后权理朝政",
       "before": "咸丰帝去世后，八大臣辅政安排受到质疑。",
@@ -19738,21 +19548,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "qing_regency"
       ]
     },
     {
       "id": "QG_025",
       "sequence": 284,
-      "threadId": "qing_officials",
       "placeId": "wuchang",
       "title": "胡林翼因病去世",
       "before": "他长期参与湖北军政，身体状况恶化。",
@@ -19811,21 +19621,21 @@
         "relation": "direct",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_command"
         ]
       },
       "category": "personal",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "qing_command"
       ]
     },
     {
       "id": "QG_026",
       "sequence": 285,
-      "threadId": "qing_court",
       "placeId": "beijing",
       "title": "奕訢任议政王",
       "before": "辛酉政变后朝廷重组中枢。",
@@ -19875,21 +19685,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_regency"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_court",
+        "qing_regency"
       ]
     },
     {
       "id": "QG_027",
       "sequence": 286,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "两宫要求内务府节俭",
       "before": "战争与财政压力影响宫廷开支。",
@@ -19929,20 +19739,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "finance"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "finance"
       ]
     },
     {
       "id": "QG_028",
       "sequence": 287,
-      "threadId": "qing_officials",
       "placeId": "anqing",
       "title": "曾国藩获统辖苏皖赣浙军务",
       "before": "安庆战事改变长江中游形势，清廷需要协调多省。",
@@ -19993,22 +19803,22 @@
         "factions": [
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "militia",
-          "qing_command"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "militia",
+        "qing_command"
       ]
     },
     {
       "id": "QG_029",
       "sequence": 288,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "清廷命难民归来免罪",
       "before": "持续战事造成居民流离与控制权反复。",
@@ -20048,20 +19858,20 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "reconstruction"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "reconstruction"
       ]
     },
     {
       "id": "QG_030",
       "sequence": 289,
-      "threadId": "qing_officials",
       "placeId": "beijing",
       "title": "清廷重议何桂清案并下令处斩",
       "before": "此前江南战局失利，前两江总督何桂清被追究。",
@@ -20114,21 +19924,21 @@
         "relation": "direct",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "qing_command"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "qing_command"
       ]
     },
     {
       "id": "QG_031",
       "sequence": 290,
-      "threadId": "qing_admin",
       "placeId": "anqing",
       "title": "安庆定为省治并议设长江水师提督",
       "before": "安庆已被清方控制，需要重新安排省级政务和江防。",
@@ -20169,20 +19979,20 @@
         "factions": [
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "qing_command"
         ]
       },
       "category": "politics",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "qing_command"
       ]
     },
     {
       "id": "QG_032",
       "sequence": 291,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "朝廷议减苏浙部分漕粮",
       "before": "江南与浙江长期战乱，地方赋役承受压力。",
@@ -20223,20 +20033,20 @@
         "factions": [
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "reconstruction"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "reconstruction"
       ]
     },
     {
       "id": "QG_033",
       "sequence": 292,
-      "threadId": "qing_officials",
       "placeId": "shanghai",
       "title": "李鸿章暂兼南洋通商大臣",
       "before": "上海及长江口岸的通商事务不断扩大。",
@@ -20284,18 +20094,19 @@
       ],
       "mainline": {
         "relation": "none",
-        "factions": [],
-        "storylines": []
+        "factions": []
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials"
       ]
     },
     {
       "id": "QG_034",
       "sequence": 293,
-      "threadId": "qing_officials",
       "placeId": "taiyuan",
       "title": "沈桂芬实授山西巡抚",
       "before": "同治初年朝廷调整各省督抚。",
@@ -20344,18 +20155,19 @@
         "relation": "none",
         "factions": [
           "清政府"
-        ],
-        "storylines": []
+        ]
       },
       "category": "politics",
       "tags": [
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials"
       ]
     },
     {
       "id": "QG_035",
       "sequence": 294,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "清廷命抚恤江南民众",
       "before": "天京陷落后，江南许多地区仍面临战后恢复问题。",
@@ -20395,20 +20207,20 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "reconstruction"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "reconstruction"
       ]
     },
     {
       "id": "QG_036",
       "sequence": 295,
-      "threadId": "qing_admin",
       "placeId": "beijing",
       "title": "裁撤江北厘金并恢复两淮盐务",
       "before": "江南战局改变，战时税收和盐务需调整。",
@@ -20447,21 +20259,21 @@
         "relation": "context",
         "factions": [
           "清政府"
-        ],
-        "storylines": [
-          "finance",
-          "reconstruction"
         ]
       },
       "category": "economy",
       "tags": [
         "主线"
+      ],
+      "storylineIds": [
+        "qing_admin",
+        "finance",
+        "reconstruction"
       ]
     },
     {
       "id": "QG_037",
       "sequence": 296,
-      "threadId": "qing_officials",
       "placeId": "nanjing",
       "title": "曾国藩与曾国荃获封爵",
       "before": "清军攻克天京后，朝廷论功。",
@@ -20523,23 +20335,23 @@
           "太平天国",
           "清政府",
           "湘军"
-        ],
-        "storylines": [
-          "militia",
-          "qing_command"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing_officials",
+        "militia",
+        "qing_command"
       ]
     },
     {
       "id": "ML_001",
       "sequence": 297,
       "title": "曾国藩奉命帮办湖南团练",
-      "threadId": "qing",
       "placeId": "changsha",
       "before": "清廷正规军难以遏制太平军进展，急需地方武装。",
       "event": "曾国藩接到协助湖南巡抚办理团练的谕旨。",
@@ -20587,22 +20399,22 @@
           "湘军",
           "地方团练",
           "太平天国"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "militia"
       ]
     },
     {
       "id": "ML_002",
       "sequence": 298,
       "title": "曾国藩发布《讨粤匪檄》",
-      "threadId": "qing",
       "placeId": "changsha",
       "before": "湘军逐渐成形，曾国藩需要动员地方士绅和军民。",
       "event": "曾国藩在出师之际发布檄文，以维护传统礼教为号召反对太平天国。",
@@ -20638,22 +20450,22 @@
           "湘军",
           "清政府",
           "太平天国"
-        ],
-        "storylines": [
-          "militia"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "qing",
+        "militia"
       ]
     },
     {
       "id": "ML_003",
       "sequence": 299,
       "title": "张乐行等响应太平军北伐",
-      "threadId": "nian",
       "placeId": "yongcheng",
       "before": "太平军北伐进入安徽、河南，淮北地方捻党原已存在。",
       "event": "张乐行等组织力量响应北伐，参与反清斗争。",
@@ -20691,22 +20503,21 @@
           "捻军",
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "nian"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "nian"
       ]
     },
     {
       "id": "ML_004",
       "sequence": 300,
       "title": "吴如孝与秦日纲解镇江之围",
-      "threadId": "east",
       "placeId": "zhenjiang",
       "before": "镇江受到清军围困，天京需要维持长江下游通道。",
       "event": "镇江守将吴如孝与秦日纲所部协同，击退围城清军。",
@@ -20742,22 +20553,21 @@
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "storylines": [
-          "east"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "east"
       ]
     },
     {
       "id": "ML_005",
       "sequence": 301,
       "title": "清廷购置的阿思本舰队发生指挥权争议",
-      "threadId": "foreign",
       "placeId": "beijing",
       "before": "清廷试图引入外国舰船应对太平军，但购船安排涉及外国人员指挥权。",
       "event": "舰队抵达后，李泰国与阿思本方面提出的指挥安排受到清方大员反对，曾国藩、李鸿章要求解散。",
@@ -20794,22 +20604,22 @@
           "清政府",
           "英法等外国势力",
           "太平天国"
-        ],
-        "storylines": [
-          "foreign_aid"
         ]
       },
       "category": "politics",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "foreign",
+        "foreign_aid"
       ]
     },
     {
       "id": "ML_006",
       "sequence": 302,
       "title": "天京余部转入湖州",
-      "threadId": "court",
       "placeId": "huzhou",
       "before": "天京陷落后，幼天王和洪仁玕需要寻找尚存的据点。",
       "event": "洪仁玕等抵达湖州，与黄文金所部会合，清军持续进攻。",
@@ -20849,22 +20659,21 @@
           "湘军",
           "淮军",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     },
     {
       "id": "ML_007",
       "sequence": 303,
       "title": "太平军撤离湖州",
-      "threadId": "court",
       "placeId": "huzhou",
       "before": "湖州守军遭到清军围攻，城中防御日益困难。",
       "event": "太平军于8月28日撤出湖州。",
@@ -20917,15 +20726,15 @@
           "湘军",
           "淮军",
           "清政府"
-        ],
-        "storylines": [
-          "court"
         ]
       },
       "category": "military",
       "tags": [
         "主线",
         "人物志"
+      ],
+      "storylineIds": [
+        "court"
       ]
     }
   ],
@@ -22264,7 +22073,7 @@
       "kind": "excerpt"
     }
   },
-  "mainlineSchemaVersion": 1,
+  "mainlineSchemaVersion": 2,
   "categorySchemaVersion": 1,
   "categories": {
     "military": {
@@ -22290,71 +22099,6 @@
     "unknown": {
       "name": "未分类",
       "color": "#888888"
-    }
-  },
-  "mainlineStorylines": {
-    "rise": {
-      "name": "金田至定都"
-    },
-    "north": {
-      "name": "北伐孤军"
-    },
-    "west": {
-      "name": "西征与长江争夺"
-    },
-    "court": {
-      "name": "天京政局与保卫"
-    },
-    "east": {
-      "name": "苏浙沪战局"
-    },
-    "nian": {
-      "name": "捻军"
-    },
-    "stone": {
-      "name": "翼王转战"
-    },
-    "diplomacy": {
-      "name": "天京对外交涉"
-    },
-    "militia": {
-      "name": "清方团练与湘淮军发展"
-    },
-    "finance": {
-      "name": "清廷战时财政"
-    },
-    "taiping_governance": {
-      "name": "太平天国制度与文告"
-    },
-    "qing_regency": {
-      "name": "清廷皇位继承与中枢权力变化"
-    },
-    "foreign_war": {
-      "name": "第二次鸦片战争与清廷议和"
-    },
-    "secret_societies": {
-      "name": "会党起事与战局牵动"
-    },
-    "shanghai_customs": {
-      "name": "上海战时口岸治理"
-    },
-    "war_life": {
-      "name": "战乱中的民生与文化"
-    },
-    "reconstruction": {
-      "name": "战后善后与恢复"
-    },
-    "arsenal": {
-      "name": "清方军械与技术发展"
-    },
-    "foreign_aid": {
-      "name": "清方借助外国军事力量"
-    },
-    "qing_command": {
-      "name": "清方军政任免与决策"
-    },
-    "taiping_writings": {
-      "name": "太平天国人物军旅诗文"
     }
   },
   "books": {
@@ -24889,5 +24633,155 @@
       }
     }
   },
-  "bookSchemaVersion": 1
+  "bookSchemaVersion": 1,
+  "storylines": {
+    "rise": {
+      "name": "金田至定都",
+      "description": "从广西起事到长江中下游建立政权"
+    },
+    "north": {
+      "name": "北伐孤军",
+      "description": "北进、援军失败与孤军覆灭"
+    },
+    "west": {
+      "name": "西征与长江争夺",
+      "description": "湘军、太平军争夺中游与安庆"
+    },
+    "court": {
+      "name": "天京政局与保卫",
+      "description": "建都、内讧、重组与都城覆灭"
+    },
+    "east": {
+      "name": "苏浙沪战局",
+      "description": "东进、列强介入和江南反攻"
+    },
+    "qing": {
+      "name": "清廷与地方军",
+      "description": "清方组织、继承与权力转移"
+    },
+    "foreign": {
+      "name": "列强与条约",
+      "description": "第二次鸦片战争、边界和条约"
+    },
+    "nian": {
+      "name": "捻军",
+      "description": "淮北联合与跨省作战"
+    },
+    "local": {
+      "name": "会党与地方起义",
+      "description": "小刀会、广东红兵与大成国"
+    },
+    "southwest": {
+      "name": "西南西北动荡",
+      "description": "云南与西北的地方起事（非同一组织）"
+    },
+    "stone": {
+      "name": "翼王转战",
+      "description": "石达开离京后的独立征战"
+    },
+    "reform": {
+      "name": "制度与社会",
+      "description": "财政、教育、经济、河患和制度"
+    },
+    "diplomacy": {
+      "name": "天京对外交涉",
+      "description": "列强与太平天国交涉"
+    },
+    "culture_poetry": {
+      "name": "文化 · 诗词与文学",
+      "description": "诗词创作、纪事文学及文学观念；同类不等于直接因果"
+    },
+    "culture_opera": {
+      "name": "文化 · 戏曲与演出",
+      "description": "戏班、戏园、剧本刊刻与演出环境"
+    },
+    "culture_print": {
+      "name": "文化 · 出版与译介",
+      "description": "书籍刊印、知识传播及报刊"
+    },
+    "economy": {
+      "name": "经济 · 货币与商贸",
+      "description": "财政货币、商业与港口；类别相同不代表直接因果"
+    },
+    "livelihood": {
+      "name": "民生 · 医疗与社会",
+      "description": "疫病、医疗与生活；类别相同不代表直接因果"
+    },
+    "art": {
+      "name": "文化 · 绘画与摄影",
+      "description": "艺术创作、摄影与美术教育；类别相同不代表直接因果"
+    },
+    "science": {
+      "name": "科技 · 机器与工程",
+      "description": "科学技术与工程试制；类别相同不代表直接因果"
+    },
+    "education": {
+      "name": "教育 · 学堂与人才",
+      "description": "教育及知识传承；类别相同不代表直接因果"
+    },
+    "qing_court": {
+      "name": "清廷 · 皇室与中枢",
+      "description": "宫廷个人经历、皇位继承与中枢人事"
+    },
+    "qing_officials": {
+      "name": "清廷 · 督抚与官员",
+      "description": "官员任免、仕途、奏议及奖惩"
+    },
+    "qing_admin": {
+      "name": "清廷 · 政务与民生",
+      "description": "行政、赋役、救济、司法及善后措施"
+    },
+    "militia": {
+      "name": "清方团练与湘淮军发展",
+      "description": ""
+    },
+    "finance": {
+      "name": "清廷战时财政",
+      "description": ""
+    },
+    "taiping_governance": {
+      "name": "太平天国制度与文告",
+      "description": ""
+    },
+    "qing_regency": {
+      "name": "清廷皇位继承与中枢权力变化",
+      "description": ""
+    },
+    "foreign_war": {
+      "name": "第二次鸦片战争与清廷议和",
+      "description": ""
+    },
+    "secret_societies": {
+      "name": "会党起事与战局牵动",
+      "description": ""
+    },
+    "shanghai_customs": {
+      "name": "上海战时口岸治理",
+      "description": ""
+    },
+    "war_life": {
+      "name": "战乱中的民生与文化",
+      "description": ""
+    },
+    "reconstruction": {
+      "name": "战后善后与恢复",
+      "description": ""
+    },
+    "arsenal": {
+      "name": "清方军械与技术发展",
+      "description": ""
+    },
+    "foreign_aid": {
+      "name": "清方借助外国军事力量",
+      "description": ""
+    },
+    "qing_command": {
+      "name": "清方军政任免与决策",
+      "description": ""
+    },
+    "taiping_writings": {
+      "name": "太平天国人物军旅诗文",
+      "description": ""
+    }
+  }
 }

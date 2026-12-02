@@ -12,15 +12,14 @@
 
 ## 数据文件
 
-events.json 是唯一完整的默认数据库（schemaVersion: 3）。data.js 是它的离线运行镜像，不需要网络请求。不要单独修改派生文件。
+events.json 是唯一完整的默认数据库（schemaVersion: 4）。data.js 是它的离线运行镜像，不需要网络请求。不要单独修改派生文件。
 
 | 集合 | 内容 |
 | --- | --- |
 | events | 事件及时间、人物、主线、引用 |
 | places | 历史地点、经纬度、现代地名及别名 |
 | categories | 事件分类 |
-| threads | 原有事件脉络 |
-| mainlineStorylines | 主线脉络 |
+| storylines | 统一历史脉络（事件通过 storylineIds 多选关联） |
 | sources | 史料来源 |
 | passages | 原文与白话译文 |
 | books | 书籍、卷章和来源关系（运行时由来源构建） |

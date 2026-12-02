@@ -8,7 +8,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -19,7 +19,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -29,7 +29,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise",
         "taiping_governance"
       ]
@@ -40,7 +40,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -51,7 +51,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -62,7 +62,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -72,7 +72,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise",
         "taiping_governance"
       ]
@@ -84,7 +84,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -95,7 +95,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -106,7 +106,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -116,7 +116,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -126,7 +126,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -136,7 +136,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -146,7 +146,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -157,7 +157,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -168,7 +168,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -178,7 +178,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -189,7 +189,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -199,7 +199,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court",
         "taiping_governance"
       ]
@@ -211,7 +211,8 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "court"
       ]
     },
@@ -221,7 +222,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -232,7 +233,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "rise"
       ]
     },
@@ -243,7 +244,7 @@
         "太平天国",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "diplomacy"
       ]
     },
@@ -254,7 +255,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -264,7 +265,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -275,7 +276,8 @@
         "清政府",
         "小刀会"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -285,7 +287,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -296,7 +298,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -307,7 +309,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -317,7 +319,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -328,7 +330,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -340,7 +342,8 @@
         "小刀会",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -348,7 +351,8 @@
       "title": "厘金逐渐推广",
       "relation": "direct",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "reform",
         "finance"
       ]
     },
@@ -359,7 +363,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -369,7 +373,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "reform",
         "taiping_governance"
       ]
     },
@@ -380,7 +385,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -391,7 +396,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -403,7 +408,8 @@
         "湘军",
         "地方团练"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "militia"
       ]
     },
@@ -413,7 +419,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -424,7 +430,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -435,7 +441,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -446,7 +452,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -457,7 +463,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -468,7 +474,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -479,7 +485,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -489,7 +495,8 @@
       "factions": [
         "广东红兵 / 大成国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -501,7 +508,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -513,7 +520,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -524,7 +531,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -535,7 +542,8 @@
         "清政府",
         "小刀会"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -545,7 +553,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -557,7 +565,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -567,7 +575,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -577,7 +585,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "reform"
+      ]
     },
     "E051": {
       "title": "捻军会盟",
@@ -586,7 +596,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -597,7 +607,8 @@
         "太平天国",
         "广东红兵 / 大成国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -608,7 +619,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -619,7 +630,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -630,7 +641,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -641,7 +653,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -651,7 +663,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing"
+      ]
     },
     "E057": {
       "title": "首次摧破江南大营",
@@ -660,7 +674,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -671,7 +685,7 @@
         "太平天国",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -679,7 +693,9 @@
       "title": "杜文秀在蒙化起事",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "E059": {
       "title": "天京事变爆发",
@@ -687,7 +703,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -697,7 +713,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "E061": {
       "title": "亚罗号事件",
@@ -706,7 +724,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -716,7 +735,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -727,7 +746,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -739,7 +758,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -749,7 +768,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -760,7 +779,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -772,7 +791,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -782,7 +801,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -793,7 +812,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -805,7 +825,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -816,7 +836,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -827,7 +847,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -838,7 +858,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -849,7 +869,7 @@
         "太平天国",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -859,7 +879,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -869,7 +889,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -880,7 +901,8 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "east"
       ]
     },
@@ -892,7 +914,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -902,7 +924,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -913,7 +936,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -924,7 +947,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -935,7 +958,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -946,7 +969,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -957,7 +980,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -968,7 +992,9 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": []
+      "storylineIds": [
+        "foreign"
+      ]
     },
     "E073": {
       "title": "《天津条约》陆续签订",
@@ -976,7 +1002,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -987,7 +1014,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -998,7 +1025,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1009,7 +1036,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1021,7 +1048,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1032,7 +1059,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1043,7 +1070,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1055,7 +1083,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1067,7 +1095,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -1077,7 +1105,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1087,7 +1115,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1098,7 +1126,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1108,7 +1137,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court",
         "taiping_governance"
       ]
@@ -1119,7 +1148,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "stone"
       ]
     },
@@ -1129,7 +1158,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "stone"
       ]
     },
@@ -1139,7 +1168,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1151,7 +1180,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1162,7 +1191,7 @@
         "太平天国",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "court",
         "taiping_governance"
       ]
@@ -1173,7 +1202,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1184,7 +1213,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1195,7 +1224,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1205,7 +1234,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1217,7 +1246,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1228,7 +1257,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1240,7 +1269,7 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1252,7 +1281,7 @@
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1264,7 +1293,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1275,7 +1304,7 @@
         "太平天国",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east",
         "foreign_aid"
       ]
@@ -1287,7 +1316,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1299,7 +1328,7 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1310,7 +1339,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1321,7 +1351,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1332,7 +1363,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1342,7 +1374,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1353,7 +1386,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1365,7 +1399,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1375,7 +1409,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "foreign"
+      ]
     },
     "E174": {
       "title": "早期解围努力受挫",
@@ -1384,7 +1420,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1394,7 +1430,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "reform",
         "foreign_war"
       ]
     },
@@ -1406,7 +1443,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -1417,7 +1454,7 @@
         "太平天国",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "diplomacy"
       ]
     },
@@ -1428,7 +1465,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1439,7 +1476,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1451,7 +1488,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1461,7 +1498,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1471,7 +1508,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "qing_regency"
       ]
     },
@@ -1482,7 +1520,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1492,7 +1530,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "qing_regency"
       ]
     },
@@ -1502,7 +1541,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "qing_regency"
       ]
     },
@@ -1513,7 +1553,7 @@
         "太平天国",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1524,7 +1564,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1535,7 +1575,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "reform",
         "arsenal"
       ]
     },
@@ -1547,7 +1588,7 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1559,7 +1600,7 @@
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east",
         "foreign_aid"
       ]
@@ -1573,7 +1614,7 @@
         "湘军",
         "淮军"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1585,7 +1626,7 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1597,7 +1638,7 @@
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1609,7 +1650,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1620,7 +1661,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1631,7 +1672,9 @@
         "清政府",
         "地方团练"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "E112": {
       "title": "陈玉成被处死",
@@ -1640,7 +1683,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "west"
       ]
     },
@@ -1651,7 +1694,9 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": []
+      "storylineIds": [
+        "reform"
+      ]
     },
     "E115": {
       "title": "华尔在浙江战事中死亡",
@@ -1661,7 +1706,7 @@
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1673,7 +1718,7 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1683,7 +1728,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "E117": {
       "title": "金华失守",
@@ -1692,7 +1739,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1703,7 +1750,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1717,7 +1764,7 @@
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
         "east",
         "foreign_aid"
       ]
@@ -1729,7 +1776,7 @@
         "清政府",
         "捻军"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -1742,7 +1789,7 @@
         "淮军",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1753,7 +1800,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "stone"
       ]
     },
@@ -1763,7 +1810,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "stone"
       ]
     },
@@ -1776,7 +1823,7 @@
         "淮军",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1787,7 +1834,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1798,7 +1845,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1810,7 +1857,7 @@
         "清政府",
         "淮军"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -1822,7 +1869,7 @@
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "storylines": [
+      "storylineIds": [
         "east",
         "foreign_aid"
       ]
@@ -1833,7 +1880,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1843,7 +1890,7 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1853,7 +1900,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "E132": {
       "title": "天京陷落",
@@ -1862,7 +1911,7 @@
         "太平天国",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1873,7 +1922,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1883,7 +1932,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "foreign"
+      ]
     },
     "E135": {
       "title": "幼天王与洪仁玕先后被俘",
@@ -1892,7 +1943,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1903,7 +1954,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1914,7 +1965,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -1924,7 +1975,9 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "D001": {
       "title": "北伐 · 全程",
@@ -1933,7 +1986,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "north"
       ]
     },
@@ -1944,7 +1997,8 @@
         "清政府",
         "小刀会"
       ],
-      "storylines": [
+      "storylineIds": [
+        "local",
         "secret_societies"
       ]
     },
@@ -1955,7 +2009,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_war"
       ]
     },
@@ -1963,7 +2018,9 @@
       "title": "三雅园开张",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "CULT_002": {
       "title": "《幼学诗》刊印",
@@ -1971,7 +2028,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "taiping_governance"
       ]
     },
@@ -1979,13 +2037,17 @@
       "title": "《海国图志》百卷本刊刻",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_004": {
       "title": "李善兰与伟烈亚力开始合作续译",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_005": {
       "title": "金和《痛定》纪事诗",
@@ -1993,7 +2055,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "war_life"
       ]
     },
@@ -2003,7 +2066,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "war_life"
       ]
     },
@@ -2013,7 +2077,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_print",
         "taiping_governance"
       ]
     },
@@ -2023,7 +2088,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "war_life"
       ]
     },
@@ -2033,7 +2099,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_opera",
         "secret_societies"
       ]
     },
@@ -2041,37 +2108,48 @@
       "title": "《几何原本》后九卷译成并刊行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_011": {
       "title": "黄燮清汇刻《倚晴楼七种曲》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "CULT_012": {
       "title": "《六合丛谈》创刊",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_013": {
       "title": "《代微积拾级》译本刊行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_014": {
       "title": "《代数学》译本刊行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_015": {
       "title": "蒋春霖作《满庭芳·黄叶人家》",
       "relation": "context",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "war_life"
       ]
     },
@@ -2081,7 +2159,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_opera",
         "war_life"
       ]
     },
@@ -2091,7 +2170,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "CULT_018": {
       "title": "粤剧禁演限制有所松动",
@@ -2099,7 +2180,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_opera",
         "secret_societies"
       ]
     },
@@ -2109,7 +2191,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_opera",
         "war_life"
       ]
     },
@@ -2117,25 +2200,33 @@
       "title": "郑珍作《经死哀》等纪事诗",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_poetry"
+      ]
     },
     "CULT_021": {
       "title": "《上海新报》创办",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "CULT_022": {
       "title": "清宫再次选调民间戏曲艺人",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "CULT_023": {
       "title": "清宫裁退此前选调的艺人",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "CULT_024": {
       "title": "洪仁玕等发布《戒浮文巧言谕》",
@@ -2143,7 +2234,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "taiping_governance"
       ]
     },
@@ -2153,7 +2245,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "taiping_writings"
       ]
     },
@@ -2163,7 +2256,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_print",
         "taiping_governance"
       ]
     },
@@ -2173,7 +2267,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "taiping_writings"
       ]
     },
@@ -2181,25 +2276,33 @@
       "title": "上海伤寒流行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     "R2_002": {
       "title": "任熊绘《大梅诗意图》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_003": {
       "title": "同乐园演出《万年甲子》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "R2_004": {
       "title": "仓山设教会学塾",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "education"
+      ]
     },
     "R2_005": {
       "title": "户部官票发行",
@@ -2207,7 +2310,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "finance"
       ]
     },
@@ -2217,7 +2321,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "finance"
       ]
     },
@@ -2225,7 +2330,8 @@
       "title": "大清宝钞开始发行",
       "relation": "context",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "finance"
       ]
     },
@@ -2233,7 +2339,9 @@
       "title": "屈臣氏西药房开业",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     "R2_009": {
       "title": "上海江海关业务陷入停顿",
@@ -2242,7 +2350,8 @@
         "小刀会",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2252,7 +2361,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2262,7 +2372,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "shanghai_customs"
       ]
     },
@@ -2270,49 +2381,64 @@
       "title": "任熊绘《狗》轴",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_013": {
       "title": "任熊作《四梅图》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_014": {
       "title": "重华宫演出《万民感仰》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "R2_015": {
       "title": "《遐迩贯珍》创刊",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_016": {
       "title": "《遐迩贯珍》停刊",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_017": {
       "title": "福州南台民众反对铁钱",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     "R2_018": {
       "title": "东昇号生产茉莉花茶",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "economy"
+      ]
     },
     "R2_019": {
       "title": "胡林翼设武昌书局",
       "relation": "context",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "culture_print",
         "qing_command"
       ]
     },
@@ -2320,19 +2446,25 @@
       "title": "美华书局设机械印刷机",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_021": {
       "title": "仓山太茂女校创设",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "education"
+      ]
     },
     "R2_022": {
       "title": "《福州府差报》创刊",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_023": {
       "title": "李泰国获任总税务司",
@@ -2340,7 +2472,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2350,7 +2483,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_poetry",
         "taiping_writings",
         "stone"
       ]
@@ -2361,7 +2495,9 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_026": {
       "title": "贝亚托拍摄北京城市全景",
@@ -2369,7 +2505,9 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_027": {
       "title": "容闳访问天京并提出新政建议",
@@ -2378,7 +2516,8 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "education",
         "taiping_governance"
       ]
     },
@@ -2386,7 +2525,8 @@
       "title": "江南战乱期间霍乱流行",
       "relation": "context",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "livelihood",
         "war_life"
       ]
     },
@@ -2396,7 +2536,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2406,7 +2547,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2416,7 +2558,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "economy",
         "shanghai_customs"
       ]
     },
@@ -2424,7 +2567,8 @@
       "title": "徐寿、华蘅芳试制蒸汽机模型",
       "relation": "context",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "science",
         "arsenal"
       ]
     },
@@ -2432,7 +2576,9 @@
       "title": "旗昌轮船公司开办",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "economy"
+      ]
     },
     "R2_034": {
       "title": "法租界退出联合市政管理",
@@ -2440,7 +2586,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "shanghai_customs"
       ]
     },
@@ -2450,13 +2597,17 @@
       "factions": [
         "地方团练"
       ],
-      "storylines": []
+      "storylineIds": [
+        "local"
+      ]
     },
     "R2_036": {
       "title": "上海同文馆设立",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "education"
+      ]
     },
     "R2_037": {
       "title": "松江洋炮局创设",
@@ -2464,7 +2615,8 @@
       "factions": [
         "淮军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "science",
         "arsenal"
       ]
     },
@@ -2472,7 +2624,9 @@
       "title": "洋行在沪设立保家行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "economy"
+      ]
     },
     "R2_039": {
       "title": "英美租界合并",
@@ -2480,7 +2634,8 @@
       "factions": [
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "shanghai_customs"
       ]
     },
@@ -2490,7 +2645,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "local"
+      ]
     },
     "R2_041": {
       "title": "赫德继任总税务司",
@@ -2499,7 +2656,8 @@
         "清政府",
         "英法等外国势力"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_aid"
       ]
     },
@@ -2509,7 +2667,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "science",
         "arsenal"
       ]
     },
@@ -2517,19 +2676,25 @@
       "title": "上海公病院开始运行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "livelihood"
+      ]
     },
     "R2_044": {
       "title": "土山湾孤儿院与画馆",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "art"
+      ]
     },
     "R2_045": {
       "title": "广东同文馆创办",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "education"
+      ]
     },
     "R2_046": {
       "title": "金陵书局设立",
@@ -2537,7 +2702,8 @@
       "factions": [
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_print",
         "reconstruction"
       ]
     },
@@ -2545,7 +2711,9 @@
       "title": "《字林西报》独立发行",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_048": {
       "title": "《万国公法》中文译本刊行",
@@ -2553,7 +2721,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "culture_print"
+      ]
     },
     "R2_049": {
       "title": "天京设镌刻营与刷书衙",
@@ -2561,7 +2731,8 @@
       "factions": [
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "culture_print",
         "taiping_governance"
       ]
     },
@@ -2569,19 +2740,25 @@
       "title": "张秀眉领导贵州苗民起义",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "R2_051": {
       "title": "魏秀仁创作《花月痕》主体",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_poetry"
+      ]
     },
     "R2_052": {
       "title": "同乐园再次演出《万年甲子》",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "culture_opera"
+      ]
     },
     "R2_053": {
       "title": "侗族与苗族起义力量会合",
@@ -2589,13 +2766,17 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "southwest"
+      ]
     },
     "R2_054": {
       "title": "贝满女子学校前身创办",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "education"
+      ]
     },
     "QG_001": {
       "title": "清廷减免旧欠钱粮及受灾地区赋税",
@@ -2603,13 +2784,17 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_002": {
       "title": "军机章京考试规则厘定",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_003": {
       "title": "朝廷商议河运与海运并行漕粮",
@@ -2617,13 +2802,17 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_004": {
       "title": "慈禧入宫获封兰贵人",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_005": {
       "title": "道光帝安葬慕陵",
@@ -2631,7 +2820,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_006": {
       "title": "左宗棠出任湖南巡抚幕僚",
@@ -2640,7 +2831,8 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "militia"
       ]
     },
@@ -2650,7 +2842,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_court",
         "qing_regency"
       ]
     },
@@ -2660,19 +2853,24 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_009": {
       "title": "慈禧晋封懿嫔",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_010": {
       "title": "内库拨银支援胜保军营",
       "relation": "direct",
       "factions": [],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "finance"
       ]
     },
@@ -2683,7 +2881,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "finance"
       ]
     },
@@ -2694,7 +2893,8 @@
         "清政府",
         "地方团练"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "militia"
       ]
     },
@@ -2702,13 +2902,17 @@
       "title": "康慈皇太后去世",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_014": {
       "title": "奕訢退出军机处",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_015": {
       "title": "内帑续赈直隶山东灾民",
@@ -2716,7 +2920,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_016": {
       "title": "合肥获免三年额赋",
@@ -2724,7 +2930,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "reconstruction"
       ]
     },
@@ -2734,19 +2941,25 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_018": {
       "title": "京师米价上涨并开设饭厂",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_admin"
+      ]
     },
     "QG_019": {
       "title": "慈禧晋封懿贵妃",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_020": {
       "title": "曾国藩父丧获准回乡治丧",
@@ -2754,7 +2967,8 @@
       "factions": [
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "militia"
       ]
     },
@@ -2764,7 +2978,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "finance"
       ]
     },
@@ -2774,7 +2989,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_court",
         "qing_regency"
       ]
     },
@@ -2782,7 +2998,9 @@
       "title": "载淳就学由李鸿藻授读",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_court"
+      ]
     },
     "QG_024": {
       "title": "董元醇奏请皇太后权理朝政",
@@ -2790,7 +3008,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "qing_regency"
       ]
     },
@@ -2800,7 +3019,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "qing_command"
       ]
     },
@@ -2810,7 +3030,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_court",
         "qing_regency"
       ]
     },
@@ -2820,7 +3041,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "finance"
       ]
     },
@@ -2831,7 +3053,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "militia",
         "qing_command"
       ]
@@ -2842,7 +3065,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "reconstruction"
       ]
     },
@@ -2852,7 +3076,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "qing_command"
       ]
     },
@@ -2863,7 +3088,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "qing_command"
       ]
     },
@@ -2874,7 +3100,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "reconstruction"
       ]
     },
@@ -2882,7 +3109,9 @@
       "title": "李鸿章暂兼南洋通商大臣",
       "relation": "none",
       "factions": [],
-      "storylines": []
+      "storylineIds": [
+        "qing_officials"
+      ]
     },
     "QG_034": {
       "title": "沈桂芬实授山西巡抚",
@@ -2890,7 +3119,9 @@
       "factions": [
         "清政府"
       ],
-      "storylines": []
+      "storylineIds": [
+        "qing_officials"
+      ]
     },
     "QG_035": {
       "title": "清廷命抚恤江南民众",
@@ -2899,7 +3130,8 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "reconstruction"
       ]
     },
@@ -2909,7 +3141,8 @@
       "factions": [
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_admin",
         "finance",
         "reconstruction"
       ]
@@ -2922,7 +3155,8 @@
         "清政府",
         "湘军"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing_officials",
         "militia",
         "qing_command"
       ]
@@ -2936,7 +3170,8 @@
         "地方团练",
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "militia"
       ]
     },
@@ -2948,7 +3183,8 @@
         "清政府",
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "qing",
         "militia"
       ]
     },
@@ -2960,7 +3196,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "nian"
       ]
     },
@@ -2971,7 +3207,7 @@
         "太平天国",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "east"
       ]
     },
@@ -2983,7 +3219,8 @@
         "英法等外国势力",
         "太平天国"
       ],
-      "storylines": [
+      "storylineIds": [
+        "foreign",
         "foreign_aid"
       ]
     },
@@ -2996,7 +3233,7 @@
         "淮军",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     },
@@ -3009,7 +3246,7 @@
         "淮军",
         "清政府"
       ],
-      "storylines": [
+      "storylineIds": [
         "court"
       ]
     }

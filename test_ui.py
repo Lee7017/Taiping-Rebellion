@@ -91,10 +91,19 @@ with sync_playwright() as p:
     page.screenshot(path=str(out/'04-jintian-translation.png'),full_page=True,animations='disabled')
     popup.locator('[data-sl-citation-close]').click()
     # Current-format database: validate, persist, reload and round-trip imports.
-    assert page.evaluate("validate(data) && data.schemaVersion===3")
+    assert page.evaluate("validate(data) && data.schemaVersion===4")
+    assert page.evaluate("Object.keys(data.storylines).length===37 && data.events.every(e=>e.storylineIds.length&&e.storylineIds.every(id=>data.storylines[id]))")
+    page.evaluate("openEditor('E148')")
+    assert page.locator('#edStorylines').evaluate("(e)=>Array.from(e.selectedOptions,o=>o.value)") == page.evaluate("getEvent('E148').storylineIds")
+    page.locator('#editor [data-close="editor"]').first.click()
+    page.evaluate("openLibrary()")
+    page.locator('#libThread').select_option('rise')
+    assert page.locator('#libResults').get_by_text('太平军进入象州',exact=True).count() == 1
+    page.locator('#libThread').select_option('')
+    page.locator('#library [data-close="library"]').first.click()
     assert page.evaluate("JSON.stringify(data.events)===JSON.stringify(ATLAS_DATA.events)")
     assert page.evaluate("""() => {
-      const d=clone(data);d.schemaVersion=2;
+      const d=clone(data);d.schemaVersion=3;
       try{validate(d);return false}catch(e){return true}
     }""")
     assert page.evaluate("""() => {
