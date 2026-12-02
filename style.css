@@ -1105,3 +1105,14 @@ main.chronicle-closed{--left-width:0px}
 .sl-event-attribution{justify-content:flex-end}
 .sl-event-attribution button{display:inline-flex;gap:6px;align-items:center;padding:4px 9px;min-height:27px}
 @media(max-width:900px){main{display:block}.event-sidebar{width:min(90%,400px)}.event-sidebar .detail-title{font-size:22px}}
+
+/* v3.18 — compact event title and historical facts. */
+.event-sidebar .detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding-bottom:9px}
+.event-sidebar .detail-title{flex:1;min-width:0;margin:0;line-height:1.4;overflow-wrap:anywhere}
+.event-sidebar .detail-kicker{flex:none;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;border:1px solid var(--line);border-radius:4px;padding:3px 7px;margin-top:3px;font-size:var(--fs-2);line-height:1.3;color:var(--ink)}
+.event-sidebar .detail-kicker i{width:6px;height:6px}
+.event-sidebar .detail-facts{border-top:1px solid var(--line)}
+.event-sidebar .fact{grid-template-columns:32px minmax(0,1fr);gap:8px;padding:5px 0;line-height:1.65;align-items:baseline}
+.event-sidebar .fact dd{overflow-wrap:anywhere}
+.event-sidebar .fact-sub{display:inline;font-size:var(--fs-1);line-height:inherit;margin-left:6px}
+@media(max-width:900px){.event-sidebar .detail-head{gap:6px}.event-sidebar .detail-kicker{padding:3px 5px}.event-sidebar .detail-title{font-size:20px}}

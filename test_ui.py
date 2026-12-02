@@ -66,6 +66,7 @@ with sync_playwright() as p:
       e.sources=e.sources.filter(x=>x!=='TY_YONGAN_EDICT');e.citations=[];e.researchStatus='pending';
       delete d.sources.TY_YONGAN_EDICT;delete d.passages['TY_YONGAN_EDICT-p001'];
       d.events.find(e=>e.id==='E002').notes='本地用户编辑测试';
+      d.events.find(e=>e.id==='E002').subcategory='旧版二级类型';
       d.passages['Q401-p001'].modernChinese="洪秀全等占据桂平金田；撰史者认为其势力是清方所称各路反抗力量中最强悍的。";
       d.passages['Q401-p001'].notes="清方史书带有贬义，节选不能证明1851年1月11日的具体日期。";
       d.passages['Q-p002'].modernChinese='本地自定义译文';
@@ -75,6 +76,7 @@ with sync_playwright() as p:
     page.evaluate("setPlaying(false);focus('E004',true)")
     assert '受东王节制' in page.locator('#detail').inner_text()
     assert page.evaluate("getEvent('E002').notes")=='本地用户编辑测试'
+    assert page.evaluate("data.events.every(e=>!('subcategory' in e))")
     page.evaluate("focus('E001',true)")
     fold=page.locator('#detail .sl-event-fold')
     fold.locator('summary').first.click()
@@ -93,6 +95,7 @@ with sync_playwright() as p:
     page.evaluate("document.getElementById('library').close();openEditor('E001')")
     assert page.locator('#edMainRelation').input_value()=='included'
     assert page.locator('#edMainReviewed').count()==0
+    assert page.locator('#edSubcategory').count()==0
     assert page.locator('#slEventStatus').count()==0
     page.evaluate("document.getElementById('editor').close()")
     page.evaluate("focus('E001',true)")
@@ -191,6 +194,24 @@ with sync_playwright() as p:
     page.locator('#chronicleClose').click()
     page.locator('#chronicleSidebar').wait_for(state='hidden')
     page.screenshot(path=str(out/'14-unified-mobile-map.png'),full_page=True,animations='disabled')
+    page.set_viewport_size({'width':1440,'height':1000})
+    page.wait_for_function("!document.getElementById('chronicleSidebar').classList.contains('collapsed')")
+    page.evaluate("changeMode('all');focus('E148',true)")
+    assert page.locator('#detail .detail-title').inner_text()=='太平军进入象州'
+    assert page.locator('#detail .detail-kicker').inner_text()=='军事'
+    assert '军事行动' not in page.locator('#detail .detail-head').inner_text()
+    assert page.locator('#detail .detail-facts dt').all_text_contents()==['时间','地点']
+    assert page.locator('#detail .fact-sub').inner_text()=='今广西象州县'
+    assert page.locator('#detail .fact-sub').evaluate("(e)=>getComputedStyle(e).display")=='inline'
+    assert page.locator('#detail .detail-head').evaluate("(e)=>getComputedStyle(e).display")=='flex'
+    page.screenshot(path=str(out/'15-compact-event-header-desktop.png'),full_page=True,animations='disabled')
+    page.set_viewport_size({'width':390,'height':844})
+    page.wait_for_function("document.getElementById('chronicleSidebar').classList.contains('collapsed')")
+    page.evaluate("focus('E148',true)")
+    assert page.locator('#eventDetailPage').is_visible()
+    assert page.locator('#detail .detail-head').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+    assert page.locator('#detail .detail-facts').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
+    page.screenshot(path=str(out/'16-compact-event-header-mobile.png'),full_page=True,animations='disabled')
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()
