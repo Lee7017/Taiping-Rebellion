@@ -75,9 +75,9 @@ function mount(api){
    citationDialog.addEventListener('click',ev=>{const r=citationDialog.getBoundingClientRect();if(ev.target===citationDialog&&(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom))citationDialog.close()});
   }
   const sourceTitle=(s,p)=>{const loc=(p.locator||'').split(/ · |；/)[0];return s.title+(loc&&!/检索|定位|段落|条款|全文|开篇|原文/.test(loc)&&!s.title.includes(loc)?' · '+loc:'')};
-  citationDialog.innerHTML=`<div class="modal-head"><div><h2 id="slCitationTitle">史料原文</h2><p>${h(e.title)} · ${h(names[field])} · ${cs.length} 处</p></div><button type="button" data-sl-citation-close aria-label="关闭史料原文" autofocus>✕</button></div><div class="sl-citation-scroll">${cs.map(c=>{const p=d().passages[c.passageId],s=d().sources[c.sourceId];return `<article class="sl-event-evidence"><h4>${h(sourceTitle(s,p))}</h4><p class="sl-event-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'译文尚未收录')}</p></div>${p.notes?`<p class="sl-event-note">${h(p.notes)}</p>`:''}<footer class="sl-event-attribution"><button type="button" data-sl-open="${h(s.id)}">查看馆藏 <span aria-hidden="true">›</span></button></footer></article>`}).join('')}</div>`;
+  citationDialog.innerHTML=`<div class="modal-head"><div><h2 id="slCitationTitle">史料原文</h2><p>${h(e.title)} · ${h(names[field])} · ${cs.length} 处</p></div><button type="button" data-sl-citation-close aria-label="关闭史料原文" autofocus>✕</button></div><div class="sl-citation-scroll">${cs.map(c=>{const p=d().passages[c.passageId],s=d().sources[c.sourceId];return `<article class="sl-event-evidence"><h4>${h(sourceTitle(s,p))}</h4><p class="sl-event-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'译文尚未收录')}</p></div>${p.notes?`<p class="sl-event-note">${h(p.notes)}</p>`:''}<footer class="sl-event-attribution"><button type="button" data-sl-open="${h(s.id)}" data-sl-passage="${h(p.id)}">查看馆藏 <span aria-hidden="true">›</span></button></footer></article>`}).join('')}</div>`;
   citationDialog.querySelector('[data-sl-citation-close]').onclick=()=>citationDialog.close();
-  citationDialog.querySelectorAll('[data-sl-open]').forEach(b=>b.onclick=()=>{citationDialog.close();open(b.dataset.slOpen)});
+  citationDialog.querySelectorAll('[data-sl-open]').forEach(b=>b.onclick=()=>{citationDialog.close();open(b.dataset.slOpen,b.dataset.slPassage)});
   if(!citationDialog.open)citationDialog.showModal();
   citationDialog.querySelector('.sl-citation-scroll').scrollTop=0;
 }
@@ -97,7 +97,27 @@ function mount(api){
 
  function chapterSources(b){return Object.values(b.chapters).flatMap(c=>c.sourceIds).map(id=>d().sources[id]).filter(Boolean)}
  function bookForSource(id){return Object.values(d().books||{}).find(b=>Object.values(b.chapters).some(c=>c.sourceIds.includes(id)))}
- function open(id=null){api.pause();rebuildBooks(d());bookId=id?bookForSource(id)?.id:null;sourceId=id||null;readerTab='text';render();if(!dlg.open)dlg.showModal()}
+ function locateCitation(pid){
+  const reader=$('slReader'),target=[...reader.querySelectorAll('[data-passage-id]')].find(el=>el.dataset.passageId===pid);
+  if(!target)return;
+  requestAnimationFrame(()=>{
+   if(!dlg.open||!target.isConnected||readerTab!=='text')return;
+   target.classList.add('sl-cited-target');
+   const box=target.getBoundingClientRect(),viewport=reader.getBoundingClientRect();
+   const inset=Math.max(16,(reader.clientHeight-box.height)/2);
+   const top=reader.scrollTop+box.top-viewport.top-reader.clientTop-inset;
+   reader.scrollTo({top:Math.max(0,top),behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+  });
+ }
+ function open(id=null,targetId=null){
+  api.pause();rebuildBooks(d());
+  const target=targetId&&d().passages[targetId];
+  if(target&&d().sources[target.sourceId])id=target.sourceId;
+  bookId=id?bookForSource(id)?.id:null;sourceId=id||null;readerTab='text';
+  render();if(!dlg.open)dlg.showModal();
+  $('slReader').scrollTop=0;
+  if(target&&bookId)locateCitation(target.id);
+ }
  function goBook(id,preferred=null){bookId=id;const b=d().books[id];sourceId=preferred||chapterSources(b).find(s=>allP(s.id).length)?.id||chapterSources(b)[0]?.id;readerTab='text';render();$('slReader').scrollTop=0;}
  function render(){rebuildBooks(d());let data=d(),b=bookId&&data.books[bookId];if(!b&&sourceId&&dlg.dataset.page==='detail'){b=bookForSource(sourceId);bookId=b?.id||null}const detail=!!b;dlg.dataset.page=detail?'detail':'directory';$('slDirectory').hidden=detail;$('slDetail').hidden=!detail;$('slHeadTitle').textContent=detail?'史料详情':'史料库';$('slBack').hidden=!detail;
  if(detail){renderReader();return;}
@@ -111,7 +131,7 @@ function mount(api){
  const chapters=Object.values(b.chapters),chapter=chapters.find(c=>c.sourceIds.includes(sourceId)),chapterSS=(chapter?.sourceIds||[sourceId]).map(id=>d().sources[id]),ps=chapterSS.flatMap(x=>allP(x.id)),allIds=new Set(ss.map(s=>s.id)),ev=d().events.filter(e=>e.sources.some(id=>allIds.has(id))||e.citations.some(c=>allIds.has(c.sourceId))||(e.personReferences||[]).some(r=>allIds.has(r.sourceId)));
  const opts=chapters.map(c=>`<option value="${h(c.id)}" ${c.id===chapter?.id?'selected':''}>${h(c.title)}（${c.sourceIds.reduce((n,id)=>n+allP(id).length,0)} 段）</option>`).join('');
  $('slReader').innerHTML=`<div class="sl-book-head"><h3>${h(b.title)}</h3><p>${h([b.author,b.category].filter(Boolean).join(' · '))}</p></div><div class="sl-book-tabs" role="tablist">${[['text','原文与译文'],['events','关联事件'],['info','文献信息']].map(([k,t])=>`<button role="tab" type="button" data-tab="${k}" aria-selected="${readerTab===k}">${t}</button>`).join('')}</div>`;
- if(readerTab==='text'){$('slReader').innerHTML+=`<div class="sl-chapter-bar">${chapters.length>1?`<label>卷章 <select id="slChapter">${opts}</select></label>`:`<strong>${chapter?.title==='正文'?'正文':h(chapter?.title||'正文')}</strong>`}<span>${ps.length} 段</span><details class="sl-book-menu"><summary>管理</summary><div class="sl-menu-pop"><button id="slAddPassage">新增段落</button><button id="slTextImport">导入文本</button></div></details></div><div class="sl-book-pages">${ps.map(p=>`<article class="sl-evidence">${passageHTML(p)}<div class="sl-reader-foot">${h(d().sources[p.sourceId]?.edition||'')}${url(d().sources[p.sourceId])}<span class="sl-spacer"></span><details class="sl-book-menu"><summary>⋯</summary><div class="sl-menu-pop"><button data-pe="${h(p.id)}">编辑段落</button><button data-pd="${h(p.id)}" class="danger">删除段落</button></div></details></div></article>`).join('')||'<p class="sl-empty">原文尚未收录。</p>'}</div>`;
+ if(readerTab==='text'){$('slReader').innerHTML+=`<div class="sl-chapter-bar">${chapters.length>1?`<label>卷章 <select id="slChapter">${opts}</select></label>`:`<strong>${chapter?.title==='正文'?'正文':h(chapter?.title||'正文')}</strong>`}<span>${ps.length} 段</span><details class="sl-book-menu"><summary>管理</summary><div class="sl-menu-pop"><button id="slAddPassage">新增段落</button><button id="slTextImport">导入文本</button></div></details></div><div class="sl-book-pages">${ps.map(p=>`<article class="sl-evidence" data-passage-id="${h(p.id)}">${passageHTML(p)}<div class="sl-reader-foot">${h(d().sources[p.sourceId]?.edition||'')}${url(d().sources[p.sourceId])}<span class="sl-spacer"></span><details class="sl-book-menu"><summary>⋯</summary><div class="sl-menu-pop"><button data-pe="${h(p.id)}">编辑段落</button><button data-pd="${h(p.id)}" class="danger">删除段落</button></div></details></div></article>`).join('')||'<p class="sl-empty">原文尚未收录。</p>'}</div>`;
  if($('slChapter'))$('slChapter').onchange=()=>{const c=b.chapters[$('slChapter').value];sourceId=c.sourceIds.find(id=>allP(id).length)||c.sourceIds[0];renderReader()};
  $('slAddPassage').onclick=()=>editPassage();$('slTextImport').onclick=()=>$('slTextFile').click();
  $('slReader').querySelectorAll('[data-pe]').forEach(btn=>btn.onclick=()=>{sourceId=d().passages[btn.dataset.pe].sourceId;editPassage(btn.dataset.pe)});
