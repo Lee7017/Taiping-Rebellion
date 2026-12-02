@@ -315,6 +315,8 @@ with sync_playwright() as p:
     page.set_viewport_size({'width':1440,'height':1000})
     page.wait_for_function("!document.getElementById('chronicleSidebar').classList.contains('collapsed')")
     page.evaluate("changeMode('all');focus('E148',true)")
+    page.locator('#eventDetailPage').wait_for(state='visible')
+    page.wait_for_function("document.querySelector('#detail .detail-title')?.innerText==='太平军进入象州'")
     assert page.locator('#detail .detail-title').inner_text()=='太平军进入象州'
     assert page.locator('#detail .detail-kicker').inner_text()=='军事'
     assert '军事行动' not in page.locator('#detail .detail-head').inner_text()
@@ -327,6 +329,7 @@ with sync_playwright() as p:
     page.set_viewport_size({'width':390,'height':844})
     page.wait_for_function("document.getElementById('chronicleSidebar').classList.contains('collapsed')")
     page.evaluate("focus('E148',true)")
+    page.locator('#eventDetailPage').wait_for(state='visible')
     assert page.locator('#eventDetailPage').is_visible()
     assert page.locator('#detail .detail-head').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
     assert page.locator('#detail .detail-facts').evaluate("(e)=>e.scrollWidth<=e.clientWidth+1")
@@ -391,6 +394,7 @@ with sync_playwright() as p:
             assert visual.locator(selector).evaluate("e=>e.scrollWidth<=e.clientWidth+2"), (width,selector)
         def arrows():
             assert visual.evaluate("""()=>[...document.querySelectorAll('select:not([multiple])')].filter(e=>e.getClientRects().length).every(e=>getComputedStyle(e).backgroundRepeat==='no-repeat')"""), width
+        visual.locator('#eventDetailPage').wait_for(state='visible')
         no_overflow('#detail .detail-head')
         no_overflow('#detail .detail-facts')
         visual.screenshot(path=str(out/f'audit-{width}-detail.png'),animations='disabled')
@@ -461,6 +465,7 @@ with sync_playwright() as p:
     def observed(name,selector,prop,pseudo=''):
         m.wait_for_function("""([s,p,q])=>motionEvents.some(e=>e.el.matches?.(s)&&e.prop.split(',').includes(p)&&e.pseudo===q)""",arg=[selector,prop,pseudo],timeout=3500)
         passed.append(name)
+        print(f'Motion {len(passed)}/34: {name}', flush=True)
     def act(name,selector,prop,fn,pseudo=''):
         settle();clear();fn();observed(name,selector,prop,pseudo)
     def click(selector): m.locator(selector).click()
