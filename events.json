@@ -3114,6 +3114,42 @@
       "collectionStatus": "indexed",
       "rights": "书目及链接",
       "notes": "记创刊日为1861年11月19日。"
+    },
+    "AUD_Q214": {
+      "id": "AUD_Q214",
+      "title": "《清史稿》卷二百十四·后妃传·孝钦显皇后",
+      "author": "赵尔巽等编纂",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本（实体底本未核）",
+      "url": "https://zh.wikisource.org/wiki/清史稿/卷214#孝欽顯皇后",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。"
+    },
+    "AUD_ZENG": {
+      "id": "AUD_ZENG",
+      "title": "《讨粤匪檄》",
+      "author": "曾国藩",
+      "category": "历史文献",
+      "language": "classical_chinese",
+      "edition": "维基文库繁体电子转录本，oldid=7912990（实体底本未核）",
+      "url": "https://zh.wikisource.org/w/index.php?title=討粵匪檄&oldid=7912990",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。"
+    },
+    "AUD_YUNG": {
+      "id": "AUD_YUNG",
+      "title": "My Life in China and America · Chapter X: My Visit to the Taipings",
+      "author": "Yung Wing（容闳）",
+      "category": "当事人回忆录",
+      "language": "english",
+      "edition": "Henry Holt and Company, 1909；Wikisource 电子转录本",
+      "url": "https://en.wikisource.org/wiki/My_life_in_China_and_America/10_My_Visit_to_the_Taipings",
+      "collectionStatus": "excerpt",
+      "rights": "历史原著为公共领域；电子转录参见来源页面。",
+      "notes": "2026-12-02 核对所列网页正文；未逐字对照实体初版。"
     }
   },
   "events": [
@@ -3242,7 +3278,8 @@
       "after": "宗教信仰与政治权威合一，随后形成诸王统治体系。",
       "sources": [
         "T",
-        "Q"
+        "Q",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -3258,7 +3295,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-020",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪秀全于咸丰元年称天王。"
+        }
+      ],
       "personNames": [
         "洪秀全"
       ],
@@ -3348,7 +3394,8 @@
       "after": "借助早期组织网络重新集结，为随后进入永安创造条件。",
       "sources": [
         "EARLY",
-        "Q"
+        "Q",
+        "Q475"
       ],
       "notes": "",
       "time": {
@@ -3364,7 +3411,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q475",
+          "passageId": "AUD26-021",
+          "supports": [
+            "event"
+          ],
+          "claim": "洪秀全部队返回桂平新墟一带。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -4754,7 +4810,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-001",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记载海澄会党攻陷厦门等地；不证明公历五月起事的确切日期。"
+        }
+      ],
       "personNames": [
         "黄德美",
         "黄位"
@@ -6308,7 +6373,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-002",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方上奏收复上海县城。"
+        }
+      ],
       "personNames": [
         "刘丽川"
       ],
@@ -8370,7 +8444,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-003",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记载叶名琛被英方带走。"
+        }
+      ],
       "personNames": [
         "叶名琛"
       ],
@@ -8425,7 +8508,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-004",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明1858年清军重新推进至南京外围；现有起始月份需另证。"
+        }
+      ],
       "personNames": [
         "和春",
         "张国梁"
@@ -8524,7 +8616,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-006",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方记载麻城被来自安徽的起事军队攻陷。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -8651,7 +8752,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-005",
+          "supports": [
+            "event"
+          ],
+          "claim": "英法舰船进入大沽，清军退守。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -9003,7 +9113,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-007",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方报告桐城已被收复。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -10378,7 +10497,8 @@
       "after": "祁门成为湘军指挥据点，也因太平军活动承受压力。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q405"
       ],
       "notes": "",
       "time": {
@@ -10394,7 +10514,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q405",
+          "passageId": "AUD26-022",
+          "supports": [
+            "event"
+          ],
+          "claim": "曾国藩曾驻祁门。"
+        }
+      ],
       "personNames": [
         "曾国藩"
       ],
@@ -10493,7 +10622,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-008",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明大沽炮台失守。"
+        }
+      ],
       "personNames": [
         "僧格林沁"
       ],
@@ -11685,7 +11823,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-011",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方本纪记载宁波被太平军占领，不直接证明现有公历月份。"
+        }
+      ],
       "personNames": [
         "李世贤"
       ],
@@ -11739,7 +11886,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-012",
+          "supports": [
+            "event"
+          ],
+          "claim": "杭州陷落，王有龄、瑞昌死亡。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "王有龄"
@@ -11911,7 +12067,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-016",
+          "supports": [
+            "event"
+          ],
+          "claim": "同治元年四月清廷已称华尔所部为常胜军；改称的准确日期尚待核。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -12059,7 +12224,8 @@
       "after": "上海外围仍难迅速平定，双方进入持续拉锯。",
       "sources": [
         "T",
-        "Q2"
+        "Q2",
+        "Q411"
       ],
       "notes": "",
       "time": {
@@ -12075,7 +12241,24 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-013",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方收复青浦。"
+        },
+        {
+          "sourceId": "Q411",
+          "passageId": "AUD26-019",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明华尔曾放弃青浦。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -12252,7 +12435,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-014",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明西安、同州地区冲突扩大。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -12474,7 +12666,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q2",
+          "passageId": "AUD26-015",
+          "supports": [
+            "event"
+          ],
+          "claim": "李秀成发动大规模天京解围行动。"
+        }
+      ],
       "personNames": [
         "曾国荃",
         "李秀成",
@@ -12573,7 +12774,8 @@
       "sources": [
         "Q2",
         "H",
-        "PERS_ZJ"
+        "PERS_ZJ",
+        "Q412"
       ],
       "notes": "",
       "time": {
@@ -12589,7 +12791,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q412",
+          "passageId": "AUD26-017",
+          "supports": [
+            "event"
+          ],
+          "claim": "清军攻克金华。"
+        }
+      ],
       "personNames": [
         "左宗棠"
       ],
@@ -12628,7 +12839,8 @@
       "sources": [
         "Q2",
         "H",
-        "PERS_ZJ"
+        "PERS_ZJ",
+        "Q412"
       ],
       "notes": "",
       "time": {
@@ -12644,7 +12856,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q412",
+          "passageId": "AUD26-017",
+          "supports": [
+            "event"
+          ],
+          "claim": "清军攻克绍兴。"
+        }
+      ],
       "personNames": [
         "左宗棠"
       ],
@@ -12815,7 +13036,8 @@
       "sources": [
         "Q2",
         "H",
-        "PERS_ENC"
+        "PERS_ENC",
+        "Q411"
       ],
       "notes": "",
       "time": {
@@ -12831,7 +13053,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q411",
+          "passageId": "AUD26-018",
+          "supports": [
+            "event"
+          ],
+          "claim": "清方在常熟解围后收复昆山。"
+        }
+      ],
       "personNames": [
         "李鸿章",
         "戈登"
@@ -14060,7 +14291,16 @@
         "E028",
         "E046"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-002",
+          "supports": [
+            "event"
+          ],
+          "claim": "仅证明全程事件的终点，即清方恢复县城控制。"
+        }
+      ],
       "personNames": [
         "刘丽川"
       ],
@@ -15830,7 +16070,8 @@
       "event": "户部开始发行以银两计值的纸票。",
       "after": "纸币成为筹饷手段之一，信用与兑现问题随之突出。",
       "sources": [
-        "R2S_MONEY"
+        "R2S_MONEY",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -15848,7 +16089,16 @@
       "relatedEventIds": [
         "E031"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-009",
+          "supports": [
+            "event"
+          ],
+          "claim": "清廷在1853年开始制作银钞，官票发行细节待补证。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -15874,7 +16124,8 @@
       "event": "清廷推行面值高于普通制钱的大钱。",
       "after": "铸币政策改变了货币流通，并给物价与支付带来压力。",
       "sources": [
-        "R2S_COIN"
+        "R2S_COIN",
+        "Q"
       ],
       "notes": "",
       "time": {
@@ -15893,7 +16144,16 @@
         "E031",
         "R2_005"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q",
+          "passageId": "AUD26-010",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明清廷开始铸造当十面值的大钱。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -16846,7 +17106,8 @@
       "event": "容闳访问天京，向洪仁玕提出包括教育改革在内的建议。",
       "after": "建议未被采纳，容闳后来转向参与清方洋务事业。",
       "sources": [
-        "R2S_YUNG"
+        "R2S_YUNG",
+        "AUD_YUNG"
       ],
       "notes": "",
       "time": {
@@ -16864,7 +17125,16 @@
       "relatedEventIds": [
         "E143"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_YUNG",
+          "passageId": "AUD26-025",
+          "supports": [
+            "event"
+          ],
+          "claim": "容闳自述提出分级学校教育建议；不证明具体访问年份及建议最终是否被采纳。"
+        }
+      ],
       "personNames": [
         "容闳"
       ],
@@ -18603,7 +18873,8 @@
       "event": "1854年，兰贵人晋封懿嫔。",
       "after": "宫中名位提高；档案保留了其后怀孕与产育记录。",
       "sources": [
-        "QGS_ARCH"
+        "QGS_ARCH",
+        "AUD_Q214"
       ],
       "time": {
         "type": "instant",
@@ -18618,7 +18889,16 @@
         "conversionBasis": ""
       },
       "notes": "",
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q214",
+          "passageId": "AUD26-023",
+          "supports": [
+            "event"
+          ],
+          "claim": "咸丰四年封懿嫔。"
+        }
+      ],
       "personNames": [
         "慈禧"
       ],
@@ -19057,7 +19337,8 @@
       "after": "宫廷名位进一步提高，后续又晋封贵妃。",
       "sources": [
         "QGS_ARCH",
-        "V316_CIXI_TONGSHI"
+        "V316_CIXI_TONGSHI",
+        "AUD_Q214"
       ],
       "time": {
         "type": "instant",
@@ -19074,7 +19355,16 @@
         "conversionBasis": "《中国通史》第十一卷·慈禧太后；按清代农历及干支日换算为公历。"
       },
       "notes": "",
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q214",
+          "passageId": "AUD26-023",
+          "supports": [
+            "event"
+          ],
+          "claim": "生穆宗后晋懿妃。"
+        }
+      ],
       "personNames": [
         "慈禧"
       ],
@@ -19158,7 +19448,8 @@
       "event": "1857年，懿妃又晋封懿贵妃。",
       "after": "成为宫廷中名位较高的妃嫔。",
       "sources": [
-        "QGS_CIXI"
+        "QGS_CIXI",
+        "AUD_Q214"
       ],
       "time": {
         "type": "instant",
@@ -19173,7 +19464,16 @@
         "conversionBasis": ""
       },
       "notes": "",
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q214",
+          "passageId": "AUD26-023",
+          "supports": [
+            "event"
+          ],
+          "claim": "咸丰七年晋懿贵妃。"
+        }
+      ],
       "personNames": [
         "慈禧"
       ],
@@ -20420,7 +20720,8 @@
       "event": "曾国藩在出师之际发布檄文，以维护传统礼教为号召反对太平天国。",
       "after": "檄文成为湘军动员及政治宣传的重要文本。",
       "sources": [
-        "MLS_002"
+        "MLS_002",
+        "AUD_ZENG"
       ],
       "time": {
         "type": "instant",
@@ -20435,7 +20736,16 @@
         "originalText": "1854-02",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_ZENG",
+          "passageId": "AUD26-024",
+          "supports": [
+            "event"
+          ],
+          "claim": "曾国藩借檄文动员民众参加征讨。"
+        }
+      ],
       "notes": "长沙为湘军关联地，檄文发布地点不详。",
       "personNames": [
         "曾国藩"
@@ -22071,6 +22381,231 @@
       "modernChinese": "今年六月从太湖返回湖北，上奏请假，承蒙先帝恩准给假两个月，在官署调养。",
       "notes": "",
       "kind": "excerpt"
+    },
+    "AUD26-001": {
+      "id": "AUD26-001",
+      "sourceId": "Q",
+      "locator": "咸丰三年五月；王懿德奏",
+      "originalText": "王懿德奏海澄會匪陷同安、安谿、廈門，嚴飭之。",
+      "modernChinese": "王懿德上奏，海澄会党攻陷同安、安溪、厦门，朝廷严令处理。",
+      "notes": "奏报时间非必然为攻陷当日。",
+      "kind": "excerpt"
+    },
+    "AUD26-002": {
+      "id": "AUD26-002",
+      "sourceId": "Q",
+      "locator": "咸丰五年正月戊寅",
+      "originalText": "戊寅，吉爾杭阿奏克復上海縣城。",
+      "modernChinese": "戊寅日，吉尔杭阿上奏收复上海县城。",
+      "notes": "记奏报日，不能直接等同实际攻克日。",
+      "kind": "excerpt"
+    },
+    "AUD26-003": {
+      "id": "AUD26-003",
+      "sourceId": "Q",
+      "locator": "咸丰七年十二月庚申",
+      "originalText": "庚申，英人入廣東省城，劫總督葉名琛以去。",
+      "modernChinese": "庚申日，英方人员进入广东省城，将总督叶名琛带走。",
+      "notes": "不证明被带往印度的后续行程。",
+      "kind": "excerpt"
+    },
+    "AUD26-004": {
+      "id": "AUD26-004",
+      "sourceId": "Q",
+      "locator": "咸丰八年二月庚午",
+      "originalText": "官軍克復秣陵關，進圍金陵",
+      "modernChinese": "清军收复秣陵关，进而包围南京。",
+      "notes": "支持围困重新加强，但不能证明公历一月已经发生；农历二月为较晚记录。",
+      "kind": "excerpt"
+    },
+    "AUD26-005": {
+      "id": "AUD26-005",
+      "sourceId": "Q",
+      "locator": "咸丰八年四月乙卯",
+      "originalText": "乙卯，英、法兵船入大沽，官軍退守。",
+      "modernChinese": "乙卯日，英国和法国军舰进入大沽，清军退守。",
+      "notes": "只证明该次战事的清军退守。",
+      "kind": "excerpt"
+    },
+    "AUD26-006": {
+      "id": "AUD26-006",
+      "sourceId": "Q",
+      "locator": "咸丰八年四月己酉",
+      "originalText": "己酉，安徽賊陷麻城",
+      "modernChinese": "己酉日，来自安徽的太平军攻陷麻城。",
+      "notes": "原文采用清方称谓；部队身份仍可交叉核查。",
+      "kind": "excerpt"
+    },
+    "AUD26-007": {
+      "id": "AUD26-007",
+      "sourceId": "Q",
+      "locator": "咸丰八年九月辛巳",
+      "originalText": "官文、胡林翼奏李續賓、都興阿分路克復桐城、潛山",
+      "modernChinese": "官文、胡林翼上奏，李续宾、都兴阿分路收复桐城和潜山。",
+      "notes": "奏报并记两城，不单独证明各城攻克日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-008": {
+      "id": "AUD26-008",
+      "sourceId": "Q",
+      "locator": "咸丰十年七月戊戌",
+      "originalText": "戊戌，大沽砲台失守",
+      "modernChinese": "戊戌日，大沽炮台失守。",
+      "notes": "不证明后续占领天津的日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-009": {
+      "id": "AUD26-009",
+      "sourceId": "Q",
+      "locator": "咸丰三年五月戊申",
+      "originalText": "戊申，始制銀鈔。",
+      "modernChinese": "戊申日，开始制作银钞。",
+      "notes": "仅证制作银钞，不单独证明官票实际发行日或具体制度。",
+      "kind": "excerpt"
+    },
+    "AUD26-010": {
+      "id": "AUD26-010",
+      "sourceId": "Q",
+      "locator": "咸丰三年五月辛未",
+      "originalText": "辛未，始鑄當十大錢。",
+      "modernChinese": "辛未日，开始铸造当十大钱。",
+      "notes": "只证当十大钱开始铸造，不涵盖其余面值。",
+      "kind": "excerpt"
+    },
+    "AUD26-011": {
+      "id": "AUD26-011",
+      "sourceId": "Q2",
+      "locator": "咸丰十一年十二月戊午",
+      "originalText": "粵匪陷寧波、鎮海暨紹興各屬。",
+      "modernChinese": "太平军攻陷宁波、镇海以及绍兴所属各地。",
+      "notes": "本纪列农历十二月，现有公历1861年12月需核对奏报、实际占领日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-012": {
+      "id": "AUD26-012",
+      "sourceId": "Q2",
+      "locator": "咸丰十一年十二月丁丑",
+      "originalText": "兩淮粵匪陷杭州，瑞昌、王有齡死之。",
+      "modernChinese": "两淮的太平军攻陷杭州，瑞昌、王有龄在此事中死亡。",
+      "notes": "不直接证明李秀成的具体行动及公历日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-013": {
+      "id": "AUD26-013",
+      "sourceId": "Q2",
+      "locator": "同治元年四月己卯",
+      "originalText": "上海官軍復青浦。",
+      "modernChinese": "上海方面的清军收复青浦。",
+      "notes": "不证明此前各次攻守。",
+      "kind": "excerpt"
+    },
+    "AUD26-014": {
+      "id": "AUD26-014",
+      "sourceId": "Q2",
+      "locator": "同治元年六月庚申",
+      "originalText": "西安、同州漢、回械鬥，燒殺渭北村鎮。",
+      "modernChinese": "西安、同州的汉民与回民发生械斗，渭北村镇遭到焚烧，人员遭到杀害。",
+      "notes": "记述械斗扩大，不证明起事的全部动因及起始月份。",
+      "kind": "excerpt"
+    },
+    "AUD26-015": {
+      "id": "AUD26-015",
+      "sourceId": "Q2",
+      "locator": "同治元年九月甲子",
+      "originalText": "粵酋李秀成大舉援金陵。",
+      "modernChinese": "太平军将领李秀成大举援救南京。",
+      "notes": "只证援救行动，战斗结局需另证。",
+      "kind": "excerpt"
+    },
+    "AUD26-016": {
+      "id": "AUD26-016",
+      "sourceId": "Q2",
+      "locator": "同治元年四月己未",
+      "originalText": "令李鴻章裁製華爾常勝軍。",
+      "modernChinese": "命李鸿章整顿、节制华尔的常胜军。",
+      "notes": "证明当时已经使用常胜军名称，不证明命名日。",
+      "kind": "excerpt"
+    },
+    "AUD26-017": {
+      "id": "AUD26-017",
+      "sourceId": "Q412",
+      "locator": "左宗棠传；同治二年正月",
+      "originalText": "二年正月，益澧及高連升、熊建益、王德榜、餘佩玉等克金華、紹興，浙東諸郡縣皆定。",
+      "modernChinese": "同治二年正月，蒋益澧及高连升、熊建益、王德榜、余佩玉等攻克金华、绍兴，浙东各郡县平定。",
+      "notes": "清方传记并记两城，准确公历日期须另证。",
+      "kind": "excerpt"
+    },
+    "AUD26-018": {
+      "id": "AUD26-018",
+      "sourceId": "Q411",
+      "locator": "李鸿章传；同治二年常熟解围后",
+      "originalText": "遂解常熟圍，進复太倉、崑山。",
+      "modernChinese": "于是解除常熟之围，进而收复太仓、昆山。",
+      "notes": "保留网页混用字形“复”，未对照纸本；不证明常胜军直接攻占的细节。",
+      "kind": "excerpt"
+    },
+    "AUD26-019": {
+      "id": "AUD26-019",
+      "sourceId": "Q411",
+      "locator": "李鸿章传；同治元年四月",
+      "originalText": "四月，賊悉眾戰敗南路軍，嘉定、奉賢再陷，華爾棄青浦走保松江。",
+      "modernChinese": "四月，太平军集中兵力打败南路军，嘉定、奉贤再次失陷，华尔放弃青浦退守松江。",
+      "notes": "与青浦反复易手的叙述相关。",
+      "kind": "excerpt"
+    },
+    "AUD26-020": {
+      "id": "AUD26-020",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰元年",
+      "originalText": "咸豐元年，秀全僭號偽天王",
+      "modernChinese": "咸丰元年，洪秀全自称天王。",
+      "notes": "原文“僭號偽”系清方立场；仅支持称号与年份，不证具体日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-021": {
+      "id": "AUD26-021",
+      "sourceId": "Q475",
+      "locator": "洪秀全传；咸丰元年四月",
+      "originalText": "四月，秀全自大林逸出走象州，犯桂平新墟。",
+      "modernChinese": "四月，洪秀全从大林脱出前往象州，进至桂平新墟。",
+      "notes": "清方措辞；具体公历日期仍待核。",
+      "kind": "excerpt"
+    },
+    "AUD26-022": {
+      "id": "AUD26-022",
+      "sourceId": "Q405",
+      "locator": "曾国藩传；咸丰十年冬",
+      "originalText": "國籓駐祁門，本資餉江西，及景德失，議者爭言取徽州通浙米。",
+      "modernChinese": "曾国藩驻扎祁门，原本依赖江西供应军饷；景德镇失守后，有人主张夺取徽州以打通浙江粮米供应。",
+      "notes": "仅证明驻祁门及其补给形势，不证明进驻当日。",
+      "kind": "excerpt"
+    },
+    "AUD26-023": {
+      "id": "AUD26-023",
+      "sourceId": "AUD_Q214",
+      "locator": "孝钦显皇后传；咸丰四年、六年、七年",
+      "originalText": "四年，封懿嬪。六年三月庚辰，穆宗生，進懿妃。七年，進懿貴妃。",
+      "modernChinese": "咸丰四年，封为懿嫔。六年三月庚辰日，穆宗出生，晋为懿妃。七年，晋为懿贵妃。",
+      "notes": "本传前文另记入宫为咸丰元年、懿贵人，与现有QG_004不同，须核档。",
+      "kind": "excerpt"
+    },
+    "AUD26-024": {
+      "id": "AUD26-024",
+      "sourceId": "AUD_ZENG",
+      "locator": "正文第四段；检索“是用傳檄遠近”",
+      "originalText": "是用傳檄遠近，咸使聞知。倘有血性男子，號召義旅，助我征剿者，本部堂引為心腹，酌給口糧。",
+      "modernChinese": "因此向远近各地传发檄文，使大家都知晓。如果有热血男子号召义勇、帮助我征讨，我将把他们当作亲信，酌情供给口粮。",
+      "notes": "只证明檄文发布意图与征募动员；具体发布日另证。",
+      "kind": "excerpt"
+    },
+    "AUD26-025": {
+      "id": "AUD26-025",
+      "sourceId": "AUD_YUNG",
+      "locator": "Chapter X, numbered proposals, item 6",
+      "originalText": "To establish an educational system of graded schools for the people, making the Bible one of the text books.",
+      "modernChinese": "为民众建立分级学校教育制度，并将《圣经》列为教材之一。",
+      "notes": "作者自述建议；章首称1859年秋计划访问，与项目所列1860年存在时间问题，不据此判定实际访问年份。",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 2,
@@ -22395,6 +22930,14 @@
           "order": 491,
           "sourceIds": [
             "Q491"
+          ]
+        },
+        "v214": {
+          "id": "v214",
+          "title": "卷214 · 后妃传",
+          "order": 214,
+          "sourceIds": [
+            "AUD_Q214"
           ]
         }
       }
@@ -24628,6 +25171,38 @@
           "order": 0,
           "sourceIds": [
             "V316_SHNEWS"
+          ]
+        }
+      }
+    },
+    "source:AUD_ZENG": {
+      "id": "source:AUD_ZENG",
+      "title": "《讨粤匪檄》",
+      "author": "曾国藩",
+      "category": "历史文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_ZENG"
+          ]
+        }
+      }
+    },
+    "source:AUD_YUNG": {
+      "id": "source:AUD_YUNG",
+      "title": "My Life in China and America",
+      "author": "Yung Wing（容闳）",
+      "category": "当事人回忆录",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "Chapter X · My Visit to the Taipings",
+          "order": 0,
+          "sourceIds": [
+            "AUD_YUNG"
           ]
         }
       }
