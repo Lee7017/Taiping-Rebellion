@@ -1126,11 +1126,11 @@ main.chronicle-closed{--left-width:0px}
 .sl-citation-link>span{flex:none}
 .sl-event-remarks{margin-top:var(--s3);border:0;background:transparent;padding:0}
 .sl-event-remarks .sl-event-note{margin:0;padding:0;color:var(--muted);font-size:var(--fs-1);line-height:1.7}
-#slCitationDialog{width:min(560px,calc(100% - 28px));max-width:calc(100% - 28px);height:auto;max-height:calc(100dvh - 32px);padding:0;background:var(--paper)}
+#slCitationDialog{width:min(560px,calc(100% - 28px));max-width:calc(100% - 28px);height:fit-content;max-height:calc(100dvh - 32px);padding:0;background:var(--card)}
 #slCitationDialog .modal-head{flex:none}
 #slCitationDialog .modal-head>div{min-width:0;overflow-wrap:anywhere}
 #slCitationDialog .modal-head p{line-height:1.45}
-.sl-citation-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:4px 18px 16px}
+.sl-citation-scroll{flex:0 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:4px 18px 16px}
 .sl-citation-scroll .sl-event-evidence{padding:14px 0;overflow-wrap:anywhere;border-bottom:1px solid var(--line)}
 .sl-citation-scroll .sl-event-evidence:last-child{border-bottom:0;padding-bottom:0}
 .sl-citation-scroll h4{margin:0 0 8px;color:var(--ink);font-size:var(--fs-3);line-height:1.5}
