@@ -57,12 +57,43 @@ function mount(api){
  const url=s=>/^https?:\/\//i.test(s.url||'')?`<a href="${h(s.url)}" target="_blank" rel="noopener noreferrer">在线出处 ↗</a>`:'';
  function passageHTML(p){const loc=p.locator&&!/检索|定位/.test(p.locator)?p.locator:'';return `<div class="sl-passage">${loc?`<div class="sl-meta">${h(loc)}</div>`:''}<p class="sl-book-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'尚未收录译文')}</p></div>${p.notes?`<p class="sl-meta">${h(p.notes)}</p>`:''}</div>`}
  function detail(e){
-  const cs=e.citations||[], cited=new Set(cs.map(c=>c.sourceId));
-  const sourceTitle=(s,p)=>{const loc=(p?.locator||'').split(/ · |；/)[0];return s.title+(loc&&!/检索|定位|段落|条款|全文|开篇|原文/.test(loc)&&!s.title.includes(loc)?' · '+loc:'')};
-  const items=cs.map(c=>{const p=d().passages[c.passageId],s=d().sources[c.sourceId];if(!p||!s)return '';return `<article class="sl-event-evidence"><h4>${h(sourceTitle(s,p))}</h4><p class="sl-event-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'译文尚未收录')}</p></div>${p.notes?`<p class="sl-event-note">${h(p.notes)}</p>`:''}<footer class="sl-event-attribution"><button type="button" data-sl-open="${h(s.id)}">查看馆藏 <span aria-hidden="true">›</span></button></footer></article>`}).join('');
-  return `<section class="source sl-event-reading"><details class="sl-event-fold"><summary><strong>史料原文</strong><span>${cs.length?cs.length+' 处':'原文尚未收录'}</span></summary><div class="sl-event-content">${items||'<p>原文尚未收录。</p>'}</div></details>${e.notes?`<p class="sl-event-note">${h(e.notes)}</p>`:''}</section>`;
- }
- function bindDetail(root){root.querySelectorAll('[data-sl-open]').forEach(b=>b.onclick=()=>open(b.dataset.slOpen))}
+  const cs=(e.citations||[]).filter(c=>d().passages[c.passageId]&&d().sources[c.sourceId]);
+  const rows=Object.entries(names).map(([key,label])=>{
+   const items=cs.filter(c=>c.supports.includes(key));
+   return items.length?`<button type="button" class="sl-citation-link" data-sl-field="${h(key)}" aria-haspopup="dialog" aria-controls="slCitationDialog" aria-label="查看${h(label)}的史料原文，${items.length} 处"><span>史料原文 · ${items.length} 处</span><span aria-hidden="true">↗</span></button>`:'';
+  }).join('');
+  detailEvent=e;
+  return `${rows?`<div class="sl-reference-list">${rows}</div>`:''}${e.notes?`<section class="source sl-event-reading sl-event-remarks"><p class="sl-event-note">${h(e.notes)}</p></section>`:''}`;
+}
+ let detailEvent=null,citationDialog=null;
+ function showCitation(e,field){
+  const cs=(e.citations||[]).filter(c=>c.supports.includes(field)&&d().passages[c.passageId]&&d().sources[c.sourceId]);
+  if(!cs.length)return;
+  api.pause();
+  if(!citationDialog){
+   citationDialog=document.createElement('dialog');citationDialog.id='slCitationDialog';citationDialog.className='sl-citation-dialog';citationDialog.setAttribute('aria-labelledby','slCitationTitle');document.body.append(citationDialog);
+   citationDialog.addEventListener('click',ev=>{const r=citationDialog.getBoundingClientRect();if(ev.target===citationDialog&&(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom))citationDialog.close()});
+  }
+  const sourceTitle=(s,p)=>{const loc=(p.locator||'').split(/ · |；/)[0];return s.title+(loc&&!/检索|定位|段落|条款|全文|开篇|原文/.test(loc)&&!s.title.includes(loc)?' · '+loc:'')};
+  citationDialog.innerHTML=`<div class="modal-head"><div><h2 id="slCitationTitle">史料原文</h2><p>${h(e.title)} · ${h(names[field])} · ${cs.length} 处</p></div><button type="button" data-sl-citation-close aria-label="关闭史料原文" autofocus>✕</button></div><div class="sl-citation-scroll">${cs.map(c=>{const p=d().passages[c.passageId],s=d().sources[c.sourceId];return `<article class="sl-event-evidence"><h4>${h(sourceTitle(s,p))}</h4><p class="sl-event-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'译文尚未收录')}</p></div>${p.notes?`<p class="sl-event-note">${h(p.notes)}</p>`:''}<footer class="sl-event-attribution"><button type="button" data-sl-open="${h(s.id)}">查看馆藏 <span aria-hidden="true">›</span></button></footer></article>`}).join('')}</div>`;
+  citationDialog.querySelector('[data-sl-citation-close]').onclick=()=>citationDialog.close();
+  citationDialog.querySelectorAll('[data-sl-open]').forEach(b=>b.onclick=()=>{citationDialog.close();open(b.dataset.slOpen)});
+  if(!citationDialog.open)citationDialog.showModal();
+  citationDialog.querySelector('.sl-citation-scroll').scrollTop=0;
+}
+ function bindDetail(root){
+  const e=detailEvent,holder=root.querySelector('.sl-reference-list');
+  if(!e||!holder)return;
+  const anchors=new Map();
+  root.querySelectorAll('.scene').forEach(el=>anchors.set(el.querySelector('h3')?.textContent.trim(),el));
+  root.querySelectorAll('.fact').forEach(el=>anchors.set(el.querySelector('dt')?.textContent.trim(),el.querySelector('dd')));
+  holder.querySelectorAll('[data-sl-field]').forEach(b=>{
+   const field=b.dataset.slField,anchor=anchors.get(names[field]);
+   if(anchor)anchor.append(b);else b.querySelector('span').textContent=names[field]+' · '+b.querySelector('span').textContent;
+   b.onclick=()=>showCitation(e,field);
+  });
+  if(!holder.children.length)holder.remove();
+}
 
  function chapterSources(b){return Object.values(b.chapters).flatMap(c=>c.sourceIds).map(id=>d().sources[id]).filter(Boolean)}
  function bookForSource(id){return Object.values(d().books||{}).find(b=>Object.values(b.chapters).some(c=>c.sourceIds.includes(id)))}
