@@ -1,4 +1,4 @@
-/* Three-second, four-column ink-bloom intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
+/* Three-second, four-column antique-gold ink-bloom intro. Glyph data: components/ink-intro-glyphs.js (OFL 1.1). */
 (() => {
 'use strict';
 const lines=['九州生气恃风雷','万马齐喑究可哀','我劝天公重抖擞','不拘一格降人才'];
@@ -26,8 +26,23 @@ function prepare(ctx,w,h,paths){
     // Broad, coherent variation rather than high-frequency dissolving speckles.
     const nx=x/cell,ny=y/cell;
     const f=.62*noise(nx*3.4,ny*3.4)+.28*noise(nx*9.5+17,ny*9.5+17)+.10*noise(nx*21,ny*21);
-    const shade=Math.round((noise(nx*5.8+29,ny*5.8)-.5)*10);
-    d[i]=200+shade;d[i+1]=196+shade;d[i+2]=186+shade;
+    // Static antique foil: broad tonal patches, irregular folds and fine matte grain.
+    // Work in glyph-relative coordinates so the finish scales with the calligraphy.
+    const patina=noise(nx*4.1+31,ny*4.1+29);
+    const fold=noise((nx+ny*.38)*14+51,(ny-nx*.22)*8+73);
+    const fleck=noise(nx*38+103,ny*38+61);
+    const grain=hash(x+811,y+409)-.5;
+    const light=.5+.5*Math.cos((nx*.30+ny*.16)*Math.PI+1.1);
+    const ridge=1-smooth(.025,.14,Math.abs(fold-.55));
+    const tarnish=smooth(.62,.90,patina*.65+fleck*.35);
+    const tone=clamp(.47+.42*(patina-.5)+.30*(fold-.5)+.17*(fleck-.5)+.13*grain+.12*(light-.5)+.11*ridge-.23*tarnish);
+    // Piecewise warm metal palette, from oxidized bronze to muted champagne gold.
+    const k=tone<.55?tone/.55:(tone-.55)/.45;
+    const lo=tone<.55?[113,76,34]:[190,147,76];
+    const hi=tone<.55?[190,147,76]:[239,214,155];
+    d[i]=Math.round(lo[0]+(hi[0]-lo[0])*k);
+    d[i+1]=Math.round(lo[1]+(hi[1]-lo[1])*k);
+    d[i+2]=Math.round(lo[2]+(hi[2]-lo[2])*k);
     offsets.push(i+3);alphas.push(a);fields.push(f);
     columns.push(Math.max(0,Math.min(3,Math.round(1.5-(x+.5-w/2)/colGap))));
   }
