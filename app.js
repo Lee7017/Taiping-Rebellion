@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x));
-const T=window.AtlasTime, S=window.AtlasSources, original=clone(window.ATLAS_DATA), storeKey='shanhe-atlas-schema5';
+const T=window.AtlasTime, S=window.AtlasSources, original=clone(window.ATLAS_DATA), storeKey='shanhe-atlas-schema6';
 let data=clone(original), storageOK=true;
 const months=[];for(let y=1851;y<=1864;y++)for(let m=1;m<=12;m++){if(y===1864&&m>11)break;months.push(`${y}-${String(m).padStart(2,'0')}`)}
 function categoryOf(e){return e.categoryId}
@@ -221,7 +221,7 @@ $('zoomIn').onclick=()=>zoom(1.35);$('zoomOut').onclick=()=>zoom(1/1.35);$('fit'
 // Database dialog and editing. No fetch() is used: works from file://.
 function options(obj,label){return Object.entries(obj).map(([k,v])=>`<option value="${esc(k)}">${esc(label(v))}</option>`).join('')}
 function openLibrary(){setPlaying(false);$('libThread').innerHTML='<option value="">全部脉络</option>'+options(data.storylines,v=>v.name);$('libCategory').innerHTML='<option value="">全部分类</option>'+options(data.categories,v=>v.name);$('libYear').innerHTML='<option value="">全部年份</option>'+Array.from({length:14},(_,i)=>`<option>${1851+i}</option>`).join('');$('library').showModal();updateStorage();renderLibrary()}
-function renderLibrary(){let q=S.searchNorm($('query').value),cat=$('libCategory').value,t=$('libThread').value,y=$('libYear').value,r=$('libMain').value,arr=data.events.filter(e=>inMode(e)&&(!cat||categoryOf(e)===cat)&&matchMainAudit(e,r)&&(!t||e.storylineIds.includes(t))&&(!y||(T.windowOf(e.time)?T.windowOf(e.time).startMonth.slice(0,4)<=y&&T.windowOf(e.time).endMonth.slice(0,4)>=y:e.time.start?.year===Number(y)))&&(!q||S.searchNorm([e.title,e.before,e.event,e.after,labelDate(e),e.time.originalText,...peopleOf(e),data.places[e.placeId].name,data.places[e.placeId].modernName,...storyNames(e),...e.references.flatMap(c=>[data.passages[c.passageId]?.originalText,data.passages[c.passageId]?.modernChinese]),...e.references.map(c=>S.sourceTitle(data,data.passages[c.passageId].sourceId)),...factionsOf(e),data.categories[categoryOf(e)].name,...eventTags(e)].join(' ')).includes(q))).sort(order);$('libResults').innerHTML=
+function renderLibrary(){let q=S.searchNorm($('query').value),cat=$('libCategory').value,t=$('libThread').value,y=$('libYear').value,r=$('libMain').value,arr=data.events.filter(e=>inMode(e)&&(!cat||categoryOf(e)===cat)&&matchMainAudit(e,r)&&(!t||e.storylineIds.includes(t))&&(!y||(T.windowOf(e.time)?T.windowOf(e.time).startMonth.slice(0,4)<=y&&T.windowOf(e.time).endMonth.slice(0,4)>=y:e.time.start?.year===Number(y)))&&(!q||S.searchNorm([e.title,e.before,e.event,e.after,labelDate(e),e.time.originalText,...peopleOf(e),data.places[e.placeId].name,data.places[e.placeId].modernName,...storyNames(e),...e.references.flatMap(c=>[data.passages[c.passageId]?.originalText,data.passages[c.passageId]?.modernChinese]),...e.references.map(c=>S.passageTitle(data,data.passages[c.passageId])),...factionsOf(e),data.categories[categoryOf(e)].name,...eventTags(e)].join(' ')).includes(q))).sort(order);$('libResults').innerHTML=
 `<div class="lib-stats"><span><b>${arr.length}</b> 条记录</span><span>主线 <b>${arr.filter(isMain).length}</b></span><span>有变化月份 <b>${rulerSlots.length}</b></span><span>未排期 <b>${arr.filter(e=>!T.windowOf(e.time)).length}</b></span></div>`+
 (arr.map(e=>{const pp=peopleOf(e);
  return `<div class="lib-row" style="--c:${safeColor(colors(e))}"><span class="lib-date">${esc(labelDate(e)).replace('—','<br>至 ')}</span><div class="lib-body"><div class="lib-title">${esc(e.title)}${mainBadge(e)}</div><div class="lib-facts"><span>${esc(placeName(data.places[e.placeId]))}</span><span>${esc(data.categories[categoryOf(e)].name)}</span><span>${esc(storyNames(e).join('、'))}</span>${pp.length?`<span>人物 ${esc(pp.join('、'))}</span>`:''}</div></div><div class="lib-row-acts"><button data-view="${esc(e.id)}">查看</button><button data-edit="${esc(e.id)}">编辑</button></div></div>`}).join('')||'<div class="lib-empty"><strong>没有符合条件的记录</strong><span>换个关键词，或把筛选改回「全部」。</span></div>');
@@ -246,8 +246,8 @@ function validate(v){
  const dictionary=x=>x&&typeof x==='object'&&!Array.isArray(x);
  const strings=x=>Array.isArray(x)&&x.every(n=>typeof n==='string'&&n.trim());
  const refs=(ids,table)=>strings(ids)&&new Set(ids).size===ids.length&&ids.every(id=>Object.hasOwn(table,id));
- const tables=['places','categories','storylines','persons','factions','documents','chapters','sources','passages'];
- if(!record(v,['schemaVersion','period','events',...tables])||v.schemaVersion!==5||!Array.isArray(v.events)||!tables.every(k=>dictionary(v[k])))throw Error('仅支持当前数据格式');
+ const tables=['places','categories','storylines','persons','factions','documents','passages'];
+ if(!record(v,['schemaVersion','period','events',...tables])||v.schemaVersion!==6||!Array.isArray(v.events)||!tables.every(k=>dictionary(v[k])))throw Error('仅支持当前数据格式');
  if(!record(v.period,['start','end'])||v.period.start!==original.period.start||v.period.end!==original.period.end)throw Error('时间轴范围不一致');
  for(const k of ['places','categories','storylines'])if(!Object.keys(v[k]).length)throw Error('地点、分类和脉络不能为空');
  for(const k of ['persons','factions']){const names=new Set();for(const [id,p] of Object.entries(v[k])){if(!record(p,['id','name'])||p.id!==id||typeof p.name!=='string'||!p.name.trim()||names.has(p.name))throw Error('人物或势力格式错误：'+id);names.add(p.name)}}

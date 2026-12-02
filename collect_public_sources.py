@@ -36,32 +36,39 @@ class Paragraphs(HTMLParser):
 def norm(s):return re.sub(r'\s+','',unicodedata.normalize('NFKC',s))
 def main():
     ap=argparse.ArgumentParser(description='批量获取公共领域历史原著网页，整理为待核对段落；保留原网页。')
-    ap.add_argument('--proxy',default='http://127.0.0.1:7890');ap.add_argument('--input',default='events.json');ap.add_argument('--output',default='collected-sources');ap.add_argument('--only',nargs='*',help='只获取指定史料 ID，例如 Q Q2 LAND_ORIG');ap.add_argument('--refresh',action='store_true',help='重新下载已有网页');args=ap.parse_args()
-    db=json.loads(Path(args.input).read_text(encoding='utf-8'));out=Path(args.output);out.mkdir(parents=True,exist_ok=True);sout={};pout={};report=[]
+    ap.add_argument('--proxy',default='http://127.0.0.1:7890');ap.add_argument('--input',default='events.json');ap.add_argument('--output',default='collected-sources');ap.add_argument('--only',nargs='*',help='只获取指定史料 ID，例如 book-qing book-jishi LAND_ORIG');ap.add_argument('--refresh',action='store_true',help='重新下载已有网页');args=ap.parse_args()
+    db=json.loads(Path(args.input).read_text(encoding='utf-8'));out=Path(args.output);out.mkdir(parents=True,exist_ok=True);dout={};pout={};report=[]
     allowed={'史籍','制度文献','条约','笔记史料'}
-    for sid,s in db['sources'].items():
-        if args.only and sid not in args.only:continue
-        chapter=db['chapters'][s['chapterId']];document=db['documents'][chapter['documentId']]
-        url=s.get('url','');parsed=urlparse(url)
-        if s.get('sourceCategory',document['category']) not in allowed or '公共领域' not in s.get('rights','') or parsed.scheme!='https' or parsed.hostname!='zh.wikisource.org' or sid=='H':continue
-        if not re.fullmatch(r'[\w.-]{1,100}',sid):continue
-        path=out/(sid+'.html');print('获取',sid,s.get('label') or document['title']+' · '+chapter['title'],flush=True)
+    if db.get('schemaVersion')!=6:raise ValueError('仅支持当前数据库格式')
+    targets={}
+    for did,doc in db['documents'].items():
+        if args.only and did not in args.only:continue
+        if doc['category'] not in allowed or '公共领域' not in doc['rights']:continue
+        candidates=[(p['chapter'],p['url']) for p in db['passages'].values() if p['documentId']==did and p['url']]
+        if not candidates and doc['url']:candidates=[('正文',doc['url'])]
+        for chapter,url in candidates:
+            parsed=urlparse(url)
+            if parsed.scheme=='https' and parsed.hostname=='zh.wikisource.org':
+                targets[(did,chapter,url)]=doc
+    for (did,chapter,url),document in targets.items():
+        sid='web-'+hashlib.sha256((did+'\n'+chapter+'\n'+url).encode()).hexdigest()[:20]
+        path=out/(sid+'.html');print('获取',did,document['title'],chapter,flush=True)
         try:
             if not path.exists() or args.refresh:
                 tmp=path.with_suffix('.tmp');cmd=['curl','--fail','--location','--connect-timeout','15','--max-time','120','--retry','1','--user-agent','ShanheAtlasHistoricalResearch/3.0 (local personal archive)','--proxy',args.proxy,url,'-o',str(tmp)]
                 subprocess.run(cmd,check=True);tmp.replace(path);time.sleep(1)
             parser=Paragraphs();parser.feed(path.read_text(encoding='utf-8'));texts=parser.paragraphs
             if not texts:raise ValueError('未识别正文段落，请检查保存的 HTML，不能自动标记全文。')
-            existing={norm(p['originalText']) for p in db['passages'].values() if p['sourceId']==sid};n=0
+            existing={norm(p['originalText']) for p in db['passages'].values() if p['documentId']==did and p['chapter']==chapter and p['url']==url};n=0
             for i,text in enumerate(texts,1):
                 key=norm(text)
                 if not key or key in existing:continue
                 pid=sid+'-web-'+hashlib.sha256(key.encode()).hexdigest()[:20];existing.add(key)
-                pout[pid]={'id':pid,'sourceId':sid,'locator':f'网页正文候选段落 {i}（待校对）','originalText':text,'modernChinese':None,'notes':'自动提取自来源 URL；可能含网页说明、校注或转录错误，须人工核对原文、权利与段落定位后再引用。','kind':'imported'};n+=1
-            if n:sout[sid]=s
+                pout[pid]={'id':pid,'documentId':did,'chapter':chapter,'url':url,'locator':f'网页正文候选段落 {i}（待校对）','originalText':text,'modernChinese':None,'notes':'自动提取自来源 URL；可能含网页说明、校注或转录错误，须人工核对原文、权利与段落定位后再引用。'};n+=1
+            if n:dout[did]=document
             report.append({'id':sid,'paragraphs':len(texts),'new':n,'status':'pending_review'})
         except Exception as e:report.append({'id':sid,'status':'failed','reason':str(e)});print('失败',sid,e,flush=True)
-    (out/'source-library-staged.json').write_text(json.dumps({'schemaVersion':5,'documents':{db['chapters'][s['chapterId']]['documentId']:db['documents'][db['chapters'][s['chapterId']]['documentId']] for s in sout.values()},'chapters':{s['chapterId']:db['chapters'][s['chapterId']] for s in sout.values()},'sources':sout,'passages':pout},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (out/'source-library-staged.json').write_text(json.dumps({'schemaVersion':6,'documents':dout,'passages':pout},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (out/'collection-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(f'已整理 {len(pout)} 个候选段落，原文及译文均需核对；没有把任何史料自动标为全文。输出：{out.resolve()}')
+    print(f'已整理 {len(pout)} 个候选段落，原文及译文均需核对；输出：{out.resolve()}')
 if __name__=='__main__':main()

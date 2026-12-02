@@ -1,6 +1,6 @@
 # 山河纪事 · 太平天国历史地图
 
-1851 年 1 月至 1864 年 11 月的历史事件地图、时间轴和史料库。当前包含 306 条事件、131 个地点、107 个人物姓名、10 种势力、217 个史料来源、306 段原文和 333 条段落引用。
+1851 年 1 月至 1864 年 11 月的历史事件地图、时间轴和史料库。当前包含 306 条事件、131 个地点、107 个人物姓名、10 种势力、178 份文献、306 段原文和 333 条段落引用。
 
 ## 使用
 
@@ -12,7 +12,7 @@
 
 ## 数据模型
 
-events.json 是唯一正式数据库（schemaVersion: 5），data.js 是自动生成的浏览器镜像。period 为时间轴范围配置。
+events.json 是唯一正式数据库（schemaVersion: 6），data.js 是自动生成的浏览器镜像。period 为时间轴范围配置。
 
 | 集合 | 主要字段 |
 | --- | --- |
@@ -22,18 +22,16 @@ events.json 是唯一正式数据库（schemaVersion: 5），data.js 是自动�
 | storylines | id, name, description |
 | persons | id, name |
 | factions | id, name |
-| documents | id, title, author, category, language |
-| chapters | id, documentId, title, sequence |
-| sources | id, chapterId, edition, url, rights, isComplete, notes；可选 label、editionAuthor、sourceCategory、sourceLanguage（仅在版本特有时保存） |
-| passages | id, sourceId, locator, originalText, modernChinese, kind, notes |
+| documents | id, title, author, category, language, edition, url, rights, notes |
+| passages | id, documentId, chapter, locator, url, originalText, modernChinese, notes |
 
-事件人物关联 participants 使用 personId，可选 role；历史脉络及势力均通过 ID 多选关联。事件标签实时计算。references 只接受 passageId、supports、claim 及可选 personIds；没有原文不能建立引用。引用经原文段落查来源、卷章及文献；未收录原文的文献可以保留在目录，但不算事件证据。收录状态由段落是否存在及人工确认的 isComplete 计算。
+事件人物关联 participants 使用 personId，可选 role；历史脉络及势力均通过 ID 多选关联。事件标签实时计算。references 只接受 passageId、supports、claim 及可选 personIds；没有原文不能建立引用。事件只引用原文，原文只关联文献。同一文献的同一版本使用一个编号；卷章、具体出处网址及页码由原文记录。文献目录可实时判断是否有原文，不再维护全文收录状态。没有原文的文献可保留在目录，但不算事件证据。
 
 时间包含 originalText、calendar、type、certainty、start、end、notes；非公历已换算日期需要换算依据。保留原始纪年、日期精度和不确定区间，不得将不确定发生时间当作持续事件。
 
 史料来源数据来自 research/source-audit-20261202 研究分支，原文、译文及引用范围保留。研究报告见 source-audit-20261202.md 和 source-audit-unresolved-20261202.md；这些报告包含研究过程与尚未解决的问题，不是运行数据。原文存在不代表全部史实已独立核证。
 
-史料库可以导出或合并导入含 schemaVersion、documents、chapters、sources、passages 的 JSON，或导入 TXT/Markdown。collect_public_sources.py 生成待人工核对的公共领域网页候选段落，默认读取 events.json。
+史料库可以导出或合并导入含 schemaVersion、documents、passages 的 JSON，或导入 TXT/Markdown。collect_public_sources.py 生成待人工核对的公共领域网页候选段落，默认读取 events.json。
 
 ## 地图
 
