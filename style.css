@@ -1056,12 +1056,15 @@ fieldset>.form-grid+.form-grid{margin-top:0}
 #sourceLibrary #slBack{color:#f2e6cb} #sourceLibrary #slBack:hover{background:#ffffff12;color:#fff}
 
 /* v3.16 map-only visibility switch */
-#showUndetermined.map-month-toggle{position:absolute;right:12px;top:12px;z-index:8;display:flex;align-items:center;gap:7px;padding:6px 10px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-sm);font-size:var(--fs-2);box-shadow:0 1px 5px #0001;white-space:nowrap}
+.legend-extra{margin-top:3px;padding-top:3px;border-top:1px solid var(--line)}
+#showUndetermined.map-month-toggle{display:flex;align-items:center;justify-content:flex-start;gap:5px;width:100%;min-height:28px;padding:2px 4px;background:transparent;color:var(--ink);border:0;border-radius:3px;font-size:var(--fs-2);white-space:nowrap}
+#showUndetermined.map-month-toggle:hover{background:var(--paper)}
+#showUndetermined.map-month-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .map-toggle-track{display:block;position:relative;width:26px;height:14px;border-radius:10px;background:#aaa;flex:none;transition:background .15s}
 .map-toggle-track::after{content:'';position:absolute;left:2px;top:2px;width:10px;height:10px;background:#fff;border-radius:50%;transition:transform .15s}
 #showUndetermined[aria-pressed=true] .map-toggle-track{background:#64755e}
 #showUndetermined[aria-pressed=true] .map-toggle-track::after{transform:translateX(12px)}
-@media(max-width:660px){#showUndetermined.map-month-toggle{right:6px;top:6px;padding:4px 6px;font-size:11px}}
+@media(max-width:900px){.legend-dock{top:36px;max-height:calc(100% - 90px)}#showUndetermined.map-month-toggle{font-size:var(--fs-1);min-height:28px;padding:2px 3px}.map-toggle-track{width:24px}#showUndetermined[aria-pressed=true] .map-toggle-track::after{transform:translateX(10px)}}
 
 /* v3.17 — a single, two-page event sidebar. */
 main{--left-width:clamp(336px,27vw,400px);grid-template-columns:var(--left-width) minmax(0,1fr);grid-template-areas:"chronicle map"}
