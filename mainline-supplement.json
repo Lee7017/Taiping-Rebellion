@@ -26,8 +26,6 @@
         "originalText": "1853-01-21",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "地图标注湖南军政关联地，接旨地点不详。",
       "personNames": [
@@ -39,14 +37,12 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "清方动员对抗太平军的起点之一",
         "factions": [
           "清政府",
           "湘军",
           "地方团练",
           "太平天国"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -74,8 +70,6 @@
         "originalText": "1854-02",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "长沙为湘军关联地，檄文发布地点不详。",
       "personNames": [
@@ -87,13 +81,11 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "清方针对太平天国的政治动员",
         "factions": [
           "湘军",
           "清政府",
           "太平天国"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -122,8 +114,6 @@
         "originalText": "1853-05",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "地图标注张乐行活动地永城，会师地点不详。",
       "personNames": [
@@ -136,13 +126,11 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "捻军与太平军北伐的响应关系",
         "factions": [
           "捻军",
           "太平天国",
           "清政府"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -170,8 +158,6 @@
         "originalText": "1856-03",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "《中国通史》记公历3月，其他著作所记月份有异。",
       "personNames": [
@@ -184,12 +170,10 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "太平天国下游防御与天京解围",
         "factions": [
           "太平天国",
           "清政府"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -216,8 +200,6 @@
         "originalText": "1863",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "地图标注京师交涉地。",
       "personNames": [
@@ -231,13 +213,11 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "清方试图借外力镇压太平军的军政外交事件",
         "factions": [
           "清政府",
           "英法等外国势力",
           "太平天国"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -266,8 +246,6 @@
         "originalText": "1864-08",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "8月为余部陆续会合的阶段。",
       "personNames": [
@@ -281,14 +259,12 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "天京陷落后的政权余部活动",
         "factions": [
           "太平天国",
           "湘军",
           "淮军",
           "清政府"
-        ],
-        "review": "initial"
+        ]
       }
     },
     {
@@ -318,8 +294,6 @@
         "originalText": "1864-08-28",
         "conversionBasis": ""
       },
-      "verification": "",
-      "researchStatus": "pending",
       "citations": [],
       "notes": "",
       "personNames": [
@@ -335,14 +309,12 @@
       ],
       "mainline": {
         "relation": "direct",
-        "reason": "天京陷落后余部的重大转折",
         "factions": [
           "太平天国",
           "湘军",
           "淮军",
           "清政府"
-        ],
-        "review": "initial"
+        ]
       }
     }
   ],

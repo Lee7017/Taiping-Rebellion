@@ -14,7 +14,6 @@
         "C_SH_OPERA",
         "C_SH_DRAMA"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851年",
@@ -31,8 +30,7 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_002",
@@ -47,7 +45,6 @@
         "C_TP_PRINT",
         "C_YOUXUE"
       ],
-      "verification": "",
       "notes": "金田为早期政权关联地，元年版刻印地不详；现存转录为1852年版。",
       "time": {
         "originalText": "1851年",
@@ -71,11 +68,9 @@
           "supports": [
             "event"
           ],
-          "claim": "教材使用五言诗传播宗教观念；此段为1852年本。",
-          "verification": "partial"
+          "claim": "教材使用五言诗传播宗教观念；此段为1852年本。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_003",
@@ -89,7 +84,6 @@
       "sources": [
         "C_HAIGUO"
       ],
-      "verification": "",
       "notes": "1852年刊行的是百卷本。",
       "time": {
         "originalText": "1852年",
@@ -104,8 +98,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_004",
@@ -120,7 +113,6 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -146,11 +138,9 @@
             "date",
             "place"
           ],
-          "claim": "序文明确记载壬子年到上海相约续译。",
-          "verification": "partial"
+          "claim": "序文明确记载壬子年到上海相约续译。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_005",
@@ -165,7 +155,6 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "",
       "notes": "写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
@@ -193,11 +182,9 @@
           "supports": [
             "event"
           ],
-          "claim": "诗篇采用日期和城中传闻展开纪事。",
-          "verification": "partial"
+          "claim": "诗篇采用日期和城中传闻展开纪事。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_006",
@@ -212,7 +199,6 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "",
       "notes": "诗题为农历记事日，写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
@@ -239,11 +225,9 @@
           "supports": [
             "event"
           ],
-          "claim": "诗末以讽刺语气描写清军返回。",
-          "verification": "partial"
+          "claim": "诗末以讽刺语气描写清军返回。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_007",
@@ -258,7 +242,6 @@
         "C_TP_PRINT",
         "C_GESONG"
       ],
-      "verification": "",
       "notes": "刊刻地点不详，地图标注政权中心。",
       "time": {
         "originalText": "1853年",
@@ -276,8 +259,7 @@
         "CULT_002",
         "E016"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_008",
@@ -291,7 +273,6 @@
       "sources": [
         "C_JIANG_MULAN"
       ],
-      "verification": "",
       "notes": "地图标注作者活动地苏北泰州，创作地点不详。",
       "time": {
         "originalText": "1854年",
@@ -316,11 +297,9 @@
           "supports": [
             "event"
           ],
-          "claim": "词中以钟山、空城、莫愁舟写战乱江宁。",
-          "verification": "partial"
+          "claim": "词中以钟山、空城、莫愁舟写战乱江宁。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_009",
@@ -335,7 +314,6 @@
         "C_CANTON_OPERA",
         "C_CANTON_OPERA2"
       ],
-      "verification": "",
       "notes": "禁令颁布日期及各地执行范围不详。",
       "time": {
         "originalText": "1854年",
@@ -353,8 +331,7 @@
         "E042",
         "CULT_018"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_010",
@@ -369,7 +346,6 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857年",
@@ -394,11 +370,9 @@
           "supports": [
             "before"
           ],
-          "claim": "序文交代1852年续译工作的开端。",
-          "verification": "partial"
+          "claim": "序文交代1852年续译工作的开端。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_011",
@@ -413,7 +387,6 @@
         "C_HUANG_DRAMA",
         "C_HUANG_CHRON"
       ],
-      "verification": "",
       "notes": "海盐为作者及刻书关联地。",
       "time": {
         "originalText": "1857年",
@@ -430,8 +403,7 @@
       "relatedEventIds": [
         "CULT_019"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_012",
@@ -445,7 +417,6 @@
       "sources": [
         "C_LIUHE"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857年1月",
@@ -464,8 +435,7 @@
         "CULT_014",
         "CULT_021"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_013",
@@ -480,7 +450,6 @@
         "C_CALCULUS",
         "C_CALCULUS_STUDY"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -505,11 +474,9 @@
           "supports": [
             "event"
           ],
-          "claim": "序言讨论代数、微分和变数。",
-          "verification": "partial"
+          "claim": "序言讨论代数、微分和变数。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_014",
@@ -523,7 +490,6 @@
       "sources": [
         "C_CALCULUS_STUDY"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -541,8 +507,7 @@
         "CULT_004",
         "CULT_013"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_015",
@@ -557,7 +522,6 @@
         "C_SHUIYUN",
         "C_JIANG_MULAN"
       ],
-      "verification": "",
       "notes": "词序记海陵村落与秋水。",
       "time": {
         "originalText": "1860年",
@@ -582,11 +546,9 @@
             "event",
             "place"
           ],
-          "claim": "词开篇写芦花、秋水与水乡人家。",
-          "verification": "partial"
+          "claim": "词开篇写芦花、秋水与水乡人家。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_016",
@@ -600,7 +562,6 @@
       "sources": [
         "C_SH_DRAMA"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -618,8 +579,7 @@
         "E085",
         "CULT_001"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_017",
@@ -634,7 +594,6 @@
         "C_PALACE",
         "C_SHENGPING"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -652,8 +611,7 @@
         "CULT_022",
         "CULT_023"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_018",
@@ -668,7 +626,6 @@
         "C_CANTON_OPERA2",
         "C_CANTON_OPERA"
       ],
-      "verification": "",
       "notes": "各地恢复演出的时间不一。",
       "time": {
         "originalText": "1861年",
@@ -685,8 +642,7 @@
       "relatedEventIds": [
         "CULT_009"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_019",
@@ -700,7 +656,6 @@
       "sources": [
         "C_HUANG_CHRON"
       ],
-      "verification": "",
       "notes": "传统纪月十月十五日。",
       "time": {
         "originalText": "1861年",
@@ -717,8 +672,7 @@
       "relatedEventIds": [
         "CULT_011"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_020",
@@ -733,7 +687,6 @@
         "C_ZHENG_STUDY",
         "C_ZHENG_JINGSI"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -757,11 +710,9 @@
           "supports": [
             "event"
           ],
-          "claim": "《经死哀》开头描写催捐差役和家属的悲哀。",
-          "verification": "partial"
+          "claim": "《经死哀》开头描写催捐差役和家属的悲哀。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_021",
@@ -776,7 +727,6 @@
         "C_SH_NEWS",
         "C_SH_NEWS_ALT"
       ],
-      "verification": "",
       "notes": "创刊月份有11月、12月两种记载。",
       "time": {
         "originalText": "1861年",
@@ -793,8 +743,7 @@
       "relatedEventIds": [
         "CULT_012"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_022",
@@ -808,7 +757,6 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -826,8 +774,7 @@
         "CULT_017",
         "CULT_023"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_023",
@@ -841,7 +788,6 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -859,8 +805,7 @@
         "CULT_017",
         "CULT_022"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_024",
@@ -875,7 +820,6 @@
         "C_WENYU",
         "C_WENYU_TEXT"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -900,11 +844,9 @@
           "supports": [
             "event"
           ],
-          "claim": "开篇强调保存真实、去除虚假。",
-          "verification": "partial"
+          "claim": "开篇强调保存真实、去除虚假。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_025",
@@ -919,7 +861,6 @@
         "C_HONG_ARCHIVE",
         "C_HONG_POEM"
       ],
-      "verification": "",
       "notes": "作于被俘至就义之间；具体日期、写作地点不详。南昌为羁押及就义关联地。",
       "time": {
         "originalText": "1864年10月至1864年11月",
@@ -949,11 +890,9 @@
           "supports": [
             "event"
           ],
-          "claim": "诗句表达奔波与抱负未成的情绪。",
-          "verification": "partial"
+          "claim": "诗句表达奔波与抱负未成的情绪。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "CULT_026",
@@ -968,7 +907,6 @@
         "C_TIANRI",
         "C_TP_PRINT"
       ],
-      "verification": "",
       "notes": "地图标注天京出版中心，印刷作坊不详。",
       "time": {
         "originalText": "1862年",
@@ -985,8 +923,7 @@
       "relatedEventIds": [
         "CULT_007"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "CULT_027",
@@ -1001,7 +938,6 @@
         "C_HONG_POEM",
         "C_HONG_ARCHIVE"
       ],
-      "verification": "",
       "notes": "据相关研究系于1861年；诗题二月为传统纪月。",
       "time": {
         "originalText": "1861年",
@@ -1025,11 +961,9 @@
           "supports": [
             "event"
           ],
-          "claim": "研究引录旧诗中的生灵之句。",
-          "verification": "partial"
+          "claim": "研究引录旧诗中的生灵之句。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     }
   ],
   "sources": {
@@ -1401,7 +1335,6 @@
       "locator": "序 · 数学、代数与微分",
       "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
       "modernChinese": "算术从已知数求数，代数在未知数的情况下求数；但二者所求都是常数，微分则能推求各种变量。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -1411,7 +1344,6 @@
       "locator": "《绝命诗》第二行节选",
       "originalText": "足根踏破山云路，眼底空悬海月秋。",
       "modernChinese": "双脚踏遍山间云路，眼前空悬着海上的秋月。",
-      "verification": "text_checked",
       "notes": "洪仁玕被俘后所作，写作地点及日期不详。",
       "kind": "excerpt"
     },
@@ -1421,7 +1353,6 @@
       "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
       "originalText": "志在生灵愿未酬",
       "modernChinese": "志在百姓苍生，心愿却还没有实现。",
-      "verification": "text_checked",
       "notes": "与1864年绝命诗有改写关系。",
       "kind": "excerpt"
     },
@@ -1431,7 +1362,6 @@
       "locator": "《木兰花慢》 · 破惊涛一叶（节选）",
       "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
       "modernChinese": "云雾笼罩着依然青翠的钟山，夜里只有江潮拍打空寂的城郭。不知还有谁倚着莫愁湖的小船，在一片烟雨中徘徊。",
-      "verification": "text_checked",
       "notes": "1854年作，取材于他人从南京逃往苏北的见闻。",
       "kind": "excerpt"
     },
@@ -1441,7 +1371,6 @@
       "locator": "续译原序 · 岁壬子",
       "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
       "modernChinese": "壬子年（1852），我来到上海，与西方学者伟烈亚力约定继续徐光启、利玛窦没有完成的翻译工作。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -1451,7 +1380,6 @@
       "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
       "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
       "modernChinese": "农历二月二十三日，传说大军将至，叛军首领似乎慌张不安，一天三四次告警。",
-      "verification": "text_checked",
       "notes": "诗中日期为记事日。",
       "kind": "excerpt"
     },
@@ -1461,7 +1389,6 @@
       "locator": "《六月初二日纪事一百韵》 · 胡适引诗末",
       "originalText": "兵不血刃身不泥，全军而退归来兮！",
       "modernChinese": "兵器没有沾血，身上没有泥污，整支军队就这样撤回来了！",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -1471,7 +1398,6 @@
       "locator": "《满庭芳》 · 黄叶人家（开篇节选）",
       "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
       "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -1481,7 +1407,6 @@
       "locator": "《戒浮文巧言谕》开篇节选",
       "originalText": "施行正道，存真去伪，一洗颓风。",
       "modernChinese": "推行正道，保存真实，去除虚假，彻底洗去颓败的风气。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -1491,7 +1416,6 @@
       "locator": "敬上帝（全首，壬子二年本转录）",
       "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
       "modernChinese": "真神皇上帝，万国都尊崇他；世上众多男女，早晚一同礼拜。",
-      "verification": "text_checked",
       "notes": "现存转录为1852年版。",
       "kind": "full_poem"
     },
@@ -1501,7 +1425,6 @@
       "locator": "《经死哀》开篇节选",
       "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
       "modernChinese": "一批凶狠的差役还未走，另一批又来了，像雷鸣般催缴欠捐。呵斥声未停，哭声便响起，有人跑来报告家中的老人已经死去。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     }

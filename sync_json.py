@@ -13,4 +13,3 @@ print('已同步离线镜像和史料库快照。若之前有浏览器本地编�
 
 if obj.get('mainlineSchemaVersion')==1:
     (root/'mainline-index.json').write_text(json.dumps({'mainline':'太平天国','events':{e['id']:{'title':e['title'],**e['mainline']} for e in obj['events']}},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (root/'research_queue.json').write_text(json.dumps([{'id':e['id'],'title':e['title'],'researchStatus':e['researchStatus'],'sources':e['sources']} for e in obj['events'] if e['researchStatus']!='reviewed'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

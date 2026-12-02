@@ -1,5 +1,4 @@
 {
-  "notes": "人物事迹关联并非完整参与名单，空数组暂不显示；初编关联待校勘。",
   "events": {
     "E001": {
       "personNames": [
@@ -11,15 +10,13 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "杨秀清"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -38,8 +35,7 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -65,8 +61,7 @@
             "洪秀全",
             "杨秀清"
           ],
-          "sourceId": "PERS_YONG",
-          "status": "pending_review"
+          "sourceId": "PERS_YONG"
         }
       ],
       "personRoles": {}
@@ -85,43 +80,37 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "冯云山"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "杨秀清"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "萧朝贵"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "韦昌辉"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "石达开"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -141,8 +130,7 @@
             "向荣",
             "乌兰泰"
           ],
-          "sourceId": "PERS_YONG",
-          "status": "pending_review"
+          "sourceId": "PERS_YONG"
         }
       ],
       "personRoles": {}
@@ -158,8 +146,7 @@
             "洪秀全",
             "杨秀清"
           ],
-          "sourceId": "PERS_GUI",
-          "status": "pending_review"
+          "sourceId": "PERS_GUI"
         }
       ],
       "personRoles": {}
@@ -173,8 +160,7 @@
           "names": [
             "冯云山"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -189,15 +175,13 @@
           "names": [
             "杨秀清"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "萧朝贵"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -216,8 +200,7 @@
           "names": [
             "萧朝贵"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -231,8 +214,7 @@
           "names": [
             "李开芳"
           ],
-          "sourceId": "PERS_LI_KAIFANG",
-          "status": "pending_review"
+          "sourceId": "PERS_LI_KAIFANG"
         }
       ],
       "personRoles": {}
@@ -246,8 +228,7 @@
           "names": [
             "李开芳"
           ],
-          "sourceId": "PERS_LI_KAIFANG",
-          "status": "pending_review"
+          "sourceId": "PERS_LI_KAIFANG"
         }
       ],
       "personRoles": {}
@@ -268,8 +249,7 @@
             "洪秀全",
             "杨秀清"
           ],
-          "sourceId": "PERS_EARLY",
-          "status": "pending_review"
+          "sourceId": "PERS_EARLY"
         }
       ],
       "personRoles": {}
@@ -285,8 +265,7 @@
             "洪秀全",
             "杨秀清"
           ],
-          "sourceId": "PERS_EARLY",
-          "status": "pending_review"
+          "sourceId": "PERS_EARLY"
         }
       ],
       "personRoles": {}
@@ -300,8 +279,7 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -324,8 +302,7 @@
             "李开芳",
             "罗大纲"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         }
       ],
       "personRoles": {}
@@ -343,8 +320,7 @@
             "李开芳",
             "罗大纲"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         }
       ],
       "personRoles": {}
@@ -358,8 +334,7 @@
           "names": [
             "文咸"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -375,8 +350,7 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         }
       ],
       "personRoles": {}
@@ -392,8 +366,7 @@
             "胡以晃",
             "赖汉英"
           ],
-          "sourceId": "PERS_WEST",
-          "status": "pending_review"
+          "sourceId": "PERS_WEST"
         }
       ],
       "personRoles": {}
@@ -409,8 +382,7 @@
             "黄德美",
             "黄位"
           ],
-          "sourceId": "PERS_XM",
-          "status": "pending_review"
+          "sourceId": "PERS_XM"
         }
       ],
       "personRoles": {
@@ -429,8 +401,7 @@
             "胡以晃",
             "赖汉英"
           ],
-          "sourceId": "PERS_WEST",
-          "status": "pending_review"
+          "sourceId": "PERS_WEST"
         }
       ],
       "personRoles": {}
@@ -448,8 +419,7 @@
             "江忠源",
             "张芾"
           ],
-          "sourceId": "PERS_WEST",
-          "status": "pending_review"
+          "sourceId": "PERS_WEST"
         }
       ],
       "personRoles": {
@@ -469,8 +439,7 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         }
       ],
       "personRoles": {}
@@ -486,8 +455,7 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         }
       ],
       "personRoles": {}
@@ -504,15 +472,13 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         },
         {
           "names": [
             "讷尔经额"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         }
       ],
       "personRoles": {}
@@ -526,8 +492,7 @@
           "names": [
             "刘丽川"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -549,15 +514,13 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH"
         },
         {
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         }
       ],
       "personRoles": {}
@@ -580,8 +543,7 @@
             "曾天养",
             "江忠源"
           ],
-          "sourceId": "PERS_LUZHOU",
-          "status": "pending_review"
+          "sourceId": "PERS_LUZHOU"
         }
       ],
       "personRoles": {}
@@ -597,8 +559,7 @@
             "林凤祥",
             "李开芳"
           ],
-          "sourceId": "PERS_NORTH2",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH2"
         }
       ],
       "personRoles": {}
@@ -612,8 +573,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -631,8 +591,7 @@
             "陈仕保",
             "许宗扬"
           ],
-          "sourceId": "PERS_NORTH3",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH3"
         }
       ],
       "personRoles": {}
@@ -650,8 +609,7 @@
             "陈仕保",
             "许宗扬"
           ],
-          "sourceId": "PERS_NORTH3",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH3"
         }
       ],
       "personRoles": {}
@@ -665,8 +623,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -680,8 +637,7 @@
           "names": [
             "塔齐布"
           ],
-          "sourceId": "PERS_Q409",
-          "status": "pending_review"
+          "sourceId": "PERS_Q409"
         }
       ],
       "personRoles": {}
@@ -696,15 +652,13 @@
           "names": [
             "林凤祥"
           ],
-          "sourceId": "PERS_NORTH2",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH2"
         },
         {
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_NORTH2",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH2"
         }
       ],
       "personRoles": {}
@@ -719,15 +673,13 @@
           "names": [
             "胜保"
           ],
-          "sourceId": "PERS_NORTH2",
-          "status": "pending_review"
+          "sourceId": "PERS_NORTH2"
         },
         {
           "names": [
             "李开芳"
           ],
-          "sourceId": "N",
-          "status": "pending_review"
+          "sourceId": "N"
         }
       ],
       "personRoles": {}
@@ -747,15 +699,13 @@
           "names": [
             "陈开"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         },
         {
           "names": [
             "李文茂"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -769,8 +719,7 @@
           "names": [
             "塔齐布"
           ],
-          "sourceId": "PERS_Q409",
-          "status": "pending_review"
+          "sourceId": "PERS_Q409"
         }
       ],
       "personRoles": {}
@@ -792,8 +741,7 @@
             "杨岳斌",
             "彭玉麟"
           ],
-          "sourceId": "PERS_Q409",
-          "status": "pending_review"
+          "sourceId": "PERS_Q409"
         }
       ],
       "personRoles": {
@@ -817,8 +765,7 @@
             "胡以晃",
             "曾国藩"
           ],
-          "sourceId": "PERS_HUKOU",
-          "status": "pending_review"
+          "sourceId": "PERS_HUKOU"
         }
       ],
       "personRoles": {}
@@ -832,8 +779,7 @@
           "names": [
             "刘丽川"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -848,15 +794,13 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         },
         {
           "names": [
             "林凤祥"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -876,15 +820,13 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         },
         {
           "names": [
             "李开芳"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -903,8 +845,7 @@
           "names": [
             "张乐行"
           ],
-          "sourceId": "NI",
-          "status": "pending_review"
+          "sourceId": "NI"
         }
       ],
       "personRoles": {}
@@ -918,8 +859,7 @@
           "names": [
             "陈开"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -940,8 +880,7 @@
             "秦日纲",
             "吴如孝"
           ],
-          "sourceId": "PERS_WEST2",
-          "status": "pending_review"
+          "sourceId": "PERS_WEST2"
         }
       ],
       "personRoles": {}
@@ -955,8 +894,7 @@
           "names": [
             "马赖"
           ],
-          "sourceId": "O",
-          "status": "pending_review"
+          "sourceId": "O"
         }
       ],
       "personRoles": {}
@@ -976,8 +914,7 @@
             "李秀成",
             "托明阿"
           ],
-          "sourceId": "PERS_BREAK",
-          "status": "pending_review"
+          "sourceId": "PERS_BREAK"
         }
       ],
       "personRoles": {}
@@ -991,8 +928,7 @@
           "names": [
             "载淳"
           ],
-          "sourceId": "DPM",
-          "status": "pending_review"
+          "sourceId": "DPM"
         }
       ],
       "personRoles": {}
@@ -1010,8 +946,7 @@
             "秦日纲",
             "向荣"
           ],
-          "sourceId": "PERS_BREAK",
-          "status": "pending_review"
+          "sourceId": "PERS_BREAK"
         }
       ],
       "personRoles": {}
@@ -1026,15 +961,13 @@
           "names": [
             "张乐行"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         },
         {
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1048,8 +981,7 @@
           "names": [
             "杜文秀"
           ],
-          "sourceId": "YN",
-          "status": "pending_review"
+          "sourceId": "YN"
         }
       ],
       "personRoles": {}
@@ -1064,15 +996,13 @@
           "names": [
             "杨秀清"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "韦昌辉"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1086,8 +1016,7 @@
           "names": [
             "杜文秀"
           ],
-          "sourceId": "YN",
-          "status": "pending_review"
+          "sourceId": "YN"
         }
       ],
       "personRoles": {}
@@ -1107,15 +1036,13 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "韦昌辉"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1131,8 +1058,7 @@
             "韦俊",
             "石达开"
           ],
-          "sourceId": "PERS_WC",
-          "status": "pending_review"
+          "sourceId": "PERS_WC"
         }
       ],
       "personRoles": {}
@@ -1146,8 +1072,7 @@
           "names": [
             "林启荣"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1162,15 +1087,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         },
         {
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1184,8 +1107,7 @@
           "names": [
             "杨辅清"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1199,8 +1121,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1214,8 +1135,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1234,8 +1154,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1249,8 +1168,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1264,8 +1182,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1283,8 +1200,7 @@
             "彭玉麟",
             "杨岳斌"
           ],
-          "sourceId": "PERS_HUKOU2",
-          "status": "pending_review"
+          "sourceId": "PERS_HUKOU2"
         }
       ],
       "personRoles": {}
@@ -1298,8 +1214,7 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1313,8 +1228,7 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1335,8 +1249,7 @@
             "和春",
             "张国梁"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -1350,8 +1263,7 @@
           "names": [
             "张乐行"
           ],
-          "sourceId": "NI",
-          "status": "pending_review"
+          "sourceId": "NI"
         }
       ],
       "personRoles": {}
@@ -1365,8 +1277,7 @@
           "names": [
             "叶名琛"
           ],
-          "sourceId": "O",
-          "status": "pending_review"
+          "sourceId": "O"
         }
       ],
       "personRoles": {}
@@ -1382,8 +1293,7 @@
             "和春",
             "张国梁"
           ],
-          "sourceId": "PERS_EAST",
-          "status": "pending_review"
+          "sourceId": "PERS_EAST"
         }
       ],
       "personRoles": {}
@@ -1402,8 +1312,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1420,15 +1329,13 @@
             "李续宾",
             "胡林翼"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         },
         {
           "names": [
             "林启荣"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1457,8 +1364,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1473,15 +1379,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "H3",
-          "status": "pending_review"
+          "sourceId": "H3"
         },
         {
           "names": [
             "陈玉成"
           ],
-          "sourceId": "H3",
-          "status": "pending_review"
+          "sourceId": "H3"
         }
       ],
       "personRoles": {}
@@ -1496,15 +1400,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "陈玉成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1527,8 +1429,7 @@
             "李秀成",
             "李续宾"
           ],
-          "sourceId": "PERS_SANHE",
-          "status": "pending_review"
+          "sourceId": "PERS_SANHE"
         }
       ],
       "personRoles": {
@@ -1556,8 +1457,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "H3",
-          "status": "pending_review"
+          "sourceId": "H3"
         }
       ],
       "personRoles": {}
@@ -1571,8 +1471,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1586,8 +1485,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1602,15 +1500,13 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_DPM_SENG",
-          "status": "pending_review"
+          "sourceId": "PERS_DPM_SENG"
         },
         {
           "names": [
             "何伯"
           ],
-          "sourceId": "PERS_HOPE",
-          "status": "pending_review"
+          "sourceId": "PERS_HOPE"
         }
       ],
       "personRoles": {
@@ -1627,8 +1523,7 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1642,8 +1537,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -1657,8 +1551,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1673,15 +1566,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         },
         {
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1695,8 +1586,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1711,15 +1601,13 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1734,15 +1622,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "陈玉成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1763,8 +1649,7 @@
             "洪仁玕",
             "李秀成"
           ],
-          "sourceId": "PERS_EAST",
-          "status": "pending_review"
+          "sourceId": "PERS_EAST"
         }
       ],
       "personRoles": {}
@@ -1779,15 +1664,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         },
         {
           "names": [
             "李世贤"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1805,8 +1688,7 @@
             "和春",
             "张国梁"
           ],
-          "sourceId": "PERS_EAST",
-          "status": "pending_review"
+          "sourceId": "PERS_EAST"
         }
       ],
       "personRoles": {}
@@ -1821,15 +1703,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "PERS_EAST",
-          "status": "pending_review"
+          "sourceId": "PERS_EAST"
         },
         {
           "names": [
             "陈坤书"
           ],
-          "sourceId": "PERS_CZ",
-          "status": "pending_review"
+          "sourceId": "PERS_CZ"
         }
       ],
       "personRoles": {}
@@ -1845,8 +1725,7 @@
             "陈坤书",
             "李秀成"
           ],
-          "sourceId": "PERS_CZ",
-          "status": "pending_review"
+          "sourceId": "PERS_CZ"
         }
       ],
       "personRoles": {}
@@ -1860,8 +1739,7 @@
           "names": [
             "华尔"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -1880,8 +1758,7 @@
           "names": [
             "华尔"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -1895,8 +1772,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -1915,8 +1791,7 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_DPM_SENG",
-          "status": "pending_review"
+          "sourceId": "PERS_DPM_SENG"
         }
       ],
       "personRoles": {}
@@ -1930,8 +1805,7 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_DPM_SENG",
-          "status": "pending_review"
+          "sourceId": "PERS_DPM_SENG"
         }
       ],
       "personRoles": {}
@@ -1946,15 +1820,13 @@
           "names": [
             "咸丰帝"
           ],
-          "sourceId": "O",
-          "status": "pending_review"
+          "sourceId": "O"
         },
         {
           "names": [
             "奕訢"
           ],
-          "sourceId": "O",
-          "status": "pending_review"
+          "sourceId": "O"
         }
       ],
       "personRoles": {}
@@ -1973,8 +1845,7 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "O",
-          "status": "pending_review"
+          "sourceId": "O"
         }
       ],
       "personRoles": {}
@@ -1988,8 +1859,7 @@
           "names": [
             "李世贤"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -2008,8 +1878,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -2023,8 +1892,7 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -2039,15 +1907,13 @@
           "names": [
             "赵浩然"
           ],
-          "sourceId": "NI",
-          "status": "pending_review"
+          "sourceId": "NI"
         },
         {
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "NI",
-          "status": "pending_review"
+          "sourceId": "NI"
         }
       ],
       "personRoles": {}
@@ -2068,8 +1934,7 @@
             "曾国荃",
             "陈玉成"
           ],
-          "sourceId": "PERS_FINAL",
-          "status": "pending_review"
+          "sourceId": "PERS_FINAL"
         }
       ],
       "personRoles": {}
@@ -2083,8 +1948,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -2098,8 +1962,7 @@
           "names": [
             "李世贤"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -2113,8 +1976,7 @@
           "names": [
             "李世贤"
           ],
-          "sourceId": "CHRON",
-          "status": "pending_review"
+          "sourceId": "CHRON"
         }
       ],
       "personRoles": {}
@@ -2129,15 +1991,13 @@
           "names": [
             "载淳"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "咸丰帝"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2155,22 +2015,19 @@
             "曾国荃",
             "陈玉成"
           ],
-          "sourceId": "PERS_FINAL",
-          "status": "pending_review"
+          "sourceId": "PERS_FINAL"
         },
         {
           "names": [
             "叶云来"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "吴定彩"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2189,43 +2046,37 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "慈安"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "慈禧"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "肃顺"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "载垣"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "端华"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2244,8 +2095,7 @@
           "names": [
             "李世贤"
           ],
-          "sourceId": "PERS_ZJ2",
-          "status": "pending_review"
+          "sourceId": "PERS_ZJ2"
         }
       ],
       "personRoles": {}
@@ -2260,15 +2110,13 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "王有龄"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2284,22 +2132,19 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "徐寿"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "华蘅芳"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2323,8 +2168,7 @@
           "names": [
             "李鸿章"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2348,8 +2192,7 @@
           "names": [
             "曾国荃"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2365,22 +2208,19 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "苗沛霖"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "胜保"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2399,8 +2239,7 @@
           "names": [
             "陈玉成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2419,8 +2258,7 @@
           "names": [
             "华尔"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2438,8 +2276,7 @@
             "李秀成",
             "洪秀全"
           ],
-          "sourceId": "PERS_YU",
-          "status": "pending_review"
+          "sourceId": "PERS_YU"
         }
       ],
       "personRoles": {
@@ -2457,8 +2294,7 @@
           "names": [
             "马如龙"
           ],
-          "sourceId": "YN",
-          "status": "pending_review"
+          "sourceId": "YN"
         }
       ],
       "personRoles": {}
@@ -2472,8 +2308,7 @@
           "names": [
             "左宗棠"
           ],
-          "sourceId": "PERS_ZJ",
-          "status": "pending_review"
+          "sourceId": "PERS_ZJ"
         }
       ],
       "personRoles": {}
@@ -2487,8 +2322,7 @@
           "names": [
             "左宗棠"
           ],
-          "sourceId": "PERS_ZJ",
-          "status": "pending_review"
+          "sourceId": "PERS_ZJ"
         }
       ],
       "personRoles": {}
@@ -2502,8 +2336,7 @@
           "names": [
             "戈登"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2517,8 +2350,7 @@
           "names": [
             "张乐行"
           ],
-          "sourceId": "NI",
-          "status": "pending_review"
+          "sourceId": "NI"
         }
       ],
       "personRoles": {}
@@ -2534,8 +2366,7 @@
             "李鸿章",
             "戈登"
           ],
-          "sourceId": "PERS_ENC",
-          "status": "pending_review"
+          "sourceId": "PERS_ENC"
         }
       ],
       "personRoles": {}
@@ -2549,8 +2380,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2564,8 +2394,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2581,8 +2410,7 @@
             "李鸿章",
             "戈登"
           ],
-          "sourceId": "PERS_ENC",
-          "status": "pending_review"
+          "sourceId": "PERS_ENC"
         }
       ],
       "personRoles": {}
@@ -2598,8 +2426,7 @@
             "李鸿章",
             "戈登"
           ],
-          "sourceId": "PERS_ENC",
-          "status": "pending_review"
+          "sourceId": "PERS_ENC"
         }
       ],
       "personRoles": {}
@@ -2613,8 +2440,7 @@
           "names": [
             "左宗棠"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -2630,8 +2456,7 @@
             "陈坤书",
             "李鸿章"
           ],
-          "sourceId": "PERS_CZ",
-          "status": "pending_review"
+          "sourceId": "PERS_CZ"
         }
       ],
       "personRoles": {}
@@ -2645,8 +2470,7 @@
           "names": [
             "戈登"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2660,8 +2484,7 @@
           "names": [
             "洪秀全"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2675,8 +2498,7 @@
           "names": [
             "洪天贵福"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2698,15 +2520,13 @@
             "曾国荃",
             "曾国藩"
           ],
-          "sourceId": "PERS_FINAL",
-          "status": "pending_review"
+          "sourceId": "PERS_FINAL"
         },
         {
           "names": [
             "李秀成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2720,8 +2540,7 @@
           "names": [
             "李秀成"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2741,15 +2560,13 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         },
         {
           "names": [
             "洪天贵福"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2763,8 +2580,7 @@
           "names": [
             "洪天贵福"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2778,8 +2594,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2804,8 +2619,7 @@
             "僧格林沁",
             "胜保"
           ],
-          "sourceId": "PERS_Q475",
-          "status": "pending_review"
+          "sourceId": "PERS_Q475"
         }
       ],
       "personRoles": {}
@@ -2819,8 +2633,7 @@
           "names": [
             "刘丽川"
           ],
-          "sourceId": "T",
-          "status": "pending_review"
+          "sourceId": "T"
         }
       ],
       "personRoles": {}
@@ -2834,8 +2647,7 @@
           "names": [
             "僧格林沁"
           ],
-          "sourceId": "PERS_DPM_SENG",
-          "status": "pending_review"
+          "sourceId": "PERS_DPM_SENG"
         }
       ],
       "personRoles": {}
@@ -2859,8 +2671,7 @@
           "names": [
             "魏源"
           ],
-          "sourceId": "C_HAIGUO",
-          "status": "pending_review"
+          "sourceId": "C_HAIGUO"
         }
       ],
       "personRoles": {}
@@ -2875,15 +2686,13 @@
           "names": [
             "李善兰"
           ],
-          "sourceId": "C_JIHE",
-          "status": "pending_review"
+          "sourceId": "C_JIHE"
         },
         {
           "names": [
             "伟烈亚力"
           ],
-          "sourceId": "C_JIHE",
-          "status": "pending_review"
+          "sourceId": "C_JIHE"
         }
       ],
       "personRoles": {}
@@ -2897,8 +2706,7 @@
           "names": [
             "金和"
           ],
-          "sourceId": "C_JINHE",
-          "status": "pending_review"
+          "sourceId": "C_JINHE"
         }
       ],
       "personRoles": {}
@@ -2912,8 +2720,7 @@
           "names": [
             "金和"
           ],
-          "sourceId": "C_JINHE",
-          "status": "pending_review"
+          "sourceId": "C_JINHE"
         }
       ],
       "personRoles": {}
@@ -2927,8 +2734,7 @@
           "names": [
             "杨秀清"
           ],
-          "sourceId": "C_TP_PRINT",
-          "status": "pending_review"
+          "sourceId": "C_TP_PRINT"
         }
       ],
       "personRoles": {}
@@ -2942,8 +2748,7 @@
           "names": [
             "蒋春霖"
           ],
-          "sourceId": "C_JIANG_MULAN",
-          "status": "pending_review"
+          "sourceId": "C_JIANG_MULAN"
         }
       ],
       "personRoles": {}
@@ -2963,15 +2768,13 @@
           "names": [
             "李善兰"
           ],
-          "sourceId": "C_JIHE",
-          "status": "pending_review"
+          "sourceId": "C_JIHE"
         },
         {
           "names": [
             "伟烈亚力"
           ],
-          "sourceId": "C_JIHE",
-          "status": "pending_review"
+          "sourceId": "C_JIHE"
         }
       ],
       "personRoles": {}
@@ -2985,8 +2788,7 @@
           "names": [
             "黄燮清"
           ],
-          "sourceId": "C_HUANG_DRAMA",
-          "status": "pending_review"
+          "sourceId": "C_HUANG_DRAMA"
         }
       ],
       "personRoles": {}
@@ -3006,15 +2808,13 @@
           "names": [
             "李善兰"
           ],
-          "sourceId": "C_CALCULUS",
-          "status": "pending_review"
+          "sourceId": "C_CALCULUS"
         },
         {
           "names": [
             "伟烈亚力"
           ],
-          "sourceId": "C_CALCULUS",
-          "status": "pending_review"
+          "sourceId": "C_CALCULUS"
         }
       ],
       "personRoles": {}
@@ -3029,15 +2829,13 @@
           "names": [
             "李善兰"
           ],
-          "sourceId": "C_CALCULUS_STUDY",
-          "status": "pending_review"
+          "sourceId": "C_CALCULUS_STUDY"
         },
         {
           "names": [
             "伟烈亚力"
           ],
-          "sourceId": "C_CALCULUS_STUDY",
-          "status": "pending_review"
+          "sourceId": "C_CALCULUS_STUDY"
         }
       ],
       "personRoles": {}
@@ -3051,8 +2849,7 @@
           "names": [
             "蒋春霖"
           ],
-          "sourceId": "C_SHUIYUN",
-          "status": "pending_review"
+          "sourceId": "C_SHUIYUN"
         }
       ],
       "personRoles": {}
@@ -3081,8 +2878,7 @@
           "names": [
             "黄燮清"
           ],
-          "sourceId": "C_HUANG_CHRON",
-          "status": "pending_review"
+          "sourceId": "C_HUANG_CHRON"
         }
       ],
       "personRoles": {}
@@ -3096,8 +2892,7 @@
           "names": [
             "郑珍"
           ],
-          "sourceId": "C_ZHENG_STUDY",
-          "status": "pending_review"
+          "sourceId": "C_ZHENG_STUDY"
         }
       ],
       "personRoles": {}
@@ -3126,8 +2921,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "C_WENYU",
-          "status": "pending_review"
+          "sourceId": "C_WENYU"
         }
       ],
       "personRoles": {}
@@ -3141,8 +2935,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "C_HONG_ARCHIVE",
-          "status": "pending_review"
+          "sourceId": "C_HONG_ARCHIVE"
         }
       ],
       "personRoles": {}
@@ -3161,8 +2954,7 @@
           "names": [
             "洪仁玕"
           ],
-          "sourceId": "C_HONG_POEM",
-          "status": "pending_review"
+          "sourceId": "C_HONG_POEM"
         }
       ],
       "personRoles": {}
@@ -3181,8 +2973,7 @@
           "names": [
             "任熊"
           ],
-          "sourceId": "R2S_REN",
-          "status": "pending_review"
+          "sourceId": "R2S_REN"
         }
       ],
       "personRoles": {}
@@ -3241,8 +3032,7 @@
           "names": [
             "任熊"
           ],
-          "sourceId": "R2S_DOG",
-          "status": "pending_review"
+          "sourceId": "R2S_DOG"
         }
       ],
       "personRoles": {}
@@ -3256,8 +3046,7 @@
           "names": [
             "任熊"
           ],
-          "sourceId": "R2S_PLUM",
-          "status": "pending_review"
+          "sourceId": "R2S_PLUM"
         }
       ],
       "personRoles": {}
@@ -3291,8 +3080,7 @@
           "names": [
             "林天河"
           ],
-          "sourceId": "R2S_TEA",
-          "status": "pending_review"
+          "sourceId": "R2S_TEA"
         }
       ],
       "personRoles": {}
@@ -3306,8 +3094,7 @@
           "names": [
             "胡林翼"
           ],
-          "sourceId": "R2S_BOOK",
-          "status": "pending_review"
+          "sourceId": "R2S_BOOK"
         }
       ],
       "personRoles": {}
@@ -3336,8 +3123,7 @@
           "names": [
             "李泰国"
           ],
-          "sourceId": "R2S_CUSTOMS",
-          "status": "pending_review"
+          "sourceId": "R2S_CUSTOMS"
         }
       ],
       "personRoles": {}
@@ -3351,8 +3137,7 @@
           "names": [
             "石达开"
           ],
-          "sourceId": "R2S_SHI",
-          "status": "pending_review"
+          "sourceId": "R2S_SHI"
         }
       ],
       "personRoles": {}
@@ -3366,8 +3151,7 @@
           "names": [
             "贝亚托"
           ],
-          "sourceId": "R2S_PHOTO",
-          "status": "pending_review"
+          "sourceId": "R2S_PHOTO"
         }
       ],
       "personRoles": {}
@@ -3381,8 +3165,7 @@
           "names": [
             "贝亚托"
           ],
-          "sourceId": "R2S_PEKING",
-          "status": "pending_review"
+          "sourceId": "R2S_PEKING"
         }
       ],
       "personRoles": {}
@@ -3396,8 +3179,7 @@
           "names": [
             "容闳"
           ],
-          "sourceId": "R2S_YUNG",
-          "status": "pending_review"
+          "sourceId": "R2S_YUNG"
         }
       ],
       "personRoles": {}
@@ -3432,15 +3214,13 @@
           "names": [
             "徐寿"
           ],
-          "sourceId": "R2S_STEAM",
-          "status": "pending_review"
+          "sourceId": "R2S_STEAM"
         },
         {
           "names": [
             "华蘅芳"
           ],
-          "sourceId": "R2S_STEAM",
-          "status": "pending_review"
+          "sourceId": "R2S_STEAM"
         }
       ],
       "personRoles": {}
@@ -3464,8 +3244,7 @@
           "names": [
             "戴潮春"
           ],
-          "sourceId": "R2S_DAI",
-          "status": "pending_review"
+          "sourceId": "R2S_DAI"
         }
       ],
       "personRoles": {}
@@ -3499,8 +3278,7 @@
           "names": [
             "丁曰健"
           ],
-          "sourceId": "R2S_DAI",
-          "status": "pending_review"
+          "sourceId": "R2S_DAI"
         }
       ],
       "personRoles": {}
@@ -3515,15 +3293,13 @@
           "names": [
             "李泰国"
           ],
-          "sourceId": "R2S_CUSTOMS",
-          "status": "pending_review"
+          "sourceId": "R2S_CUSTOMS"
         },
         {
           "names": [
             "赫德"
           ],
-          "sourceId": "R2S_CUSTOMS",
-          "status": "pending_review"
+          "sourceId": "R2S_CUSTOMS"
         }
       ],
       "personRoles": {}
@@ -3567,8 +3343,7 @@
           "names": [
             "丁韪良"
           ],
-          "sourceId": "R2S_LAW",
-          "status": "pending_review"
+          "sourceId": "R2S_LAW"
         }
       ],
       "personRoles": {}
@@ -3587,8 +3362,7 @@
           "names": [
             "张秀眉"
           ],
-          "sourceId": "R2S_MIAO",
-          "status": "pending_review"
+          "sourceId": "R2S_MIAO"
         }
       ],
       "personRoles": {}
@@ -3602,8 +3376,7 @@
           "names": [
             "魏秀仁"
           ],
-          "sourceId": "R2S_NOVEL",
-          "status": "pending_review"
+          "sourceId": "R2S_NOVEL"
         }
       ],
       "personRoles": {}
@@ -3623,15 +3396,13 @@
           "names": [
             "张秀眉"
           ],
-          "sourceId": "R2S_DONG",
-          "status": "pending_review"
+          "sourceId": "R2S_DONG"
         },
         {
           "names": [
             "姜应芳"
           ],
-          "sourceId": "R2S_DONG",
-          "status": "pending_review"
+          "sourceId": "R2S_DONG"
         }
       ],
       "personRoles": {}
@@ -3665,8 +3436,7 @@
           "names": [
             "慈禧"
           ],
-          "sourceId": "QGS_CIXI",
-          "status": "pending_review"
+          "sourceId": "QGS_CIXI"
         }
       ],
       "personRoles": {}
@@ -3687,22 +3457,19 @@
           "names": [
             "左宗棠"
           ],
-          "sourceId": "Q412",
-          "status": "pending_review"
+          "sourceId": "Q412"
         },
         {
           "names": [
             "张亮基"
           ],
-          "sourceId": "Q412",
-          "status": "pending_review"
+          "sourceId": "Q412"
         },
         {
           "names": [
             "胡林翼"
           ],
-          "sourceId": "Q412",
-          "status": "pending_review"
+          "sourceId": "Q412"
         }
       ],
       "personRoles": {}
@@ -3716,8 +3483,7 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -3736,8 +3502,7 @@
           "names": [
             "慈禧"
           ],
-          "sourceId": "QGS_ARCH",
-          "status": "pending_review"
+          "sourceId": "QGS_ARCH"
         }
       ],
       "personRoles": {}
@@ -3756,8 +3521,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -3776,8 +3540,7 @@
           "names": [
             "康慈皇太后"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -3791,8 +3554,7 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -3816,8 +3578,7 @@
           "names": [
             "慈禧"
           ],
-          "sourceId": "QGS_ARCH",
-          "status": "pending_review"
+          "sourceId": "QGS_ARCH"
         }
       ],
       "personRoles": {}
@@ -3836,8 +3597,7 @@
           "names": [
             "慈禧"
           ],
-          "sourceId": "QGS_CIXI",
-          "status": "pending_review"
+          "sourceId": "QGS_CIXI"
         }
       ],
       "personRoles": {}
@@ -3851,8 +3611,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q",
-          "status": "pending_review"
+          "sourceId": "Q"
         }
       ],
       "personRoles": {}
@@ -3878,57 +3637,49 @@
           "names": [
             "载垣"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "端华"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "景寿"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "肃顺"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "穆荫"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "匡源"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "杜翰"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "焦佑瀛"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -3943,15 +3694,13 @@
           "names": [
             "载淳"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "李鸿藻"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -3965,8 +3714,7 @@
           "names": [
             "董元醇"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -3980,8 +3728,7 @@
           "names": [
             "胡林翼"
           ],
-          "sourceId": "Q406",
-          "status": "pending_review"
+          "sourceId": "Q406"
         }
       ],
       "personRoles": {}
@@ -3995,8 +3742,7 @@
           "names": [
             "奕訢"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -4015,8 +3761,7 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -4035,8 +3780,7 @@
           "names": [
             "何桂清"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -4060,8 +3804,7 @@
           "names": [
             "李鸿章"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -4075,8 +3818,7 @@
           "names": [
             "沈桂芬"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}
@@ -4101,15 +3843,13 @@
           "names": [
             "曾国藩"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         },
         {
           "names": [
             "曾国荃"
           ],
-          "sourceId": "Q2",
-          "status": "pending_review"
+          "sourceId": "Q2"
         }
       ],
       "personRoles": {}

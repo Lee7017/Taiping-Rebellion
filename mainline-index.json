@@ -4,12 +4,10 @@
     "E001": {
       "title": "金田起义",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -17,12 +15,10 @@
     "E147": {
       "title": "大湟江口争夺",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -30,11 +26,9 @@
     "E002": {
       "title": "洪秀全称天王",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise",
         "taiping_governance"
@@ -43,11 +37,9 @@
     "E148": {
       "title": "太平军进入象州",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -55,12 +47,10 @@
     "E149": {
       "title": "太平军返回桂平地区",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -68,12 +58,10 @@
     "E003": {
       "title": "太平军占领永安",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -81,11 +69,9 @@
     "E004": {
       "title": "永安建制",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise",
         "taiping_governance"
@@ -94,12 +80,10 @@
     "E005": {
       "title": "永安围困结束",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -107,12 +91,10 @@
     "E006": {
       "title": "桂林之围",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -120,12 +102,10 @@
     "E007": {
       "title": "南王冯云山去世",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -133,11 +113,9 @@
     "E008": {
       "title": "发布讨清檄文",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -145,11 +123,9 @@
     "E009": {
       "title": "太平军进入郴州",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -157,11 +133,9 @@
     "E010": {
       "title": "长沙之战与西王之死",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -169,11 +143,9 @@
     "E011": {
       "title": "岳州落入太平军之手",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -181,12 +153,10 @@
     "E012": {
       "title": "太平军进入汉阳",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -194,12 +164,10 @@
     "E013": {
       "title": "武昌失守",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -207,11 +175,9 @@
     "E014": {
       "title": "初占安庆",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -219,12 +185,10 @@
     "E015": {
       "title": "攻占江宁",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -232,11 +196,9 @@
     "E016": {
       "title": "定都天京",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court",
         "taiping_governance"
@@ -245,12 +207,10 @@
     "E017": {
       "title": "江南大营形成",
       "relation": "direct",
-      "reason": "清方针对太平天国的军事组织或战事",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -258,11 +218,9 @@
     "E018": {
       "title": "太平军控制镇江",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -270,12 +228,10 @@
     "E019": {
       "title": "太平军占扬州",
       "relation": "direct",
-      "reason": "起事、建制及进军经过",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "rise"
       ]
@@ -283,12 +239,10 @@
     "E020": {
       "title": "英国使团访天京",
       "relation": "direct",
-      "reason": "太平天国直接对外交涉",
       "factions": [
         "太平天国",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "diplomacy"
       ]
@@ -296,12 +250,10 @@
     "E021": {
       "title": "北伐开始",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -309,11 +261,9 @@
     "E022": {
       "title": "西征开始",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -321,12 +271,10 @@
     "E029": {
       "title": "厦门小刀会起事",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "清政府",
         "小刀会"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -334,11 +282,9 @@
     "E023": {
       "title": "安庆成为西征支点",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -346,12 +292,10 @@
     "E024": {
       "title": "南昌之围",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -359,12 +303,10 @@
     "E025": {
       "title": "北伐军抵河南",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -372,11 +314,9 @@
     "E026": {
       "title": "怀庆之围",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -384,12 +324,10 @@
     "E027": {
       "title": "北伐军进入直隶",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -397,13 +335,11 @@
     "E028": {
       "title": "上海小刀会起义",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "清政府",
         "小刀会",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -411,9 +347,7 @@
     "E031": {
       "title": "厘金逐渐推广",
       "relation": "direct",
-      "reason": "清方筹措镇压太平天国的军饷或军械",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -421,12 +355,10 @@
     "E030": {
       "title": "北伐军抵静海",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -434,11 +366,9 @@
     "E138": {
       "title": "《天朝田亩制度》",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -446,12 +376,10 @@
     "E032": {
       "title": "庐州失守",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -459,12 +387,10 @@
     "E033": {
       "title": "北伐军南撤",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -472,13 +398,11 @@
     "E034": {
       "title": "湘军初具规模",
       "relation": "direct",
-      "reason": "清方针对太平天国的军事组织或战事",
       "factions": [
         "清政府",
         "湘军",
         "地方团练"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
@@ -486,11 +410,9 @@
     "E035": {
       "title": "北伐援军抵临清",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -498,12 +420,10 @@
     "E036": {
       "title": "北伐援军失败",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -511,12 +431,10 @@
     "E037": {
       "title": "靖港战事",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -524,12 +442,10 @@
     "E038": {
       "title": "湘潭战事",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -537,12 +453,10 @@
     "E039": {
       "title": "北伐军据连镇",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -550,12 +464,10 @@
     "E040": {
       "title": "李开芳进入高唐",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -563,12 +475,10 @@
     "E041": {
       "title": "太平军再次取得武昌",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -576,11 +486,9 @@
     "E042": {
       "title": "广东红兵起事",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "广东红兵 / 大成国"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -588,13 +496,11 @@
     "E043": {
       "title": "湘军收复武昌",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -602,13 +508,11 @@
     "E044": {
       "title": "田家镇战事",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -616,12 +520,10 @@
     "E045": {
       "title": "湖口之战",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -629,12 +531,10 @@
     "E046": {
       "title": "上海小刀会失败",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "清政府",
         "小刀会"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -642,11 +542,9 @@
     "E047": {
       "title": "连镇失守",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -654,13 +552,11 @@
     "E048": {
       "title": "太平军第三次取得武昌",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -668,11 +564,9 @@
     "E049": {
       "title": "北伐结束",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -680,22 +574,18 @@
     "E050": {
       "title": "黄河铜瓦厢决口",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E051": {
       "title": "捻军会盟",
       "relation": "context",
-      "reason": "捻军组织、独立战事或领导层变化，是其与太平军合作的相关背景；不等同于共同参战",
       "factions": [
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -703,12 +593,10 @@
     "E052": {
       "title": "大成国政权形成",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "太平天国",
         "广东红兵 / 大成国"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -716,12 +604,10 @@
     "E139": {
       "title": "清军收复庐州",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -729,36 +615,32 @@
     "E053": {
       "title": "天京外围反攻展开",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E054": {
       "title": "西林教案",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E055": {
       "title": "江北大营受挫",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -766,22 +648,18 @@
     "E056": {
       "title": "载淳出生",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E057": {
       "title": "首次摧破江南大营",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -789,55 +667,45 @@
     "E150": {
       "title": "捻军与太平军开始联络",
       "relation": "direct",
-      "reason": "捻军与太平军的联络或联合作战",
       "factions": [
         "太平天国",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
     },
     "E058": {
       "title": "杜文秀在蒙化起事",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "E059": {
       "title": "天京事变爆发",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E060": {
       "title": "大理政权建立",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E061": {
       "title": "亚罗号事件",
       "relation": "context",
-      "reason": "第二次鸦片战争起止及议和影响清廷内外军政重点；并非太平天国直接参战",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "foreign_war"
       ]
@@ -845,11 +713,9 @@
     "E062": {
       "title": "韦昌辉被处死",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -857,12 +723,10 @@
     "E063": {
       "title": "武昌再次失守",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -870,13 +734,11 @@
     "E151": {
       "title": "九江守军击退清军",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -884,11 +746,9 @@
     "E152": {
       "title": "桐城解围",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -896,12 +756,10 @@
     "E153": {
       "title": "太平军进入邵武",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -909,13 +767,11 @@
     "E154": {
       "title": "捻军与太平军在蕲水协作",
       "relation": "direct",
-      "reason": "捻军与太平军的联络或联合作战",
       "factions": [
         "太平天国",
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -923,36 +779,32 @@
     "E065": {
       "title": "石达开离开天京",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E066": {
       "title": "珠江水域战事扩大",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E155": {
       "title": "蕲州方向清军受挫",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -960,12 +812,10 @@
     "E156": {
       "title": "黄梅战局反复",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -973,12 +823,10 @@
     "E157": {
       "title": "太平军在蕲水受挫",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -986,12 +834,10 @@
     "E140": {
       "title": "湘军取得湖口",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -999,12 +845,10 @@
     "E158": {
       "title": "舒城再次进入太平军控制",
       "relation": "direct",
-      "reason": "捻军与太平军的联络或联合作战",
       "factions": [
         "太平天国",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -1012,34 +856,30 @@
     "E159": {
       "title": "太平军控制和州",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E067": {
       "title": "英法联军攻占广州",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E068": {
       "title": "清军收复镇江",
       "relation": "direct",
-      "reason": "清方针对太平天国的军事组织或战事",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1047,36 +887,32 @@
     "E064": {
       "title": "捻军与太平军联系加强",
       "relation": "direct",
-      "reason": "捻军与太平军的联络或联合作战",
       "factions": [
         "太平天国",
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
     },
     "E069": {
       "title": "叶名琛被俘",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E160": {
       "title": "江南大营重新逼近天京",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1084,12 +920,10 @@
     "E161": {
       "title": "江北大营向江浦推进",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1097,12 +931,10 @@
     "E162": {
       "title": "太平军进入麻城",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1110,57 +942,51 @@
     "E070": {
       "title": "九江失守",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E071": {
       "title": "第一次大沽口战事",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E072": {
       "title": "《瑷珲条约》签订",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E073": {
       "title": "《天津条约》陆续签订",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E163": {
       "title": "太平军离开麻城",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1168,12 +994,10 @@
     "E141": {
       "title": "白羊镇会商",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1181,12 +1005,10 @@
     "E074": {
       "title": "再破江北大营",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1194,13 +1016,11 @@
     "E164": {
       "title": "湘军进入桐城",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1208,37 +1028,33 @@
     "E075": {
       "title": "三河之战",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E076": {
       "title": "通商章程善后条约",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E165": {
       "title": "太湖一带战事",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1246,13 +1062,11 @@
     "E142": {
       "title": "陈玉成与捻军在庐州联合作战",
       "relation": "direct",
-      "reason": "捻军与太平军的联络或联合作战",
       "factions": [
         "太平天国",
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -1260,11 +1074,9 @@
     "E077": {
       "title": "洪仁玕抵天京",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1272,34 +1084,30 @@
     "E078": {
       "title": "洪仁玕受封干王",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E079": {
       "title": "第二次大沽口战事",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E080": {
       "title": "设东王升天节",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court",
         "taiping_governance"
@@ -1308,11 +1116,9 @@
     "E081": {
       "title": "石达开部在宝庆受挫",
       "relation": "direct",
-      "reason": "翼王部离京后转战及结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "stone"
       ]
@@ -1320,11 +1126,9 @@
     "E166": {
       "title": "翼王部进入庆远府",
       "relation": "direct",
-      "reason": "翼王部离京后转战及结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "stone"
       ]
@@ -1332,11 +1136,9 @@
     "E167": {
       "title": "太平军再取浦口",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1344,13 +1146,11 @@
     "E168": {
       "title": "曾国藩进驻宿松",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1358,12 +1158,10 @@
     "E143": {
       "title": "《资政新篇》提出",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "court",
         "taiping_governance"
@@ -1372,11 +1170,9 @@
     "E144": {
       "title": "陈玉成与李秀成晋封王爵",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1384,12 +1180,10 @@
     "E169": {
       "title": "潜山清方取得进展",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1397,12 +1191,10 @@
     "E082": {
       "title": "杭州战事改变江南局势",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1410,11 +1202,9 @@
     "E170": {
       "title": "建平会商",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1422,13 +1212,11 @@
     "E083": {
       "title": "第二次摧破江南大营",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1436,12 +1224,10 @@
     "E084": {
       "title": "常州进入太平军控制",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1449,13 +1235,11 @@
     "E085": {
       "title": "苏州失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1463,13 +1247,11 @@
     "E086": {
       "title": "上海中外会防局出现",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1477,13 +1259,11 @@
     "E171": {
       "title": "清军取得枞阳",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1491,12 +1271,10 @@
     "E087": {
       "title": "洋枪队参与松江战事",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east",
         "foreign_aid"
@@ -1505,12 +1283,10 @@
     "E172": {
       "title": "曾国藩移驻祁门",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1518,69 +1294,65 @@
     "E088": {
       "title": "太平军进逼上海",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
     },
     "E089": {
       "title": "大沽口再次失守",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E090": {
       "title": "京畿战局恶化",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E091": {
       "title": "咸丰帝赴热河",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E092": {
       "title": "圆明园遭焚毁",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E093": {
       "title": "英法《北京条约》",
       "relation": "context",
-      "reason": "第二次鸦片战争起止及议和影响清廷内外军政重点；并非太平天国直接参战",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "foreign_war"
       ]
@@ -1588,58 +1360,52 @@
     "E173": {
       "title": "太平军进入徽州",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E094": {
       "title": "中俄《北京条约》",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E174": {
       "title": "早期解围努力受挫",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E095": {
       "title": "总理各国事务衙门设立",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
-      "factions": [],
-      "review": "initial",
-      "storylines": []
+      "relation": "context",
+      "factions": [
+        "清政府"
+      ],
+      "storylines": [
+        "foreign_war"
+      ]
     },
     "E096": {
       "title": "曹州府一带捻军战事",
       "relation": "context",
-      "reason": "捻军组织、独立战事或领导层变化，是其与太平军合作的相关背景；不等同于共同参战",
       "factions": [
         "太平天国",
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -1647,12 +1413,10 @@
     "E175": {
       "title": "英国舰队代表访问天京",
       "relation": "direct",
-      "reason": "太平天国直接对外交涉",
       "factions": [
         "太平天国",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "diplomacy"
       ]
@@ -1660,12 +1424,10 @@
     "E097": {
       "title": "安庆围困加深",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1673,12 +1435,10 @@
     "E176": {
       "title": "太平军进入黄州",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1686,13 +1446,11 @@
     "E177": {
       "title": "太平军在景德镇取得进展",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1700,11 +1458,9 @@
     "E178": {
       "title": "太平军取得金华",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1712,11 +1468,9 @@
     "E098": {
       "title": "咸丰帝去世",
       "relation": "context",
-      "reason": "清廷继承和权力重组，构成战时清方决策背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_regency"
       ]
@@ -1724,12 +1478,10 @@
     "E099": {
       "title": "安庆失守",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
@@ -1737,34 +1489,30 @@
     "E101": {
       "title": "辛酉政变",
       "relation": "context",
-      "reason": "清廷继承和权力重组，构成战时清方决策背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_regency"
       ]
     },
     "E102": {
       "title": "改年号为同治",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "qing_regency"
+      ]
     },
     "E103": {
       "title": "太平军占领宁波",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1772,12 +1520,10 @@
     "E104": {
       "title": "杭州失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1785,12 +1531,10 @@
     "E100": {
       "title": "安庆内军械所兴办",
       "relation": "direct",
-      "reason": "清方筹措镇压太平天国的军饷或军械",
       "factions": [
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "arsenal"
       ]
@@ -1798,13 +1542,11 @@
     "E105": {
       "title": "太平天国与英方谈判破裂",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1812,13 +1554,11 @@
     "E106": {
       "title": "洋枪队改称常胜军",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east",
         "foreign_aid"
@@ -1827,14 +1567,12 @@
     "E107": {
       "title": "李鸿章率淮军到上海",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "湘军",
         "淮军"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1842,13 +1580,11 @@
     "E108": {
       "title": "清方收复宁波",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1856,13 +1592,11 @@
     "E109": {
       "title": "青浦战事",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1870,13 +1604,11 @@
     "E110": {
       "title": "湘军逼近天京",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -1884,61 +1616,51 @@
     "E111": {
       "title": "陈玉成被俘",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E114": {
       "title": "陕西回民起事扩展",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府",
         "地方团练"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E112": {
       "title": "陈玉成被处死",
       "relation": "direct",
-      "reason": "西征及长江中游争夺",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "west"
       ]
     },
     "E113": {
       "title": "京师同文馆创设",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E115": {
       "title": "华尔在浙江战事中死亡",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1946,36 +1668,30 @@
     "E116": {
       "title": "雨花台解围战",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E145": {
       "title": "马如龙等归附清廷",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E117": {
       "title": "金华失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1983,12 +1699,10 @@
     "E118": {
       "title": "绍兴失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -1996,7 +1710,6 @@
     "E119": {
       "title": "戈登接掌常胜军",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
@@ -2004,7 +1717,6 @@
         "常胜军 / 洋枪队",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "east",
         "foreign_aid"
@@ -2013,12 +1725,10 @@
     "E120": {
       "title": "张乐行被俘遇害",
       "relation": "context",
-      "reason": "捻军组织、独立战事或领导层变化，是其与太平军合作的相关背景；不等同于共同参战",
       "factions": [
         "清政府",
         "捻军"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -2026,14 +1736,12 @@
     "E121": {
       "title": "昆山失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "淮军",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -2041,12 +1749,10 @@
     "E122": {
       "title": "翼王部在大渡河受困",
       "relation": "direct",
-      "reason": "翼王部离京后转战及结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "stone"
       ]
@@ -2054,11 +1760,9 @@
     "E123": {
       "title": "石达开遇害",
       "relation": "direct",
-      "reason": "翼王部离京后转战及结局",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "stone"
       ]
@@ -2066,14 +1770,12 @@
     "E124": {
       "title": "苏州失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "淮军",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -2081,12 +1783,10 @@
     "E125": {
       "title": "无锡失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -2094,12 +1794,10 @@
     "E126": {
       "title": "清军收复杭州",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -2107,13 +1805,11 @@
     "E127": {
       "title": "常州失守",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "淮军"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -2121,13 +1817,11 @@
     "E128": {
       "title": "常胜军解散",
       "relation": "direct",
-      "reason": "苏浙沪战局与中外军事介入",
       "factions": [
         "太平天国",
         "清政府",
         "常胜军 / 洋枪队"
       ],
-      "review": "initial",
       "storylines": [
         "east",
         "foreign_aid"
@@ -2136,11 +1830,9 @@
     "E129": {
       "title": "洪秀全去世",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -2148,34 +1840,28 @@
     "E130": {
       "title": "幼天王继位",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E131": {
       "title": "新疆库车起事",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E132": {
       "title": "天京陷落",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -2183,35 +1869,29 @@
     "E133": {
       "title": "李秀成被处死",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E134": {
       "title": "《勘分西北界约记》签订",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "E135": {
       "title": "幼天王与洪仁玕先后被俘",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -2219,12 +1899,10 @@
     "E136": {
       "title": "洪天贵福被处死",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -2232,35 +1910,29 @@
     "E137": {
       "title": "洪仁玕被处死",
       "relation": "direct",
-      "reason": "天京政局、制度及保卫战",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
     },
     "E146": {
       "title": "迪化一带发生起事",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": []
     },
     "D001": {
       "title": "北伐 · 全程",
       "relation": "direct",
-      "reason": "北伐及其结局",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "north"
       ]
@@ -2268,12 +1940,10 @@
     "D002": {
       "title": "上海小刀会起义 · 全程",
       "relation": "context",
-      "reason": "同期会党反清斗争与东南、广西战局牵动；不等同于太平天国所属部队",
       "factions": [
         "清政府",
         "小刀会"
       ],
-      "review": "initial",
       "storylines": [
         "secret_societies"
       ]
@@ -2281,12 +1951,10 @@
     "D003": {
       "title": "第二次鸦片战争 · 全程",
       "relation": "context",
-      "reason": "第二次鸦片战争起止及议和影响清廷内外军政重点；并非太平天国直接参战",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "foreign_war"
       ]
@@ -2294,19 +1962,15 @@
     "CULT_001": {
       "title": "三雅园开张",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_002": {
       "title": "《幼学诗》刊印",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -2314,27 +1978,21 @@
     "CULT_003": {
       "title": "《海国图志》百卷本刊刻",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_004": {
       "title": "李善兰与伟烈亚力开始合作续译",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_005": {
       "title": "金和《痛定》纪事诗",
       "relation": "context",
-      "reason": "文学作品记录太平天国相关战乱与民众处境",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
@@ -2342,11 +2000,9 @@
     "CULT_006": {
       "title": "金和《六月初二日纪事一百韵》",
       "relation": "context",
-      "reason": "文学作品记录太平天国相关战乱与民众处境",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
@@ -2354,11 +2010,9 @@
     "CULT_007": {
       "title": "《太平救世歌》刊行",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -2366,71 +2020,57 @@
     "CULT_008": {
       "title": "蒋春霖作《木兰花慢》",
       "relation": "context",
-      "reason": "文学作品记录太平天国相关战乱与民众处境",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
     },
     "CULT_009": {
       "title": "粤剧红船遭查封、演出受限",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "context",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "secret_societies"
+      ]
     },
     "CULT_010": {
       "title": "《几何原本》后九卷译成并刊行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_011": {
       "title": "黄燮清汇刻《倚晴楼七种曲》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_012": {
       "title": "《六合丛谈》创刊",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_013": {
       "title": "《代微积拾级》译本刊行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_014": {
       "title": "《代数学》译本刊行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_015": {
       "title": "蒋春霖作《满庭芳·黄叶人家》",
       "relation": "context",
-      "reason": "文学作品记录太平天国相关战乱与民众处境",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
@@ -2438,11 +2078,9 @@
     "CULT_016": {
       "title": "苏州战乱推动昆曲活动向上海转移",
       "relation": "context",
-      "reason": "太平天国相关战乱对文化、公共卫生与战后恢复的影响",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
@@ -2450,73 +2088,61 @@
     "CULT_017": {
       "title": "三庆、四喜等戏班入宫承应",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "CULT_018": {
       "title": "粤剧禁演限制有所松动",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
-      "factions": [],
-      "review": "initial",
-      "storylines": []
+      "relation": "context",
+      "factions": [
+        "清政府"
+      ],
+      "storylines": [
+        "secret_societies"
+      ]
     },
     "CULT_019": {
       "title": "黄燮清倚晴楼毁于战火",
       "relation": "context",
-      "reason": "太平天国相关战乱对文化、公共卫生与战后恢复的影响",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
     },
     "CULT_020": {
       "title": "郑珍作《经死哀》等纪事诗",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_021": {
       "title": "《上海新报》创办",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_022": {
       "title": "清宫再次选调民间戏曲艺人",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_023": {
       "title": "清宫裁退此前选调的艺人",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "CULT_024": {
       "title": "洪仁玕等发布《戒浮文巧言谕》",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -2524,11 +2150,9 @@
     "CULT_025": {
       "title": "洪仁玕被俘后留下《绝命诗》",
       "relation": "direct",
-      "reason": "太平天国将领在政权末期或军旅期间留下的诗文",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_writings"
       ]
@@ -2536,11 +2160,9 @@
     "CULT_026": {
       "title": "《太平天日》铜版刊行",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -2548,11 +2170,9 @@
     "CULT_027": {
       "title": "洪仁玕在遂安城北吟诗",
       "relation": "direct",
-      "reason": "太平天国将领在政权末期或军旅期间留下的诗文",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_writings"
       ]
@@ -2560,43 +2180,33 @@
     "R2_001": {
       "title": "上海伤寒流行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_002": {
       "title": "任熊绘《大梅诗意图》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_003": {
       "title": "同乐园演出《万年甲子》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_004": {
       "title": "仓山设教会学塾",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_005": {
       "title": "户部官票发行",
       "relation": "context",
-      "reason": "清方战时筹饷、财政压力和宫廷节支的相关背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -2604,11 +2214,9 @@
     "R2_006": {
       "title": "咸丰大钱开铸",
       "relation": "context",
-      "reason": "清方战时筹饷、财政压力和宫廷节支的相关背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -2616,9 +2224,7 @@
     "R2_007": {
       "title": "大清宝钞开始发行",
       "relation": "context",
-      "reason": "清方战时筹饷、财政压力和宫廷节支的相关背景",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -2626,20 +2232,16 @@
     "R2_008": {
       "title": "屈臣氏西药房开业",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_009": {
       "title": "上海江海关业务陷入停顿",
       "relation": "context",
-      "reason": "上海小刀会及战时口岸治理的相关变化，非太平天国直接活动",
       "factions": [
         "小刀会",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "shanghai_customs"
       ]
@@ -2647,11 +2249,9 @@
     "R2_010": {
       "title": "三国关税管理委员会成立",
       "relation": "context",
-      "reason": "上海小刀会及战时口岸治理的相关变化，非太平天国直接活动",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "shanghai_customs"
       ]
@@ -2659,11 +2259,9 @@
     "R2_011": {
       "title": "租界工部局成立",
       "relation": "context",
-      "reason": "上海小刀会及战时口岸治理的相关变化，非太平天国直接活动",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "shanghai_customs"
       ]
@@ -2671,65 +2269,49 @@
     "R2_012": {
       "title": "任熊绘《狗》轴",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_013": {
       "title": "任熊作《四梅图》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_014": {
       "title": "重华宫演出《万民感仰》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_015": {
       "title": "《遐迩贯珍》创刊",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_016": {
       "title": "《遐迩贯珍》停刊",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_017": {
       "title": "福州南台民众反对铁钱",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_018": {
       "title": "东昇号生产茉莉花茶",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_019": {
       "title": "胡林翼设武昌书局",
       "relation": "context",
-      "reason": "清方军政出版或安庆军械所相关技术发展",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "qing_command"
       ]
@@ -2737,35 +2319,27 @@
     "R2_020": {
       "title": "美华书局设机械印刷机",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_021": {
       "title": "仓山太茂女校创设",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_022": {
       "title": "《福州府差报》创刊",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_023": {
       "title": "李泰国获任总税务司",
       "relation": "context",
-      "reason": "上海小刀会及战时口岸治理的相关变化，非太平天国直接活动",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "shanghai_customs"
       ]
@@ -2773,11 +2347,9 @@
     "R2_024": {
       "title": "石达开题《广西白龙洞题壁诗》",
       "relation": "direct",
-      "reason": "太平天国将领在政权末期或军旅期间留下的诗文",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_writings",
         "stone"
@@ -2786,32 +2358,26 @@
     "R2_025": {
       "title": "贝亚托摄影记录广州",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_026": {
       "title": "贝亚托拍摄北京城市全景",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_027": {
       "title": "容闳访问天京并提出新政建议",
       "relation": "direct",
-      "reason": "容闳直接向太平天国提出改革建议",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
@@ -2819,95 +2385,85 @@
     "R2_028": {
       "title": "江南战乱期间霍乱流行",
       "relation": "context",
-      "reason": "太平天国相关战乱对文化、公共卫生与战后恢复的影响",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "war_life"
       ]
     },
     "R2_029": {
       "title": "汉口开埠通商",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "shanghai_customs"
+      ]
     },
     "R2_030": {
       "title": "镇江开埠通商",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
-      "factions": [],
-      "review": "initial",
-      "storylines": []
+      "relation": "context",
+      "factions": [
+        "清政府"
+      ],
+      "storylines": [
+        "shanghai_customs"
+      ]
     },
     "R2_031": {
       "title": "九江开埠通商",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "shanghai_customs"
+      ]
     },
     "R2_032": {
       "title": "徐寿、华蘅芳试制蒸汽机模型",
       "relation": "context",
-      "reason": "清方军政出版或安庆军械所相关技术发展",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "arsenal"
       ]
     },
     "R2_033": {
       "title": "旗昌轮船公司开办",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_034": {
       "title": "法租界退出联合市政管理",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "shanghai_customs"
+      ]
     },
     "R2_035": {
       "title": "戴潮春事件爆发",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "地方团练"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_036": {
       "title": "上海同文馆设立",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_037": {
       "title": "松江洋炮局创设",
       "relation": "direct",
-      "reason": "淮军随战局发展设立或迁移的军械机构",
       "factions": [
         "淮军"
       ],
-      "review": "initial",
       "storylines": [
         "arsenal"
       ]
@@ -2915,40 +2471,34 @@
     "R2_038": {
       "title": "洋行在沪设立保家行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_039": {
       "title": "英美租界合并",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "英法等外国势力"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "shanghai_customs"
+      ]
     },
     "R2_040": {
       "title": "丁曰健赴台处理戴潮春事件",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_041": {
       "title": "赫德继任总税务司",
       "relation": "context",
-      "reason": "李泰国购置舰队及指挥权争议与清方借外力镇压太平军相关",
       "factions": [
         "清政府",
         "英法等外国势力"
       ],
-      "review": "initial",
       "storylines": [
         "foreign_aid"
       ]
@@ -2956,11 +2506,9 @@
     "R2_042": {
       "title": "松江洋炮局迁苏州",
       "relation": "direct",
-      "reason": "淮军随战局发展设立或迁移的军械机构",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "arsenal"
       ]
@@ -2968,35 +2516,27 @@
     "R2_043": {
       "title": "上海公病院开始运行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_044": {
       "title": "土山湾孤儿院与画馆",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_045": {
       "title": "广东同文馆创办",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_046": {
       "title": "金陵书局设立",
       "relation": "context",
-      "reason": "太平天国相关战乱对文化、公共卫生与战后恢复的影响",
       "factions": [
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "reconstruction"
       ]
@@ -3004,168 +2544,134 @@
     "R2_047": {
       "title": "《字林西报》独立发行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_048": {
       "title": "《万国公法》中文译本刊行",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_049": {
       "title": "天京设镌刻营与刷书衙",
       "relation": "direct",
-      "reason": "太平天国政权制度、政令或官书出版",
       "factions": [
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "taiping_governance"
       ]
     },
     "R2_050": {
       "title": "张秀眉领导贵州苗民起义",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_051": {
       "title": "魏秀仁创作《花月痕》主体",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_052": {
       "title": "同乐园再次演出《万年甲子》",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "R2_053": {
       "title": "侗族与苗族起义力量会合",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "R2_054": {
       "title": "贝满女子学校前身创办",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_001": {
       "title": "清廷减免旧欠钱粮及受灾地区赋税",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_002": {
       "title": "军机章京考试规则厘定",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_003": {
       "title": "朝廷商议河运与海运并行漕粮",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_004": {
       "title": "慈禧入宫获封兰贵人",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_005": {
       "title": "道光帝安葬慕陵",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_006": {
       "title": "左宗棠出任湖南巡抚幕僚",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
     },
     "QG_007": {
       "title": "恭亲王奕訢进入军机处",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "context",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
-      "storylines": []
+      "storylines": [
+        "qing_regency"
+      ]
     },
     "QG_008": {
       "title": "清廷减免多省灾赋",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_009": {
       "title": "慈禧晋封懿嫔",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_010": {
       "title": "内库拨银支援胜保军营",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -3173,12 +2679,10 @@
     "QG_011": {
       "title": "朝廷拒绝曾国藩所请的捐银入祀",
       "relation": "context",
-      "reason": "清方战时筹饷、财政压力和宫廷节支的相关背景",
       "factions": [
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -3186,12 +2690,10 @@
     "QG_012": {
       "title": "清廷命整顿团练流弊",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "清政府",
         "地方团练"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
@@ -3199,37 +2701,29 @@
     "QG_013": {
       "title": "康慈皇太后去世",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_014": {
       "title": "奕訢退出军机处",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_015": {
       "title": "内帑续赈直隶山东灾民",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_016": {
       "title": "合肥获免三年额赋",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "reconstruction"
       ]
@@ -3237,37 +2731,29 @@
     "QG_017": {
       "title": "慈禧由懿嫔晋封懿妃",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_018": {
       "title": "京师米价上涨并开设饭厂",
-      "relation": "pending",
-      "reason": "其他地方动荡或社会治理可能牵动战局，暂缺具体关联依据",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_019": {
       "title": "慈禧晋封懿贵妃",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_020": {
       "title": "曾国藩父丧获准回乡治丧",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
@@ -3275,11 +2761,9 @@
     "QG_021": {
       "title": "胡林翼建议改定漕粮征收章程",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -3287,11 +2771,9 @@
     "QG_022": {
       "title": "八大臣获命赞襄政务",
       "relation": "context",
-      "reason": "清廷继承和权力重组，构成战时清方决策背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_regency"
       ]
@@ -3299,19 +2781,15 @@
     "QG_023": {
       "title": "载淳就学由李鸿藻授读",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_024": {
       "title": "董元醇奏请皇太后权理朝政",
       "relation": "context",
-      "reason": "清廷继承和权力重组，构成战时清方决策背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_regency"
       ]
@@ -3319,11 +2797,9 @@
     "QG_025": {
       "title": "胡林翼因病去世",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_command"
       ]
@@ -3331,11 +2807,9 @@
     "QG_026": {
       "title": "奕訢任议政王",
       "relation": "context",
-      "reason": "清廷继承和权力重组，构成战时清方决策背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_regency"
       ]
@@ -3343,11 +2817,9 @@
     "QG_027": {
       "title": "两宫要求内务府节俭",
       "relation": "context",
-      "reason": "清方战时筹饷、财政压力和宫廷节支的相关背景",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "finance"
       ]
@@ -3355,12 +2827,10 @@
     "QG_028": {
       "title": "曾国藩获统辖苏皖赣浙军务",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "militia",
         "qing_command"
@@ -3369,11 +2839,9 @@
     "QG_029": {
       "title": "清廷命难民归来免罪",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "reconstruction"
       ]
@@ -3381,11 +2849,9 @@
     "QG_030": {
       "title": "清廷重议何桂清案并下令处斩",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "qing_command"
       ]
@@ -3393,12 +2859,10 @@
     "QG_031": {
       "title": "安庆定为省治并议设长江水师提督",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "qing_command"
       ]
@@ -3406,43 +2870,35 @@
     "QG_032": {
       "title": "朝廷议减苏浙部分漕粮",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "reconstruction"
       ]
     },
     "QG_033": {
       "title": "李鸿章暂兼南洋通商大臣",
-      "relation": "pending",
-      "reason": "与战时清廷外交、通商或政治环境有关，尚待核实具体主线联系",
+      "relation": "none",
       "factions": [],
-      "review": "initial",
       "storylines": []
     },
     "QG_034": {
       "title": "沈桂芬实授山西巡抚",
       "relation": "none",
-      "reason": "现有正文未提供与太平天国主线的具体联系；暂留全景纪事。",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": []
     },
     "QG_035": {
       "title": "清廷命抚恤江南民众",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "reconstruction"
       ]
@@ -3450,11 +2906,9 @@
     "QG_036": {
       "title": "裁撤江北厘金并恢复两淮盐务",
       "relation": "context",
-      "reason": "战时地方治理、赋役与战后善后",
       "factions": [
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "finance",
         "reconstruction"
@@ -3463,13 +2917,11 @@
     "QG_037": {
       "title": "曾国藩与曾国荃获封爵",
       "relation": "direct",
-      "reason": "清方军政人物、军费、任免、奖惩或江防调整与太平天国战局相连",
       "factions": [
         "太平天国",
         "清政府",
         "湘军"
       ],
-      "review": "initial",
       "storylines": [
         "militia",
         "qing_command"
@@ -3478,14 +2930,12 @@
     "ML_001": {
       "title": "曾国藩奉命帮办湖南团练",
       "relation": "direct",
-      "reason": "清方动员对抗太平军的起点之一",
       "factions": [
         "清政府",
         "湘军",
         "地方团练",
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
@@ -3493,13 +2943,11 @@
     "ML_002": {
       "title": "曾国藩发布《讨粤匪檄》",
       "relation": "direct",
-      "reason": "清方针对太平天国的政治动员",
       "factions": [
         "湘军",
         "清政府",
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "militia"
       ]
@@ -3507,13 +2955,11 @@
     "ML_003": {
       "title": "张乐行等响应太平军北伐",
       "relation": "direct",
-      "reason": "捻军与太平军北伐的响应关系",
       "factions": [
         "捻军",
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "nian"
       ]
@@ -3521,12 +2967,10 @@
     "ML_004": {
       "title": "吴如孝与秦日纲解镇江之围",
       "relation": "direct",
-      "reason": "太平天国下游防御与天京解围",
       "factions": [
         "太平天国",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "east"
       ]
@@ -3534,13 +2978,11 @@
     "ML_005": {
       "title": "清廷购置的阿思本舰队发生指挥权争议",
       "relation": "direct",
-      "reason": "清方试图借外力镇压太平军的军政外交事件",
       "factions": [
         "清政府",
         "英法等外国势力",
         "太平天国"
       ],
-      "review": "initial",
       "storylines": [
         "foreign_aid"
       ]
@@ -3548,14 +2990,12 @@
     "ML_006": {
       "title": "天京余部转入湖州",
       "relation": "direct",
-      "reason": "天京陷落后的政权余部活动",
       "factions": [
         "太平天国",
         "湘军",
         "淮军",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]
@@ -3563,14 +3003,12 @@
     "ML_007": {
       "title": "太平军撤离湖州",
       "relation": "direct",
-      "reason": "天京陷落后余部的重大转折",
       "factions": [
         "太平天国",
         "湘军",
         "淮军",
         "清政府"
       ],
-      "review": "initial",
       "storylines": [
         "court"
       ]

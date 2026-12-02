@@ -71,6 +71,20 @@ with sync_playwright() as p:
     assert '狡猾凶悍，在各路叛军中居首' in fold.inner_text()
     assert '清方史书带有贬义' not in fold.inner_text()
     assert page.evaluate("data.passages['Q-p002'].modernChinese")=='本地自定义译文'
+    assert page.evaluate("data.events.every(e=>!('researchStatus' in e)&&!('verification' in e)&&!('review' in e.mainline)&&e.mainline.relation!=='pending'&&e.citations.every(c=>!('verification' in c)))")
+    assert page.evaluate("Object.values(data.passages).every(p=>!('verification' in p))")
+    page.evaluate("changeMode('all');openLibrary()")
+    page.locator('#libMain').select_option('included')
+    assert '待人工审核' not in page.locator('#libResults').inner_text()
+    assert page.evaluate("data.events.filter(isMain).length") == 233
+    page.locator('#libMain').select_option('none')
+    assert '暂不纳入' not in page.locator('#libResults').inner_text()
+    page.screenshot(path=str(out/'05-mainline-filter.png'),full_page=True,animations='disabled')
+    page.evaluate("document.getElementById('library').close();openEditor('E001')")
+    assert page.locator('#edMainRelation').input_value()=='included'
+    assert page.locator('#edMainReviewed').count()==0
+    assert page.locator('#slEventStatus').count()==0
+    page.evaluate("document.getElementById('editor').close()")
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()

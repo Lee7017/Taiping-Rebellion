@@ -13,7 +13,6 @@
       "sources": [
         "R2S_SHMED"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851年5至7月",
@@ -33,8 +32,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_002",
@@ -48,7 +46,6 @@
       "sources": [
         "R2S_REN"
       ],
-      "verification": "",
       "notes": "宁波为姚氏活动地，具体画室不详。",
       "time": {
         "originalText": "1851年",
@@ -63,8 +60,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_003",
@@ -78,7 +74,6 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "咸丰二年六月初九（农历；公历月份待核）",
@@ -93,8 +88,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_004",
@@ -108,7 +102,6 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -123,8 +116,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_005",
@@ -138,7 +130,6 @@
       "sources": [
         "R2S_MONEY"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -155,8 +146,7 @@
       "relatedEventIds": [
         "E031"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_006",
@@ -170,7 +160,6 @@
       "sources": [
         "R2S_COIN"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -188,8 +177,7 @@
         "E031",
         "R2_005"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_007",
@@ -204,7 +192,6 @@
         "R2S_NOTE",
         "R2S_MONEY"
       ],
-      "verification": "",
       "notes": "国家博物馆记始发于1853年或1854年。",
       "time": {
         "originalText": "1853年至1854年",
@@ -225,8 +212,7 @@
         "R2_005",
         "R2_006"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_008",
@@ -240,7 +226,6 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -255,8 +240,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_009",
@@ -270,7 +254,6 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年秋",
@@ -289,8 +272,7 @@
         "E028",
         "R2_010"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_010",
@@ -304,7 +286,6 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年6月29日",
@@ -323,8 +304,7 @@
       "relatedEventIds": [
         "R2_009"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_011",
@@ -339,7 +319,6 @@
         "R2S_SHGOV",
         "R2S_SHDATES"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年7月",
@@ -357,8 +336,7 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_012",
@@ -372,7 +350,6 @@
       "sources": [
         "R2S_DOG"
       ],
-      "verification": "",
       "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1854年",
@@ -387,8 +364,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_013",
@@ -402,7 +378,6 @@
       "sources": [
         "R2S_PLUM"
       ],
-      "verification": "",
       "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1855年",
@@ -417,8 +392,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_014",
@@ -432,7 +406,6 @@
       "sources": [
         "R2S_OPERA2"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "咸丰五年十一月初二（农历；公历月待核）",
@@ -447,8 +420,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_015",
@@ -462,7 +434,6 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年8月",
@@ -478,8 +449,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_016",
@@ -493,7 +463,6 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856年5月",
@@ -511,8 +480,7 @@
       "relatedEventIds": [
         "R2_015"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_017",
@@ -526,7 +494,6 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "咸丰八年三月（农历）",
@@ -544,8 +511,7 @@
         "R2_006",
         "R2_007"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_018",
@@ -559,7 +525,6 @@
       "sources": [
         "R2S_TEA"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858年",
@@ -574,8 +539,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_019",
@@ -589,7 +553,6 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -604,8 +567,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_020",
@@ -619,7 +581,6 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -634,8 +595,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_021",
@@ -650,7 +610,6 @@
         "R2S_FZC",
         "R2S_FZ"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -665,8 +624,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_022",
@@ -680,7 +638,6 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -695,8 +652,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_023",
@@ -710,7 +666,6 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年5月",
@@ -728,8 +683,7 @@
       "relatedEventIds": [
         "R2_010"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_024",
@@ -743,7 +697,6 @@
       "sources": [
         "R2S_SHI"
       ],
-      "verification": "",
       "notes": "诗序署庚申十年季春。",
       "time": {
         "originalText": "太平天国庚申十年季春（1860年）",
@@ -767,8 +720,7 @@
           "supports": [
             "event"
           ],
-          "claim": "该段原文支持所述创作及作者表达。",
-          "verification": "partial"
+          "claim": "该段原文支持所述创作及作者表达。"
         },
         {
           "sourceId": "R2S_SHI",
@@ -778,11 +730,9 @@
             "date",
             "place"
           ],
-          "claim": "该段原文支持所述创作及作者表达。",
-          "verification": "partial"
+          "claim": "该段原文支持所述创作及作者表达。"
         }
-      ],
-      "researchStatus": "partial"
+      ]
     },
     {
       "id": "R2_025",
@@ -796,7 +746,6 @@
       "sources": [
         "R2S_PHOTO"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年4月",
@@ -812,8 +761,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_026",
@@ -827,7 +775,6 @@
       "sources": [
         "R2S_PEKING"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -844,8 +791,7 @@
       "relatedEventIds": [
         "E092"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_027",
@@ -859,7 +805,6 @@
       "sources": [
         "R2S_YUNG"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -876,8 +821,7 @@
       "relatedEventIds": [
         "E143"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_028",
@@ -891,7 +835,6 @@
       "sources": [
         "R2S_EPID"
       ],
-      "verification": "",
       "notes": "江南多地曾发生霍乱，地图以杭州为区域参考点。",
       "time": {
         "originalText": "1861年至1864年",
@@ -909,8 +852,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_029",
@@ -925,7 +867,6 @@
         "R2S_HANKOU",
         "R2S_PORT"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年4月",
@@ -943,8 +884,7 @@
       "relatedEventIds": [
         "E073"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_030",
@@ -959,7 +899,6 @@
         "R2S_ZJ",
         "R2S_PORT"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年5月",
@@ -977,8 +916,7 @@
       "relatedEventIds": [
         "R2_029"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_031",
@@ -992,7 +930,6 @@
       "sources": [
         "R2S_PORT"
       ],
-      "verification": "",
       "notes": "至夏季已开埠。",
       "time": {
         "originalText": "1861年",
@@ -1010,8 +947,7 @@
         "R2_029",
         "R2_030"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_032",
@@ -1025,7 +961,6 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月30日",
@@ -1044,8 +979,7 @@
       "relatedEventIds": [
         "E100"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_033",
@@ -1059,7 +993,6 @@
       "sources": [
         "R2S_SHIP"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年",
@@ -1077,8 +1010,7 @@
         "R2_029",
         "R2_031"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_034",
@@ -1092,7 +1024,6 @@
       "sources": [
         "R2S_FR"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月",
@@ -1110,8 +1041,7 @@
       "relatedEventIds": [
         "R2_011"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_035",
@@ -1126,7 +1056,6 @@
         "R2S_DAI",
         "R2S_DAI2"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年",
@@ -1141,8 +1070,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_036",
@@ -1157,7 +1085,6 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -1174,8 +1101,7 @@
       "relatedEventIds": [
         "E113"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_037",
@@ -1189,7 +1115,6 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年4月",
@@ -1207,8 +1132,7 @@
       "relatedEventIds": [
         "E107"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_038",
@@ -1222,7 +1146,6 @@
       "sources": [
         "R2S_INS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -1239,8 +1162,7 @@
       "relatedEventIds": [
         "R2_033"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_039",
@@ -1255,7 +1177,6 @@
         "R2S_SHGOV",
         "R2S_FR"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年9月",
@@ -1274,8 +1195,7 @@
         "R2_011",
         "R2_034"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_040",
@@ -1289,7 +1209,6 @@
       "sources": [
         "R2S_DAI"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年8月",
@@ -1307,8 +1226,7 @@
       "relatedEventIds": [
         "R2_035"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_041",
@@ -1322,7 +1240,6 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年11月",
@@ -1340,8 +1257,7 @@
       "relatedEventIds": [
         "R2_023"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_042",
@@ -1355,7 +1271,6 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年1月",
@@ -1374,8 +1289,7 @@
         "R2_037",
         "E124"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_043",
@@ -1390,7 +1304,6 @@
         "R2S_HOSP",
         "R2S_SHMED"
       ],
-      "verification": "",
       "notes": "开院日期有异说。",
       "time": {
         "originalText": "1864年",
@@ -1405,8 +1318,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_044",
@@ -1420,7 +1332,6 @@
       "sources": [
         "R2S_XH"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1435,8 +1346,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_045",
@@ -1451,7 +1361,6 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1469,8 +1378,7 @@
         "E113",
         "R2_036"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_046",
@@ -1484,7 +1392,6 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1502,8 +1409,7 @@
         "E132",
         "R2_019"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_047",
@@ -1517,7 +1423,6 @@
       "sources": [
         "R2S_NEWS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1532,8 +1437,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_048",
@@ -1548,7 +1452,6 @@
         "R2S_LAW",
         "R2S_LAWBOOK"
       ],
-      "verification": "",
       "notes": "刊行月份不详，可能在1864年冬季。",
       "time": {
         "originalText": "1864年",
@@ -1566,8 +1469,7 @@
         "E095",
         "E113"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_049",
@@ -1581,7 +1483,6 @@
       "sources": [
         "C_TP_PRINT"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -1599,8 +1500,7 @@
         "E016",
         "CULT_007"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_050",
@@ -1615,7 +1515,6 @@
         "R2S_MIAO",
         "R2S_MIAODATE"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855年4月30日",
@@ -1632,8 +1531,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_051",
@@ -1647,7 +1545,6 @@
       "sources": [
         "R2S_NOVEL"
       ],
-      "verification": "",
       "notes": "主体写作于暮春至重九前。",
       "time": {
         "originalText": "1858年",
@@ -1662,8 +1559,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_052",
@@ -1677,7 +1573,6 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "咸丰九年六月初九（农历；公历月待核）",
@@ -1694,8 +1589,7 @@
       "relatedEventIds": [
         "R2_003"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_053",
@@ -1709,7 +1603,6 @@
       "sources": [
         "R2S_DONG"
       ],
-      "verification": "",
       "notes": "黄桥具体位置不详，地图标注天柱县城附近。",
       "time": {
         "originalText": "1860年",
@@ -1726,8 +1619,7 @@
       "relatedEventIds": [
         "R2_050"
       ],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     },
     {
       "id": "R2_054",
@@ -1741,7 +1633,6 @@
       "sources": [
         "R2S_GIRLS"
       ],
-      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1756,8 +1647,7 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
-      "researchStatus": "pending"
+      "citations": []
     }
   ],
   "threads": {
@@ -2555,7 +2445,6 @@
       "locator": "序 · 开头",
       "originalText": "太平天囯庚申拾年，师驻庆远，时于季春，予以政暇，偕诸大员巡视荒郊。",
       "modernChinese": "太平天国庚申十年，军队驻在庆远，时值暮春，我在处理政务的空闲时与多位官员一同到郊外巡视。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "excerpt"
     },
@@ -2565,7 +2454,6 @@
       "locator": "诗（全首）",
       "originalText": "挺身登峻岭，举目照遥空。\n毁佛崇天帝，移民复古风。\n临军称将勇，玩洞羡诗雄。\n剑气冲星斗，文光射日虹。",
       "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。毁除佛像，尊崇天帝，改变民众习俗，恢复古风。临阵赞赏将领的勇武，游洞羡慕诗人的才华。剑气直冲星斗，文采照耀日虹。",
-      "verification": "text_checked",
       "notes": "",
       "kind": "full_poem"
     }
