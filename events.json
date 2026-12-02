@@ -1781,10 +1781,10 @@
       "id": "TAIPING_WAR",
       "title": "《太平天国战记》",
       "url": "https://zh.wikisource.org/zh-hans/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B%E6%88%B0%E8%A8%98",
-      "author": "作者待核",
+      "author": "罗惇曧",
       "category": "史籍",
       "language": "classical_chinese",
-      "edition": "维基文库电子转录本",
+      "edition": "1913年《太平天国战记》，维基文库简体电子转录本（含李秀成自述附录）",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
       "notes": "后出叙事。"
@@ -3222,6 +3222,66 @@
       "collectionStatus": "excerpt",
       "rights": "公共领域历史文献节选；仅收原著文字，非现代评注。",
       "notes": "网页有若干疑似转录讹字；所引片段保留字形，待校影印本。"
+    },
+    "AUD_J46": {
+      "id": "AUD_J46",
+      "title": "《清史纪事本末》卷四十六",
+      "author": "黄鸿寿",
+      "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷四十六",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本，不转换显示",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史原著节选；电子转录参见来源页面。",
+      "notes": "英法聯軍入京及和約；后出史籍。"
+    },
+    "AUD_J55": {
+      "id": "AUD_J55",
+      "title": "《清史纪事本末》卷五十五",
+      "author": "黄鸿寿",
+      "url": "https://zh.wikisource.org/wiki/清史紀事本末/卷五十五",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库电子转录本，不转换显示",
+      "collectionStatus": "excerpt",
+      "rights": "公共领域历史原著节选；电子转录参见来源页面。",
+      "notes": "平靖滇回；咸丰五年与项目1856年日期有差异。"
+    },
+    "AUD_JIANG": {
+      "id": "AUD_JIANG",
+      "title": "《评清史稿邦交志》",
+      "author": "蒋廷黻",
+      "url": "https://zh.wikisource.org/zh-hans/評清史稿邦交志",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "《北平北海图书馆月刊》第二卷第六号，1929年6月；电子转录",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
+      "notes": "后出研究，不能当作1856年原始文书。"
+    },
+    "AUD_DPM_YN": {
+      "id": "AUD_DPM_YN",
+      "title": "故宫博物院：云南回民起义",
+      "author": "故宫博物院（词条未署个人）",
+      "url": "https://www.dpm.org.cn/lemmas/241756.html",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "在线词条",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
+      "notes": "现代馆方概述。"
+    },
+    "AUD_YANTIAN": {
+      "id": "AUD_YANTIAN",
+      "title": "盐田档案与史志信息网：天地会起义，建立大成国",
+      "author": "深圳市盐田区档案馆（未署个人）",
+      "url": "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11735094.html",
+      "category": "研究与馆藏资料",
+      "language": "modern_chinese",
+      "edition": "2024-12-18在线资料",
+      "collectionStatus": "excerpt",
+      "rights": "仅作历史研究证据的必要短引，不收录现代全文。",
+      "notes": "页面题称1858年9月27日，同时正文写咸丰五年八月十七日，两种年份明显不一致；只用以支持建立政权，不作日期证据。"
     }
   },
   "events": [
@@ -6874,7 +6934,8 @@
       "sources": [
         "Q",
         "H",
-        "RED"
+        "RED",
+        "AUD_YANTIAN"
       ],
       "notes": "",
       "time": {
@@ -6890,7 +6951,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_YANTIAN",
+          "passageId": "AUD26-106",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持浔州建立大成政权及国号；原页面公历与清历年份自相矛盾，不支持任何建号日期。"
+        }
+      ],
       "personNames": [
         "陈开"
       ],
@@ -7050,7 +7120,8 @@
       "after": "法国后来将此案作为对清朝采取军事行动的理由之一。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "AUD_JIANG"
       ],
       "notes": "",
       "time": {
@@ -7066,7 +7137,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_JIANG",
+          "passageId": "AUD26-099",
+          "supports": [
+            "event"
+          ],
+          "claim": "上文为咸丰六年，支持西林教案的地点、人物和年份；未核公历日期。"
+        }
+      ],
       "personNames": [
         "马赖"
       ],
@@ -7306,7 +7386,8 @@
       "after": "双方后来发展为多次联合作战，但仍保持各自组织特点。",
       "sources": [
         "CHRON",
-        "NI"
+        "NI",
+        "TAIPING_WAR"
       ],
       "notes": "",
       "time": {
@@ -7322,7 +7403,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "TAIPING_WAR",
+          "passageId": "AUD26-102",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持双方联络及同意合作；自述叙事次序在天京事变后，不能证明项目1856年7月，时间须继续核实。"
+        }
+      ],
       "personNames": [
         "张乐行",
         "李秀成"
@@ -7366,7 +7456,9 @@
       "event": "杜文秀等组织反清力量。",
       "after": "滇西起事成为云南长期战乱的重要起点。",
       "sources": [
-        "YN"
+        "YN",
+        "AUD_J55",
+        "AUD_DPM_YN"
       ],
       "notes": "",
       "time": {
@@ -7382,7 +7474,24 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_J55",
+          "passageId": "AUD26-104",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持人物、蒙化起事及后来占据大理；该史籍记咸丰五年，与项目咸丰六年有冲突，不作日期依据。"
+        },
+        {
+          "sourceId": "AUD_DPM_YN",
+          "passageId": "AUD26-105",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持1856年杜文秀领导云南西部起义；不证明蒙化确切月份。"
+        }
+      ],
       "personNames": [
         "杜文秀"
       ],
@@ -7547,7 +7656,8 @@
       "after": "第二次鸦片战争开始，清廷面对国内战争与外来战争的双重压力。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "AUD_J46"
       ],
       "notes": "",
       "time": {
@@ -7563,7 +7673,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_J46",
+          "passageId": "AUD26-100",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持广州亚罗号争端的起因；“詭張英旗”为史家叙述立场。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -7783,7 +7902,8 @@
       "after": "新一代将领开始承担恢复军事局势的重要任务。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "TAIPING_WAR"
       ],
       "notes": "",
       "time": {
@@ -7799,7 +7919,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "TAIPING_WAR",
+          "passageId": "AUD26-103",
+          "supports": [
+            "event"
+          ],
+          "claim": "上下文明确桐城之围；支持李秀成、陈玉成合力解围，不单独确定公历月份。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "陈玉成"
@@ -8434,7 +8563,8 @@
       "after": "战争不再局限于海上冲突，列强随后向北方施压。",
       "sources": [
         "O",
-        "Q"
+        "Q",
+        "AUD_J46"
       ],
       "notes": "",
       "time": {
@@ -8450,7 +8580,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_J46",
+          "passageId": "AUD26-101",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持英法联军占领广州；该段首月与后文十一月有差异，不能凭此直接换算精确日期。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -24034,6 +24173,78 @@
       "modernChinese": "咸丰十年七月，太平军进攻上海，巡抚薛焕将其击退。",
       "notes": "2026-12-02核对电子正文；支持攻上海而未能占领；农历七月与项目公历月份需换算。",
       "kind": "excerpt"
+    },
+    "AUD26-099": {
+      "id": "AUD26-099",
+      "sourceId": "AUD_JIANG",
+      "locator": "第（9）条，第218行",
+      "originalText": "是年正月法国教士闪蒲德林（Pere Auguste Chapdelaine）在广西西林遇害。",
+      "modernChinese": "这一年正月，法国教士奥古斯特·沙普德莱纳（马赖）在广西西林遇害。",
+      "notes": "2026-12-02核对所列网页正文；上文为咸丰六年，支持西林教案的地点、人物和年份；未核公历日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-100": {
+      "id": "AUD26-100",
+      "sourceId": "AUD_J46",
+      "locator": "咸豐六年段，第113行",
+      "originalText": "是年九月，有亞羅船自外海入省河，所載皆華人而詭張英旗。巡河武弁指爲匪，登艇索犯",
+      "modernChinese": "这一年九月，亚罗号船驶入广州水域，船上人员均为中国人，悬英国旗；巡河武官认其为涉案船只，登船搜捕。",
+      "notes": "2026-12-02核对所列网页正文；支持广州亚罗号争端的起因；“詭張英旗”为史家叙述立场。",
+      "kind": "excerpt"
+    },
+    "AUD26-101": {
+      "id": "AUD26-101",
+      "sourceId": "AUD_J46",
+      "locator": "咸豐七年冬段，第114行",
+      "originalText": "七年，冬十二月，英法同盟軍陷廣州。",
+      "modernChinese": "咸丰七年冬十二月，英法联军攻陷广州。",
+      "notes": "2026-12-02核对所列网页正文；支持英法联军占领广州；该段首月与后文十一月有差异，不能凭此直接换算精确日期。",
+      "kind": "excerpt"
+    },
+    "AUD26-102": {
+      "id": "AUD26-102",
+      "sourceId": "TAIPING_WAR",
+      "locator": "李秀成自述附录，第162行",
+      "originalText": "李昭寿与张乐行、龚得树有交，特通文报与张乐行，接得文件，当即复文，已肯来投",
+      "modernChinese": "李昭寿与张乐行、龚得树有交往，特地与张乐行通信，对方收到后立即回复，愿意来归附。",
+      "notes": "2026-12-02核对所列网页正文；支持双方联络及同意合作；自述叙事次序在天京事变后，不能证明项目1856年7月，时间须继续核实。",
+      "kind": "excerpt"
+    },
+    "AUD26-103": {
+      "id": "AUD26-103",
+      "sourceId": "TAIPING_WAR",
+      "locator": "李秀成自述附录，第163行",
+      "originalText": "彼军粮断，成天豫由外包来，我领军由内攻出，两面合攻，清军速退",
+      "modernChinese": "清军粮道断绝，陈玉成由外进攻，我率军从城内攻出，两面夹攻，清军迅速撤退。",
+      "notes": "2026-12-02核对所列网页正文；上下文明确桐城之围；支持李秀成、陈玉成合力解围，不单独确定公历月份。",
+      "kind": "excerpt"
+    },
+    "AUD26-104": {
+      "id": "AUD26-104",
+      "sourceId": "AUD_J55",
+      "locator": "平靖滇回；咸豐五年段，第115行",
+      "originalText": "雲南回民杜文秀起蒙化，襲據大理府",
+      "modernChinese": "云南回民杜文秀在蒙化起事，攻占大理府。",
+      "notes": "2026-12-02核对所列网页正文；支持人物、蒙化起事及后来占据大理；该史籍记咸丰五年，与项目咸丰六年有冲突，不作日期依据。",
+      "kind": "excerpt"
+    },
+    "AUD26-105": {
+      "id": "AUD26-105",
+      "sourceId": "AUD_DPM_YN",
+      "locator": "云南回民起义词条，第153行",
+      "originalText": "咸丰六年始，回民纷纷起义，形成以杜文秀为首，以大理为中心，活动于云南西部的一支起义军",
+      "modernChinese": "咸丰六年始，回民纷纷起义，形成以杜文秀为首，以大理为中心，活动于云南西部的一支起义军",
+      "notes": "2026-12-02核对所列网页正文；支持1856年杜文秀领导云南西部起义；不证明蒙化确切月份。",
+      "kind": "excerpt"
+    },
+    "AUD26-106": {
+      "id": "AUD26-106",
+      "sourceId": "AUD_YANTIAN",
+      "locator": "正文首段，第22行",
+      "originalText": "改浔州为秀州，府城为秀京，国号“大成”，年号洪德。",
+      "modernChinese": "改浔州为秀州，府城为秀京，国号“大成”，年号洪德。",
+      "notes": "2026-12-02核对所列网页正文；支持浔州建立大成政权及国号；原页面公历与清历年份自相矛盾，不支持任何建号日期。",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 2,
@@ -26711,6 +26922,86 @@
           "order": 0,
           "sourceIds": [
             "AUD_YIWU21"
+          ]
+        }
+      }
+    },
+    "source:AUD_J46": {
+      "id": "source:AUD_J46",
+      "title": "《清史纪事本末》卷四十六",
+      "author": "黄鸿寿",
+      "category": "史籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_J46"
+          ]
+        }
+      }
+    },
+    "source:AUD_J55": {
+      "id": "source:AUD_J55",
+      "title": "《清史纪事本末》卷五十五",
+      "author": "黄鸿寿",
+      "category": "史籍",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_J55"
+          ]
+        }
+      }
+    },
+    "source:AUD_JIANG": {
+      "id": "source:AUD_JIANG",
+      "title": "《评清史稿邦交志》",
+      "author": "蒋廷黻",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_JIANG"
+          ]
+        }
+      }
+    },
+    "source:AUD_DPM_YN": {
+      "id": "source:AUD_DPM_YN",
+      "title": "故宫博物院：云南回民起义",
+      "author": "故宫博物院（词条未署个人）",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_DPM_YN"
+          ]
+        }
+      }
+    },
+    "source:AUD_YANTIAN": {
+      "id": "source:AUD_YANTIAN",
+      "title": "盐田档案与史志信息网：天地会起义，建立大成国",
+      "author": "深圳市盐田区档案馆（未署个人）",
+      "category": "研究与馆藏资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_YANTIAN"
           ]
         }
       }
