@@ -11,6 +11,7 @@ concurrency:
   group: atlas-pages
   cancel-in-progress: true
 jobs:
+  # Static checks and packaging do not need Python, fonts or a browser.
   build:
     runs-on: ubuntu-latest
     steps:
@@ -19,19 +20,8 @@ jobs:
         run: |
           node --check app.js
           node --check components/source-library.js
+          node --check components/ink-intro.js
           node test_time.js
-      - name: Install browser test dependencies
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y fonts-noto-cjk
-          python3 -m pip install playwright
-      - name: Verify reading interface with Chromium
-        run: python3 test_ui.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: ui-screenshots
-          path: ui-screenshots/
       - name: Prepare site from current source
         run: |
           mkdir -p _site
@@ -40,8 +30,78 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  browser:
+    runs-on: ubuntu-latest
+    env:
+      PLAYWRIGHT_VERSION: '1.65.3'
+      PYTHONPATH: ${{ runner.temp }}/atlas-python
+    steps:
+      - uses: actions/checkout@v4
+      - name: Identify preinstalled runtime
+        id: runtime
+        run: |
+          echo "python=$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')" >> "$GITHUB_OUTPUT"
+          echo "image=${ImageOS:-unknown}" >> "$GITHUB_OUTPUT"
+          chrome="$(command -v google-chrome || command -v chromium)"
+          "$chrome" --version
+          python3 --version
+
+      # Cache installed Python packages rather than downloading/reinstalling them.
+      - name: Restore Playwright packages
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/atlas-python
+          key: atlas-python-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.image }}-py${{ steps.runtime.outputs.python }}-pw${{ env.PLAYWRIGHT_VERSION }}
+      - name: Install Playwright on cache miss
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: python3 -m pip install --target "$PYTHONPATH" "playwright==$PLAYWRIGHT_VERSION"
+      - name: Verify Playwright runtime
+        run: |
+          python3 -c 'from playwright.sync_api import sync_playwright; from importlib.metadata import version; print("Playwright", version("playwright"))'
+
+      # Use the same Ubuntu Noto CJK font package without a system-wide install.
+      - name: Restore Chinese fonts
+        id: fonts-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/fonts/atlas-cjk
+          key: atlas-noto-cjk-v1-${{ runner.os }}-${{ runner.arch }}-${{ steps.runtime.outputs.image }}
+      - name: Download Chinese fonts on cache miss
+        if: steps.fonts-cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          cd "$tmp"
+          # Refresh apt metadata only if the existing package index is unusable.
+          if ! apt-get download fonts-noto-cjk; then
+            sudo apt-get update -qq
+            apt-get download fonts-noto-cjk
+          fi
+          dpkg-deb -x ./fonts-noto-cjk_*.deb extracted
+          mkdir -p "$HOME/.local/share/fonts/atlas-cjk"
+          cp -a extracted/usr/share/fonts/. "$HOME/.local/share/fonts/atlas-cjk/"
+      - name: Register and verify Chinese fonts
+        run: |
+          fc-cache -f "$HOME/.local/share/fonts/atlas-cjk"
+          fc-match 'Noto Sans CJK SC' | tee "$RUNNER_TEMP/atlas-font-check.txt"
+          grep -F 'Noto Sans CJK SC' "$RUNNER_TEMP/atlas-font-check.txt"
+
+      # Same full regression suite and screenshots; use runner's Chrome.
+      - name: Verify reading interface with Chromium
+        run: python3 test_ui.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ui-screenshots
+          path: ui-screenshots/
+
   deploy:
-    needs: build
+    # Both jobs must pass before any change can reach the live site.
+    needs: [build, browser]
     runs-on: ubuntu-latest
     environment:
       name: github-pages
