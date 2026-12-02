@@ -1073,13 +1073,13 @@
       "title": "英王府·天国风云编年",
       "url": "https://www.heroicprince.com/grandhall/taiping",
       "id": "CHRON",
-      "author": "",
+      "author": "英王府网站编者（未署个人）",
       "category": "历史资料线索",
       "language": "modern_chinese",
-      "edition": "",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目与链接，原文权利待核",
-      "notes": ""
+      "edition": "在线历史编年，2026-12-02读取",
+      "collectionStatus": "excerpt",
+      "rights": "必要短引，非原始史料；仅作低等级待核线索。",
+      "notes": "该网页未逐条列出底本，不可独立认定精确日期、地名。"
     },
     "EARLY": {
       "title": "《中国近代史》·金田起义与定都天京",
@@ -3486,6 +3486,114 @@
       "collectionStatus": "excerpt",
       "rights": "现代文献必要短引，不收录全文。",
       "notes": "现代史学研究短引，非当事人原始文书。"
+    },
+    "AUD_KEPPEL": {
+      "id": "AUD_KEPPEL",
+      "title": "A Sailor’s Life Under Four Sovereigns, Vol. III",
+      "author": "Sir Henry Keppel",
+      "url": "https://dev.gutenberg.org/cache/epub/76810/pg76810-images.html",
+      "category": "当事人回忆录",
+      "language": "english",
+      "edition": "London: Macmillan and Co., 1899；Project Gutenberg #76810",
+      "collectionStatus": "excerpt",
+      "rights": "历史文献原文短引；现代整理部分不整篇转载。",
+      "notes": "卷三第66章 Fatshan Creek；当事人书信、回忆录。"
+    },
+    "AUD_HU_LETTERS": {
+      "id": "AUD_HU_LETTERS",
+      "title": "胡林翼致李续宾、李续宜兄弟函（新湖南刊布）",
+      "author": "胡林翼；湖南省谭国斌当代艺术博物馆（释文）",
+      "url": "https://www.hunantoday.cn/news/xhn/201804/14491064.html",
+      "category": "档案转录",
+      "language": "classical_chinese",
+      "edition": "2018-04-12前后展览资料网络版；具体发表日待核",
+      "collectionStatus": "excerpt",
+      "rights": "历史文献原文短引；现代整理部分不整篇转载。",
+      "notes": "第033—036通，未校手迹；编辑说明与原信区别。"
+    },
+    "AUD_LIXUYI": {
+      "id": "AUD_LIXUYI",
+      "title": "《清史稿》卷408·李续宜传（识典本）",
+      "author": "赵尔巽等",
+      "url": "https://www.shidianguji.com/zh/book/LS0025/chapter/1kt95vf7q10rr",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "识典古籍繁体电子转录本",
+      "collectionStatus": "excerpt",
+      "rights": "历史文献原文短引；现代整理部分不整篇转载。",
+      "notes": "保留本次取得版本字形；已有Q408为维基文库版本，本条单列版本。"
+    },
+    "AUD_GU_LETTER": {
+      "id": "AUD_GU_LETTER",
+      "title": "顾文彬家书（同治十一年十一月二十一日）",
+      "author": "顾文彬；沈慧瑛（转录）",
+      "url": "https://wenhui.whb.cn/zhuzhan/dushu/20190713/276743.html",
+      "category": "当事人书信",
+      "language": "classical_chinese",
+      "edition": "《过云楼档案揭秘》节选，文汇网2019-07-13",
+      "collectionStatus": "excerpt",
+      "rights": "历史文献原文短引；现代整理部分不整篇转载。",
+      "notes": "未校手稿，转录本为简体；不同藏本真伪存在争论。"
+    },
+    "AUD_REN_ALT": {
+      "id": "AUD_REN_ALT",
+      "title": "任熊艺术简介",
+      "author": "中国画家网（未署个人）",
+      "url": "https://www.huajia.cc/painter/hj.php?id=103982",
+      "category": "现代作品著录",
+      "language": "modern_chinese",
+      "edition": "网页在线版",
+      "collectionStatus": "excerpt",
+      "rights": "现代资料必要短引，不收录全文。",
+      "notes": "仅用《四梅图》年份、馆藏条，不用此页证明创作地点；来源等级较低，待馆方复核。"
+    },
+    "AUD_YU_EPID": {
+      "id": "AUD_YU_EPID",
+      "title": "《咸同之际江南瘟疫探略——兼论战争与瘟疫之关系》",
+      "author": "余新忠",
+      "url": "https://www.aisixiang.com/data/120180.html",
+      "category": "历史研究",
+      "language": "modern_chinese",
+      "edition": "《近代史研究》2002年第5期；爱思想2020-02-15转载",
+      "collectionStatus": "excerpt",
+      "rights": "现代资料必要短引，不收录全文。",
+      "notes": "研究中的疾病识别属于回顾性判断，不等同于现代实验室诊断。"
+    },
+    "AUD_MIAO_TABLE": {
+      "id": "AUD_MIAO_TABLE",
+      "title": "《张秀眉起义资料汇编》·十八年起义年表",
+      "author": "《张秀眉起义资料汇编》编者（个人署名待核）",
+      "url": "https://www.yuncunzhai.com/book/179976.jhtml",
+      "category": "史料汇编附录",
+      "language": "modern_chinese",
+      "edition": "2014-09-01，贵州数字出版云村寨平台",
+      "collectionStatus": "excerpt",
+      "rights": "现代资料必要短引，不收录全文。",
+      "notes": "表内日期为清历；公历换算另核。"
+    },
+    "AUD_JIANG_MIAO": {
+      "id": "AUD_JIANG_MIAO",
+      "title": "《苗叛纪略》（《姜应芳起义史料辑录》收录）",
+      "author": "陈荣瑶；竺格松（辑录）",
+      "url": "https://www.krzzjn.com/uploadfile/2020/0915/20200915112409385.pdf",
+      "category": "历史文献",
+      "language": "classical_chinese",
+      "edition": "《近代史资料》所收传抄本，第36页；卷期待核",
+      "collectionStatus": "excerpt",
+      "rights": "历史文献原文短引；现代整理部分不整篇转载。",
+      "notes": "光绪年间根据父辈口述成文；作者父亲参与镇压，叙述具有立场。读取PDF文本，目标页截图未成功。"
+    },
+    "AUD_ZHENJIANG": {
+      "id": "AUD_ZHENJIANG",
+      "title": "天京破围战",
+      "author": "北京历史文献数据库平台（词条未署个人）",
+      "url": "https://gj.bpglunyang.com/home/devent/detail.html?id=1146",
+      "category": "历史研究资料",
+      "language": "modern_chinese",
+      "edition": "北京出版集团知识服务在线版",
+      "collectionStatus": "excerpt",
+      "rights": "现代资料必要短引，不收录全文。",
+      "notes": "现代概述；年份和地点可与当事人文书互证。"
     }
   },
   "events": [
@@ -8094,7 +8202,9 @@
       "before": "皖北联络进一步发展，鄂东成为双方共同活动区域。",
       "event": "陈玉成与捻军在蕲水方向展开联合作战。",
       "after": "清军在鄂东与皖西之间的防守压力加大。",
-      "sources": [],
+      "sources": [
+        "CHRON"
+      ],
       "notes": "",
       "time": {
         "originalText": "1857-05",
@@ -8109,7 +8219,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "CHRON",
+          "passageId": "AUD26-144",
+          "supports": [
+            "event"
+          ],
+          "claim": "网络编年记载该次联合进军；没有逐条列出底本，只作待进一步核实的辅助依据，不能独立视为史实定论。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -8207,7 +8326,9 @@
       "before": "广州争端未能解决，英国继续使用军事压力。",
       "event": "英军在珠江水域与清军交战。",
       "after": "战事由单一港口冲突升级，为英法联合进攻广州铺垫。",
-      "sources": [],
+      "sources": [
+        "AUD_KEPPEL"
+      ],
       "notes": "",
       "time": {
         "originalText": "1857-06",
@@ -8222,7 +8343,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_KEPPEL",
+          "passageId": "AUD26-143",
+          "supports": [
+            "event"
+          ],
+          "claim": "正文前句明确1857年6月1日，作者是英方参战者；该句仅证明佛山水道交战；页码标记[2]非原文，已在引录中省去。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -8248,7 +8378,10 @@
       "before": "陈玉成所部持续争夺长江中游附近的陆上节点。",
       "event": "蕲州一带太平军取得阶段性战果。",
       "after": "湘军与太平军仍未形成稳定控制边界，战事延续到秋季。",
-      "sources": [],
+      "sources": [
+        "CHRON",
+        "AUD_HU_LETTERS"
+      ],
       "notes": "",
       "time": {
         "originalText": "1857-07",
@@ -8263,7 +8396,24 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "CHRON",
+          "passageId": "AUD26-145",
+          "supports": [
+            "event"
+          ],
+          "claim": "仅为该编年对事件的直接记载，未找到注明日期、地点及交战者的独立原始材料；待核。"
+        },
+        {
+          "sourceId": "AUD_HU_LETTERS",
+          "passageId": "AUD26-146",
+          "supports": [
+            "event"
+          ],
+          "claim": "胡林翼确承认清军遭受挫折；展览释文说明所指为咸丰七年闰五月蕲水战败（约公历1857年夏），不能单独证明望天畈战斗或7月18日。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -8362,7 +8512,9 @@
       "before": "夏季争夺后，清方继续加强鄂东兵力。",
       "event": "陈玉成在蕲水方向未能扭转战局。",
       "after": "太平军部分力量转向安徽，鄂东控制范围收缩。",
-      "sources": [],
+      "sources": [
+        "AUD_LIXUYI"
+      ],
       "notes": "",
       "time": {
         "originalText": "1857-09",
@@ -8377,7 +8529,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_LIXUYI",
+          "passageId": "AUD26-147",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明1857年蕲水、月山地区太平军受挫；本传未明言陈玉成在场及公历9月11日。"
+        }
+      ],
       "personNames": [
         "陈玉成"
       ],
@@ -9323,7 +9484,9 @@
       "before": "天京事变后各路军队协作困难，清军围困持续。",
       "event": "陈玉成、李秀成等召集将领商议联合应战。",
       "after": "协调改善为随后浦口与三河的战果提供条件。",
-      "sources": [],
+      "sources": [
+        "TAIPING_WAR"
+      ],
       "notes": "",
       "time": {
         "originalText": "1858-08",
@@ -9338,7 +9501,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "TAIPING_WAR",
+          "passageId": "AUD26-148",
+          "supports": [
+            "event"
+          ],
+          "claim": "直接证明李秀成、陈玉成等会商联合作战；地点写枞杨（枞阳），未能证实项目所称白羊镇，日期亦需历法换算。"
+        }
+      ],
       "personNames": [
         "李秀成",
         "陈玉成"
@@ -16004,7 +16176,9 @@
       "before": "浙江战事波及海盐，文人的居所和藏书、刻书设施面临破坏。",
       "event": "太平军进入海盐后，黄燮清的倚晴楼遭毁，作者被迫避难。",
       "after": "剧本、诗词刻版的损失显示战争会破坏文化生产与作品保存条件。",
-      "sources": [],
+      "sources": [
+        "AUD_HUANG_ED"
+      ],
       "notes": "传统纪月十月十五日。",
       "time": {
         "originalText": "1861年",
@@ -16021,7 +16195,16 @@
       "relatedEventIds": [
         "CULT_011"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_HUANG_ED",
+          "passageId": "AUD26-149",
+          "supports": [
+            "event"
+          ],
+          "claim": "直接支持海盐陷落、倚晴楼毁坏和年份；同段还记次年赴湖北任职。"
+        }
+      ],
       "personNames": [
         "黄燮清"
       ],
@@ -16568,7 +16751,9 @@
       "before": "姚燮以诗歌创作见长，与画家任熊交往。",
       "event": "任熊应姚燮邀请，为其诗句绘制一百二十页诗意画。",
       "after": "诗画结合留下晚清文人交往与艺术实践的实物。",
-      "sources": [],
+      "sources": [
+        "AUD_GU_LETTER"
+      ],
       "notes": "宁波为姚氏活动地，具体画室不详。",
       "time": {
         "originalText": "1851年",
@@ -16583,7 +16768,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_GU_LETTER",
+          "passageId": "AUD26-150",
+          "supports": [
+            "event"
+          ],
+          "claim": "同时代收藏者书信证实作者、诗人和页数；转引文章第29行据任熊题跋定完成时间为1851年正月十五日，原题跋未直接校阅。"
+        }
+      ],
       "personNames": [
         "任熊"
       ],
@@ -17129,7 +17323,9 @@
       "before": "梅花是传统文人绘画的重要题材。",
       "event": "任熊创作《四梅图》轴，作品现藏中国美术馆。",
       "after": "作品提供观察画家中晚期花卉艺术的线索。",
-      "sources": [],
+      "sources": [
+        "AUD_REN_ALT"
+      ],
       "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1855年",
@@ -17144,7 +17340,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_REN_ALT",
+          "passageId": "AUD26-151",
+          "supports": [
+            "event"
+          ],
+          "claim": "证明该现代著录记载的作品、创作年份、馆藏；未核画上题款、创作地点。"
+        }
+      ],
       "personNames": [
         "任熊"
       ],
@@ -17950,7 +18155,9 @@
       "before": "江南战争、人口流动及卫生条件恶化构成疫情背景。",
       "event": "研究据地方记录指出1861至1864年间江南出现大范围霍乱流行。",
       "after": "疫情与战争共同加重了居民生活负担。",
-      "sources": [],
+      "sources": [
+        "AUD_YU_EPID"
+      ],
       "notes": "江南多地曾发生霍乱，地图以杭州为区域参考点。",
       "time": {
         "originalText": "1861年至1864年",
@@ -17968,7 +18175,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_YU_EPID",
+          "passageId": "AUD26-152",
+          "supports": [
+            "event"
+          ],
+          "claim": "这是论文所引历史记载，作者认为很可能为霍乱；第58行列1861—1864年嘉兴、苏州、上海等地霍乱判断，支持时间范围及地区。具体所引古籍书名需依原论文注释进一步确定。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "context",
@@ -19144,7 +19360,9 @@
       "before": "台拱地区苗民提出减免赋税的要求，地方官府拒绝并镇压。",
       "event": "张秀眉等于4月30日在台拱起事，周边地区相继响应。",
       "after": "起事发展为延续到同治后期的贵州地方反清斗争。",
-      "sources": [],
+      "sources": [
+        "AUD_MIAO_TABLE"
+      ],
       "notes": "",
       "time": {
         "originalText": "1855年4月30日",
@@ -19161,7 +19379,16 @@
         "conversionBasis": ""
       },
       "relatedEventIds": [],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_MIAO_TABLE",
+          "passageId": "AUD26-153",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持咸丰五年三月十五日张秀眉率军进攻台拱；项目公历4月30日仍需日历独立换算。"
+        }
+      ],
       "personNames": [
         "张秀眉"
       ],
@@ -19290,7 +19517,9 @@
       "before": "贵州多地起事逐步出现联系。",
       "event": "《中国民族史》记姜应芳部在天柱县境黄桥与张秀眉部会合，并推举姜应芳为定平王。",
       "after": "不同地方起义力量出现协作，贵州清方治理压力进一步增加。",
-      "sources": [],
+      "sources": [
+        "AUD_JIANG_MIAO"
+      ],
       "notes": "黄桥具体位置不详，地图标注天柱县城附近。",
       "time": {
         "originalText": "1860年",
@@ -19307,7 +19536,16 @@
       "relatedEventIds": [
         "R2_050"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_JIANG_MIAO",
+          "passageId": "AUD26-154",
+          "supports": [
+            "event"
+          ],
+          "claim": "支持姜应芳、张秀眉等结盟；不直接证明1860年在黄桥会合或当时推举定平王。该段邻文年代还存在编者勘误。"
+        }
+      ],
       "personNames": [
         "张秀眉",
         "姜应芳"
@@ -21809,7 +22047,9 @@
       "before": "镇江受到清军围困，天京需要维持长江下游通道。",
       "event": "镇江守将吴如孝与秦日纲所部协同，击退围城清军。",
       "after": "镇江围困暂解，推动天京外围反攻。",
-      "sources": [],
+      "sources": [
+        "AUD_ZHENJIANG"
+      ],
       "time": {
         "type": "instant",
         "calendar": "gregorian",
@@ -21823,7 +22063,16 @@
         "originalText": "1856-03",
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_ZHENJIANG",
+          "passageId": "AUD26-155",
+          "supports": [
+            "event"
+          ],
+          "claim": "直接支持吴如孝、秦日纲配合作战；上文记咸丰六年二月，项目公历三月须换算。"
+        }
+      ],
       "notes": "《中国通史》记公历3月，其他著作所记月份有异。",
       "personNames": [
         "吴如孝",
@@ -24657,6 +24906,123 @@
       "modernChinese": "蒙时雍等回复宾汉的照会，全面拒绝英方要求。",
       "notes": "前文记1862年1月1日，支持拒绝英方要求。；实际获取正文，2026-12-02。",
       "kind": "excerpt"
+    },
+    "AUD26-143": {
+      "id": "AUD26-143",
+      "sourceId": "AUD_KEPPEL",
+      "locator": "Vol. III, Chapter LXVI, p. 2；网页正文191、193—195行",
+      "originalText": "on which day I had the honour of leading the boats of the Fleet in an attack on a strong force of the Imperialist junks posted in two divisions in well-selected positions in the Fatshan Creek.",
+      "modernChinese": "当天，我率领舰队的小艇，对集结于佛山水道的清军水师发动进攻。",
+      "notes": "当事人回忆录；后接1857年6月20日致其妹妹的信。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-144": {
+      "id": "AUD26-144",
+      "sourceId": "CHRON",
+      "locator": "1857年5月19日条；网页489—490行",
+      "originalText": "陈玉成会合捻军，分五路向鄂东蕲水进军",
+      "modernChinese": "陈玉成会合捻军，分五路向鄂东蕲水进军",
+      "notes": "现代网络编年；非清代原始文献，证据等级低。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-145": {
+      "id": "AUD26-145",
+      "sourceId": "CHRON",
+      "locator": "1857年7月18日条；网页497—498行",
+      "originalText": "陈玉成大破李续宾援军于蕲州望天畈附近。",
+      "modernChinese": "陈玉成在蕲州望天畈附近击败李续宾援军。",
+      "notes": "现代网络编年；低等级辅助依据。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-146": {
+      "id": "AUD26-146",
+      "sourceId": "AUD_HU_LETTERS",
+      "locator": "第033通；网页219—230、290—291行",
+      "originalText": "弟军新失，断无不望兄来援之理之势。",
+      "modernChinese": "我的军队刚遭遇失利，按情理和形势自然盼望兄长前来救援。",
+      "notes": "当事人书信，未校手迹。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-147": {
+      "id": "AUD26-147",
+      "sourceId": "AUD_LIXUYI",
+      "locator": "李续宜传，咸丰七年段；正文第7行",
+      "originalText": "移屯蘄水。遇援賊於月山，誘至山角，發礮擊之，潰，直擣其巢，焚屯聚數十處，破僞城五。",
+      "modernChinese": "清军移驻蕲水，遇太平军援兵于月山，交战后太平军溃退，清军进攻其据点。",
+      "notes": "后出清方史籍；保留原称谓。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-148": {
+      "id": "AUD26-148",
+      "sourceId": "TAIPING_WAR",
+      "locator": "李秀成自述附录；网页167行，枞杨会商段",
+      "originalText": "择日约齐到安省枞杨会计，各处将臣俱依约而来，此是八年九月中。那时陈玉成由罗田麻城败转不约而到，各誓一心，订约会战。",
+      "modernChinese": "约定日期齐到安徽枞阳会商，各地将领依约赶来，这是太平天国八年九月中。陈玉成从罗田、麻城败退归来，也不约而至，众人誓同心协力，约定联合应战。",
+      "notes": "当事人自述；该关联仅证明事件核心会议，并明确地点冲突，不能算作地点核验通过。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-149": {
+      "id": "AUD26-149",
+      "sourceId": "AUD_HUANG_ED",
+      "locator": "前言第一节；网页113行",
+      "originalText": "咸丰十一年，太平军攻克海盐，倚晴楼毁于战火之中",
+      "modernChinese": "咸丰十一年（1861年），太平军攻克海盐，倚晴楼毁于战火。",
+      "notes": "现代学术整理本前言；与已收CULT_011共用来源。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-150": {
+      "id": "AUD26-150",
+      "sourceId": "AUD_GU_LETTER",
+      "locator": "同治十一年十一月二十一日致顾承家书；正文24行",
+      "originalText": "任渭长为姚梅伯画摘句图一百二十页，分为六册",
+      "modernChinese": "任渭长（任熊）为姚梅伯（姚燮）的诗句绘图一百二十页，分装六册。",
+      "notes": "同一作品不同藏本真伪争议不影响此段所证创作事实。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-151": {
+      "id": "AUD26-151",
+      "sourceId": "AUD_REN_ALT",
+      "locator": "艺术简介；网页37行",
+      "originalText": "咸丰五年(1855)作《四梅图》轴藏中国美术馆",
+      "modernChinese": "1855年作《四梅图》轴，现藏中国美术馆。",
+      "notes": "画家资料站，非博物馆原始著录，待进一步核验。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-152": {
+      "id": "AUD26-152",
+      "sourceId": "AUD_YU_EPID",
+      "locator": "正文第二部分；网页58行引南京清军营中记录",
+      "originalText": "疾疫大行，兄病而弟染，朝笑而夕僵，十幕而五不常爨。",
+      "modernChinese": "疫病广泛流行，兄弟相继染病，早上尚能说笑晚上已倒下，很多营帐不能正常做饭。",
+      "notes": "现代论文转引史料，不将推定病种说成古人直接诊断。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-153": {
+      "id": "AUD26-153",
+      "sourceId": "AUD_MIAO_TABLE",
+      "locator": "第四部分附录·十八年起义年表，1855条；正文131行",
+      "originalText": "3月15日，张秀眉率领农民起义军，分兵三路，一路进攻台拱厅城",
+      "modernChinese": "农历三月十五日，张秀眉率领起义军进攻台拱厅城。",
+      "notes": "现代史料汇编年表。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-154": {
+      "id": "AUD26-154",
+      "sourceId": "AUD_JIANG_MIAO",
+      "locator": "《苗叛纪略》；纸本第36页；PDF正文1016行",
+      "originalText": "殊有寇魁姜应芳、龙海宽等，统带上游潘老旺、张秀眉诸逆，执牛耳以为盟，附赘尾而创霸。",
+      "modernChinese": "姜应芳、龙海宽等与潘老旺、张秀眉等起义力量结盟。",
+      "notes": "历史传抄本；叙述有镇压方立场；相关页PDF文本已读，扫描未核。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
+    },
+    "AUD26-155": {
+      "id": "AUD26-155",
+      "sourceId": "AUD_ZHENJIANG",
+      "locator": "天京破围战；网页35行",
+      "originalText": "镇江守将吴如孝会同秦日纲等内外夹击",
+      "modernChinese": "镇江守将吴如孝与秦日纲等从城内外共同作战。",
+      "notes": "现代历史知识服务。；2026-12-02获取网页或电子文献正文。",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 2,
@@ -24859,7 +25225,8 @@
           "title": "卷408 · 李续宾等",
           "order": 408,
           "sourceIds": [
-            "Q408"
+            "Q408",
+            "AUD_LIXUYI"
           ]
         },
         "v409": {
@@ -27662,6 +28029,134 @@
           "order": 0,
           "sourceIds": [
             "AUD_CHINA_DIP"
+          ]
+        }
+      }
+    },
+    "source:AUD_KEPPEL": {
+      "id": "source:AUD_KEPPEL",
+      "title": "A Sailor’s Life Under Four Sovereigns, Vol. III",
+      "author": "Sir Henry Keppel",
+      "category": "当事人回忆录",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_KEPPEL"
+          ]
+        }
+      }
+    },
+    "source:AUD_HU_LETTERS": {
+      "id": "source:AUD_HU_LETTERS",
+      "title": "胡林翼致李续宾、李续宜兄弟函（新湖南刊布）",
+      "author": "胡林翼；湖南省谭国斌当代艺术博物馆（释文）",
+      "category": "档案转录",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_HU_LETTERS"
+          ]
+        }
+      }
+    },
+    "source:AUD_GU_LETTER": {
+      "id": "source:AUD_GU_LETTER",
+      "title": "顾文彬家书（同治十一年十一月二十一日）",
+      "author": "顾文彬；沈慧瑛（转录）",
+      "category": "当事人书信",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_GU_LETTER"
+          ]
+        }
+      }
+    },
+    "source:AUD_REN_ALT": {
+      "id": "source:AUD_REN_ALT",
+      "title": "任熊艺术简介",
+      "author": "中国画家网（未署个人）",
+      "category": "现代作品著录",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_REN_ALT"
+          ]
+        }
+      }
+    },
+    "source:AUD_YU_EPID": {
+      "id": "source:AUD_YU_EPID",
+      "title": "《咸同之际江南瘟疫探略——兼论战争与瘟疫之关系》",
+      "author": "余新忠",
+      "category": "历史研究",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_YU_EPID"
+          ]
+        }
+      }
+    },
+    "source:AUD_MIAO_TABLE": {
+      "id": "source:AUD_MIAO_TABLE",
+      "title": "《张秀眉起义资料汇编》·十八年起义年表",
+      "author": "《张秀眉起义资料汇编》编者（个人署名待核）",
+      "category": "史料汇编附录",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_MIAO_TABLE"
+          ]
+        }
+      }
+    },
+    "source:AUD_JIANG_MIAO": {
+      "id": "source:AUD_JIANG_MIAO",
+      "title": "《苗叛纪略》（《姜应芳起义史料辑录》收录）",
+      "author": "陈荣瑶；竺格松（辑录）",
+      "category": "历史文献",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_JIANG_MIAO"
+          ]
+        }
+      }
+    },
+    "source:AUD_ZHENJIANG": {
+      "id": "source:AUD_ZHENJIANG",
+      "title": "天京破围战",
+      "author": "北京历史文献数据库平台（词条未署个人）",
+      "category": "历史研究资料",
+      "chapters": {
+        "text": {
+          "id": "text",
+          "title": "正文",
+          "order": 0,
+          "sourceIds": [
+            "AUD_ZHENJIANG"
           ]
         }
       }
