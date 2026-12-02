@@ -57,13 +57,8 @@ function mount(api){
  const url=s=>/^https?:\/\//i.test(s.url||'')?`<a href="${h(s.url)}" target="_blank" rel="noopener noreferrer">在线出处 ↗</a>`:'';
  function passageHTML(p){const loc=p.locator&&!/检索|定位/.test(p.locator)?p.locator:'';return `<div class="sl-passage">${loc?`<div class="sl-meta">${h(loc)}</div>`:''}<p class="sl-book-original" lang="zh-Hant">${h(p.originalText)}</p><div class="sl-translation"><strong>白话译文</strong><p>${h(p.modernChinese||'尚未收录译文')}</p></div>${p.notes?`<p class="sl-meta">${h(p.notes)}</p>`:''}</div>`}
  function detail(e){
-  const cs=(e.citations||[]).filter(c=>d().passages[c.passageId]&&d().sources[c.sourceId]);
-  const rows=Object.entries(names).map(([key,label])=>{
-   const items=cs.filter(c=>c.supports.includes(key));
-   return items.length?`<button type="button" class="sl-citation-link" data-sl-field="${h(key)}" aria-haspopup="dialog" aria-controls="slCitationDialog" aria-label="查看${h(label)}的史料原文，${items.length} 处"><span>史料原文 · ${items.length} 处</span><span aria-hidden="true">↗</span></button>`:'';
-  }).join('');
   detailEvent=e;
-  return `${rows?`<div class="sl-reference-list">${rows}</div>`:''}${e.notes?`<section class="source sl-event-reading sl-event-remarks"><p class="sl-event-note">${h(e.notes)}</p></section>`:''}`;
+  return e.notes?`<section class="source sl-event-reading sl-event-remarks"><p class="sl-event-note">${h(e.notes)}</p></section>`:'';
 }
  let detailEvent=null,citationDialog=null;
  function showCitation(e,field){
@@ -82,17 +77,28 @@ function mount(api){
   citationDialog.querySelector('.sl-citation-scroll').scrollTop=0;
 }
  function bindDetail(root){
-  const e=detailEvent,holder=root.querySelector('.sl-reference-list');
-  if(!e||!holder)return;
+  const e=detailEvent;
+  if(!e)return;
   const anchors=new Map();
-  root.querySelectorAll('.scene').forEach(el=>anchors.set(el.querySelector('h3')?.textContent.trim(),el));
+  root.querySelectorAll('.scene').forEach(el=>anchors.set(el.querySelector('h3')?.textContent.trim(),el.querySelector('p')));
   root.querySelectorAll('.fact').forEach(el=>anchors.set(el.querySelector('dt')?.textContent.trim(),el.querySelector('dd')));
-  holder.querySelectorAll('[data-sl-field]').forEach(b=>{
-   const field=b.dataset.slField,anchor=anchors.get(names[field]);
-   if(anchor)anchor.append(b);else b.querySelector('span').textContent=names[field]+' · '+b.querySelector('span').textContent;
-   b.onclick=()=>showCitation(e,field);
-  });
-  if(!holder.children.length)holder.remove();
+  const cs=(e.citations||[]).filter(c=>d().passages[c.passageId]&&d().sources[c.sourceId]);
+  for(const [field,label] of Object.entries(names)){
+   const anchor=anchors.get(label),items=cs.filter(c=>c.supports.includes(field));
+   if(!anchor||!anchor.textContent.trim()||!items.length)continue;
+   const link=document.createElement('span');
+   link.className='sl-citation-link';
+   link.dataset.slField=field;
+   link.setAttribute('role','button');
+   link.tabIndex=0;
+   link.setAttribute('aria-haspopup','dialog');
+   link.setAttribute('aria-controls','slCitationDialog');
+   link.setAttribute('aria-label',`${anchor.textContent.trim()}；查看${label}的史料原文，${items.length} 处`);
+   while(anchor.firstChild)link.append(anchor.firstChild);
+   anchor.append(link);
+   link.onclick=()=>{if(!window.getSelection()?.toString())showCitation(e,field)};
+   link.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();showCitation(e,field)}};
+  }
 }
 
  function chapterSources(b){return Object.values(b.chapters).flatMap(c=>c.sourceIds).map(id=>d().sources[id]).filter(Boolean)}
