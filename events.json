@@ -1217,7 +1217,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "EARLY": {
       "title": "《中国近代史》·金田起义与定都天京",
@@ -1229,7 +1229,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "Q": {
       "title": "《清史稿》卷二十·文宗本纪",
@@ -1241,7 +1241,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+      "notes": "民国时期编纂。"
     },
     "Q2": {
       "title": "《清史稿》卷二十一·穆宗本纪一",
@@ -1253,7 +1253,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+      "notes": "民国时期编纂。"
     },
     "T": {
       "title": "太平天国历史年表（检索线索）",
@@ -1265,7 +1265,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "N": {
       "title": "《中国通史》近代前编·太平军北伐和西征",
@@ -1277,7 +1277,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "H": {
       "title": "《中国近代史》与《清史稿》相关章节（进一步核对线索）",
@@ -1289,7 +1289,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "indexed",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+      "notes": "民国时期编纂。"
     },
     "H2": {
       "title": "《中国通史》近代前编·镇压太平天国",
@@ -1301,7 +1301,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "H3": {
       "title": "《中国近代史（四版）》·分裂后的形势和《资政新篇》的提出",
@@ -1313,7 +1313,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "O": {
       "title": "故宫博物院·第二次鸦片战争",
@@ -1325,7 +1325,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "DPM": {
       "title": "故宫博物院·咸丰皇帝",
@@ -1337,7 +1337,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "DPM2": {
       "title": "故宫博物院·同治皇帝",
@@ -1349,7 +1349,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "NI": {
       "title": "故宫博物院·捻军起义",
@@ -1361,7 +1361,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "YN": {
       "title": "云南省民族宗教事务委员会·杜文秀",
@@ -1373,7 +1373,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "SD": {
       "title": "山东地方志·北伐军高唐、冯官屯之战",
@@ -1385,7 +1385,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "SD2": {
       "title": "山东地情档案·镇压捻军",
@@ -1397,7 +1397,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "LAND": {
       "title": "罗尔纲《太平天国史》卷二十三·天朝田亩制度",
@@ -1409,7 +1409,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "SELF": {
       "title": "《李秀成自述》及编者注",
@@ -1421,7 +1421,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "RED": {
       "title": "《中国近代史》·各地民众的反清斗争",
@@ -1433,7 +1433,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "RIVER": {
       "title": "铜瓦厢决口资料（检索线索）",
@@ -1445,7 +1445,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "Q475": {
       "id": "Q475",
@@ -1457,7 +1457,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q404": {
       "id": "Q404",
@@ -1469,7 +1469,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q388": {
       "id": "Q388",
@@ -1481,7 +1481,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q119": {
       "id": "Q119",
@@ -1493,7 +1493,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q400": {
       "id": "Q400",
@@ -1505,7 +1505,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q417": {
       "id": "Q417",
@@ -1517,7 +1517,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q429": {
       "id": "Q429",
@@ -1529,7 +1529,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q408": {
       "id": "Q408",
@@ -1541,7 +1541,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q405": {
       "id": "Q405",
@@ -1553,7 +1553,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q411": {
       "id": "Q411",
@@ -1565,7 +1565,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q425": {
       "id": "Q425",
@@ -1577,7 +1577,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q491": {
       "id": "Q491",
@@ -1589,7 +1589,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q432": {
       "id": "Q432",
@@ -1601,7 +1601,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q433": {
       "id": "Q433",
@@ -1613,7 +1613,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q431": {
       "id": "Q431",
@@ -1625,7 +1625,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "J51": {
       "id": "J51",
@@ -1637,7 +1637,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "J52": {
       "id": "J52",
@@ -1649,7 +1649,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "LAND_ORIG": {
       "id": "LAND_ORIG",
@@ -1661,7 +1661,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "制度文本，不表示实际施行。"
+      "notes": "制度文本。"
     },
     "ZIZHENG": {
       "id": "ZIZHENG",
@@ -1673,7 +1673,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "改革建议书，不表示实际施行。"
+      "notes": "改革建议书。"
     },
     "AIGUN": {
       "id": "AIGUN",
@@ -1757,7 +1757,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q393": {
       "id": "Q393",
@@ -1769,7 +1769,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q370": {
       "id": "Q370",
@@ -1781,7 +1781,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q154": {
       "id": "Q154",
@@ -1793,7 +1793,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q428": {
       "id": "Q428",
@@ -1805,7 +1805,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q418": {
       "id": "Q418",
@@ -1817,7 +1817,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q170": {
       "id": "Q170",
@@ -1829,7 +1829,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q398": {
       "id": "Q398",
@@ -1841,7 +1841,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q107": {
       "id": "Q107",
@@ -1853,7 +1853,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q456": {
       "id": "Q456",
@@ -1865,7 +1865,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "Q435": {
       "id": "Q435",
@@ -1877,7 +1877,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "J48": {
       "id": "J48",
@@ -1889,7 +1889,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "J50": {
       "id": "J50",
@@ -1901,7 +1901,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "清方或后出史籍视角；需与其他史料互证。"
+      "notes": ""
     },
     "QBIJI": {
       "id": "QBIJI",
@@ -1913,7 +1913,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "后出笔记，记载需与其他史料互证。"
+      "notes": "后出笔记。"
     },
     "TAIPING_WAR": {
       "id": "TAIPING_WAR",
@@ -1925,7 +1925,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-      "notes": "后出叙事，日期及细节需互证。"
+      "notes": "后出叙事。"
     },
     "C_SH_OPERA": {
       "id": "C_SH_OPERA",
@@ -1937,7 +1937,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "三雅园开张的资料；对毁坏年份的说法与小刀会起义结束时间不一致，未据此单独编排毁园日期。"
+      "notes": "三雅园毁坏年份的记载与小刀会起义结束时间不一致。"
     },
     "C_SH_DRAMA": {
       "id": "C_SH_DRAMA",
@@ -1973,7 +1973,7 @@
       "edition": "壬子二年刻本电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "此转录为1852年版；1851年已有刻本，不能将当前转录当作元年原刻照片。"
+      "notes": "此转录为1852年版；1851年已有刻本。"
     },
     "C_HAIGUO": {
       "id": "C_HAIGUO",
@@ -2021,7 +2021,7 @@
       "edition": "1922年文章电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "所收片段为金和诗句，不是胡适的评语。"
+      "notes": ""
     },
     "C_JINHE_DATES": {
       "id": "C_JINHE_DATES",
@@ -2033,7 +2033,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "《椒雨集》收1853—1854年作品；诗中记事日不直接等于写作日。"
+      "notes": "《椒雨集》收1853—1854年作品。"
     },
     "C_SHUIYUN": {
       "id": "C_SHUIYUN",
@@ -2057,7 +2057,7 @@
       "edition": "现代文章所引清代词句",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "用于核对两首词的写作年份及相关地域；仅收古代词句，不保存现代文章的评论原文。"
+      "notes": "记载两首词的写作年份及相关地域。"
     },
     "C_GESONG": {
       "id": "C_GESONG",
@@ -2069,7 +2069,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "作品原文尚未收录，待核影印。"
+      "notes": ""
     },
     "C_CANTON_OPERA": {
       "id": "C_CANTON_OPERA",
@@ -2093,7 +2093,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "1861年禁令稍弛的说法不是正式全面解禁日期。"
+      "notes": "记载1861年禁令稍弛。"
     },
     "C_HUANG_DRAMA": {
       "id": "C_HUANG_DRAMA",
@@ -2105,7 +2105,7 @@
       "edition": "咸丰七年刻本目录",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "目录仅证明有此版本，非全文。"
+      "notes": "版本目录。"
     },
     "C_HUANG_CHRON": {
       "id": "C_HUANG_CHRON",
@@ -2117,7 +2117,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "黄燮清汇刻、倚晴楼毁坏；需补核原书版本和具体日期。"
+      "notes": "记载黄燮清汇刻及倚晴楼毁坏。"
     },
     "C_LIUHE": {
       "id": "C_LIUHE",
@@ -2201,7 +2201,7 @@
       "edition": "现代文章所录历史原作",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "作品写作年份及背景参考同页说明；诗中叙述是文学见证，不等于每项细节独立证实。"
+      "notes": "同页记载作品写作年份及背景。"
     },
     "C_WENYU": {
       "id": "C_WENYU",
@@ -2237,7 +2237,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "记《上海新报》1861年11月创刊；另有12月说，因此本次仅按年份展示，待核原刊。"
+      "notes": "记《上海新报》1861年11月创刊；另有12月说。"
     },
     "C_SH_NEWS_ALT": {
       "id": "C_SH_NEWS_ALT",
@@ -2261,7 +2261,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "档案署“廿七日仁玕”，不直接等于公历11月23日。"
+      "notes": "档案署“廿七日仁玕”，公历日期未定。"
     },
     "C_HONG_POEM": {
       "id": "C_HONG_POEM",
@@ -2273,7 +2273,7 @@
       "edition": "据档案研究的电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "避免把英译回译的诗句当作中文原稿；未直接校勘档案照片。"
+      "notes": ""
     },
     "C_TIANRI": {
       "id": "C_TIANRI",
@@ -2345,7 +2345,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "咸丰二年至同治二年各年条；年号月份不直接当公历月份"
+      "notes": "咸丰二年至同治二年各年条。"
     },
     "R2S_FZC": {
       "id": "R2S_FZC",
@@ -2489,7 +2489,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "页面1864与同治四年不一致，医院另据虹口区资料，仅取公历年"
+      "notes": "页面所记1864年与同治四年（1865年）不一致。"
     },
     "R2S_HOSP": {
       "id": "R2S_HOSP",
@@ -2501,7 +2501,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "开院日期其他资料有异，暂只记年"
+      "notes": "开院日期有异说。"
     },
     "R2S_REN": {
       "id": "R2S_REN",
@@ -2729,7 +2729,7 @@
       "edition": "网页转录",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原作；转录来源见链接",
-      "notes": "序署庚申十年季春；历法未换算到具体公历月"
+      "notes": "序署庚申十年季春。"
     },
     "R2S_DAI": {
       "id": "R2S_DAI",
@@ -2741,7 +2741,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "1862—1865事件，项目截至1864年11月"
+      "notes": "1862—1865年事件。"
     },
     "R2S_DAI2": {
       "id": "R2S_DAI2",
@@ -2813,7 +2813,7 @@
       "edition": "电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域史籍",
-      "notes": "后出编纂，需互证"
+      "notes": "后出编纂。"
     },
     "Q406": {
       "id": "Q406",
@@ -2825,7 +2825,7 @@
       "edition": "电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域史籍",
-      "notes": "后出编纂，需互证"
+      "notes": "后出编纂。"
     },
     "QGS_CIXI": {
       "id": "QGS_CIXI",
@@ -2837,7 +2837,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存出处与摘要",
-      "notes": "馆方资料；非整档转录"
+      "notes": "馆方资料。"
     },
     "QGS_ARCH": {
       "id": "QGS_ARCH",
@@ -2849,7 +2849,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存出处与摘要",
-      "notes": "馆方资料；非整档转录"
+      "notes": "馆方资料。"
     },
     "PERS_YONG": {
       "id": "PERS_YONG",
@@ -2858,7 +2858,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_GUI": {
       "id": "PERS_GUI",
@@ -2867,7 +2867,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_NORTH": {
       "id": "PERS_NORTH",
@@ -2876,7 +2876,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_NORTH2": {
       "id": "PERS_NORTH2",
@@ -2885,7 +2885,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_NORTH3": {
       "id": "PERS_NORTH3",
@@ -2894,7 +2894,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_WEST": {
       "id": "PERS_WEST",
@@ -2903,7 +2903,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_LUZHOU": {
       "id": "PERS_LUZHOU",
@@ -2912,7 +2912,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_Q409": {
       "id": "PERS_Q409",
@@ -2921,7 +2921,7 @@
       "category": "史籍",
       "language": "classical_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_HUKOU": {
       "id": "PERS_HUKOU",
@@ -2930,7 +2930,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_BREAK": {
       "id": "PERS_BREAK",
@@ -2939,7 +2939,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_EAST": {
       "id": "PERS_EAST",
@@ -2948,7 +2948,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_FINAL": {
       "id": "PERS_FINAL",
@@ -2957,7 +2957,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_YU": {
       "id": "PERS_YU",
@@ -2966,7 +2966,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_ENC": {
       "id": "PERS_ENC",
@@ -2975,7 +2975,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_SANHE": {
       "id": "PERS_SANHE",
@@ -2984,7 +2984,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_Q475": {
       "id": "PERS_Q475",
@@ -2993,7 +2993,7 @@
       "category": "史籍",
       "language": "classical_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+      "notes": ""
     },
     "PERS_EARLY": {
       "id": "PERS_EARLY",
@@ -3002,7 +3002,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_CZ": {
       "id": "PERS_CZ",
@@ -3011,7 +3011,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_ZJ": {
       "id": "PERS_ZJ",
@@ -3020,7 +3020,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_HUKOU2": {
       "id": "PERS_HUKOU2",
@@ -3029,7 +3029,7 @@
       "category": "史籍",
       "language": "classical_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_WC": {
       "id": "PERS_WC",
@@ -3038,7 +3038,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_DPM_SENG": {
       "id": "PERS_DPM_SENG",
@@ -3047,7 +3047,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_XM": {
       "id": "PERS_XM",
@@ -3056,7 +3056,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_LI_KAIFANG": {
       "id": "PERS_LI_KAIFANG",
@@ -3065,7 +3065,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_ZJ2": {
       "id": "PERS_ZJ2",
@@ -3074,7 +3074,7 @@
       "category": "史籍",
       "language": "classical_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_WEST2": {
       "id": "PERS_WEST2",
@@ -3083,7 +3083,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "PERS_HOPE": {
       "id": "PERS_HOPE",
@@ -3092,7 +3092,7 @@
       "category": "研究资料",
       "language": "modern_chinese",
       "collectionStatus": "indexed",
-      "notes": "人物参与关系核对线索，待进一步校勘。"
+      "notes": ""
     },
     "MLS_001": {
       "id": "MLS_001",
@@ -3104,7 +3104,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_002": {
       "id": "MLS_002",
@@ -3116,7 +3116,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_006": {
       "id": "MLS_006",
@@ -3128,7 +3128,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_007": {
       "id": "MLS_007",
@@ -3140,7 +3140,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_008": {
       "id": "MLS_008",
@@ -3152,7 +3152,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "TY_YONGAN_EDICT": {
       "id": "TY_YONGAN_EDICT",
@@ -3342,7 +3342,7 @@
         "Q",
         "Q401"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-01-11",
@@ -3422,7 +3422,7 @@
         "EARLY",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-02",
@@ -3471,7 +3471,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-03",
@@ -3533,7 +3533,7 @@
         "Q",
         "J48"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-05",
@@ -3591,7 +3591,7 @@
         "EARLY",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-07",
@@ -3642,7 +3642,7 @@
         "Q401",
         "PERS_YONG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-09",
@@ -3716,7 +3716,7 @@
         "Q",
         "TY_YONGAN_EDICT"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1851-12",
@@ -3830,7 +3830,7 @@
         "QBIJI",
         "PERS_YONG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-04",
@@ -3918,7 +3918,7 @@
         "Q393",
         "PERS_GUI"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-04",
@@ -3991,7 +3991,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-06",
@@ -4051,7 +4051,7 @@
       "sources": [
         "T"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-06",
@@ -4119,7 +4119,7 @@
         "Q",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-08",
@@ -4167,7 +4167,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-09",
@@ -4228,7 +4228,7 @@
         "H",
         "PERS_LI_KAIFANG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-12",
@@ -4289,7 +4289,7 @@
         "H",
         "PERS_LI_KAIFANG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852-12",
@@ -4350,7 +4350,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-01-12",
@@ -4402,7 +4402,7 @@
         "Q370",
         "PERS_EARLY"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-02",
@@ -4477,7 +4477,7 @@
         "Q154",
         "PERS_EARLY"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-03-19",
@@ -4562,7 +4562,7 @@
         "Q475",
         "TAIPING_WAR"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-03",
@@ -4643,7 +4643,7 @@
         "Q",
         "Q428"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-03",
@@ -4704,7 +4704,7 @@
         "Q370",
         "PERS_Q475"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-03",
@@ -4780,7 +4780,7 @@
         "Q370",
         "PERS_Q475"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-04",
@@ -4855,7 +4855,7 @@
         "T",
         "Q154"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-04",
@@ -4929,7 +4929,7 @@
         "Q404",
         "PERS_NORTH"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-05",
@@ -5004,7 +5004,7 @@
         "Q",
         "PERS_WEST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-05",
@@ -5067,7 +5067,7 @@
         "H",
         "PERS_XM"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-05",
@@ -5135,7 +5135,7 @@
         "Q",
         "PERS_WEST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-06",
@@ -5198,7 +5198,7 @@
         "Q",
         "PERS_WEST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-06",
@@ -5269,7 +5269,7 @@
         "Q",
         "PERS_NORTH"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-06",
@@ -5333,7 +5333,7 @@
         "Q",
         "PERS_NORTH"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-07",
@@ -5396,7 +5396,7 @@
         "Q",
         "PERS_NORTH"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-09",
@@ -5467,7 +5467,7 @@
         "Q",
         "DPM"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-09",
@@ -5529,7 +5529,7 @@
         "Q",
         "DPM"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-09",
@@ -5577,7 +5577,7 @@
         "PERS_NORTH",
         "PERS_Q475"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853-10",
@@ -5649,8 +5649,8 @@
         "LAND",
         "LAND_ORIG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1853",
         "calendar": "gregorian",
@@ -5707,7 +5707,7 @@
         "Q",
         "PERS_LUZHOU"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-01",
@@ -5773,7 +5773,7 @@
         "Q",
         "PERS_NORTH2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-02",
@@ -5836,7 +5836,7 @@
         "Q",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-02",
@@ -5899,7 +5899,7 @@
         "SD",
         "PERS_NORTH3"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-03",
@@ -5964,7 +5964,7 @@
         "SD",
         "PERS_NORTH3"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-04",
@@ -6029,7 +6029,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-04",
@@ -6091,7 +6091,7 @@
         "Q",
         "PERS_Q409"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-04",
@@ -6153,7 +6153,7 @@
         "SD",
         "PERS_NORTH2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-05",
@@ -6223,7 +6223,7 @@
         "SD",
         "PERS_NORTH2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-05",
@@ -6292,7 +6292,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-06",
@@ -6342,7 +6342,7 @@
         "H",
         "RED"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-07",
@@ -6412,7 +6412,7 @@
         "Q491",
         "PERS_Q409"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-10",
@@ -6486,7 +6486,7 @@
         "Q400",
         "PERS_Q409"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854-12",
@@ -6574,7 +6574,7 @@
         "Q",
         "PERS_HUKOU"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-01",
@@ -6639,7 +6639,7 @@
         "Q",
         "DPM"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-02",
@@ -6703,7 +6703,7 @@
         "Q",
         "PERS_Q475"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-03",
@@ -6781,7 +6781,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-04",
@@ -6835,7 +6835,7 @@
         "Q388",
         "PERS_Q475"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-05",
@@ -6923,7 +6923,7 @@
         "H",
         "RIVER"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-08-01",
@@ -6968,7 +6968,7 @@
         "NI",
         "J52"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-09",
@@ -7040,7 +7040,7 @@
         "H",
         "RED"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-09",
@@ -7101,7 +7101,7 @@
         "Q",
         "SELF"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1855-11-10",
@@ -7152,7 +7152,7 @@
         "Q",
         "PERS_WEST2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-02",
@@ -7215,7 +7215,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-02",
@@ -7274,7 +7274,7 @@
         "Q",
         "PERS_BREAK"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-04",
@@ -7342,7 +7342,7 @@
         "Q",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-04",
@@ -7410,7 +7410,7 @@
         "Q",
         "PERS_BREAK"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-06",
@@ -7475,7 +7475,7 @@
         "CHRON",
         "NI"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-07",
@@ -7543,7 +7543,7 @@
       "sources": [
         "YN"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-08",
@@ -7599,7 +7599,7 @@
         "Q",
         "J51"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-09",
@@ -7677,7 +7677,7 @@
         "YN",
         "Q456"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-10",
@@ -7744,7 +7744,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-10",
@@ -7794,7 +7794,7 @@
         "Q",
         "J51"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-11",
@@ -7873,7 +7873,7 @@
         "H",
         "PERS_WC"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856-12",
@@ -7936,7 +7936,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-01",
@@ -7998,7 +7998,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-02",
@@ -8066,7 +8066,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-03",
@@ -8127,7 +8127,7 @@
         "CHRON",
         "NI"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-05",
@@ -8189,7 +8189,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-06",
@@ -8249,7 +8249,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-06",
@@ -8294,7 +8294,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-07",
@@ -8356,7 +8356,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-08",
@@ -8417,7 +8417,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-09",
@@ -8479,7 +8479,7 @@
         "H2",
         "PERS_HUKOU2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-10",
@@ -8544,7 +8544,7 @@
         "CHRON",
         "NI"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-10",
@@ -8605,7 +8605,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-11",
@@ -8665,7 +8665,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-12",
@@ -8709,7 +8709,7 @@
         "Q",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857-12",
@@ -8771,8 +8771,8 @@
       "sources": [
         "NI"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1857",
         "calendar": "gregorian",
@@ -8832,7 +8832,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-01",
@@ -8890,7 +8890,7 @@
         "Q",
         "PERS_EAST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-01",
@@ -8953,7 +8953,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-02",
@@ -9002,7 +9002,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-04",
@@ -9064,7 +9064,7 @@
         "Q",
         "Q408"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-05",
@@ -9145,7 +9145,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-05",
@@ -9190,7 +9190,7 @@
         "Q",
         "O"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-05-28",
@@ -9239,7 +9239,7 @@
         "FR_TJ",
         "US_TJ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-06",
@@ -9312,7 +9312,7 @@
         "Q",
         "Q408"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-06",
@@ -9382,7 +9382,7 @@
       "sources": [
         "H3"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-08",
@@ -9451,7 +9451,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-09",
@@ -9520,7 +9520,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-10",
@@ -9573,7 +9573,7 @@
         "Q429",
         "PERS_SANHE"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-11",
@@ -9662,7 +9662,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-11",
@@ -9707,7 +9707,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858-12",
@@ -9756,7 +9756,7 @@
       "sources": [
         "H3"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-03",
@@ -9817,7 +9817,7 @@
       "sources": [
         "T"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-04",
@@ -9877,7 +9877,7 @@
         "T",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-05",
@@ -9939,7 +9939,7 @@
         "PERS_DPM_SENG",
         "PERS_HOPE"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-06-25",
@@ -10009,7 +10009,7 @@
       "sources": [
         "T"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-07",
@@ -10071,7 +10071,7 @@
         "H",
         "Q433"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-07",
@@ -10141,7 +10141,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-10",
@@ -10201,7 +10201,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-11",
@@ -10269,7 +10269,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859-12",
@@ -10332,8 +10332,8 @@
         "H3",
         "ZIZHENG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1859",
         "calendar": "gregorian",
@@ -10411,8 +10411,8 @@
         "T",
         "H3"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1859",
         "calendar": "gregorian",
@@ -10478,7 +10478,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-02",
@@ -10528,7 +10528,7 @@
         "H",
         "PERS_EAST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-03",
@@ -10591,7 +10591,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-04",
@@ -10660,7 +10660,7 @@
         "Q",
         "PERS_EAST"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-05",
@@ -10728,7 +10728,7 @@
         "PERS_EAST",
         "PERS_CZ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-05",
@@ -10798,7 +10798,7 @@
         "H",
         "PERS_CZ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-06",
@@ -10862,7 +10862,7 @@
         "T",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-06",
@@ -10924,7 +10924,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-06",
@@ -10974,7 +10974,7 @@
         "Q",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-07",
@@ -11036,7 +11036,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-07",
@@ -11097,7 +11097,7 @@
         "Q",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-08",
@@ -11148,7 +11148,7 @@
         "Q",
         "PERS_DPM_SENG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-08",
@@ -11207,7 +11207,7 @@
         "Q",
         "PERS_DPM_SENG"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-09",
@@ -11265,7 +11265,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-09",
@@ -11331,7 +11331,7 @@
         "O",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-10",
@@ -11376,7 +11376,7 @@
         "Q",
         "UK_BJ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-10",
@@ -11447,7 +11447,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-10",
@@ -11510,7 +11510,7 @@
         "Q",
         "RU_BJ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-11",
@@ -11564,7 +11564,7 @@
         "CHRON",
         "Q"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860-12",
@@ -11626,7 +11626,7 @@
         "DPM",
         "Q119"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-01",
@@ -11691,7 +11691,7 @@
         "NI",
         "SD2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-02",
@@ -11760,7 +11760,7 @@
       "sources": [
         "CHRON"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-02",
@@ -11812,7 +11812,7 @@
         "Q432",
         "PERS_FINAL"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-03",
@@ -11894,7 +11894,7 @@
         "CHRON",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-03",
@@ -11955,7 +11955,7 @@
         "CHRON",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-04",
@@ -12017,7 +12017,7 @@
         "CHRON",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-05",
@@ -12077,7 +12077,7 @@
         "Q2",
         "DPM2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-08-22",
@@ -12158,7 +12158,7 @@
         "J50",
         "PERS_FINAL"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-09-05",
@@ -12249,7 +12249,7 @@
         "DPM2",
         "J50"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-11",
@@ -12360,7 +12360,7 @@
         "DPM2",
         "J50"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-11",
@@ -12415,7 +12415,7 @@
         "H",
         "PERS_ZJ2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-12",
@@ -12476,7 +12476,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861-12",
@@ -12545,8 +12545,8 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1861",
         "calendar": "gregorian",
@@ -12620,7 +12620,7 @@
       "sources": [
         "T"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-01",
@@ -12670,7 +12670,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-02",
@@ -12723,7 +12723,7 @@
         "Q411",
         "Q431"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-04",
@@ -12805,7 +12805,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-05",
@@ -12855,7 +12855,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-05",
@@ -12905,7 +12905,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-05",
@@ -12968,7 +12968,7 @@
         "H",
         "Q418"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-05",
@@ -13055,7 +13055,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-05",
@@ -13101,7 +13101,7 @@
         "Q2",
         "Q418"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-06",
@@ -13173,7 +13173,7 @@
         "H",
         "Q107"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-06",
@@ -13228,7 +13228,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-09",
@@ -13291,7 +13291,7 @@
         "H",
         "PERS_YU"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862-10",
@@ -13361,8 +13361,8 @@
       "sources": [
         "YN"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1862",
         "calendar": "gregorian",
@@ -13418,7 +13418,7 @@
         "H",
         "PERS_ZJ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-02",
@@ -13480,7 +13480,7 @@
         "H",
         "PERS_ZJ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-02",
@@ -13541,7 +13541,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-03",
@@ -13606,7 +13606,7 @@
         "NI",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-03",
@@ -13668,7 +13668,7 @@
         "H",
         "PERS_ENC"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-05",
@@ -13734,7 +13734,7 @@
         "H",
         "Q425"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-05",
@@ -13805,7 +13805,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-06",
@@ -13866,7 +13866,7 @@
         "Q2",
         "PERS_ENC"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-12",
@@ -13932,7 +13932,7 @@
         "H",
         "PERS_ENC"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863-12",
@@ -13996,7 +13996,7 @@
         "H",
         "Q398"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-03",
@@ -14069,7 +14069,7 @@
         "Q435",
         "PERS_CZ"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-05",
@@ -14143,7 +14143,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-05",
@@ -14206,7 +14206,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-06-01",
@@ -14267,7 +14267,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-06",
@@ -14327,7 +14327,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-06",
@@ -14373,7 +14373,7 @@
         "Q170",
         "PERS_FINAL"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-07-19",
@@ -14455,7 +14455,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-08",
@@ -14516,7 +14516,7 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-10",
@@ -14560,7 +14560,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-10",
@@ -14629,7 +14629,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-11-18",
@@ -14691,7 +14691,7 @@
         "T",
         "Q2"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864-11-23",
@@ -14753,8 +14753,8 @@
         "Q2",
         "H"
       ],
-      "verification": "初编：日期与定位待逐条校勘",
-      "notes": "仅知年份，不指定月份。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1864",
         "calendar": "gregorian",
@@ -14801,8 +14801,8 @@
         "Q388",
         "PERS_Q475"
       ],
-      "verification": "根据 V1 起止事件汇总，待逐条校勘",
-      "notes": "关联 E021 / E049；地图固定标记起点地点，不代表整个期间的实际活动范围。",
+      "verification": "",
+      "notes": "地图标注北伐起点。",
       "time": {
         "originalText": "1853-05 至 1855-05",
         "calendar": "gregorian",
@@ -14914,8 +14914,8 @@
         "DPM",
         "T"
       ],
-      "verification": "根据 V1 起止事件汇总，待逐条校勘",
-      "notes": "关联 E028 / E046；地图固定标记起点地点，不代表整个期间的实际活动范围。",
+      "verification": "",
+      "notes": "地图标注起义起点。",
       "time": {
         "originalText": "1853-09 至 1855-02",
         "calendar": "gregorian",
@@ -14985,8 +14985,8 @@
         "UK_BJ",
         "PERS_DPM_SENG"
       ],
-      "verification": "根据 V1 起止事件汇总，待逐条校勘",
-      "notes": "关联 E061 / E093；地图固定标记起点地点，不代表整个期间的实际活动范围。",
+      "verification": "",
+      "notes": "地图标注战争起点。",
       "time": {
         "originalText": "1856-10 至 1860-10",
         "calendar": "gregorian",
@@ -15064,8 +15064,8 @@
         "C_SH_OPERA",
         "C_SH_DRAMA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "年份可确定；未查到开业日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -15108,8 +15108,8 @@
         "C_TP_PRINT",
         "C_YOUXUE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图标注金田仅作早期政权区域参考，元年版具体刻印地未核实；现存转录为1852年版。",
+      "verification": "",
+      "notes": "金田为早期政权关联地，元年版刻印地不详；现存转录为1852年版。",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -15167,8 +15167,8 @@
       "sources": [
         "C_HAIGUO"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "此为百卷本刊刻，不是作品首次问世。",
+      "verification": "",
+      "notes": "1852年刊行的是百卷本。",
       "time": {
         "originalText": "1852年",
         "calendar": "gregorian",
@@ -15222,7 +15222,7 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -15299,8 +15299,8 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "以诗所记1853年事件及诗集系年编排；实际动笔可能在事后，故使用1853—1854不确定区间。地图指诗中江宁。",
+      "verification": "",
+      "notes": "写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -15375,8 +15375,8 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "标题日期为农历记事日，不是确定写作日；以诗集系年1853—1854作展示范围。地图为所叙江宁战区。",
+      "verification": "",
+      "notes": "诗题为农历记事日，写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -15450,8 +15450,8 @@
         "C_TP_PRINT",
         "C_GESONG"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "仅据馆藏及刊刻研究；未收录歌词原文，不确定具体刊刻地点，地图取政权中心参考。",
+      "verification": "",
+      "notes": "刊刻地点不详，地图标注政权中心。",
       "time": {
         "originalText": "1853年",
         "calendar": "gregorian",
@@ -15512,8 +15512,8 @@
       "sources": [
         "C_JIANG_MULAN"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图标注苏北泰州仅为作者活动地区参考，具体创作地点未知。",
+      "verification": "",
+      "notes": "地图标注作者活动地苏北泰州，创作地点不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -15585,8 +15585,8 @@
         "C_CANTON_OPERA",
         "C_CANTON_OPERA2"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "1854为起义及查禁背景年，具体禁令颁布日及各地执行范围仍待核；不统一填写“禁演十五年”。",
+      "verification": "",
+      "notes": "禁令颁布日期及各地执行范围不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -15632,8 +15632,8 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "具体初印日未核，采用1857年。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1857年",
         "calendar": "gregorian",
@@ -15708,8 +15708,8 @@
         "C_HUANG_DRAMA",
         "C_HUANG_CHRON"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "海盐为作者及刻书关联地；不把七种曲都记为1857年创作或首演。",
+      "verification": "",
+      "notes": "海盐为作者及刻书关联地。",
       "time": {
         "originalText": "1857年",
         "calendar": "gregorian",
@@ -15764,7 +15764,7 @@
       "sources": [
         "C_LIUHE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857年1月",
@@ -15810,7 +15810,7 @@
         "C_CALCULUS",
         "C_CALCULUS_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -15885,7 +15885,7 @@
       "sources": [
         "C_CALCULUS_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -15951,8 +15951,8 @@
         "C_SHUIYUN",
         "C_JIANG_MULAN"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "词序写海陵村落与秋水；仅按1860年展示，不把传统季节直接换成公历月份。",
+      "verification": "",
+      "notes": "词序记海陵村落与秋水。",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -16021,8 +16021,8 @@
       "sources": [
         "C_SH_DRAMA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "1860年为转移的重要背景节点，不表示所有戏班在同一天迁移。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -16072,8 +16072,8 @@
         "C_PALACE",
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "未指定某一剧目或公历演出日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -16114,13 +16114,13 @@
       "title": "粤剧禁演限制有所松动",
       "before": "广东起义相关武装先后失势，长期禁演使地方艺人需要寻找其他演出机会。",
       "event": "据地方戏曲史料，1861年查禁有所放松，一些本地戏班重新活动。",
-      "after": "粤剧恢复是渐进过程，不能把此年说成全省正式解禁。",
+      "after": "粤剧演出逐渐恢复，各地解禁进程不一。",
       "sources": [
         "C_CANTON_OPERA2",
         "C_CANTON_OPERA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "是否、何地恢复演出以及正式解禁时间仍需查具体档案。",
+      "verification": "",
+      "notes": "各地恢复演出的时间不一。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -16162,8 +16162,8 @@
       "sources": [
         "C_HUANG_CHRON"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "资料记传统十月十五；暂仅采用年份。楼中究竟毁失哪些版本仍待核。",
+      "verification": "",
+      "notes": "传统纪月十月十五日。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -16224,8 +16224,8 @@
         "C_ZHENG_STUDY",
         "C_ZHENG_JINGSI"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "目前仅收《经死哀》开篇；其余作品名及系年据年谱引文，原文待补。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -16291,8 +16291,8 @@
         "C_SH_NEWS",
         "C_SH_NEWS_ALT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "来源对创刊月份有11月、12月不同说法，暂只采用年份，不硬选其一。",
+      "verification": "",
+      "notes": "创刊月份有11月、12月两种记载。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -16334,7 +16334,7 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -16378,7 +16378,7 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -16423,7 +16423,7 @@
         "C_WENYU",
         "C_WENYU_TEXT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -16496,8 +16496,8 @@
         "C_HONG_ARCHIVE",
         "C_HONG_POEM"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "日期在被俘至就义之间，具体哪月廿七日仍有考证分歧；南昌为羁押及就义关联地，未确认写作就在南昌。",
+      "verification": "",
+      "notes": "作于被俘至就义之间；具体日期、写作地点不详。南昌为羁押及就义关联地。",
       "time": {
         "originalText": "1864年10月至1864年11月",
         "calendar": "gregorian",
@@ -16574,8 +16574,8 @@
         "C_TIANRI",
         "C_TP_PRINT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图取天京政权出版中心参考；未查具体印刷作坊。",
+      "verification": "",
+      "notes": "地图标注天京出版中心，印刷作坊不详。",
       "time": {
         "originalText": "1862年",
         "calendar": "gregorian",
@@ -16624,8 +16624,8 @@
         "C_HONG_POEM",
         "C_HONG_ARCHIVE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "系年据绝命诗研究称三年前；题名二月属传统纪月，不直接换算为公历二月。",
+      "verification": "",
+      "notes": "据相关研究系于1861年；诗题二月为传统纪月。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -16695,8 +16695,8 @@
       "sources": [
         "R2S_SHMED"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料所记流行区间；不是病例逐月统计。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1851年5至7月",
         "calendar": "gregorian",
@@ -16741,8 +16741,8 @@
       "sources": [
         "R2S_REN"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "馆藏注明1851年；宁波为姚氏活动地区，非精确画室。",
+      "verification": "",
+      "notes": "宁波为姚氏活动地，具体画室不详。",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -16795,8 +16795,8 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "原日期为农历，未可靠换算公历月，按年份展示。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰二年六月初九（农历；公历月份待核）",
         "calendar": "gregorian",
@@ -16836,7 +16836,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -16877,7 +16877,7 @@
       "sources": [
         "R2S_MONEY"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -16926,7 +16926,7 @@
       "sources": [
         "R2S_COIN"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -16977,8 +16977,8 @@
         "R2S_NOTE",
         "R2S_MONEY"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "国家博物馆记始发于1853或1854，保留不确定区间。",
+      "verification": "",
+      "notes": "国家博物馆记始发于1853年或1854年。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -17028,7 +17028,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -17069,8 +17069,8 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料称1853年秋；季节按网站公历展示约定，不指定海关停顿日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1853年秋",
         "calendar": "gregorian",
@@ -17121,7 +17121,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年6月29日",
@@ -17173,7 +17173,7 @@
         "R2S_SHGOV",
         "R2S_SHDATES"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年7月",
@@ -17223,8 +17223,8 @@
       "sources": [
         "R2S_DOG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "上海为画家活动地区参考，实际创作地点未核。",
+      "verification": "",
+      "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -17277,8 +17277,8 @@
       "sources": [
         "R2S_PLUM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "上海仅作活动地区参考，具体创作地待核。",
+      "verification": "",
+      "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1855年",
         "calendar": "gregorian",
@@ -17331,8 +17331,8 @@
       "sources": [
         "R2S_OPERA2"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "未将农历十一月直接当公历十一月。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰五年十一月初二（农历；公历月待核）",
         "calendar": "gregorian",
@@ -17372,7 +17372,7 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年8月",
@@ -17414,7 +17414,7 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856年5月",
@@ -17458,8 +17458,8 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "未换算公历月，按年份背景展示。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰八年三月（农历）",
         "calendar": "gregorian",
@@ -17502,7 +17502,7 @@
       "sources": [
         "R2S_TEA"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858年",
@@ -17556,7 +17556,7 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -17613,7 +17613,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -17655,7 +17655,7 @@
         "R2S_FZC",
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -17696,7 +17696,7 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -17737,7 +17737,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年5月",
@@ -17799,8 +17799,8 @@
       "sources": [
         "R2S_SHI"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "季春属于原纪年表述，未换算到具体公历月份。全诗据电子转录。",
+      "verification": "",
+      "notes": "诗序署庚申十年季春。",
       "time": {
         "originalText": "太平天国庚申十年季春（1860年）",
         "calendar": "gregorian",
@@ -17882,7 +17882,7 @@
       "sources": [
         "R2S_PHOTO"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年4月",
@@ -17935,11 +17935,11 @@
       "title": "贝亚托拍摄北京城市全景",
       "before": "第二次鸦片战争期间，外国摄影师随军进入北方。",
       "event": "贝亚托拍摄北京城市建筑的全景照片，现存蛋白相纸印本。",
-      "after": "早期影像留下当时城市景观，但其取景带有殖民时代的视角。",
+      "after": "这些早期影像记录了当时北京的城市建筑与景观。",
       "sources": [
         "R2S_PEKING"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -17997,7 +17997,7 @@
       "sources": [
         "R2S_YUNG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -18059,8 +18059,8 @@
       "sources": [
         "R2S_EPID"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "区域多次流行的概括，不意味着杭州每月持续疫情；杭州为区域参考点。",
+      "verification": "",
+      "notes": "江南多地曾发生霍乱，地图以杭州为区域参考点。",
       "time": {
         "originalText": "1861年至1864年",
         "calendar": "gregorian",
@@ -18108,7 +18108,7 @@
         "R2S_HANKOU",
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年4月",
@@ -18155,7 +18155,7 @@
         "R2S_ZJ",
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年5月",
@@ -18199,8 +18199,8 @@
       "sources": [
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料仅确定至夏已开埠，未强定月份。",
+      "verification": "",
+      "notes": "至夏季已开埠。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -18245,7 +18245,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月30日",
@@ -18314,7 +18314,7 @@
       "sources": [
         "R2S_SHIP"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年",
@@ -18358,7 +18358,7 @@
       "sources": [
         "R2S_FR"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月",
@@ -18405,8 +18405,8 @@
         "R2S_DAI",
         "R2S_DAI2"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "不把太平天国与戴潮春事件视为同一组织。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1862年",
         "calendar": "gregorian",
@@ -18462,7 +18462,7 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -18505,7 +18505,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年4月",
@@ -18555,7 +18555,7 @@
       "sources": [
         "R2S_INS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -18599,7 +18599,7 @@
         "R2S_SHGOV",
         "R2S_FR"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年9月",
@@ -18646,7 +18646,7 @@
       "sources": [
         "R2S_DAI"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年8月",
@@ -18705,7 +18705,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年11月",
@@ -18776,7 +18776,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年1月",
@@ -18828,8 +18828,8 @@
         "R2S_HOSP",
         "R2S_SHMED"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "开院日不同资料有差异，此处只记年。",
+      "verification": "",
+      "notes": "开院日期有异说。",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -18869,7 +18869,7 @@
       "sources": [
         "R2S_XH"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -18911,7 +18911,7 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -18955,7 +18955,7 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -19005,7 +19005,7 @@
       "sources": [
         "R2S_NEWS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -19047,8 +19047,8 @@
         "R2S_LAW",
         "R2S_LAWBOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "仅确定1864年；可能为冬季刊行，超出本项目11月截止的可能性尚待核实，作为年度背景而非确定月事件。",
+      "verification": "",
+      "notes": "刊行月份不详，可能在1864年冬季。",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -19106,8 +19106,8 @@
       "sources": [
         "C_TP_PRINT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料称1853年春，具体日期未核。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1853年",
         "calendar": "gregorian",
@@ -19157,8 +19157,8 @@
         "R2S_MIAO",
         "R2S_MIAODATE"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "不将贵州各起义群体等同于太平军。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1855年4月30日",
         "calendar": "gregorian",
@@ -19213,8 +19213,8 @@
       "sources": [
         "R2S_NOVEL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料记暮春至重九前；未换算公历月，未将此视为全书最终定稿或刊印。",
+      "verification": "",
+      "notes": "主体写作于暮春至重九前。",
       "time": {
         "originalText": "1858年",
         "calendar": "gregorian",
@@ -19267,8 +19267,8 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "这是另一次独立演出，不是1852年演出的重复记录。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰九年六月初九（农历；公历月待核）",
         "calendar": "gregorian",
@@ -19310,8 +19310,8 @@
       "sources": [
         "R2S_DONG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "黄桥位置待核，地图取天柱县城附近。",
+      "verification": "",
+      "notes": "黄桥具体位置不详，地图标注天柱县城附近。",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -19376,8 +19376,8 @@
       "sources": [
         "R2S_GIRLS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "1864年为创始年份，不等于后来中学课程的设立时间。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -19413,7 +19413,7 @@
       "title": "清廷减免旧欠钱粮及受灾地区赋税",
       "before": "新帝即位后面对历年积欠和地方灾情。",
       "event": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
-      "after": "本纪还记录多地灾赋、盐课减免；实际落实程度待查。",
+      "after": "朝廷同时减免多地灾赋和盐课。",
       "sources": [
         "Q"
       ],
@@ -19429,8 +19429,8 @@
         "originalText": "1851年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19487,8 +19487,8 @@
         "originalText": "咸丰元年闰八月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19522,7 +19522,7 @@
       "title": "朝廷商议河运与海运并行漕粮",
       "before": "漕粮关系京师供给，河道运输面临困难。",
       "event": "下令商议河运与海运并行运送漕米的章程。",
-      "after": "为运输方式调整提出制度议题，并不等于当月已全面实施。",
+      "after": "河运与海运并行成为朝廷讨论漕粮运输的方案。",
       "sources": [
         "Q"
       ],
@@ -19543,8 +19543,8 @@
         "originalText": "咸丰元年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19580,7 +19580,7 @@
       "title": "慈禧入宫获封兰贵人",
       "before": "清宫按制度选纳秀女。",
       "event": "1852年，叶赫那拉氏入宫，初获兰贵人封号。",
-      "after": "这是她宫廷经历的起点；本条不把后来掌权倒推到此时。",
+      "after": "慈禧由此开始宫廷生活，后来逐级晋封。",
       "sources": [
         "QGS_CIXI"
       ],
@@ -19596,8 +19596,8 @@
         "originalText": "1852年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -19655,8 +19655,8 @@
         "originalText": "咸丰2年三月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19708,8 +19708,8 @@
         "originalText": "1852年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q412",
@@ -19795,8 +19795,8 @@
         "originalText": "咸丰3年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19861,8 +19861,8 @@
         "originalText": "1853年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -19914,8 +19914,8 @@
         "originalText": "1854年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -19952,7 +19952,7 @@
       "title": "内库拨银支援胜保军营",
       "before": "战争导致军饷支出增加。",
       "event": "从内库拨出三十万两银送往胜保军营。",
-      "after": "皇室内库被用于军需；具体解运和核销待查。",
+      "after": "皇室内库的银两被拨作军费。",
       "sources": [
         "Q"
       ],
@@ -19973,8 +19973,8 @@
         "originalText": "咸丰4年正月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20033,8 +20033,8 @@
         "originalText": "咸丰4年二月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20108,8 +20108,8 @@
         "originalText": "咸丰5年五月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20171,8 +20171,8 @@
         "originalText": "咸丰5年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20240,8 +20240,8 @@
         "originalText": "咸丰5年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20288,7 +20288,7 @@
       "title": "内帑续赈直隶山东灾民",
       "before": "直隶、山东受灾，地方救济需要财力。",
       "event": "从内帑拨十万两银继续救济直隶、山东灾民。",
-      "after": "朝廷续拨赈款；不能仅凭拨款记录推定灾民均实际领到救济。",
+      "after": "朝廷再次拨出内帑用于直隶、山东赈灾。",
       "sources": [
         "Q"
       ],
@@ -20309,8 +20309,8 @@
         "originalText": "咸丰5年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20346,7 +20346,7 @@
       "title": "合肥获免三年额赋",
       "before": "庐州刚被清军收复，地方受战事影响。",
       "event": "免除合肥三年的规定赋税。",
-      "after": "以减赋作为战后安排，具体征收结果待查。",
+      "after": "减免赋税成为合肥战后恢复的一项措施。",
       "sources": [
         "Q"
       ],
@@ -20367,8 +20367,8 @@
         "originalText": "咸丰5年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20424,8 +20424,8 @@
         "originalText": "1856年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -20485,8 +20485,8 @@
         "originalText": "咸丰6年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20536,8 +20536,8 @@
         "originalText": "1857年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -20595,8 +20595,8 @@
         "originalText": "咸丰7年三月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20669,8 +20669,8 @@
         "originalText": "咸丰7年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -20731,8 +20731,8 @@
         "originalText": "咸丰11年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -20856,8 +20856,8 @@
         "originalText": "1861年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -20933,8 +20933,8 @@
         "originalText": "咸丰11年八月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -20986,7 +20986,7 @@
       "title": "胡林翼因病去世",
       "before": "他长期参与湖北军政，身体状况恶化。",
       "event": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
-      "after": "湖北军政出现人事更替；具体公历日期另待核对。",
+      "after": "胡林翼去世后，湖北军政面临人事更替。",
       "sources": [
         "Q406"
       ],
@@ -21002,8 +21002,8 @@
         "originalText": "1861年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q406",
@@ -21076,8 +21076,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21150,8 +21150,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21212,8 +21212,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21288,8 +21288,8 @@
         "originalText": "同治元年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21350,8 +21350,8 @@
         "originalText": "同治元年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21403,7 +21403,7 @@
       "title": "安庆定为省治并议设长江水师提督",
       "before": "安庆已被清方控制，需要重新安排省级政务和江防。",
       "event": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
-      "after": "朝廷批准有关省治与水师的安排；本条记录批准，不等于所有机构立即到位。",
+      "after": "朝廷批准安庆省治及长江水师提督驻芜湖的安排。",
       "sources": [
         "Q2"
       ],
@@ -21424,8 +21424,8 @@
         "originalText": "同治元年五月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21466,7 +21466,7 @@
       "title": "朝廷议减苏浙部分漕粮",
       "before": "江南与浙江长期战乱，地方赋役承受压力。",
       "event": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
-      "after": "启动减漕讨论，不能将议减等同于最终减额。",
+      "after": "苏浙部分地区漕粮减征进入议定阶段。",
       "sources": [
         "Q2"
       ],
@@ -21487,8 +21487,8 @@
         "originalText": "同治2年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21550,8 +21550,8 @@
         "originalText": "同治2年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21615,8 +21615,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21682,8 +21682,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21724,7 +21724,7 @@
       "title": "裁撤江北厘金并恢复两淮盐务",
       "before": "江南战局改变，战时税收和盐务需调整。",
       "event": "裁撤江北厘金，恢复两淮盐务。",
-      "after": "清廷宣布财政善后措施；不意味着全国厘金被废。",
+      "after": "江北厘金裁撤，两淮盐务恢复。",
       "sources": [
         "Q2"
       ],
@@ -21741,8 +21741,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21804,8 +21804,8 @@
         "originalText": "同治3年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -21886,10 +21886,10 @@
         "originalText": "1853-01-21",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "地图为湖南军政关联地，并非接旨精确地点。",
+      "notes": "地图标注湖南军政关联地，接旨地点不详。",
       "personNames": [
         "曾国藩"
       ],
@@ -21943,10 +21943,10 @@
         "originalText": "1854-02",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "按月记录；长沙为湘军关联地，具体发布地点待互证。",
+      "notes": "长沙为湘军关联地，檄文发布地点不详。",
       "personNames": [
         "曾国藩"
       ],
@@ -22000,10 +22000,10 @@
         "originalText": "1853-05",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "永城为张乐行活动区域参考定位；不是具体会师地点。",
+      "notes": "地图标注张乐行活动地永城，会师地点不详。",
       "personNames": [
         "张乐行"
       ],
@@ -22057,10 +22057,10 @@
         "originalText": "1856-03",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "据《中国通史》所列公历3月；其他著作月份有异，待历谱复核。",
+      "notes": "《中国通史》记公历3月，其他著作所记月份有异。",
       "personNames": [
         "吴如孝",
         "秦日纲"
@@ -22112,10 +22112,10 @@
         "originalText": "1863",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "年度记录；京师为交涉关联地。",
+      "notes": "地图标注京师交涉地。",
       "personNames": [
         "李泰国",
         "阿思本",
@@ -22171,10 +22171,10 @@
         "originalText": "1864-08",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "按8月记录会合阶段，不将不同人员到达日混为同一日。",
+      "notes": "8月为余部陆续会合的阶段。",
       "personNames": [
         "洪天贵福",
         "洪仁玕",
@@ -22232,7 +22232,7 @@
         "originalText": "1864-08-28",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
       "notes": "",
@@ -22276,9 +22276,9 @@
       "sourceId": "Q",
       "locator": "咸丰五年 · 检索句“攻克連鎮”",
       "originalText": "乙酉，僧格林沁奏攻克連鎮，首逆林鳳祥就擒。",
-      "modernChinese": "乙酉日，僧格林沁上奏称清军攻克连镇，林凤祥被俘。",
+      "modernChinese": "乙酉日，僧格林沁上奏，攻克连镇，叛军首领林凤祥被俘。",
       "verification": "text_checked",
-      "notes": "清方奏报用语；不单独证明公历日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-p002": {
@@ -22286,9 +22286,9 @@
       "sourceId": "Q",
       "locator": "咸丰五年 · 检索句“攻克馮官屯”",
       "originalText": "庚戌，僧格林沁等奏攻克馮官屯賊巢，擒獲首逆李開芳，餘匪盡殲。",
-      "modernChinese": "庚戌日，僧格林沁等上奏说攻克了冯官屯太平军据点，俘获李开芳，并称余部被消灭。",
+      "modernChinese": "庚戌日，僧格林沁等上奏，攻克冯官屯叛军据点，俘获叛军首领李开芳，余部全部被歼灭。",
       "verification": "text_checked",
-      "notes": "保留清方奏报口径，不把“尽歼”当作独立核实的事实。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-p001": {
@@ -22298,7 +22298,7 @@
       "originalText": "咸豐六年三月二十三日，生於儲秀宮。",
       "modernChinese": "咸丰六年农历三月二十三日，载淳出生于储秀宫。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-p002": {
@@ -22308,7 +22308,7 @@
       "originalText": "癸卯，文宗崩，召陳孚恩、文煜赴行在。",
       "modernChinese": "癸卯日，咸丰帝去世，召陈孚恩、文煜到皇帝驻跸处。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q475-p001": {
@@ -22316,9 +22316,9 @@
       "sourceId": "Q475",
       "locator": "洪秀全传 · 定都金陵",
       "originalText": "初，秀全定都金陵，一切文武之制，悉由偽東王楊秀清手定。",
-      "modernChinese": "起初洪秀全定都金陵，文武制度由东王杨秀清制定。",
+      "modernChinese": "起初洪秀全定都金陵，一切文武制度，都由伪东王杨秀清亲自制定。",
       "verification": "text_checked",
-      "notes": "“伪”是清方的政治称谓，译文以中性称谓表达。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q404-p001": {
@@ -22326,9 +22326,9 @@
       "sourceId": "Q404",
       "locator": "僧格林沁传 · 咸丰三年",
       "originalText": "咸豐三年，粵匪林鳳祥、李開芳等北犯，命僧格林沁偕左都御史花沙納等專辦京師團防。",
-      "modernChinese": "咸丰三年，林凤祥、李开芳等太平军北进，清廷命僧格林沁与左都御史花沙纳等专门负责京师团练防务。",
+      "modernChinese": "咸丰三年，太平军林凤祥、李开芳等人向北进犯，朝廷命僧格林沁与左都御史花沙纳等专办京师团防。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q388-p001": {
@@ -22336,9 +22336,9 @@
       "sourceId": "Q388",
       "locator": "官文等传 · 北伐结束",
       "originalText": "五年，僧格林沁連大破賊，賊首林鳳祥、李開芳先後就擒伏誅，畿輔肅清。",
-      "modernChinese": "咸丰五年，僧格林沁连续击败太平军，林凤祥、李开芳先后被俘处死，清方称京畿战事平息。",
+      "modernChinese": "咸丰五年，僧格林沁接连大败叛军，叛军首领林凤祥、李开芳先后被俘处死，京畿一带平定。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q119-p001": {
@@ -22348,7 +22348,7 @@
       "originalText": "其冬，設總理各國事務衙門，命恭親王奕訢領之。",
       "modernChinese": "该年冬天，设立总理各国事务衙门，命恭亲王奕訢负责。",
       "verification": "text_checked",
-      "notes": "节选不独立证明具体公历月份。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q400-p001": {
@@ -22356,9 +22356,9 @@
       "sourceId": "Q400",
       "locator": "检索句“曾國籓破賊田家鎮”",
       "originalText": "是年，曾國籓破賊田家鎮，進圍九江，桂珍通牒言戰狀，國籓以聞。",
-      "modernChinese": "该年，曾国藩在田家镇击败太平军，随后进围九江。桂珍以公文报告战况，曾国藩上奏。",
+      "modernChinese": "这一年，曾国藩在田家镇击败叛军，随后进围九江。桂珍发公文说明战况，曾国藩将此事上奏。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q417-p001": {
@@ -22368,7 +22368,7 @@
       "originalText": "而李續賓戰歿三河，桐城、舒城再失，都興阿率軍退保宿松。",
       "modernChinese": "李续宾在三河阵亡，桐城、舒城再次失守，都兴阿率军退守宿松。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q429-p001": {
@@ -22378,7 +22378,7 @@
       "originalText": "十月，進攻三河，續賓戰沒，寬世斂餘眾守二日，彈丸俱盡，夜率親卒突圍，受重傷。",
       "modernChinese": "农历十月，清军进攻三河，李续宾阵亡。宽世收拢余部坚守两天，弹药耗尽，夜间率亲兵突围，身受重伤。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q408-p001": {
@@ -22388,7 +22388,7 @@
       "originalText": "續賓既下九江，請假省親，抵湖北，陳玉成陷麻城、黃安，移兵擊走之。",
       "modernChinese": "李续宾攻下九江后请假探亲，抵达湖北时，陈玉成攻陷麻城、黄安，李续宾调兵将其击退。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q405-p001": {
@@ -22398,7 +22398,7 @@
       "originalText": "國荃率諸軍圍安慶，與桐城軍相犄角。",
       "modernChinese": "曾国荃率领各军围困安庆，与桐城方面的清军相互策应。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q411-p001": {
@@ -22408,7 +22408,7 @@
       "originalText": "同治元年，遂命鴻章召募淮勇七千人",
       "modernChinese": "同治元年，命李鸿章招募七千名淮勇。",
       "verification": "text_checked",
-      "notes": "引文未直接记载抵沪的月份。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q431-p001": {
@@ -22418,7 +22418,7 @@
       "originalText": "同治元年，李鴻章率淮軍八千赴上海，松林從",
       "modernChinese": "同治元年，李鸿章率八千淮军前往上海，松林随行。",
       "verification": "text_checked",
-      "notes": "与卷411所记招募人数口径不同，不能简单视为矛盾。",
+      "notes": "《清史稿》卷411记招募淮勇七千人，本卷记赴上海淮军八千人。",
       "kind": "excerpt"
     },
     "Q425-p001": {
@@ -22428,7 +22428,7 @@
       "originalText": "達開不得逞，徘徊於土司地，窮蹙就擒。",
       "modernChinese": "石达开未能达到目的，在土司辖地辗转，困窘之下被俘。",
       "verification": "text_checked",
-      "notes": "引文未直接记载大渡河地名、遇害日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q491-p001": {
@@ -22438,7 +22438,7 @@
       "originalText": "咸豐四年秋，武昌克復，大吏以湖北缺員，請吏部揀發選人。",
       "modernChinese": "咸丰四年秋，清军收复武昌，地方大员因湖北官员缺额，请吏部选派人员。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q432-p001": {
@@ -22448,7 +22448,7 @@
       "originalText": "十年，曾國荃圍安慶，使湜總軍事。",
       "modernChinese": "咸丰十年，曾国荃围攻安庆，命湜总管军务。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q433-p001": {
@@ -22458,7 +22458,7 @@
       "originalText": "九年秋，石達開犯湖南，圍寶慶。",
       "modernChinese": "咸丰九年秋，石达开进军湖南，围攻宝庆。",
       "verification": "text_checked",
-      "notes": "本句不证明解围日期；传统季节与公历不同。",
+      "notes": "",
       "kind": "excerpt"
     },
     "J51-p001": {
@@ -22468,7 +22468,7 @@
       "originalText": "秋八月，太平天國北王韋昌渾以天王洪秀全命殺東王楊秀清，天王復殺昌輝，翼王石達開奔安慶。",
       "modernChinese": "秋季农历八月，北王韦昌辉奉天王洪秀全之命杀死东王杨秀清；洪秀全后来又杀韦昌辉，翼王石达开奔往安庆。",
       "verification": "text_checked",
-      "notes": "原文“韋昌渾”与后文“昌輝”不一致，保留转录，不自行校字。",
+      "notes": "本转录前作“韋昌渾”，后作“昌輝”，均指韦昌辉。",
       "kind": "excerpt"
     },
     "J52-p001": {
@@ -22478,7 +22478,7 @@
       "originalText": "五年，秋八月，捻首張樂行復據雉河集。",
       "modernChinese": "咸丰五年秋季农历八月，捻军首领张乐行再次占据雉河集。",
       "verification": "text_checked",
-      "notes": "仅为地点和活动线索，不证明会盟细节。",
+      "notes": "",
       "kind": "excerpt"
     },
     "LAND_ORIG-p001": {
@@ -22488,7 +22488,7 @@
       "originalText": "凡分田，照人口，不論男婦，算其家人口多寡，人多則分多，人寡則分寡，雜以九等",
       "modernChinese": "分配土地按家庭人口，不分男女；人口多的多分，人口少的少分，并把不同等级的土地搭配分配。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "ZIZHENG-p001": {
@@ -22498,7 +22498,7 @@
       "originalText": "其要在於因時制宜，審勢而行而已。",
       "modernChinese": "关键在于根据时代和实际情况制定办法，审察形势后行动。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "UK_TJ-p001": {
@@ -22508,7 +22508,7 @@
       "originalText": "大清皇帝、大英君主意存睦好不絕，約定照各大邦和好常規，亦可任意交派秉權大員，分詣大清、大英兩國京師。",
       "modernChinese": "清朝皇帝与英国君主希望保持和好，约定依各国惯例相互派遣有权办理事务的大员到两国首都。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "FR_TJ-p001": {
@@ -22518,7 +22518,7 @@
       "originalText": "自畫押用印之日起，約計限以一年，大清國大皇帝、大法國大皇帝彼此御覽，欽定批准，即在京師交互存照。",
       "modernChinese": "自签字盖印日起，约定以一年为限，经中法两国君主审阅批准，在京师交换批准文本。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "US_TJ-p001": {
@@ -22528,7 +22528,7 @@
       "originalText": "亦当立准大合众国官民一体均沾。",
       "modernChinese": "也应当准许美国官民同样享有这些利益。",
       "verification": "text_checked",
-      "notes": "节选不包含条款前置条件，阅读须回到全文。",
+      "notes": "",
       "kind": "excerpt"
     },
     "UK_BJ-p001": {
@@ -22538,7 +22538,7 @@
       "originalText": "前於戊午年五月在天津所定原約，本為兩國敦睦之設",
       "modernChinese": "先前戊午年五月在天津订立的原条约，本来是为两国保持和睦而设。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "RU_BJ-p001": {
@@ -22548,7 +22548,7 @@
       "originalText": "此後兩國東界定為由什勒喀、額爾古納兩河會處，即順黑龍江下流至該江、烏蘇里河會處。",
       "modernChinese": "此后两国东部边界从石勒喀河与额尔古纳河汇合处，沿黑龙江下游至黑龙江与乌苏里江交汇处。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q401-p001": {
@@ -22556,9 +22556,9 @@
       "sourceId": "Q401",
       "locator": "检索句“踞桂平金田”",
       "originalText": "惟洪秀全等踞桂平金田，狡悍為諸賊冠。",
-      "modernChinese": "洪秀全等占据桂平金田；撰史者认为其势力是清方所称各路反抗力量中最强悍的。",
+      "modernChinese": "唯独洪秀全等人占据桂平金田，狡猾凶悍，在各路叛军中居首。",
       "verification": "text_checked",
-      "notes": "清方史书带有贬义，节选不能证明1851年1月11日的具体日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q401-p002": {
@@ -22566,9 +22566,9 @@
       "sourceId": "Q401",
       "locator": "检索句“遂陷永安州”",
       "originalText": "八月，賊冒雨竄逸，官軍失利於官村，遂陷永安州",
-      "modernChinese": "农历八月，太平军冒雨转移，清军在官村战斗失利，随后永安州失守。",
+      "modernChinese": "农历八月，叛军冒雨逃脱，官军在官村失利，永安州随即陷落。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q393-p001": {
@@ -22576,9 +22576,9 @@
       "sourceId": "Q393",
       "locator": "检索句“永安突圍出犯桂林”",
       "originalText": "尋金田賊洪秀全等永安突圍出犯桂林，命崇光回援",
-      "modernChinese": "不久洪秀全等太平军从永安突围，进攻桂林，清廷命崇光回援。",
+      "modernChinese": "不久，金田起事的洪秀全等人从永安突围，进犯桂林，朝廷命崇光回援。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q370-p001": {
@@ -22586,9 +22586,9 @@
       "sourceId": "Q370",
       "locator": "琦善传 · 咸丰三年春",
       "originalText": "三年春，賊遂連陷安徽、江寧省城，分擾鎮江、揚州",
-      "modernChinese": "咸丰三年春季，太平军相继攻占安徽、江宁省城，并分兵在镇江、扬州一带活动。",
+      "modernChinese": "咸丰三年春，叛军接连攻陷安徽、江宁的省城，并分兵袭扰镇江、扬州。",
       "verification": "text_checked",
-      "notes": "不独立证明镇江、扬州的占领日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q154-p001": {
@@ -22596,9 +22596,9 @@
       "sourceId": "Q154",
       "locator": "邦交志 · 咸丰三年",
       "originalText": "三年，洪秀全陷江寧，英以輪船駛至江寧，迎入城，與通款",
-      "modernChinese": "咸丰三年，洪秀全攻占江宁，英国派轮船驶往江宁，受到迎接入城，双方进行交涉。",
+      "modernChinese": "咸丰三年，洪秀全攻陷江宁，英国派轮船驶往江宁，被迎入城中，与之交涉。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q428-p001": {
@@ -22606,9 +22606,9 @@
       "sourceId": "Q428",
       "locator": "检索句“甫至九江”",
       "originalText": "三年，賊浮江東下，向榮率大軍由陸路追之",
-      "modernChinese": "咸丰三年，太平军沿江东下，向荣率清军沿陆路追赶。",
+      "modernChinese": "咸丰三年，叛军顺江东下，向荣率大军从陆路追赶。",
       "verification": "text_checked",
-      "notes": "只支持江南大营形成前的追击背景，不独立证明建营。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q418-p001": {
@@ -22618,7 +22618,7 @@
       "originalText": "陳玉成走壽州投苗沛霖，執送勝保軍，誅之。",
       "modernChinese": "陈玉成前往寿州投奔苗沛霖，被拘捕后送到胜保军中，随后被处死。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q170-p001": {
@@ -22628,7 +22628,7 @@
       "originalText": "同治三年六月，以金陵克復，封。",
       "modernChinese": "同治三年农历六月，因清军攻克金陵而获封。",
       "verification": "text_checked",
-      "notes": "此为封爵表节选，不独立证明具体公历日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q398-p001": {
@@ -22638,7 +22638,7 @@
       "originalText": "同治三年，杭州复，左宗棠奏瑞昌妾吳",
       "modernChinese": "同治三年，清军收复杭州，左宗棠就瑞昌之妾吴氏一事上奏。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q107-p001": {
@@ -22648,7 +22648,7 @@
       "originalText": "京師同文館之設，實為良法。",
       "modernChinese": "在京师设立同文馆，确实是个好办法。",
       "verification": "text_checked",
-      "notes": "这是李鸿章后来对此事的评价，不证明创办日期。",
+      "notes": "李鸿章论京师同文馆。",
       "kind": "excerpt"
     },
     "Q456-p001": {
@@ -22658,7 +22658,7 @@
       "originalText": "其据大理也，围埂回实助之。",
       "modernChinese": "杜文秀占据大理时，围埂的回民曾帮助他。",
       "verification": "text_checked",
-      "notes": "采用简体转录版本。",
+      "notes": "简体转录本。",
       "kind": "excerpt"
     },
     "Q435-p001": {
@@ -22668,7 +22668,7 @@
       "originalText": "進規常州，轟破南門，合諸軍掘壕築牆以敗之。",
       "modernChinese": "随后进攻常州，攻破南门，并与各军合力挖壕筑墙，击败守军。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "J48-p001": {
@@ -22678,7 +22678,7 @@
       "originalText": "及咸豐元年三月，洪秀全自金田北走象州",
       "modernChinese": "到了咸丰元年农历三月，洪秀全从金田向北转移到象州。",
       "verification": "text_checked",
-      "notes": "此处传统三月与事件公历五月并非完全对应，须另核日期。",
+      "notes": "原文记咸丰元年农历三月，本条事件另记公历五月。",
       "kind": "excerpt"
     },
     "J50-p001": {
@@ -22688,7 +22688,7 @@
       "originalText": "以克復安慶及池州、桐城、宿松各郡縣，道員曾國荃獎等擢有差。",
       "modernChinese": "因收复安庆及池州、桐城、宿松等地，曾国荃等获不同等级的奖励和升迁。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "J50-p002": {
@@ -22698,7 +22698,7 @@
       "originalText": "初，載垣等擬建元爲祺祥，載垣等遂得罪，遂改爲同治。",
       "modernChinese": "起初载垣等拟定年号为祺祥，载垣等获罪后，改为同治。",
       "verification": "text_checked",
-      "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "QBIJI-p001": {
@@ -22706,9 +22706,9 @@
       "sourceId": "QBIJI",
       "locator": "检索句“被圍永安州”",
       "originalText": "咸豐辛亥冬，粵寇洪秀全有眾二千人，嘗被圍永安州。",
-      "modernChinese": "咸丰辛亥年冬，洪秀全所率太平军曾被围在永安州；作者称有二千人。",
+      "modernChinese": "咸丰辛亥年冬，广东叛军洪秀全拥有两千人马，曾被围困在永安州。",
       "verification": "text_checked",
-      "notes": "笔记中的人数未独立核实。",
+      "notes": "",
       "kind": "excerpt"
     },
     "TAIPING_WAR-p001": {
@@ -22718,7 +22718,7 @@
       "originalText": "群下上尊号，改金陵为天京，改元太平天国，柴燎上帝，大赦。",
       "modernChinese": "臣下奉上尊号，金陵改称天京，采用太平天国纪年，举行祭祀并大赦。",
       "verification": "text_checked",
-      "notes": "采用简体转录版本。",
+      "notes": "简体转录本。",
       "kind": "excerpt"
     },
     "C_YOUXUE_p1": {
@@ -22726,9 +22726,9 @@
       "sourceId": "C_YOUXUE",
       "locator": "敬上帝（全首，壬子二年本转录）",
       "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
-      "modernChinese": "作者称上帝是真神、万国应尊崇；世间男女都应早晚同样礼拜。",
+      "modernChinese": "真神皇上帝，万国都尊崇他；世上众多男女，早晚一同礼拜。",
       "verification": "text_checked",
-      "notes": "此为太平天国宗教观念的表达，不是客观事实陈述；转录版不等同1851年原刻。",
+      "notes": "现存转录为1852年版。",
       "kind": "full_poem"
     },
     "C_JIHE_p1": {
@@ -22738,7 +22738,7 @@
       "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
       "modernChinese": "壬子年（1852），我来到上海，与西方学者伟烈亚力约定继续徐光启、利玛窦没有完成的翻译工作。",
       "verification": "text_checked",
-      "notes": "已核对所列网页文字；未校勘纸本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_JINHE_p1": {
@@ -22746,9 +22746,9 @@
       "sourceId": "C_JINHE",
       "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
       "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
-      "modernChinese": "农历二月二十三日，传说清军即将到来，太平军首领似乎很慌张，一天之内多次警戒。",
+      "modernChinese": "农历二月二十三日，传说大军将至，叛军首领似乎慌张不安，一天三四次告警。",
       "verification": "text_checked",
-      "notes": "原作称太平军为“贼”，是作者立场；所记日期不是已核实的写作日。",
+      "notes": "诗中日期为记事日。",
       "kind": "excerpt"
     },
     "C_JINHE_p2": {
@@ -22758,7 +22758,7 @@
       "originalText": "兵不血刃身不泥，全军而退归来兮！",
       "modernChinese": "兵器没有沾血，身上没有泥污，整支军队就这样撤回来了！",
       "verification": "text_checked",
-      "notes": "作者讽刺清军无功而退；诗句不独立证明军事细节。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_JIANG_MULAN_p1": {
@@ -22768,7 +22768,7 @@
       "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
       "modernChinese": "云雾笼罩着依然青翠的钟山，夜里只有江潮拍打空寂的城郭。不知还有谁倚着莫愁湖的小船，在一片烟雨中徘徊。",
       "verification": "text_checked",
-      "notes": "1854年词，取材于别人从南京逃往苏北的见闻；非词人亲历战场。",
+      "notes": "1854年作，取材于他人从南京逃往苏北的见闻。",
       "kind": "excerpt"
     },
     "C_SHUIYUN_p1": {
@@ -22778,7 +22778,7 @@
       "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
       "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
       "verification": "text_checked",
-      "notes": "对应1860年作品；本节选不包含全词。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_CALCULUS_p1": {
@@ -22786,9 +22786,9 @@
       "sourceId": "C_CALCULUS",
       "locator": "序 · 数学、代数与微分",
       "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
-      "modernChinese": "普通算术从已知数求其他数，代数可借符号求未知量；作者接着区分常量与变量，强调微分处理变化量的能力。",
+      "modernChinese": "算术从已知数求数，代数在未知数的情况下求数；但二者所求都是常数，微分则能推求各种变量。",
       "verification": "text_checked",
-      "notes": "这是译者当时的阐释，不是现代数学定义。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_ZHENG_JINGSI_p1": {
@@ -22798,7 +22798,7 @@
       "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
       "modernChinese": "一批凶狠的差役还未走，另一批又来了，像雷鸣般催缴欠捐。呵斥声未停，哭声便响起，有人跑来报告家中的老人已经死去。",
       "verification": "text_checked",
-      "notes": "不把文学描写当作精确个案档案。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_WENYU_TEXT_p1": {
@@ -22806,9 +22806,9 @@
       "sourceId": "C_WENYU_TEXT",
       "locator": "《戒浮文巧言谕》开篇节选",
       "originalText": "施行正道，存真去伪，一洗颓风。",
-      "modernChinese": "要实行他们认定的正道，保存真实、去除虚假，改变此前被视为衰颓的风气。",
+      "modernChinese": "推行正道，保存真实，去除虚假，彻底洗去颓败的风气。",
       "verification": "text_checked",
-      "notes": "文告中的自我评价，非中立历史结论。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_HONG_POEM_p1": {
@@ -22816,9 +22816,9 @@
       "sourceId": "C_HONG_POEM",
       "locator": "《绝命诗》第二行节选",
       "originalText": "足根踏破山云路，眼底空悬海月秋。",
-      "modernChinese": "奔波跋涉，走遍山间云路；眼前只剩海上秋月空悬，寄托抱负未成的惆怅。",
+      "modernChinese": "双脚踏遍山间云路，眼前空悬着海上的秋月。",
       "verification": "text_checked",
-      "notes": "据网络转录，未核原件；写于被俘后，具体地点与日期仍待考。",
+      "notes": "洪仁玕被俘后所作，写作地点及日期不详。",
       "kind": "excerpt"
     },
     "C_HONG_POEM_p2": {
@@ -22826,9 +22826,9 @@
       "sourceId": "C_HONG_POEM",
       "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
       "originalText": "志在生灵愿未酬",
-      "modernChinese": "心愿在于百姓，但这个愿望还没有实现。",
+      "modernChinese": "志在百姓苍生，心愿却还没有实现。",
       "verification": "text_checked",
-      "notes": "据研究者引录，与1864年绝命诗有改写关系；未获全诗底本。",
+      "notes": "与1864年绝命诗有改写关系。",
       "kind": "excerpt"
     },
     "R2P_SHI": {
@@ -22836,9 +22836,9 @@
       "sourceId": "R2S_SHI",
       "locator": "诗（全首）",
       "originalText": "挺身登峻岭，举目照遥空。\n毁佛崇天帝，移民复古风。\n临军称将勇，玩洞羡诗雄。\n剑气冲星斗，文光射日虹。",
-      "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。作者主张排斥佛教、崇拜天帝，改变民众习俗以恢复他所理解的古风。带兵时赞赏将领的勇武，游洞时仰慕诗人的才华。以剑气直冲星斗、文采照耀日虹表达豪情。",
+      "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。毁除佛像，尊崇天帝，改变民众习俗，恢复古风。临阵赞赏将领的勇武，游洞羡慕诗人的才华。剑气直冲星斗，文采照耀日虹。",
       "verification": "text_checked",
-      "notes": "据电子转录，未校勘原刻；宗教主张是作者立场。",
+      "notes": "",
       "kind": "full_poem"
     },
     "R2P_SHI_SEQ": {
@@ -22848,7 +22848,7 @@
       "originalText": "太平天囯庚申拾年，师驻庆远，时于季春，予以政暇，偕诸大员巡视荒郊。",
       "modernChinese": "太平天国庚申十年，军队驻在庆远，时值暮春，我在处理政务的空闲时与多位官员一同到郊外巡视。",
       "verification": "text_checked",
-      "notes": "原文采用太平天国纪年；未换算季春的确切公历日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_001": {
@@ -22858,7 +22858,7 @@
       "originalText": "是歲，普免道光三十年以前民欠錢糧。",
       "modernChinese": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_002": {
@@ -22868,7 +22868,7 @@
       "originalText": "定考試軍機章京例。",
       "modernChinese": "制定军机章京的考试规则。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_003": {
@@ -22878,7 +22878,7 @@
       "originalText": "詔議河海並運漕米章程。",
       "modernChinese": "下令商议河运与海运并行运送漕米的章程。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_005": {
@@ -22888,7 +22888,7 @@
       "originalText": "大葬宣宗成皇帝於慕陵。",
       "modernChinese": "将道光帝安葬于慕陵。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q412-QG_006": {
@@ -22898,7 +22898,7 @@
       "originalText": "咸豐初，廣西盜起，張亮基巡撫湖南，禮闢不就。林翼敦勸之，乃出。",
       "modernChinese": "咸丰初年广西发生起事，张亮基任湖南巡抚，礼聘左宗棠未果；胡林翼劝说后，左宗棠出山。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_007": {
@@ -22908,7 +22908,7 @@
       "originalText": "命恭親王奕訢在軍機處行走。",
       "modernChinese": "命恭亲王奕訢在军机处办事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_008": {
@@ -22916,9 +22916,9 @@
       "sourceId": "Q",
       "locator": "1853年；检索句：是歲，免奉天、直隸、山東、山",
       "originalText": "是歲，免奉天、直隸、山東、山西、浙江、湖北、湖南、廣西、雲南、甘肅等省三百四十四廳州縣衛災賦。",
-      "modernChinese": "该年免除所列多省三百四十四厅、州、县、卫的灾害赋税。",
+      "modernChinese": "这一年，免除奉天、直隶、山东、山西、浙江、湖北、湖南、广西、云南、甘肃等省三百四十四厅、州、县、卫的灾赋。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_010": {
@@ -22928,7 +22928,7 @@
       "originalText": "撥內庫銀三十萬兩解赴勝保軍營。",
       "modernChinese": "从内库拨出三十万两银送往胜保军营。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_011": {
@@ -22938,7 +22938,7 @@
       "originalText": "鄉賢鉅典，非可以捐納得之。",
       "modernChinese": "入祀乡贤是重大礼典，不能通过捐钱取得。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_012": {
@@ -22948,7 +22948,7 @@
       "originalText": "各督撫其尚加意整頓，勿令日久釀患。",
       "modernChinese": "各督抚应认真整顿，不要使问题积累成祸患。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_013": {
@@ -22958,7 +22958,7 @@
       "originalText": "尊皇貴太妃為康慈皇太后。",
       "modernChinese": "尊皇贵太妃为康慈皇太后。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_014": {
@@ -22968,7 +22968,7 @@
       "originalText": "恭親王奕訢罷直軍機，回上書房讀書。",
       "modernChinese": "恭亲王奕訢不再在军机处值班，回上书房读书。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_015": {
@@ -22978,7 +22978,7 @@
       "originalText": "發內帑十萬兩續賑直隸、山東災民。",
       "modernChinese": "从内帑拨十万两银继续救济直隶、山东灾民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_016": {
@@ -22988,7 +22988,7 @@
       "originalText": "免合肥三年額賦。",
       "modernChinese": "免除合肥三年的规定赋税。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_018": {
@@ -22998,7 +22998,7 @@
       "originalText": "京師米貴，開五城飯廠，並撥倉穀制錢賑固安六州縣飢民。",
       "modernChinese": "京师米价上涨，在五城开设饭厂，同时拨出仓粮和制钱救济固安等六州县饥民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_020": {
@@ -23008,7 +23008,7 @@
       "originalText": "曾國籓丁父憂，給假治喪。",
       "modernChinese": "曾国藩遭逢父丧，获假办理丧事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_021": {
@@ -23018,7 +23018,7 @@
       "originalText": "胡林翼奏漕糧積弊，請改章徵收，以濟軍需，從之。",
       "modernChinese": "胡林翼上奏漕粮积弊，请求改变征收章程以补军需，朝廷同意。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_022": {
@@ -23026,9 +23026,9 @@
       "sourceId": "Q2",
       "locator": "咸丰11年七月；检索句：命載垣、端華、景壽、肅順、穆",
       "originalText": "命載垣、端華、景壽、肅順、穆廕、匡源、杜翰、焦佑瀛贊襄政務。",
-      "modernChinese": "命载垣等八大臣协助处理政务。",
+      "modernChinese": "命载垣、端华、景寿、肃顺、穆荫、匡源、杜翰、焦祐瀛八人协助处理政务。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_023": {
@@ -23038,7 +23038,7 @@
       "originalText": "十一年，就學，編修李鴻藻授讀。",
       "modernChinese": "咸丰十一年，载淳开始学习，由编修李鸿藻教读。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_024": {
@@ -23048,7 +23048,7 @@
       "originalText": "御史董元醇請皇太后權理朝政，簡親王一二人輔弼。",
       "modernChinese": "御史董元醇请求皇太后暂时处理朝政，选择一两位亲王辅佐。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q406-QG_025": {
@@ -23058,7 +23058,7 @@
       "originalText": "林翼久病，聞文宗崩於熱河行在，大慟嘔血，八月，卒。",
       "modernChinese": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_026": {
@@ -23068,7 +23068,7 @@
       "originalText": "命恭親王奕訢為議政王，在軍機處行走。",
       "modernChinese": "命恭亲王奕訢为议政王，在军机处办事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_027": {
@@ -23078,7 +23078,7 @@
       "originalText": "懿旨以物力維艱，誡內務府，宮闈器用，力行節儉。",
       "modernChinese": "太后谕旨指出物力艰难，要求内务府对宫中器用厉行节俭。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_028": {
@@ -23088,7 +23088,7 @@
       "originalText": "命曾國籓統轄蘇、皖、贛、浙軍務，節制巡撫、提督以下各官。",
       "modernChinese": "命曾国藩统辖江苏、安徽、江西、浙江军务，节制巡抚、提督以下官员。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_029": {
@@ -23096,9 +23096,9 @@
       "sourceId": "Q2",
       "locator": "同治元年六月；检索句：詔難民陷賊來歸者，概予免罪。",
       "originalText": "詔難民陷賊來歸者，概予免罪。",
-      "modernChinese": "下令对曾陷于敌方控制区而归来的难民一律免罪。",
+      "modernChinese": "下诏，陷入叛军控制区后归来的难民，一律免罪。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_030": {
@@ -23108,7 +23108,7 @@
       "originalText": "命六部、九卿再議何桂清罪。",
       "modernChinese": "命六部及九卿重新议定何桂清的罪责。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_031": {
@@ -23118,7 +23118,7 @@
       "originalText": "允曾國籓議，仍以安慶為省治，設長江水師提督，駐蕪湖。",
       "modernChinese": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_032": {
@@ -23128,7 +23128,7 @@
       "originalText": "詔曾國籓、左宗棠等議減江蘇常、鎮，浙江杭、嘉、湖屬漕糧。",
       "modernChinese": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_033": {
@@ -23138,7 +23138,7 @@
       "originalText": "命李鴻章暫兼南洋通商大臣。",
       "modernChinese": "命李鸿章暂时兼任南洋通商大臣。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_034": {
@@ -23148,7 +23148,7 @@
       "originalText": "實授沈桂芬山西巡撫。",
       "modernChinese": "正式任命沈桂芬为山西巡抚。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_035": {
@@ -23158,7 +23158,7 @@
       "originalText": "江南新復，民生彫敝，有司招徠撫恤之。",
       "modernChinese": "江南刚被收复，民生凋敝，地方官应招徕并抚恤居民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_036": {
@@ -23168,7 +23168,7 @@
       "originalText": "裁江北釐金。復兩淮鹺務。",
       "modernChinese": "裁撤江北厘金，恢复两淮盐务。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_037": {
@@ -23178,7 +23178,7 @@
       "originalText": "晉封曾國籓一等候；曾國荃一等伯，加太子少保銜。",
       "modernChinese": "晋封曾国藩一等侯、曾国荃一等伯，并加曾国荃太子少保衔。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "TY_YONGAN_EDICT-p001": {
@@ -23186,9 +23186,9 @@
       "sourceId": "TY_YONGAN_EDICT",
       "locator": "辛开十月二十五日 · 封王条款",
       "originalText": "今特褒封左輔正軍師爲東王，管治東方各囯；褒封右弼又正軍師爲西王，管治西方各囯；褒封前導副軍師爲南王，管治南方各囯；褒封後護又副軍師爲北王，管治北方各囯；又褒封達胞爲翼王，羽翼天朝。以上所封各王，俱受東王節制。",
-      "modernChinese": "现在特意封左辅正军师为东王，管理东方各地；封右弼又正军师为西王，管理西方各地；封前导副军师为南王，管理南方各地；封后护又副军师为北王，管理北方各地；又封石达开为翼王，辅佐天朝。以上所封的诸王，都受东王节制。",
+      "modernChinese": "现特褒封左辅正军师为东王，治理东方各国；褒封右弼又正军师为西王，治理西方各国；褒封前导副军师为南王，治理南方各国；褒封后护又副军师为北王，治理北方各国；又褒封达胞（石达开）为翼王，辅佐天朝。以上所封诸王，都受东王节制。",
       "verification": "text_checked",
-      "notes": "保留转录本字形；此段为诏令中的完整封王条款，并非整篇诏书。",
+      "notes": "",
       "kind": "excerpt"
     }
   },

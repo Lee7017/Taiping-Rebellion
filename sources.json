@@ -9,7 +9,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "EARLY": {
     "title": "《中国近代史》·金田起义与定都天京",
@@ -21,7 +21,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "Q": {
     "title": "《清史稿》卷二十·文宗本纪",
@@ -33,7 +33,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "历史原著为公共领域；电子转录参见来源页面。",
-    "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+    "notes": "民国时期编纂。"
   },
   "Q2": {
     "title": "《清史稿》卷二十一·穆宗本纪一",
@@ -45,7 +45,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "历史原著为公共领域；电子转录参见来源页面。",
-    "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+    "notes": "民国时期编纂。"
   },
   "T": {
     "title": "太平天国历史年表（检索线索）",
@@ -57,7 +57,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "N": {
     "title": "《中国通史》近代前编·太平军北伐和西征",
@@ -69,7 +69,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "H": {
     "title": "《中国近代史》与《清史稿》相关章节（进一步核对线索）",
@@ -81,7 +81,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "indexed",
     "rights": "历史原著为公共领域；电子转录参见来源页面。",
-    "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+    "notes": "民国时期编纂。"
   },
   "H2": {
     "title": "《中国通史》近代前编·镇压太平天国",
@@ -93,7 +93,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "H3": {
     "title": "《中国近代史（四版）》·分裂后的形势和《资政新篇》的提出",
@@ -105,7 +105,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "O": {
     "title": "故宫博物院·第二次鸦片战争",
@@ -117,7 +117,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "DPM": {
     "title": "故宫博物院·咸丰皇帝",
@@ -129,7 +129,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "DPM2": {
     "title": "故宫博物院·同治皇帝",
@@ -141,7 +141,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "NI": {
     "title": "故宫博物院·捻军起义",
@@ -153,7 +153,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "YN": {
     "title": "云南省民族宗教事务委员会·杜文秀",
@@ -165,7 +165,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "SD": {
     "title": "山东地方志·北伐军高唐、冯官屯之战",
@@ -177,7 +177,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "SD2": {
     "title": "山东地情档案·镇压捻军",
@@ -189,7 +189,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "LAND": {
     "title": "罗尔纲《太平天国史》卷二十三·天朝田亩制度",
@@ -201,7 +201,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "SELF": {
     "title": "《李秀成自述》及编者注",
@@ -213,7 +213,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "RED": {
     "title": "《中国近代史》·各地民众的反清斗争",
@@ -225,7 +225,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "RIVER": {
     "title": "铜瓦厢决口资料（检索线索）",
@@ -237,7 +237,7 @@
     "edition": "",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接，原文权利待核",
-    "notes": "旧版来源索引；尚非精确段落引用。"
+    "notes": ""
   },
   "Q475": {
     "id": "Q475",
@@ -249,7 +249,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q404": {
     "id": "Q404",
@@ -261,7 +261,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q388": {
     "id": "Q388",
@@ -273,7 +273,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q119": {
     "id": "Q119",
@@ -285,7 +285,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q400": {
     "id": "Q400",
@@ -297,7 +297,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q417": {
     "id": "Q417",
@@ -309,7 +309,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q429": {
     "id": "Q429",
@@ -321,7 +321,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q408": {
     "id": "Q408",
@@ -333,7 +333,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q405": {
     "id": "Q405",
@@ -345,7 +345,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q411": {
     "id": "Q411",
@@ -357,7 +357,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q425": {
     "id": "Q425",
@@ -369,7 +369,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q491": {
     "id": "Q491",
@@ -381,7 +381,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q432": {
     "id": "Q432",
@@ -393,7 +393,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q433": {
     "id": "Q433",
@@ -405,7 +405,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q431": {
     "id": "Q431",
@@ -417,7 +417,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "J51": {
     "id": "J51",
@@ -429,7 +429,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "J52": {
     "id": "J52",
@@ -441,7 +441,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "LAND_ORIG": {
     "id": "LAND_ORIG",
@@ -453,7 +453,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "制度文本，不表示实际施行。"
+    "notes": "制度文本。"
   },
   "ZIZHENG": {
     "id": "ZIZHENG",
@@ -465,7 +465,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "改革建议书，不表示实际施行。"
+    "notes": "改革建议书。"
   },
   "AIGUN": {
     "id": "AIGUN",
@@ -549,7 +549,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q393": {
     "id": "Q393",
@@ -561,7 +561,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q370": {
     "id": "Q370",
@@ -573,7 +573,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q154": {
     "id": "Q154",
@@ -585,7 +585,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q428": {
     "id": "Q428",
@@ -597,7 +597,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q418": {
     "id": "Q418",
@@ -609,7 +609,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q170": {
     "id": "Q170",
@@ -621,7 +621,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q398": {
     "id": "Q398",
@@ -633,7 +633,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q107": {
     "id": "Q107",
@@ -645,7 +645,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q456": {
     "id": "Q456",
@@ -657,7 +657,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "Q435": {
     "id": "Q435",
@@ -669,7 +669,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "J48": {
     "id": "J48",
@@ -681,7 +681,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "J50": {
     "id": "J50",
@@ -693,7 +693,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "清方或后出史籍视角；需与其他史料互证。"
+    "notes": ""
   },
   "QBIJI": {
     "id": "QBIJI",
@@ -705,7 +705,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "后出笔记，记载需与其他史料互证。"
+    "notes": "后出笔记。"
   },
   "TAIPING_WAR": {
     "id": "TAIPING_WAR",
@@ -717,7 +717,7 @@
     "edition": "维基文库电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原著节选；电子转录参见来源页面。",
-    "notes": "后出叙事，日期及细节需互证。"
+    "notes": "后出叙事。"
   },
   "C_SH_OPERA": {
     "id": "C_SH_OPERA",
@@ -729,7 +729,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "三雅园开张的资料；对毁坏年份的说法与小刀会起义结束时间不一致，未据此单独编排毁园日期。"
+    "notes": "三雅园毁坏年份的记载与小刀会起义结束时间不一致。"
   },
   "C_SH_DRAMA": {
     "id": "C_SH_DRAMA",
@@ -765,7 +765,7 @@
     "edition": "壬子二年刻本电子转录",
     "collectionStatus": "excerpt",
     "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-    "notes": "此转录为1852年版；1851年已有刻本，不能将当前转录当作元年原刻照片。"
+    "notes": "此转录为1852年版；1851年已有刻本。"
   },
   "C_HAIGUO": {
     "id": "C_HAIGUO",
@@ -813,7 +813,7 @@
     "edition": "1922年文章电子转录",
     "collectionStatus": "excerpt",
     "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-    "notes": "所收片段为金和诗句，不是胡适的评语。"
+    "notes": ""
   },
   "C_JINHE_DATES": {
     "id": "C_JINHE_DATES",
@@ -825,7 +825,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "《椒雨集》收1853—1854年作品；诗中记事日不直接等于写作日。"
+    "notes": "《椒雨集》收1853—1854年作品。"
   },
   "C_SHUIYUN": {
     "id": "C_SHUIYUN",
@@ -849,7 +849,7 @@
     "edition": "现代文章所引清代词句",
     "collectionStatus": "excerpt",
     "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-    "notes": "用于核对两首词的写作年份及相关地域；仅收古代词句，不保存现代文章的评论原文。"
+    "notes": "记载两首词的写作年份及相关地域。"
   },
   "C_GESONG": {
     "id": "C_GESONG",
@@ -861,7 +861,7 @@
     "edition": "馆藏介绍",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "作品原文尚未收录，待核影印。"
+    "notes": ""
   },
   "C_CANTON_OPERA": {
     "id": "C_CANTON_OPERA",
@@ -885,7 +885,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "1861年禁令稍弛的说法不是正式全面解禁日期。"
+    "notes": "记载1861年禁令稍弛。"
   },
   "C_HUANG_DRAMA": {
     "id": "C_HUANG_DRAMA",
@@ -897,7 +897,7 @@
     "edition": "咸丰七年刻本目录",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "目录仅证明有此版本，非全文。"
+    "notes": "版本目录。"
   },
   "C_HUANG_CHRON": {
     "id": "C_HUANG_CHRON",
@@ -909,7 +909,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "黄燮清汇刻、倚晴楼毁坏；需补核原书版本和具体日期。"
+    "notes": "记载黄燮清汇刻及倚晴楼毁坏。"
   },
   "C_LIUHE": {
     "id": "C_LIUHE",
@@ -993,7 +993,7 @@
     "edition": "现代文章所录历史原作",
     "collectionStatus": "excerpt",
     "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-    "notes": "作品写作年份及背景参考同页说明；诗中叙述是文学见证，不等于每项细节独立证实。"
+    "notes": "同页记载作品写作年份及背景。"
   },
   "C_WENYU": {
     "id": "C_WENYU",
@@ -1029,7 +1029,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "记《上海新报》1861年11月创刊；另有12月说，因此本次仅按年份展示，待核原刊。"
+    "notes": "记《上海新报》1861年11月创刊；另有12月说。"
   },
   "C_SH_NEWS_ALT": {
     "id": "C_SH_NEWS_ALT",
@@ -1053,7 +1053,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-    "notes": "档案署“廿七日仁玕”，不直接等于公历11月23日。"
+    "notes": "档案署“廿七日仁玕”，公历日期未定。"
   },
   "C_HONG_POEM": {
     "id": "C_HONG_POEM",
@@ -1065,7 +1065,7 @@
     "edition": "据档案研究的电子转录",
     "collectionStatus": "excerpt",
     "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-    "notes": "避免把英译回译的诗句当作中文原稿；未直接校勘档案照片。"
+    "notes": ""
   },
   "C_TIANRI": {
     "id": "C_TIANRI",
@@ -1137,7 +1137,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅收书目和事实摘要，不复制现代全文",
-    "notes": "咸丰二年至同治二年各年条；年号月份不直接当公历月份"
+    "notes": "咸丰二年至同治二年各年条。"
   },
   "R2S_FZC": {
     "id": "R2S_FZC",
@@ -1281,7 +1281,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅收书目和事实摘要，不复制现代全文",
-    "notes": "页面1864与同治四年不一致，医院另据虹口区资料，仅取公历年"
+    "notes": "页面所记1864年与同治四年（1865年）不一致。"
   },
   "R2S_HOSP": {
     "id": "R2S_HOSP",
@@ -1293,7 +1293,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅收书目和事实摘要，不复制现代全文",
-    "notes": "开院日期其他资料有异，暂只记年"
+    "notes": "开院日期有异说。"
   },
   "R2S_REN": {
     "id": "R2S_REN",
@@ -1521,7 +1521,7 @@
     "edition": "网页转录",
     "collectionStatus": "excerpt",
     "rights": "公共领域历史原作；转录来源见链接",
-    "notes": "序署庚申十年季春；历法未换算到具体公历月"
+    "notes": "序署庚申十年季春。"
   },
   "R2S_DAI": {
     "id": "R2S_DAI",
@@ -1533,7 +1533,7 @@
     "edition": "在线资料",
     "collectionStatus": "indexed",
     "rights": "仅收书目和事实摘要，不复制现代全文",
-    "notes": "1862—1865事件，项目截至1864年11月"
+    "notes": "1862—1865年事件。"
   },
   "R2S_DAI2": {
     "id": "R2S_DAI2",
@@ -1605,7 +1605,7 @@
     "edition": "电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域史籍",
-    "notes": "后出编纂，需互证"
+    "notes": "后出编纂。"
   },
   "Q406": {
     "id": "Q406",
@@ -1617,7 +1617,7 @@
     "edition": "电子转录本",
     "collectionStatus": "excerpt",
     "rights": "公共领域史籍",
-    "notes": "后出编纂，需互证"
+    "notes": "后出编纂。"
   },
   "QGS_CIXI": {
     "id": "QGS_CIXI",
@@ -1629,7 +1629,7 @@
     "edition": "馆藏介绍",
     "collectionStatus": "indexed",
     "rights": "仅保存出处与摘要",
-    "notes": "馆方资料；非整档转录"
+    "notes": "馆方资料。"
   },
   "QGS_ARCH": {
     "id": "QGS_ARCH",
@@ -1641,7 +1641,7 @@
     "edition": "馆藏介绍",
     "collectionStatus": "indexed",
     "rights": "仅保存出处与摘要",
-    "notes": "馆方资料；非整档转录"
+    "notes": "馆方资料。"
   },
   "PERS_YONG": {
     "id": "PERS_YONG",
@@ -1650,7 +1650,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_GUI": {
     "id": "PERS_GUI",
@@ -1659,7 +1659,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_NORTH": {
     "id": "PERS_NORTH",
@@ -1668,7 +1668,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_NORTH2": {
     "id": "PERS_NORTH2",
@@ -1677,7 +1677,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_NORTH3": {
     "id": "PERS_NORTH3",
@@ -1686,7 +1686,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_WEST": {
     "id": "PERS_WEST",
@@ -1695,7 +1695,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_LUZHOU": {
     "id": "PERS_LUZHOU",
@@ -1704,7 +1704,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_Q409": {
     "id": "PERS_Q409",
@@ -1713,7 +1713,7 @@
     "category": "史籍",
     "language": "classical_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_HUKOU": {
     "id": "PERS_HUKOU",
@@ -1722,7 +1722,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_BREAK": {
     "id": "PERS_BREAK",
@@ -1731,7 +1731,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_EAST": {
     "id": "PERS_EAST",
@@ -1740,7 +1740,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_FINAL": {
     "id": "PERS_FINAL",
@@ -1749,7 +1749,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_YU": {
     "id": "PERS_YU",
@@ -1758,7 +1758,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_ENC": {
     "id": "PERS_ENC",
@@ -1767,7 +1767,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_SANHE": {
     "id": "PERS_SANHE",
@@ -1776,7 +1776,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_Q475": {
     "id": "PERS_Q475",
@@ -1785,7 +1785,7 @@
     "category": "史籍",
     "language": "classical_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系补充来源，具体原文及其他事实待进一步校勘。"
+    "notes": ""
   },
   "PERS_EARLY": {
     "id": "PERS_EARLY",
@@ -1794,7 +1794,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_CZ": {
     "id": "PERS_CZ",
@@ -1803,7 +1803,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_ZJ": {
     "id": "PERS_ZJ",
@@ -1812,7 +1812,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_HUKOU2": {
     "id": "PERS_HUKOU2",
@@ -1821,7 +1821,7 @@
     "category": "史籍",
     "language": "classical_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_WC": {
     "id": "PERS_WC",
@@ -1830,7 +1830,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_DPM_SENG": {
     "id": "PERS_DPM_SENG",
@@ -1839,7 +1839,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_XM": {
     "id": "PERS_XM",
@@ -1848,7 +1848,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_LI_KAIFANG": {
     "id": "PERS_LI_KAIFANG",
@@ -1857,7 +1857,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_ZJ2": {
     "id": "PERS_ZJ2",
@@ -1866,7 +1866,7 @@
     "category": "史籍",
     "language": "classical_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_WEST2": {
     "id": "PERS_WEST2",
@@ -1875,7 +1875,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "PERS_HOPE": {
     "id": "PERS_HOPE",
@@ -1884,7 +1884,7 @@
     "category": "研究资料",
     "language": "modern_chinese",
     "collectionStatus": "indexed",
-    "notes": "人物参与关系核对线索，待进一步校勘。"
+    "notes": ""
   },
   "MLS_001": {
     "id": "MLS_001",
@@ -1896,7 +1896,7 @@
     "edition": "网络版",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
-    "notes": "主线补编检索依据，待进一步查原始史料。"
+    "notes": ""
   },
   "MLS_002": {
     "id": "MLS_002",
@@ -1908,7 +1908,7 @@
     "edition": "网络版",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
-    "notes": "主线补编检索依据，待进一步查原始史料。"
+    "notes": ""
   },
   "MLS_006": {
     "id": "MLS_006",
@@ -1920,7 +1920,7 @@
     "edition": "网络版",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
-    "notes": "主线补编检索依据，待进一步查原始史料。"
+    "notes": ""
   },
   "MLS_007": {
     "id": "MLS_007",
@@ -1932,7 +1932,7 @@
     "edition": "网络版",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
-    "notes": "主线补编检索依据，待进一步查原始史料。"
+    "notes": ""
   },
   "MLS_008": {
     "id": "MLS_008",
@@ -1944,7 +1944,7 @@
     "edition": "网络版",
     "collectionStatus": "indexed",
     "rights": "仅保存书目与链接；不复制现代研究原文。",
-    "notes": "主线补编检索依据，待进一步查原始史料。"
+    "notes": ""
   },
   "TY_YONGAN_EDICT": {
     "id": "TY_YONGAN_EDICT",

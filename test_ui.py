@@ -42,6 +42,13 @@ with sync_playwright() as p:
         style=el.evaluate("(e)=>({background:getComputedStyle(e).backgroundColor,opacity:getComputedStyle(e).opacity})")
         assert ('0.5' in style['background'] or '50%' in style['background']) and style['opacity']=='1', (selector,style)
     page.screenshot(path=str(out/'03-month-undetermined.png'),full_page=True,animations='disabled')
+    page.evaluate("focus('E001',true)")
+    fold=page.locator('#detail .sl-event-fold')
+    fold.locator('summary').first.click()
+    assert '狡猾凶悍，在各路叛军中居首' in fold.inner_text()
+    assert '撰史者' not in fold.inner_text()
+    assert '清方史书带有贬义' not in fold.inner_text()
+    page.screenshot(path=str(out/'04-jintian-translation.png'),full_page=True,animations='disabled')
     # Verify migration of an existing user's unedited v3.11 event, without replacing unrelated local edits.
     page.evaluate("""() => {
       const d=JSON.parse(JSON.stringify(ATLAS_DATA)), e=d.events.find(e=>e.id==='E004');
@@ -49,12 +56,21 @@ with sync_playwright() as p:
       e.sources=e.sources.filter(x=>x!=='TY_YONGAN_EDICT');e.citations=[];e.researchStatus='pending';
       delete d.sources.TY_YONGAN_EDICT;delete d.passages['TY_YONGAN_EDICT-p001'];
       d.events.find(e=>e.id==='E002').notes='本地用户编辑测试';
+      d.passages['Q401-p001'].modernChinese="洪秀全等占据桂平金田；撰史者认为其势力是清方所称各路反抗力量中最强悍的。";
+      d.passages['Q401-p001'].notes="清方史书带有贬义，节选不能证明1851年1月11日的具体日期。";
+      d.passages['Q-p002'].modernChinese='本地自定义译文';
       localStorage.setItem('shanhe-atlas-v31',JSON.stringify(d));
     }""")
     page.reload(wait_until='load')
     page.evaluate("setPlaying(false);focus('E004',true)")
     assert '受东王节制' in page.locator('#detail').inner_text()
     assert page.evaluate("getEvent('E002').notes")=='本地用户编辑测试'
+    page.evaluate("focus('E001',true)")
+    fold=page.locator('#detail .sl-event-fold')
+    fold.locator('summary').first.click()
+    assert '狡猾凶悍，在各路叛军中居首' in fold.inner_text()
+    assert '清方史书带有贬义' not in fold.inner_text()
+    assert page.evaluate("data.passages['Q-p002'].modernChinese")=='本地自定义译文'
     assert not errors, errors
     print('Playwright + Chromium: 史料默认折叠、展开原文、缺失提示、50% 填充、本地数据迁移全部通过。')
     browser.close()

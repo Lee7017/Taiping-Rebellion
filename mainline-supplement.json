@@ -26,10 +26,10 @@
         "originalText": "1853-01-21",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "地图为湖南军政关联地，并非接旨精确地点。",
+      "notes": "地图标注湖南军政关联地，接旨地点不详。",
       "personNames": [
         "曾国藩"
       ],
@@ -74,10 +74,10 @@
         "originalText": "1854-02",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "按月记录；长沙为湘军关联地，具体发布地点待互证。",
+      "notes": "长沙为湘军关联地，檄文发布地点不详。",
       "personNames": [
         "曾国藩"
       ],
@@ -122,10 +122,10 @@
         "originalText": "1853-05",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "永城为张乐行活动区域参考定位；不是具体会师地点。",
+      "notes": "地图标注张乐行活动地永城，会师地点不详。",
       "personNames": [
         "张乐行"
       ],
@@ -170,10 +170,10 @@
         "originalText": "1856-03",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "据《中国通史》所列公历3月；其他著作月份有异，待历谱复核。",
+      "notes": "《中国通史》记公历3月，其他著作所记月份有异。",
       "personNames": [
         "吴如孝",
         "秦日纲"
@@ -216,10 +216,10 @@
         "originalText": "1863",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "年度记录；京师为交涉关联地。",
+      "notes": "地图标注京师交涉地。",
       "personNames": [
         "李泰国",
         "阿思本",
@@ -266,10 +266,10 @@
         "originalText": "1864-08",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
-      "notes": "按8月记录会合阶段，不将不同人员到达日混为同一日。",
+      "notes": "8月为余部陆续会合的阶段。",
       "personNames": [
         "洪天贵福",
         "洪仁玕",
@@ -318,7 +318,7 @@
         "originalText": "1864-08-28",
         "conversionBasis": ""
       },
-      "verification": "主线补编：研究资料初核，待原始史料复核",
+      "verification": "",
       "researchStatus": "pending",
       "citations": [],
       "notes": "",
@@ -357,7 +357,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "MLS_007": {
       "id": "MLS_007",
@@ -369,7 +369,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "SD2": {
       "title": "山东地情档案·镇压捻军",
@@ -381,7 +381,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     },
     "MLS_008": {
       "id": "MLS_008",
@@ -393,7 +393,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_002": {
       "id": "MLS_002",
@@ -405,7 +405,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_006": {
       "id": "MLS_006",
@@ -417,7 +417,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "MLS_001": {
       "id": "MLS_001",
@@ -429,7 +429,7 @@
       "edition": "网络版",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接；不复制现代研究原文。",
-      "notes": "主线补编检索依据，待进一步查原始史料。"
+      "notes": ""
     },
     "N": {
       "title": "《中国通史》近代前编·太平军北伐和西征",
@@ -441,7 +441,7 @@
       "edition": "",
       "collectionStatus": "indexed",
       "rights": "仅保存书目与链接，原文权利待核",
-      "notes": "旧版来源索引；尚非精确段落引用。"
+      "notes": ""
     }
   },
   "passages": {},

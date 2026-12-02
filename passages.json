@@ -4,9 +4,9 @@
     "sourceId": "Q",
     "locator": "咸丰五年 · 检索句“攻克連鎮”",
     "originalText": "乙酉，僧格林沁奏攻克連鎮，首逆林鳳祥就擒。",
-    "modernChinese": "乙酉日，僧格林沁上奏称清军攻克连镇，林凤祥被俘。",
+    "modernChinese": "乙酉日，僧格林沁上奏，攻克连镇，叛军首领林凤祥被俘。",
     "verification": "text_checked",
-    "notes": "清方奏报用语；不单独证明公历日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-p002": {
@@ -14,9 +14,9 @@
     "sourceId": "Q",
     "locator": "咸丰五年 · 检索句“攻克馮官屯”",
     "originalText": "庚戌，僧格林沁等奏攻克馮官屯賊巢，擒獲首逆李開芳，餘匪盡殲。",
-    "modernChinese": "庚戌日，僧格林沁等上奏说攻克了冯官屯太平军据点，俘获李开芳，并称余部被消灭。",
+    "modernChinese": "庚戌日，僧格林沁等上奏，攻克冯官屯叛军据点，俘获叛军首领李开芳，余部全部被歼灭。",
     "verification": "text_checked",
-    "notes": "保留清方奏报口径，不把“尽歼”当作独立核实的事实。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-p001": {
@@ -26,7 +26,7 @@
     "originalText": "咸豐六年三月二十三日，生於儲秀宮。",
     "modernChinese": "咸丰六年农历三月二十三日，载淳出生于储秀宫。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-p002": {
@@ -36,7 +36,7 @@
     "originalText": "癸卯，文宗崩，召陳孚恩、文煜赴行在。",
     "modernChinese": "癸卯日，咸丰帝去世，召陈孚恩、文煜到皇帝驻跸处。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q475-p001": {
@@ -44,9 +44,9 @@
     "sourceId": "Q475",
     "locator": "洪秀全传 · 定都金陵",
     "originalText": "初，秀全定都金陵，一切文武之制，悉由偽東王楊秀清手定。",
-    "modernChinese": "起初洪秀全定都金陵，文武制度由东王杨秀清制定。",
+    "modernChinese": "起初洪秀全定都金陵，一切文武制度，都由伪东王杨秀清亲自制定。",
     "verification": "text_checked",
-    "notes": "“伪”是清方的政治称谓，译文以中性称谓表达。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q404-p001": {
@@ -54,9 +54,9 @@
     "sourceId": "Q404",
     "locator": "僧格林沁传 · 咸丰三年",
     "originalText": "咸豐三年，粵匪林鳳祥、李開芳等北犯，命僧格林沁偕左都御史花沙納等專辦京師團防。",
-    "modernChinese": "咸丰三年，林凤祥、李开芳等太平军北进，清廷命僧格林沁与左都御史花沙纳等专门负责京师团练防务。",
+    "modernChinese": "咸丰三年，太平军林凤祥、李开芳等人向北进犯，朝廷命僧格林沁与左都御史花沙纳等专办京师团防。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q388-p001": {
@@ -64,9 +64,9 @@
     "sourceId": "Q388",
     "locator": "官文等传 · 北伐结束",
     "originalText": "五年，僧格林沁連大破賊，賊首林鳳祥、李開芳先後就擒伏誅，畿輔肅清。",
-    "modernChinese": "咸丰五年，僧格林沁连续击败太平军，林凤祥、李开芳先后被俘处死，清方称京畿战事平息。",
+    "modernChinese": "咸丰五年，僧格林沁接连大败叛军，叛军首领林凤祥、李开芳先后被俘处死，京畿一带平定。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q119-p001": {
@@ -76,7 +76,7 @@
     "originalText": "其冬，設總理各國事務衙門，命恭親王奕訢領之。",
     "modernChinese": "该年冬天，设立总理各国事务衙门，命恭亲王奕訢负责。",
     "verification": "text_checked",
-    "notes": "节选不独立证明具体公历月份。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q400-p001": {
@@ -84,9 +84,9 @@
     "sourceId": "Q400",
     "locator": "检索句“曾國籓破賊田家鎮”",
     "originalText": "是年，曾國籓破賊田家鎮，進圍九江，桂珍通牒言戰狀，國籓以聞。",
-    "modernChinese": "该年，曾国藩在田家镇击败太平军，随后进围九江。桂珍以公文报告战况，曾国藩上奏。",
+    "modernChinese": "这一年，曾国藩在田家镇击败叛军，随后进围九江。桂珍发公文说明战况，曾国藩将此事上奏。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q417-p001": {
@@ -96,7 +96,7 @@
     "originalText": "而李續賓戰歿三河，桐城、舒城再失，都興阿率軍退保宿松。",
     "modernChinese": "李续宾在三河阵亡，桐城、舒城再次失守，都兴阿率军退守宿松。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q429-p001": {
@@ -106,7 +106,7 @@
     "originalText": "十月，進攻三河，續賓戰沒，寬世斂餘眾守二日，彈丸俱盡，夜率親卒突圍，受重傷。",
     "modernChinese": "农历十月，清军进攻三河，李续宾阵亡。宽世收拢余部坚守两天，弹药耗尽，夜间率亲兵突围，身受重伤。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q408-p001": {
@@ -116,7 +116,7 @@
     "originalText": "續賓既下九江，請假省親，抵湖北，陳玉成陷麻城、黃安，移兵擊走之。",
     "modernChinese": "李续宾攻下九江后请假探亲，抵达湖北时，陈玉成攻陷麻城、黄安，李续宾调兵将其击退。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q405-p001": {
@@ -126,7 +126,7 @@
     "originalText": "國荃率諸軍圍安慶，與桐城軍相犄角。",
     "modernChinese": "曾国荃率领各军围困安庆，与桐城方面的清军相互策应。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q411-p001": {
@@ -136,7 +136,7 @@
     "originalText": "同治元年，遂命鴻章召募淮勇七千人",
     "modernChinese": "同治元年，命李鸿章招募七千名淮勇。",
     "verification": "text_checked",
-    "notes": "引文未直接记载抵沪的月份。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q431-p001": {
@@ -146,7 +146,7 @@
     "originalText": "同治元年，李鴻章率淮軍八千赴上海，松林從",
     "modernChinese": "同治元年，李鸿章率八千淮军前往上海，松林随行。",
     "verification": "text_checked",
-    "notes": "与卷411所记招募人数口径不同，不能简单视为矛盾。",
+    "notes": "《清史稿》卷411记招募淮勇七千人，本卷记赴上海淮军八千人。",
     "kind": "excerpt"
   },
   "Q425-p001": {
@@ -156,7 +156,7 @@
     "originalText": "達開不得逞，徘徊於土司地，窮蹙就擒。",
     "modernChinese": "石达开未能达到目的，在土司辖地辗转，困窘之下被俘。",
     "verification": "text_checked",
-    "notes": "引文未直接记载大渡河地名、遇害日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q491-p001": {
@@ -166,7 +166,7 @@
     "originalText": "咸豐四年秋，武昌克復，大吏以湖北缺員，請吏部揀發選人。",
     "modernChinese": "咸丰四年秋，清军收复武昌，地方大员因湖北官员缺额，请吏部选派人员。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q432-p001": {
@@ -176,7 +176,7 @@
     "originalText": "十年，曾國荃圍安慶，使湜總軍事。",
     "modernChinese": "咸丰十年，曾国荃围攻安庆，命湜总管军务。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q433-p001": {
@@ -186,7 +186,7 @@
     "originalText": "九年秋，石達開犯湖南，圍寶慶。",
     "modernChinese": "咸丰九年秋，石达开进军湖南，围攻宝庆。",
     "verification": "text_checked",
-    "notes": "本句不证明解围日期；传统季节与公历不同。",
+    "notes": "",
     "kind": "excerpt"
   },
   "J51-p001": {
@@ -196,7 +196,7 @@
     "originalText": "秋八月，太平天國北王韋昌渾以天王洪秀全命殺東王楊秀清，天王復殺昌輝，翼王石達開奔安慶。",
     "modernChinese": "秋季农历八月，北王韦昌辉奉天王洪秀全之命杀死东王杨秀清；洪秀全后来又杀韦昌辉，翼王石达开奔往安庆。",
     "verification": "text_checked",
-    "notes": "原文“韋昌渾”与后文“昌輝”不一致，保留转录，不自行校字。",
+    "notes": "本转录前作“韋昌渾”，后作“昌輝”，均指韦昌辉。",
     "kind": "excerpt"
   },
   "J52-p001": {
@@ -206,7 +206,7 @@
     "originalText": "五年，秋八月，捻首張樂行復據雉河集。",
     "modernChinese": "咸丰五年秋季农历八月，捻军首领张乐行再次占据雉河集。",
     "verification": "text_checked",
-    "notes": "仅为地点和活动线索，不证明会盟细节。",
+    "notes": "",
     "kind": "excerpt"
   },
   "LAND_ORIG-p001": {
@@ -216,7 +216,7 @@
     "originalText": "凡分田，照人口，不論男婦，算其家人口多寡，人多則分多，人寡則分寡，雜以九等",
     "modernChinese": "分配土地按家庭人口，不分男女；人口多的多分，人口少的少分，并把不同等级的土地搭配分配。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "ZIZHENG-p001": {
@@ -226,7 +226,7 @@
     "originalText": "其要在於因時制宜，審勢而行而已。",
     "modernChinese": "关键在于根据时代和实际情况制定办法，审察形势后行动。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "UK_TJ-p001": {
@@ -236,7 +236,7 @@
     "originalText": "大清皇帝、大英君主意存睦好不絕，約定照各大邦和好常規，亦可任意交派秉權大員，分詣大清、大英兩國京師。",
     "modernChinese": "清朝皇帝与英国君主希望保持和好，约定依各国惯例相互派遣有权办理事务的大员到两国首都。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "FR_TJ-p001": {
@@ -246,7 +246,7 @@
     "originalText": "自畫押用印之日起，約計限以一年，大清國大皇帝、大法國大皇帝彼此御覽，欽定批准，即在京師交互存照。",
     "modernChinese": "自签字盖印日起，约定以一年为限，经中法两国君主审阅批准，在京师交换批准文本。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "US_TJ-p001": {
@@ -256,7 +256,7 @@
     "originalText": "亦当立准大合众国官民一体均沾。",
     "modernChinese": "也应当准许美国官民同样享有这些利益。",
     "verification": "text_checked",
-    "notes": "节选不包含条款前置条件，阅读须回到全文。",
+    "notes": "",
     "kind": "excerpt"
   },
   "UK_BJ-p001": {
@@ -266,7 +266,7 @@
     "originalText": "前於戊午年五月在天津所定原約，本為兩國敦睦之設",
     "modernChinese": "先前戊午年五月在天津订立的原条约，本来是为两国保持和睦而设。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "RU_BJ-p001": {
@@ -276,7 +276,7 @@
     "originalText": "此後兩國東界定為由什勒喀、額爾古納兩河會處，即順黑龍江下流至該江、烏蘇里河會處。",
     "modernChinese": "此后两国东部边界从石勒喀河与额尔古纳河汇合处，沿黑龙江下游至黑龙江与乌苏里江交汇处。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q401-p001": {
@@ -284,9 +284,9 @@
     "sourceId": "Q401",
     "locator": "检索句“踞桂平金田”",
     "originalText": "惟洪秀全等踞桂平金田，狡悍為諸賊冠。",
-    "modernChinese": "洪秀全等占据桂平金田；撰史者认为其势力是清方所称各路反抗力量中最强悍的。",
+    "modernChinese": "唯独洪秀全等人占据桂平金田，狡猾凶悍，在各路叛军中居首。",
     "verification": "text_checked",
-    "notes": "清方史书带有贬义，节选不能证明1851年1月11日的具体日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q401-p002": {
@@ -294,9 +294,9 @@
     "sourceId": "Q401",
     "locator": "检索句“遂陷永安州”",
     "originalText": "八月，賊冒雨竄逸，官軍失利於官村，遂陷永安州",
-    "modernChinese": "农历八月，太平军冒雨转移，清军在官村战斗失利，随后永安州失守。",
+    "modernChinese": "农历八月，叛军冒雨逃脱，官军在官村失利，永安州随即陷落。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q393-p001": {
@@ -304,9 +304,9 @@
     "sourceId": "Q393",
     "locator": "检索句“永安突圍出犯桂林”",
     "originalText": "尋金田賊洪秀全等永安突圍出犯桂林，命崇光回援",
-    "modernChinese": "不久洪秀全等太平军从永安突围，进攻桂林，清廷命崇光回援。",
+    "modernChinese": "不久，金田起事的洪秀全等人从永安突围，进犯桂林，朝廷命崇光回援。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q370-p001": {
@@ -314,9 +314,9 @@
     "sourceId": "Q370",
     "locator": "琦善传 · 咸丰三年春",
     "originalText": "三年春，賊遂連陷安徽、江寧省城，分擾鎮江、揚州",
-    "modernChinese": "咸丰三年春季，太平军相继攻占安徽、江宁省城，并分兵在镇江、扬州一带活动。",
+    "modernChinese": "咸丰三年春，叛军接连攻陷安徽、江宁的省城，并分兵袭扰镇江、扬州。",
     "verification": "text_checked",
-    "notes": "不独立证明镇江、扬州的占领日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q154-p001": {
@@ -324,9 +324,9 @@
     "sourceId": "Q154",
     "locator": "邦交志 · 咸丰三年",
     "originalText": "三年，洪秀全陷江寧，英以輪船駛至江寧，迎入城，與通款",
-    "modernChinese": "咸丰三年，洪秀全攻占江宁，英国派轮船驶往江宁，受到迎接入城，双方进行交涉。",
+    "modernChinese": "咸丰三年，洪秀全攻陷江宁，英国派轮船驶往江宁，被迎入城中，与之交涉。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q428-p001": {
@@ -334,9 +334,9 @@
     "sourceId": "Q428",
     "locator": "检索句“甫至九江”",
     "originalText": "三年，賊浮江東下，向榮率大軍由陸路追之",
-    "modernChinese": "咸丰三年，太平军沿江东下，向荣率清军沿陆路追赶。",
+    "modernChinese": "咸丰三年，叛军顺江东下，向荣率大军从陆路追赶。",
     "verification": "text_checked",
-    "notes": "只支持江南大营形成前的追击背景，不独立证明建营。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q418-p001": {
@@ -346,7 +346,7 @@
     "originalText": "陳玉成走壽州投苗沛霖，執送勝保軍，誅之。",
     "modernChinese": "陈玉成前往寿州投奔苗沛霖，被拘捕后送到胜保军中，随后被处死。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q170-p001": {
@@ -356,7 +356,7 @@
     "originalText": "同治三年六月，以金陵克復，封。",
     "modernChinese": "同治三年农历六月，因清军攻克金陵而获封。",
     "verification": "text_checked",
-    "notes": "此为封爵表节选，不独立证明具体公历日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q398-p001": {
@@ -366,7 +366,7 @@
     "originalText": "同治三年，杭州复，左宗棠奏瑞昌妾吳",
     "modernChinese": "同治三年，清军收复杭州，左宗棠就瑞昌之妾吴氏一事上奏。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q107-p001": {
@@ -376,7 +376,7 @@
     "originalText": "京師同文館之設，實為良法。",
     "modernChinese": "在京师设立同文馆，确实是个好办法。",
     "verification": "text_checked",
-    "notes": "这是李鸿章后来对此事的评价，不证明创办日期。",
+    "notes": "李鸿章论京师同文馆。",
     "kind": "excerpt"
   },
   "Q456-p001": {
@@ -386,7 +386,7 @@
     "originalText": "其据大理也，围埂回实助之。",
     "modernChinese": "杜文秀占据大理时，围埂的回民曾帮助他。",
     "verification": "text_checked",
-    "notes": "采用简体转录版本。",
+    "notes": "简体转录本。",
     "kind": "excerpt"
   },
   "Q435-p001": {
@@ -396,7 +396,7 @@
     "originalText": "進規常州，轟破南門，合諸軍掘壕築牆以敗之。",
     "modernChinese": "随后进攻常州，攻破南门，并与各军合力挖壕筑墙，击败守军。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "J48-p001": {
@@ -406,7 +406,7 @@
     "originalText": "及咸豐元年三月，洪秀全自金田北走象州",
     "modernChinese": "到了咸丰元年农历三月，洪秀全从金田向北转移到象州。",
     "verification": "text_checked",
-    "notes": "此处传统三月与事件公历五月并非完全对应，须另核日期。",
+    "notes": "原文记咸丰元年农历三月，本条事件另记公历五月。",
     "kind": "excerpt"
   },
   "J50-p001": {
@@ -416,7 +416,7 @@
     "originalText": "以克復安慶及池州、桐城、宿松各郡縣，道員曾國荃獎等擢有差。",
     "modernChinese": "因收复安庆及池州、桐城、宿松等地，曾国荃等获不同等级的奖励和升迁。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "J50-p002": {
@@ -426,7 +426,7 @@
     "originalText": "初，載垣等擬建元爲祺祥，載垣等遂得罪，遂改爲同治。",
     "modernChinese": "起初载垣等拟定年号为祺祥，载垣等获罪后，改为同治。",
     "verification": "text_checked",
-    "notes": "仅核对本节选文字；未校勘底本及不同版本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "QBIJI-p001": {
@@ -434,9 +434,9 @@
     "sourceId": "QBIJI",
     "locator": "检索句“被圍永安州”",
     "originalText": "咸豐辛亥冬，粵寇洪秀全有眾二千人，嘗被圍永安州。",
-    "modernChinese": "咸丰辛亥年冬，洪秀全所率太平军曾被围在永安州；作者称有二千人。",
+    "modernChinese": "咸丰辛亥年冬，广东叛军洪秀全拥有两千人马，曾被围困在永安州。",
     "verification": "text_checked",
-    "notes": "笔记中的人数未独立核实。",
+    "notes": "",
     "kind": "excerpt"
   },
   "TAIPING_WAR-p001": {
@@ -446,7 +446,7 @@
     "originalText": "群下上尊号，改金陵为天京，改元太平天国，柴燎上帝，大赦。",
     "modernChinese": "臣下奉上尊号，金陵改称天京，采用太平天国纪年，举行祭祀并大赦。",
     "verification": "text_checked",
-    "notes": "采用简体转录版本。",
+    "notes": "简体转录本。",
     "kind": "excerpt"
   },
   "C_YOUXUE_p1": {
@@ -454,9 +454,9 @@
     "sourceId": "C_YOUXUE",
     "locator": "敬上帝（全首，壬子二年本转录）",
     "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
-    "modernChinese": "作者称上帝是真神、万国应尊崇；世间男女都应早晚同样礼拜。",
+    "modernChinese": "真神皇上帝，万国都尊崇他；世上众多男女，早晚一同礼拜。",
     "verification": "text_checked",
-    "notes": "此为太平天国宗教观念的表达，不是客观事实陈述；转录版不等同1851年原刻。",
+    "notes": "现存转录为1852年版。",
     "kind": "full_poem"
   },
   "C_JIHE_p1": {
@@ -466,7 +466,7 @@
     "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
     "modernChinese": "壬子年（1852），我来到上海，与西方学者伟烈亚力约定继续徐光启、利玛窦没有完成的翻译工作。",
     "verification": "text_checked",
-    "notes": "已核对所列网页文字；未校勘纸本。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_JINHE_p1": {
@@ -474,9 +474,9 @@
     "sourceId": "C_JINHE",
     "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
     "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
-    "modernChinese": "农历二月二十三日，传说清军即将到来，太平军首领似乎很慌张，一天之内多次警戒。",
+    "modernChinese": "农历二月二十三日，传说大军将至，叛军首领似乎慌张不安，一天三四次告警。",
     "verification": "text_checked",
-    "notes": "原作称太平军为“贼”，是作者立场；所记日期不是已核实的写作日。",
+    "notes": "诗中日期为记事日。",
     "kind": "excerpt"
   },
   "C_JINHE_p2": {
@@ -486,7 +486,7 @@
     "originalText": "兵不血刃身不泥，全军而退归来兮！",
     "modernChinese": "兵器没有沾血，身上没有泥污，整支军队就这样撤回来了！",
     "verification": "text_checked",
-    "notes": "作者讽刺清军无功而退；诗句不独立证明军事细节。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_JIANG_MULAN_p1": {
@@ -496,7 +496,7 @@
     "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
     "modernChinese": "云雾笼罩着依然青翠的钟山，夜里只有江潮拍打空寂的城郭。不知还有谁倚着莫愁湖的小船，在一片烟雨中徘徊。",
     "verification": "text_checked",
-    "notes": "1854年词，取材于别人从南京逃往苏北的见闻；非词人亲历战场。",
+    "notes": "1854年作，取材于他人从南京逃往苏北的见闻。",
     "kind": "excerpt"
   },
   "C_SHUIYUN_p1": {
@@ -506,7 +506,7 @@
     "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
     "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
     "verification": "text_checked",
-    "notes": "对应1860年作品；本节选不包含全词。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_CALCULUS_p1": {
@@ -514,9 +514,9 @@
     "sourceId": "C_CALCULUS",
     "locator": "序 · 数学、代数与微分",
     "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
-    "modernChinese": "普通算术从已知数求其他数，代数可借符号求未知量；作者接着区分常量与变量，强调微分处理变化量的能力。",
+    "modernChinese": "算术从已知数求数，代数在未知数的情况下求数；但二者所求都是常数，微分则能推求各种变量。",
     "verification": "text_checked",
-    "notes": "这是译者当时的阐释，不是现代数学定义。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_ZHENG_JINGSI_p1": {
@@ -526,7 +526,7 @@
     "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
     "modernChinese": "一批凶狠的差役还未走，另一批又来了，像雷鸣般催缴欠捐。呵斥声未停，哭声便响起，有人跑来报告家中的老人已经死去。",
     "verification": "text_checked",
-    "notes": "不把文学描写当作精确个案档案。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_WENYU_TEXT_p1": {
@@ -534,9 +534,9 @@
     "sourceId": "C_WENYU_TEXT",
     "locator": "《戒浮文巧言谕》开篇节选",
     "originalText": "施行正道，存真去伪，一洗颓风。",
-    "modernChinese": "要实行他们认定的正道，保存真实、去除虚假，改变此前被视为衰颓的风气。",
+    "modernChinese": "推行正道，保存真实，去除虚假，彻底洗去颓败的风气。",
     "verification": "text_checked",
-    "notes": "文告中的自我评价，非中立历史结论。",
+    "notes": "",
     "kind": "excerpt"
   },
   "C_HONG_POEM_p1": {
@@ -544,9 +544,9 @@
     "sourceId": "C_HONG_POEM",
     "locator": "《绝命诗》第二行节选",
     "originalText": "足根踏破山云路，眼底空悬海月秋。",
-    "modernChinese": "奔波跋涉，走遍山间云路；眼前只剩海上秋月空悬，寄托抱负未成的惆怅。",
+    "modernChinese": "双脚踏遍山间云路，眼前空悬着海上的秋月。",
     "verification": "text_checked",
-    "notes": "据网络转录，未核原件；写于被俘后，具体地点与日期仍待考。",
+    "notes": "洪仁玕被俘后所作，写作地点及日期不详。",
     "kind": "excerpt"
   },
   "C_HONG_POEM_p2": {
@@ -554,9 +554,9 @@
     "sourceId": "C_HONG_POEM",
     "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
     "originalText": "志在生灵愿未酬",
-    "modernChinese": "心愿在于百姓，但这个愿望还没有实现。",
+    "modernChinese": "志在百姓苍生，心愿却还没有实现。",
     "verification": "text_checked",
-    "notes": "据研究者引录，与1864年绝命诗有改写关系；未获全诗底本。",
+    "notes": "与1864年绝命诗有改写关系。",
     "kind": "excerpt"
   },
   "R2P_SHI": {
@@ -564,9 +564,9 @@
     "sourceId": "R2S_SHI",
     "locator": "诗（全首）",
     "originalText": "挺身登峻岭，举目照遥空。\n毁佛崇天帝，移民复古风。\n临军称将勇，玩洞羡诗雄。\n剑气冲星斗，文光射日虹。",
-    "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。作者主张排斥佛教、崇拜天帝，改变民众习俗以恢复他所理解的古风。带兵时赞赏将领的勇武，游洞时仰慕诗人的才华。以剑气直冲星斗、文采照耀日虹表达豪情。",
+    "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。毁除佛像，尊崇天帝，改变民众习俗，恢复古风。临阵赞赏将领的勇武，游洞羡慕诗人的才华。剑气直冲星斗，文采照耀日虹。",
     "verification": "text_checked",
-    "notes": "据电子转录，未校勘原刻；宗教主张是作者立场。",
+    "notes": "",
     "kind": "full_poem"
   },
   "R2P_SHI_SEQ": {
@@ -576,7 +576,7 @@
     "originalText": "太平天囯庚申拾年，师驻庆远，时于季春，予以政暇，偕诸大员巡视荒郊。",
     "modernChinese": "太平天国庚申十年，军队驻在庆远，时值暮春，我在处理政务的空闲时与多位官员一同到郊外巡视。",
     "verification": "text_checked",
-    "notes": "原文采用太平天国纪年；未换算季春的确切公历日期。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_001": {
@@ -586,7 +586,7 @@
     "originalText": "是歲，普免道光三十年以前民欠錢糧。",
     "modernChinese": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_002": {
@@ -596,7 +596,7 @@
     "originalText": "定考試軍機章京例。",
     "modernChinese": "制定军机章京的考试规则。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_003": {
@@ -606,7 +606,7 @@
     "originalText": "詔議河海並運漕米章程。",
     "modernChinese": "下令商议河运与海运并行运送漕米的章程。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_005": {
@@ -616,7 +616,7 @@
     "originalText": "大葬宣宗成皇帝於慕陵。",
     "modernChinese": "将道光帝安葬于慕陵。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q412-QG_006": {
@@ -626,7 +626,7 @@
     "originalText": "咸豐初，廣西盜起，張亮基巡撫湖南，禮闢不就。林翼敦勸之，乃出。",
     "modernChinese": "咸丰初年广西发生起事，张亮基任湖南巡抚，礼聘左宗棠未果；胡林翼劝说后，左宗棠出山。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_007": {
@@ -636,7 +636,7 @@
     "originalText": "命恭親王奕訢在軍機處行走。",
     "modernChinese": "命恭亲王奕訢在军机处办事。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_008": {
@@ -644,9 +644,9 @@
     "sourceId": "Q",
     "locator": "1853年；检索句：是歲，免奉天、直隸、山東、山",
     "originalText": "是歲，免奉天、直隸、山東、山西、浙江、湖北、湖南、廣西、雲南、甘肅等省三百四十四廳州縣衛災賦。",
-    "modernChinese": "该年免除所列多省三百四十四厅、州、县、卫的灾害赋税。",
+    "modernChinese": "这一年，免除奉天、直隶、山东、山西、浙江、湖北、湖南、广西、云南、甘肃等省三百四十四厅、州、县、卫的灾赋。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_010": {
@@ -656,7 +656,7 @@
     "originalText": "撥內庫銀三十萬兩解赴勝保軍營。",
     "modernChinese": "从内库拨出三十万两银送往胜保军营。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_011": {
@@ -666,7 +666,7 @@
     "originalText": "鄉賢鉅典，非可以捐納得之。",
     "modernChinese": "入祀乡贤是重大礼典，不能通过捐钱取得。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_012": {
@@ -676,7 +676,7 @@
     "originalText": "各督撫其尚加意整頓，勿令日久釀患。",
     "modernChinese": "各督抚应认真整顿，不要使问题积累成祸患。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_013": {
@@ -686,7 +686,7 @@
     "originalText": "尊皇貴太妃為康慈皇太后。",
     "modernChinese": "尊皇贵太妃为康慈皇太后。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_014": {
@@ -696,7 +696,7 @@
     "originalText": "恭親王奕訢罷直軍機，回上書房讀書。",
     "modernChinese": "恭亲王奕訢不再在军机处值班，回上书房读书。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_015": {
@@ -706,7 +706,7 @@
     "originalText": "發內帑十萬兩續賑直隸、山東災民。",
     "modernChinese": "从内帑拨十万两银继续救济直隶、山东灾民。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_016": {
@@ -716,7 +716,7 @@
     "originalText": "免合肥三年額賦。",
     "modernChinese": "免除合肥三年的规定赋税。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_018": {
@@ -726,7 +726,7 @@
     "originalText": "京師米貴，開五城飯廠，並撥倉穀制錢賑固安六州縣飢民。",
     "modernChinese": "京师米价上涨，在五城开设饭厂，同时拨出仓粮和制钱救济固安等六州县饥民。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_020": {
@@ -736,7 +736,7 @@
     "originalText": "曾國籓丁父憂，給假治喪。",
     "modernChinese": "曾国藩遭逢父丧，获假办理丧事。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q-QG_021": {
@@ -746,7 +746,7 @@
     "originalText": "胡林翼奏漕糧積弊，請改章徵收，以濟軍需，從之。",
     "modernChinese": "胡林翼上奏漕粮积弊，请求改变征收章程以补军需，朝廷同意。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_022": {
@@ -754,9 +754,9 @@
     "sourceId": "Q2",
     "locator": "咸丰11年七月；检索句：命載垣、端華、景壽、肅順、穆",
     "originalText": "命載垣、端華、景壽、肅順、穆廕、匡源、杜翰、焦佑瀛贊襄政務。",
-    "modernChinese": "命载垣等八大臣协助处理政务。",
+    "modernChinese": "命载垣、端华、景寿、肃顺、穆荫、匡源、杜翰、焦祐瀛八人协助处理政务。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_023": {
@@ -766,7 +766,7 @@
     "originalText": "十一年，就學，編修李鴻藻授讀。",
     "modernChinese": "咸丰十一年，载淳开始学习，由编修李鸿藻教读。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_024": {
@@ -776,7 +776,7 @@
     "originalText": "御史董元醇請皇太后權理朝政，簡親王一二人輔弼。",
     "modernChinese": "御史董元醇请求皇太后暂时处理朝政，选择一两位亲王辅佐。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q406-QG_025": {
@@ -786,7 +786,7 @@
     "originalText": "林翼久病，聞文宗崩於熱河行在，大慟嘔血，八月，卒。",
     "modernChinese": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_026": {
@@ -796,7 +796,7 @@
     "originalText": "命恭親王奕訢為議政王，在軍機處行走。",
     "modernChinese": "命恭亲王奕訢为议政王，在军机处办事。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_027": {
@@ -806,7 +806,7 @@
     "originalText": "懿旨以物力維艱，誡內務府，宮闈器用，力行節儉。",
     "modernChinese": "太后谕旨指出物力艰难，要求内务府对宫中器用厉行节俭。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_028": {
@@ -816,7 +816,7 @@
     "originalText": "命曾國籓統轄蘇、皖、贛、浙軍務，節制巡撫、提督以下各官。",
     "modernChinese": "命曾国藩统辖江苏、安徽、江西、浙江军务，节制巡抚、提督以下官员。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_029": {
@@ -824,9 +824,9 @@
     "sourceId": "Q2",
     "locator": "同治元年六月；检索句：詔難民陷賊來歸者，概予免罪。",
     "originalText": "詔難民陷賊來歸者，概予免罪。",
-    "modernChinese": "下令对曾陷于敌方控制区而归来的难民一律免罪。",
+    "modernChinese": "下诏，陷入叛军控制区后归来的难民，一律免罪。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_030": {
@@ -836,7 +836,7 @@
     "originalText": "命六部、九卿再議何桂清罪。",
     "modernChinese": "命六部及九卿重新议定何桂清的罪责。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_031": {
@@ -846,7 +846,7 @@
     "originalText": "允曾國籓議，仍以安慶為省治，設長江水師提督，駐蕪湖。",
     "modernChinese": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_032": {
@@ -856,7 +856,7 @@
     "originalText": "詔曾國籓、左宗棠等議減江蘇常、鎮，浙江杭、嘉、湖屬漕糧。",
     "modernChinese": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_033": {
@@ -866,7 +866,7 @@
     "originalText": "命李鴻章暫兼南洋通商大臣。",
     "modernChinese": "命李鸿章暂时兼任南洋通商大臣。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_034": {
@@ -876,7 +876,7 @@
     "originalText": "實授沈桂芬山西巡撫。",
     "modernChinese": "正式任命沈桂芬为山西巡抚。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_035": {
@@ -886,7 +886,7 @@
     "originalText": "江南新復，民生彫敝，有司招徠撫恤之。",
     "modernChinese": "江南刚被收复，民生凋敝，地方官应招徕并抚恤居民。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_036": {
@@ -896,7 +896,7 @@
     "originalText": "裁江北釐金。復兩淮鹺務。",
     "modernChinese": "裁撤江北厘金，恢复两淮盐务。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "Q2-QG_037": {
@@ -906,7 +906,7 @@
     "originalText": "晉封曾國籓一等候；曾國荃一等伯，加太子少保銜。",
     "modernChinese": "晋封曾国藩一等侯、曾国荃一等伯，并加曾国荃太子少保衔。",
     "verification": "text_checked",
-    "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+    "notes": "",
     "kind": "excerpt"
   },
   "TY_YONGAN_EDICT-p001": {
@@ -914,9 +914,9 @@
     "sourceId": "TY_YONGAN_EDICT",
     "locator": "辛开十月二十五日 · 封王条款",
     "originalText": "今特褒封左輔正軍師爲東王，管治東方各囯；褒封右弼又正軍師爲西王，管治西方各囯；褒封前導副軍師爲南王，管治南方各囯；褒封後護又副軍師爲北王，管治北方各囯；又褒封達胞爲翼王，羽翼天朝。以上所封各王，俱受東王節制。",
-    "modernChinese": "现在特意封左辅正军师为东王，管理东方各地；封右弼又正军师为西王，管理西方各地；封前导副军师为南王，管理南方各地；封后护又副军师为北王，管理北方各地；又封石达开为翼王，辅佐天朝。以上所封的诸王，都受东王节制。",
+    "modernChinese": "现特褒封左辅正军师为东王，治理东方各国；褒封右弼又正军师为西王，治理西方各国；褒封前导副军师为南王，治理南方各国；褒封后护又副军师为北王，治理北方各国；又褒封达胞（石达开）为翼王，辅佐天朝。以上所封诸王，都受东王节制。",
     "verification": "text_checked",
-    "notes": "保留转录本字形；此段为诏令中的完整封王条款，并非整篇诏书。",
+    "notes": "",
     "kind": "excerpt"
   }
 }

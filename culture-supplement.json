@@ -14,8 +14,8 @@
         "C_SH_OPERA",
         "C_SH_DRAMA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "年份可确定；未查到开业日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -47,8 +47,8 @@
         "C_TP_PRINT",
         "C_YOUXUE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图标注金田仅作早期政权区域参考，元年版具体刻印地未核实；现存转录为1852年版。",
+      "verification": "",
+      "notes": "金田为早期政权关联地，元年版刻印地不详；现存转录为1852年版。",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -89,8 +89,8 @@
       "sources": [
         "C_HAIGUO"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "此为百卷本刊刻，不是作品首次问世。",
+      "verification": "",
+      "notes": "1852年刊行的是百卷本。",
       "time": {
         "originalText": "1852年",
         "calendar": "gregorian",
@@ -120,7 +120,7 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -165,8 +165,8 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "以诗所记1853年事件及诗集系年编排；实际动笔可能在事后，故使用1853—1854不确定区间。地图指诗中江宁。",
+      "verification": "",
+      "notes": "写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -212,8 +212,8 @@
         "C_JINHE",
         "C_JINHE_DATES"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "标题日期为农历记事日，不是确定写作日；以诗集系年1853—1854作展示范围。地图为所叙江宁战区。",
+      "verification": "",
+      "notes": "诗题为农历记事日，写作时间约为1853—1854年；地图标注诗中江宁。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -258,8 +258,8 @@
         "C_TP_PRINT",
         "C_GESONG"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "仅据馆藏及刊刻研究；未收录歌词原文，不确定具体刊刻地点，地图取政权中心参考。",
+      "verification": "",
+      "notes": "刊刻地点不详，地图标注政权中心。",
       "time": {
         "originalText": "1853年",
         "calendar": "gregorian",
@@ -291,8 +291,8 @@
       "sources": [
         "C_JIANG_MULAN"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图标注苏北泰州仅为作者活动地区参考，具体创作地点未知。",
+      "verification": "",
+      "notes": "地图标注作者活动地苏北泰州，创作地点不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -335,8 +335,8 @@
         "C_CANTON_OPERA",
         "C_CANTON_OPERA2"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "1854为起义及查禁背景年，具体禁令颁布日及各地执行范围仍待核；不统一填写“禁演十五年”。",
+      "verification": "",
+      "notes": "禁令颁布日期及各地执行范围不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -369,8 +369,8 @@
         "C_JIHE",
         "C_JIHE_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "具体初印日未核，采用1857年。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1857年",
         "calendar": "gregorian",
@@ -413,8 +413,8 @@
         "C_HUANG_DRAMA",
         "C_HUANG_CHRON"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "海盐为作者及刻书关联地；不把七种曲都记为1857年创作或首演。",
+      "verification": "",
+      "notes": "海盐为作者及刻书关联地。",
       "time": {
         "originalText": "1857年",
         "calendar": "gregorian",
@@ -445,7 +445,7 @@
       "sources": [
         "C_LIUHE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1857年1月",
@@ -480,7 +480,7 @@
         "C_CALCULUS",
         "C_CALCULUS_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -523,7 +523,7 @@
       "sources": [
         "C_CALCULUS_STUDY"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -557,8 +557,8 @@
         "C_SHUIYUN",
         "C_JIANG_MULAN"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "词序写海陵村落与秋水；仅按1860年展示，不把传统季节直接换成公历月份。",
+      "verification": "",
+      "notes": "词序记海陵村落与秋水。",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -600,8 +600,8 @@
       "sources": [
         "C_SH_DRAMA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "1860年为转移的重要背景节点，不表示所有戏班在同一天迁移。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -634,8 +634,8 @@
         "C_PALACE",
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "未指定某一剧目或公历演出日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -663,13 +663,13 @@
       "title": "粤剧禁演限制有所松动",
       "before": "广东起义相关武装先后失势，长期禁演使地方艺人需要寻找其他演出机会。",
       "event": "据地方戏曲史料，1861年查禁有所放松，一些本地戏班重新活动。",
-      "after": "粤剧恢复是渐进过程，不能把此年说成全省正式解禁。",
+      "after": "粤剧演出逐渐恢复，各地解禁进程不一。",
       "sources": [
         "C_CANTON_OPERA2",
         "C_CANTON_OPERA"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "是否、何地恢复演出以及正式解禁时间仍需查具体档案。",
+      "verification": "",
+      "notes": "各地恢复演出的时间不一。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -700,8 +700,8 @@
       "sources": [
         "C_HUANG_CHRON"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "资料记传统十月十五；暂仅采用年份。楼中究竟毁失哪些版本仍待核。",
+      "verification": "",
+      "notes": "传统纪月十月十五日。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -733,8 +733,8 @@
         "C_ZHENG_STUDY",
         "C_ZHENG_JINGSI"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "目前仅收《经死哀》开篇；其余作品名及系年据年谱引文，原文待补。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -776,8 +776,8 @@
         "C_SH_NEWS",
         "C_SH_NEWS_ALT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "来源对创刊月份有11月、12月不同说法，暂只采用年份，不硬选其一。",
+      "verification": "",
+      "notes": "创刊月份有11月、12月两种记载。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -808,7 +808,7 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -841,7 +841,7 @@
       "sources": [
         "C_SHENGPING"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -875,7 +875,7 @@
         "C_WENYU",
         "C_WENYU_TEXT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年",
@@ -919,8 +919,8 @@
         "C_HONG_ARCHIVE",
         "C_HONG_POEM"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "日期在被俘至就义之间，具体哪月廿七日仍有考证分歧；南昌为羁押及就义关联地，未确认写作就在南昌。",
+      "verification": "",
+      "notes": "作于被俘至就义之间；具体日期、写作地点不详。南昌为羁押及就义关联地。",
       "time": {
         "originalText": "1864年10月至1864年11月",
         "calendar": "gregorian",
@@ -968,8 +968,8 @@
         "C_TIANRI",
         "C_TP_PRINT"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "地图取天京政权出版中心参考；未查具体印刷作坊。",
+      "verification": "",
+      "notes": "地图标注天京出版中心，印刷作坊不详。",
       "time": {
         "originalText": "1862年",
         "calendar": "gregorian",
@@ -1001,8 +1001,8 @@
         "C_HONG_POEM",
         "C_HONG_ARCHIVE"
       ],
-      "verification": "文化补编：已查所列来源，全文及原始底本仍待进一步考据",
-      "notes": "系年据绝命诗研究称三年前；题名二月属传统纪月，不直接换算为公历二月。",
+      "verification": "",
+      "notes": "据相关研究系于1861年；诗题二月为传统纪月。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -1079,7 +1079,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "1861年禁令稍弛的说法不是正式全面解禁日期。"
+      "notes": "记载1861年禁令稍弛。"
     },
     "C_GESONG": {
       "id": "C_GESONG",
@@ -1091,7 +1091,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "作品原文尚未收录，待核影印。"
+      "notes": ""
     },
     "C_HAIGUO": {
       "id": "C_HAIGUO",
@@ -1115,7 +1115,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "档案署“廿七日仁玕”，不直接等于公历11月23日。"
+      "notes": "档案署“廿七日仁玕”，公历日期未定。"
     },
     "C_HONG_POEM": {
       "id": "C_HONG_POEM",
@@ -1127,7 +1127,7 @@
       "edition": "据档案研究的电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "避免把英译回译的诗句当作中文原稿；未直接校勘档案照片。"
+      "notes": ""
     },
     "C_HUANG_CHRON": {
       "id": "C_HUANG_CHRON",
@@ -1139,7 +1139,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "黄燮清汇刻、倚晴楼毁坏；需补核原书版本和具体日期。"
+      "notes": "记载黄燮清汇刻及倚晴楼毁坏。"
     },
     "C_HUANG_DRAMA": {
       "id": "C_HUANG_DRAMA",
@@ -1151,7 +1151,7 @@
       "edition": "咸丰七年刻本目录",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "目录仅证明有此版本，非全文。"
+      "notes": "版本目录。"
     },
     "C_JIANG_MULAN": {
       "id": "C_JIANG_MULAN",
@@ -1163,7 +1163,7 @@
       "edition": "现代文章所引清代词句",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "用于核对两首词的写作年份及相关地域；仅收古代词句，不保存现代文章的评论原文。"
+      "notes": "记载两首词的写作年份及相关地域。"
     },
     "C_JIHE": {
       "id": "C_JIHE",
@@ -1199,7 +1199,7 @@
       "edition": "1922年文章电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "所收片段为金和诗句，不是胡适的评语。"
+      "notes": ""
     },
     "C_JINHE_DATES": {
       "id": "C_JINHE_DATES",
@@ -1211,7 +1211,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "《椒雨集》收1853—1854年作品；诗中记事日不直接等于写作日。"
+      "notes": "《椒雨集》收1853—1854年作品。"
     },
     "C_LIUHE": {
       "id": "C_LIUHE",
@@ -1283,7 +1283,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "记《上海新报》1861年11月创刊；另有12月说，因此本次仅按年份展示，待核原刊。"
+      "notes": "记《上海新报》1861年11月创刊；另有12月说。"
     },
     "C_SH_NEWS_ALT": {
       "id": "C_SH_NEWS_ALT",
@@ -1307,7 +1307,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
-      "notes": "三雅园开张的资料；对毁坏年份的说法与小刀会起义结束时间不一致，未据此单独编排毁园日期。"
+      "notes": "三雅园毁坏年份的记载与小刀会起义结束时间不一致。"
     },
     "C_TIANRI": {
       "id": "C_TIANRI",
@@ -1367,7 +1367,7 @@
       "edition": "壬子二年刻本电子转录",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "此转录为1852年版；1851年已有刻本，不能将当前转录当作元年原刻照片。"
+      "notes": "此转录为1852年版；1851年已有刻本。"
     },
     "C_ZHENG_JINGSI": {
       "id": "C_ZHENG_JINGSI",
@@ -1379,7 +1379,7 @@
       "edition": "现代文章所录历史原作",
       "collectionStatus": "excerpt",
       "rights": "历史原作属公共领域；仅存已核对的古代作品文字，非现代评注。",
-      "notes": "作品写作年份及背景参考同页说明；诗中叙述是文学见证，不等于每项细节独立证实。"
+      "notes": "同页记载作品写作年份及背景。"
     },
     "C_ZHENG_STUDY": {
       "id": "C_ZHENG_STUDY",
@@ -1400,9 +1400,9 @@
       "sourceId": "C_CALCULUS",
       "locator": "序 · 数学、代数与微分",
       "originalText": "数学有数求数，代数无数求数，然所推皆常数，微分能推一切变数。",
-      "modernChinese": "普通算术从已知数求其他数，代数可借符号求未知量；作者接着区分常量与变量，强调微分处理变化量的能力。",
+      "modernChinese": "算术从已知数求数，代数在未知数的情况下求数；但二者所求都是常数，微分则能推求各种变量。",
       "verification": "text_checked",
-      "notes": "这是译者当时的阐释，不是现代数学定义。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_HONG_POEM_p1": {
@@ -1410,9 +1410,9 @@
       "sourceId": "C_HONG_POEM",
       "locator": "《绝命诗》第二行节选",
       "originalText": "足根踏破山云路，眼底空悬海月秋。",
-      "modernChinese": "奔波跋涉，走遍山间云路；眼前只剩海上秋月空悬，寄托抱负未成的惆怅。",
+      "modernChinese": "双脚踏遍山间云路，眼前空悬着海上的秋月。",
       "verification": "text_checked",
-      "notes": "据网络转录，未核原件；写于被俘后，具体地点与日期仍待考。",
+      "notes": "洪仁玕被俘后所作，写作地点及日期不详。",
       "kind": "excerpt"
     },
     "C_HONG_POEM_p2": {
@@ -1420,9 +1420,9 @@
       "sourceId": "C_HONG_POEM",
       "locator": "《二月下瀚军次遂安城北吟于行府》· 研究引句",
       "originalText": "志在生灵愿未酬",
-      "modernChinese": "心愿在于百姓，但这个愿望还没有实现。",
+      "modernChinese": "志在百姓苍生，心愿却还没有实现。",
       "verification": "text_checked",
-      "notes": "据研究者引录，与1864年绝命诗有改写关系；未获全诗底本。",
+      "notes": "与1864年绝命诗有改写关系。",
       "kind": "excerpt"
     },
     "C_JIANG_MULAN_p1": {
@@ -1432,7 +1432,7 @@
       "originalText": "云埋蒋山自碧，打空城只有夜潮来。\n谁倚莫愁艇子，一川烟雨徘徊。",
       "modernChinese": "云雾笼罩着依然青翠的钟山，夜里只有江潮拍打空寂的城郭。不知还有谁倚着莫愁湖的小船，在一片烟雨中徘徊。",
       "verification": "text_checked",
-      "notes": "1854年词，取材于别人从南京逃往苏北的见闻；非词人亲历战场。",
+      "notes": "1854年作，取材于他人从南京逃往苏北的见闻。",
       "kind": "excerpt"
     },
     "C_JIHE_p1": {
@@ -1442,7 +1442,7 @@
       "originalText": "歲壬子，來上海，與西士偉烈君亞力約續徐、利二公未完之業。",
       "modernChinese": "壬子年（1852），我来到上海，与西方学者伟烈亚力约定继续徐光启、利玛窦没有完成的翻译工作。",
       "verification": "text_checked",
-      "notes": "已核对所列网页文字；未校勘纸本。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_JINHE_p1": {
@@ -1450,9 +1450,9 @@
       "sourceId": "C_JINHE",
       "locator": "《痛定》 · 胡适引卷二、页十二至二十中的片段",
       "originalText": "二月二十三，传闻大兵至，贼魁似皇皇，终日警三四。",
-      "modernChinese": "农历二月二十三日，传说清军即将到来，太平军首领似乎很慌张，一天之内多次警戒。",
+      "modernChinese": "农历二月二十三日，传说大军将至，叛军首领似乎慌张不安，一天三四次告警。",
       "verification": "text_checked",
-      "notes": "原作称太平军为“贼”，是作者立场；所记日期不是已核实的写作日。",
+      "notes": "诗中日期为记事日。",
       "kind": "excerpt"
     },
     "C_JINHE_p2": {
@@ -1462,7 +1462,7 @@
       "originalText": "兵不血刃身不泥，全军而退归来兮！",
       "modernChinese": "兵器没有沾血，身上没有泥污，整支军队就这样撤回来了！",
       "verification": "text_checked",
-      "notes": "作者讽刺清军无功而退；诗句不独立证明军事细节。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_SHUIYUN_p1": {
@@ -1472,7 +1472,7 @@
       "originalText": "黄叶人家，芦花天气，到门秋水成湖。",
       "modernChinese": "黄叶掩映着人家，芦花盛开时节，门前上涨的秋水连成湖泊。",
       "verification": "text_checked",
-      "notes": "对应1860年作品；本节选不包含全词。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_WENYU_TEXT_p1": {
@@ -1480,9 +1480,9 @@
       "sourceId": "C_WENYU_TEXT",
       "locator": "《戒浮文巧言谕》开篇节选",
       "originalText": "施行正道，存真去伪，一洗颓风。",
-      "modernChinese": "要实行他们认定的正道，保存真实、去除虚假，改变此前被视为衰颓的风气。",
+      "modernChinese": "推行正道，保存真实，去除虚假，彻底洗去颓败的风气。",
       "verification": "text_checked",
-      "notes": "文告中的自我评价，非中立历史结论。",
+      "notes": "",
       "kind": "excerpt"
     },
     "C_YOUXUE_p1": {
@@ -1490,9 +1490,9 @@
       "sourceId": "C_YOUXUE",
       "locator": "敬上帝（全首，壬子二年本转录）",
       "originalText": "眞神皇上帝 萬囯盡尊崇\n世上多男女 朝朝夕拜同",
-      "modernChinese": "作者称上帝是真神、万国应尊崇；世间男女都应早晚同样礼拜。",
+      "modernChinese": "真神皇上帝，万国都尊崇他；世上众多男女，早晚一同礼拜。",
       "verification": "text_checked",
-      "notes": "此为太平天国宗教观念的表达，不是客观事实陈述；转录版不等同1851年原刻。",
+      "notes": "现存转录为1852年版。",
       "kind": "full_poem"
     },
     "C_ZHENG_JINGSI_p1": {
@@ -1502,7 +1502,7 @@
       "originalText": "虎卒未去虎隶来，催纳捐欠声如雷。\n雷声不住哭声起，走报其翁已经死。",
       "modernChinese": "一批凶狠的差役还未走，另一批又来了，像雷鸣般催缴欠捐。呵斥声未停，哭声便响起，有人跑来报告家中的老人已经死去。",
       "verification": "text_checked",
-      "notes": "不把文学描写当作精确个案档案。",
+      "notes": "",
       "kind": "excerpt"
     }
   },

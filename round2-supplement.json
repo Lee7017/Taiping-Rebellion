@@ -13,8 +13,8 @@
       "sources": [
         "R2S_SHMED"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料所记流行区间；不是病例逐月统计。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1851年5至7月",
         "calendar": "gregorian",
@@ -48,8 +48,8 @@
       "sources": [
         "R2S_REN"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "馆藏注明1851年；宁波为姚氏活动地区，非精确画室。",
+      "verification": "",
+      "notes": "宁波为姚氏活动地，具体画室不详。",
       "time": {
         "originalText": "1851年",
         "calendar": "gregorian",
@@ -78,8 +78,8 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "原日期为农历，未可靠换算公历月，按年份展示。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰二年六月初九（农历；公历月份待核）",
         "calendar": "gregorian",
@@ -108,7 +108,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1852年",
@@ -138,7 +138,7 @@
       "sources": [
         "R2S_MONEY"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -170,7 +170,7 @@
       "sources": [
         "R2S_COIN"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -204,8 +204,8 @@
         "R2S_NOTE",
         "R2S_MONEY"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "国家博物馆记始发于1853或1854，保留不确定区间。",
+      "verification": "",
+      "notes": "国家博物馆记始发于1853年或1854年。",
       "time": {
         "originalText": "1853年至1854年",
         "calendar": "gregorian",
@@ -240,7 +240,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年",
@@ -270,8 +270,8 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料称1853年秋；季节按网站公历展示约定，不指定海关停顿日。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1853年秋",
         "calendar": "gregorian",
@@ -304,7 +304,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年6月29日",
@@ -339,7 +339,7 @@
         "R2S_SHGOV",
         "R2S_SHDATES"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1854年7月",
@@ -372,8 +372,8 @@
       "sources": [
         "R2S_DOG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "上海为画家活动地区参考，实际创作地点未核。",
+      "verification": "",
+      "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1854年",
         "calendar": "gregorian",
@@ -402,8 +402,8 @@
       "sources": [
         "R2S_PLUM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "上海仅作活动地区参考，具体创作地待核。",
+      "verification": "",
+      "notes": "上海为画家活动地，创作地不详。",
       "time": {
         "originalText": "1855年",
         "calendar": "gregorian",
@@ -432,8 +432,8 @@
       "sources": [
         "R2S_OPERA2"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "未将农历十一月直接当公历十一月。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰五年十一月初二（农历；公历月待核）",
         "calendar": "gregorian",
@@ -462,7 +462,7 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1853年8月",
@@ -493,7 +493,7 @@
       "sources": [
         "R2S_HK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1856年5月",
@@ -526,8 +526,8 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "未换算公历月，按年份背景展示。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰八年三月（农历）",
         "calendar": "gregorian",
@@ -559,7 +559,7 @@
       "sources": [
         "R2S_TEA"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1858年",
@@ -589,7 +589,7 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -619,7 +619,7 @@
       "sources": [
         "R2S_FZC"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -650,7 +650,7 @@
         "R2S_FZC",
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -680,7 +680,7 @@
       "sources": [
         "R2S_FZ"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年",
@@ -710,7 +710,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1859年5月",
@@ -743,8 +743,8 @@
       "sources": [
         "R2S_SHI"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "季春属于原纪年表述，未换算到具体公历月份。全诗据电子转录。",
+      "verification": "",
+      "notes": "诗序署庚申十年季春。",
       "time": {
         "originalText": "太平天国庚申十年季春（1860年）",
         "calendar": "gregorian",
@@ -796,7 +796,7 @@
       "sources": [
         "R2S_PHOTO"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年4月",
@@ -823,11 +823,11 @@
       "title": "贝亚托拍摄北京城市全景",
       "before": "第二次鸦片战争期间，外国摄影师随军进入北方。",
       "event": "贝亚托拍摄北京城市建筑的全景照片，现存蛋白相纸印本。",
-      "after": "早期影像留下当时城市景观，但其取景带有殖民时代的视角。",
+      "after": "这些早期影像记录了当时北京的城市建筑与景观。",
       "sources": [
         "R2S_PEKING"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -859,7 +859,7 @@
       "sources": [
         "R2S_YUNG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1860年",
@@ -891,8 +891,8 @@
       "sources": [
         "R2S_EPID"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "区域多次流行的概括，不意味着杭州每月持续疫情；杭州为区域参考点。",
+      "verification": "",
+      "notes": "江南多地曾发生霍乱，地图以杭州为区域参考点。",
       "time": {
         "originalText": "1861年至1864年",
         "calendar": "gregorian",
@@ -925,7 +925,7 @@
         "R2S_HANKOU",
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年4月",
@@ -959,7 +959,7 @@
         "R2S_ZJ",
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1861年5月",
@@ -992,8 +992,8 @@
       "sources": [
         "R2S_PORT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料仅确定至夏已开埠，未强定月份。",
+      "verification": "",
+      "notes": "至夏季已开埠。",
       "time": {
         "originalText": "1861年",
         "calendar": "gregorian",
@@ -1025,7 +1025,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月30日",
@@ -1059,7 +1059,7 @@
       "sources": [
         "R2S_SHIP"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年",
@@ -1092,7 +1092,7 @@
       "sources": [
         "R2S_FR"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1862年4月",
@@ -1126,8 +1126,8 @@
         "R2S_DAI",
         "R2S_DAI2"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "不把太平天国与戴潮春事件视为同一组织。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1862年",
         "calendar": "gregorian",
@@ -1157,7 +1157,7 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -1189,7 +1189,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年4月",
@@ -1222,7 +1222,7 @@
       "sources": [
         "R2S_INS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年",
@@ -1255,7 +1255,7 @@
         "R2S_SHGOV",
         "R2S_FR"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年9月",
@@ -1289,7 +1289,7 @@
       "sources": [
         "R2S_DAI"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年8月",
@@ -1322,7 +1322,7 @@
       "sources": [
         "R2S_CUSTOMS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1863年11月",
@@ -1355,7 +1355,7 @@
       "sources": [
         "R2S_STEAM"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年1月",
@@ -1390,8 +1390,8 @@
         "R2S_HOSP",
         "R2S_SHMED"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "开院日不同资料有差异，此处只记年。",
+      "verification": "",
+      "notes": "开院日期有异说。",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -1420,7 +1420,7 @@
       "sources": [
         "R2S_XH"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1451,7 +1451,7 @@
         "R2S_EDU",
         "R2S_SCHOOL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1484,7 +1484,7 @@
       "sources": [
         "R2S_BOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1517,7 +1517,7 @@
       "sources": [
         "R2S_NEWS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
+      "verification": "",
       "notes": "",
       "time": {
         "originalText": "1864年",
@@ -1548,8 +1548,8 @@
         "R2S_LAW",
         "R2S_LAWBOOK"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "仅确定1864年；可能为冬季刊行，超出本项目11月截止的可能性尚待核实，作为年度背景而非确定月事件。",
+      "verification": "",
+      "notes": "刊行月份不详，可能在1864年冬季。",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -1581,8 +1581,8 @@
       "sources": [
         "C_TP_PRINT"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料称1853年春，具体日期未核。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1853年",
         "calendar": "gregorian",
@@ -1615,8 +1615,8 @@
         "R2S_MIAO",
         "R2S_MIAODATE"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "不将贵州各起义群体等同于太平军。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1855年4月30日",
         "calendar": "gregorian",
@@ -1647,8 +1647,8 @@
       "sources": [
         "R2S_NOVEL"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "资料记暮春至重九前；未换算公历月，未将此视为全书最终定稿或刊印。",
+      "verification": "",
+      "notes": "主体写作于暮春至重九前。",
       "time": {
         "originalText": "1858年",
         "calendar": "gregorian",
@@ -1677,8 +1677,8 @@
       "sources": [
         "R2S_OPERA1"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "这是另一次独立演出，不是1852年演出的重复记录。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "咸丰九年六月初九（农历；公历月待核）",
         "calendar": "gregorian",
@@ -1709,8 +1709,8 @@
       "sources": [
         "R2S_DONG"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "黄桥位置待核，地图取天柱县城附近。",
+      "verification": "",
+      "notes": "黄桥具体位置不详，地图标注天柱县城附近。",
       "time": {
         "originalText": "1860年",
         "calendar": "gregorian",
@@ -1741,8 +1741,8 @@
       "sources": [
         "R2S_GIRLS"
       ],
-      "verification": "第二轮补编：据所列网页资料整理；待逐段校勘",
-      "notes": "1864年为创始年份，不等于后来中学课程的设立时间。",
+      "verification": "",
+      "notes": "",
       "time": {
         "originalText": "1864年",
         "calendar": "gregorian",
@@ -2209,7 +2209,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "页面1864与同治四年不一致，医院另据虹口区资料，仅取公历年"
+      "notes": "页面所记1864年与同治四年（1865年）不一致。"
     },
     "R2S_YUNG": {
       "id": "R2S_YUNG",
@@ -2269,7 +2269,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "开院日期其他资料有异，暂只记年"
+      "notes": "开院日期有异说。"
     },
     "C_TP_PRINT": {
       "id": "C_TP_PRINT",
@@ -2329,7 +2329,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "1862—1865事件，项目截至1864年11月"
+      "notes": "1862—1865年事件。"
     },
     "R2S_HANKOU": {
       "id": "R2S_HANKOU",
@@ -2377,7 +2377,7 @@
       "edition": "网页转录",
       "collectionStatus": "excerpt",
       "rights": "公共领域历史原作；转录来源见链接",
-      "notes": "序署庚申十年季春；历法未换算到具体公历月"
+      "notes": "序署庚申十年季春。"
     },
     "R2S_EPID": {
       "id": "R2S_EPID",
@@ -2413,7 +2413,7 @@
       "edition": "在线资料",
       "collectionStatus": "indexed",
       "rights": "仅收书目和事实摘要，不复制现代全文",
-      "notes": "咸丰二年至同治二年各年条；年号月份不直接当公历月份"
+      "notes": "咸丰二年至同治二年各年条。"
     },
     "R2S_NOTE": {
       "id": "R2S_NOTE",
@@ -2556,7 +2556,7 @@
       "originalText": "太平天囯庚申拾年，师驻庆远，时于季春，予以政暇，偕诸大员巡视荒郊。",
       "modernChinese": "太平天国庚申十年，军队驻在庆远，时值暮春，我在处理政务的空闲时与多位官员一同到郊外巡视。",
       "verification": "text_checked",
-      "notes": "原文采用太平天国纪年；未换算季春的确切公历日期。",
+      "notes": "",
       "kind": "excerpt"
     },
     "R2P_SHI": {
@@ -2564,9 +2564,9 @@
       "sourceId": "R2S_SHI",
       "locator": "诗（全首）",
       "originalText": "挺身登峻岭，举目照遥空。\n毁佛崇天帝，移民复古风。\n临军称将勇，玩洞羡诗雄。\n剑气冲星斗，文光射日虹。",
-      "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。作者主张排斥佛教、崇拜天帝，改变民众习俗以恢复他所理解的古风。带兵时赞赏将领的勇武，游洞时仰慕诗人的才华。以剑气直冲星斗、文采照耀日虹表达豪情。",
+      "modernChinese": "挺身登上高岭，抬眼望向遥远的天空。毁除佛像，尊崇天帝，改变民众习俗，恢复古风。临阵赞赏将领的勇武，游洞羡慕诗人的才华。剑气直冲星斗，文采照耀日虹。",
       "verification": "text_checked",
-      "notes": "据电子转录，未校勘原刻；宗教主张是作者立场。",
+      "notes": "",
       "kind": "full_poem"
     }
   }

@@ -8,7 +8,7 @@
       "title": "清廷减免旧欠钱粮及受灾地区赋税",
       "before": "新帝即位后面对历年积欠和地方灾情。",
       "event": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
-      "after": "本纪还记录多地灾赋、盐课减免；实际落实程度待查。",
+      "after": "朝廷同时减免多地灾赋和盐课。",
       "sources": [
         "Q"
       ],
@@ -24,8 +24,8 @@
         "originalText": "1851年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -70,8 +70,8 @@
         "originalText": "咸丰元年闰八月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -95,7 +95,7 @@
       "title": "朝廷商议河运与海运并行漕粮",
       "before": "漕粮关系京师供给，河道运输面临困难。",
       "event": "下令商议河运与海运并行运送漕米的章程。",
-      "after": "为运输方式调整提出制度议题，并不等于当月已全面实施。",
+      "after": "河运与海运并行成为朝廷讨论漕粮运输的方案。",
       "sources": [
         "Q"
       ],
@@ -116,8 +116,8 @@
         "originalText": "咸丰元年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -141,7 +141,7 @@
       "title": "慈禧入宫获封兰贵人",
       "before": "清宫按制度选纳秀女。",
       "event": "1852年，叶赫那拉氏入宫，初获兰贵人封号。",
-      "after": "这是她宫廷经历的起点；本条不把后来掌权倒推到此时。",
+      "after": "慈禧由此开始宫廷生活，后来逐级晋封。",
       "sources": [
         "QGS_CIXI"
       ],
@@ -157,8 +157,8 @@
         "originalText": "1852年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -204,8 +204,8 @@
         "originalText": "咸丰2年三月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -245,8 +245,8 @@
         "originalText": "1852年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q412",
@@ -314,8 +314,8 @@
         "originalText": "咸丰3年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -366,8 +366,8 @@
         "originalText": "1853年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -407,8 +407,8 @@
         "originalText": "1854年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -433,7 +433,7 @@
       "title": "内库拨银支援胜保军营",
       "before": "战争导致军饷支出增加。",
       "event": "从内库拨出三十万两银送往胜保军营。",
-      "after": "皇室内库被用于军需；具体解运和核销待查。",
+      "after": "皇室内库的银两被拨作军费。",
       "sources": [
         "Q"
       ],
@@ -454,8 +454,8 @@
         "originalText": "咸丰4年正月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -500,8 +500,8 @@
         "originalText": "咸丰4年二月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -557,8 +557,8 @@
         "originalText": "咸丰5年五月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -603,8 +603,8 @@
         "originalText": "咸丰5年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -660,8 +660,8 @@
         "originalText": "咸丰5年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -696,7 +696,7 @@
       "title": "内帑续赈直隶山东灾民",
       "before": "直隶、山东受灾，地方救济需要财力。",
       "event": "从内帑拨十万两银继续救济直隶、山东灾民。",
-      "after": "朝廷续拨赈款；不能仅凭拨款记录推定灾民均实际领到救济。",
+      "after": "朝廷再次拨出内帑用于直隶、山东赈灾。",
       "sources": [
         "Q"
       ],
@@ -717,8 +717,8 @@
         "originalText": "咸丰5年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -742,7 +742,7 @@
       "title": "合肥获免三年额赋",
       "before": "庐州刚被清军收复，地方受战事影响。",
       "event": "免除合肥三年的规定赋税。",
-      "after": "以减赋作为战后安排，具体征收结果待查。",
+      "after": "减免赋税成为合肥战后恢复的一项措施。",
       "sources": [
         "Q"
       ],
@@ -763,8 +763,8 @@
         "originalText": "咸丰5年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -804,8 +804,8 @@
         "originalText": "1856年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -851,8 +851,8 @@
         "originalText": "咸丰6年九月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -892,8 +892,8 @@
         "originalText": "1857年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [],
       "researchStatus": "pending",
       "personNames": [
@@ -939,8 +939,8 @@
         "originalText": "咸丰7年三月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -996,8 +996,8 @@
         "originalText": "咸丰7年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q",
@@ -1042,8 +1042,8 @@
         "originalText": "咸丰11年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1150,8 +1150,8 @@
         "originalText": "1861年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1215,8 +1215,8 @@
         "originalText": "咸丰11年八月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1251,7 +1251,7 @@
       "title": "胡林翼因病去世",
       "before": "他长期参与湖北军政，身体状况恶化。",
       "event": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
-      "after": "湖北军政出现人事更替；具体公历日期另待核对。",
+      "after": "胡林翼去世后，湖北军政面临人事更替。",
       "sources": [
         "Q406"
       ],
@@ -1267,8 +1267,8 @@
         "originalText": "1861年",
         "conversionBasis": ""
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q406",
@@ -1324,8 +1324,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1381,8 +1381,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1427,8 +1427,8 @@
         "originalText": "咸丰11年十月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1484,8 +1484,8 @@
         "originalText": "同治元年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1530,8 +1530,8 @@
         "originalText": "同治元年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1566,7 +1566,7 @@
       "title": "安庆定为省治并议设长江水师提督",
       "before": "安庆已被清方控制，需要重新安排省级政务和江防。",
       "event": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
-      "after": "朝廷批准有关省治与水师的安排；本条记录批准，不等于所有机构立即到位。",
+      "after": "朝廷批准安庆省治及长江水师提督驻芜湖的安排。",
       "sources": [
         "Q2"
       ],
@@ -1587,8 +1587,8 @@
         "originalText": "同治元年五月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1612,7 +1612,7 @@
       "title": "朝廷议减苏浙部分漕粮",
       "before": "江南与浙江长期战乱，地方赋役承受压力。",
       "event": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
-      "after": "启动减漕讨论，不能将议减等同于最终减额。",
+      "after": "苏浙部分地区漕粮减征进入议定阶段。",
       "sources": [
         "Q2"
       ],
@@ -1633,8 +1633,8 @@
         "originalText": "同治2年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1679,8 +1679,8 @@
         "originalText": "同治2年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1732,8 +1732,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1785,8 +1785,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1810,7 +1810,7 @@
       "title": "裁撤江北厘金并恢复两淮盐务",
       "before": "江南战局改变，战时税收和盐务需调整。",
       "event": "裁撤江北厘金，恢复两淮盐务。",
-      "after": "清廷宣布财政善后措施；不意味着全国厘金被废。",
+      "after": "江北厘金裁撤，两淮盐务恢复。",
       "sources": [
         "Q2"
       ],
@@ -1827,8 +1827,8 @@
         "originalText": "同治3年七月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1873,8 +1873,8 @@
         "originalText": "同治3年六月",
         "conversionBasis": "ICU Chinese 历法估算对应公历月份范围；未以清代历谱逐日复核，不作精确日期。"
       },
-      "verification": "清廷补编：出处已查；前因后果及日期仍需互证",
-      "notes": "地点为政务发生地或人物关联驻地；日期原文见出处。",
+      "verification": "",
+      "notes": "",
       "citations": [
         {
           "sourceId": "Q2",
@@ -1921,7 +1921,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+      "notes": "民国时期编纂。"
     },
     "Q412": {
       "id": "Q412",
@@ -1933,7 +1933,7 @@
       "edition": "电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域史籍",
-      "notes": "后出编纂，需互证"
+      "notes": "后出编纂。"
     },
     "Q": {
       "title": "《清史稿》卷二十·文宗本纪",
@@ -1945,7 +1945,7 @@
       "edition": "维基文库电子转录本",
       "collectionStatus": "excerpt",
       "rights": "历史原著为公共领域；电子转录参见来源页面。",
-      "notes": "民国时期编纂，清方视角；不是当时实时记录。"
+      "notes": "民国时期编纂。"
     },
     "QGS_CIXI": {
       "id": "QGS_CIXI",
@@ -1957,7 +1957,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存出处与摘要",
-      "notes": "馆方资料；非整档转录"
+      "notes": "馆方资料。"
     },
     "Q406": {
       "id": "Q406",
@@ -1969,7 +1969,7 @@
       "edition": "电子转录本",
       "collectionStatus": "excerpt",
       "rights": "公共领域史籍",
-      "notes": "后出编纂，需互证"
+      "notes": "后出编纂。"
     },
     "QGS_ARCH": {
       "id": "QGS_ARCH",
@@ -1981,7 +1981,7 @@
       "edition": "馆藏介绍",
       "collectionStatus": "indexed",
       "rights": "仅保存出处与摘要",
-      "notes": "馆方资料；非整档转录"
+      "notes": "馆方资料。"
     }
   },
   "passages": {
@@ -1992,7 +1992,7 @@
       "originalText": "各督撫其尚加意整頓，勿令日久釀患。",
       "modernChinese": "各督抚应认真整顿，不要使问题积累成祸患。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_032": {
@@ -2002,7 +2002,7 @@
       "originalText": "詔曾國籓、左宗棠等議減江蘇常、鎮，浙江杭、嘉、湖屬漕糧。",
       "modernChinese": "命曾国藩、左宗棠等商议减少江苏常州、镇江及浙江杭州、嘉兴、湖州所属漕粮。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_020": {
@@ -2012,7 +2012,7 @@
       "originalText": "曾國籓丁父憂，給假治喪。",
       "modernChinese": "曾国藩遭逢父丧，获假办理丧事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_022": {
@@ -2020,9 +2020,9 @@
       "sourceId": "Q2",
       "locator": "咸丰11年七月；检索句：命載垣、端華、景壽、肅順、穆",
       "originalText": "命載垣、端華、景壽、肅順、穆廕、匡源、杜翰、焦佑瀛贊襄政務。",
-      "modernChinese": "命载垣等八大臣协助处理政务。",
+      "modernChinese": "命载垣、端华、景寿、肃顺、穆荫、匡源、杜翰、焦祐瀛八人协助处理政务。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_003": {
@@ -2032,7 +2032,7 @@
       "originalText": "詔議河海並運漕米章程。",
       "modernChinese": "下令商议河运与海运并行运送漕米的章程。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_033": {
@@ -2042,7 +2042,7 @@
       "originalText": "命李鴻章暫兼南洋通商大臣。",
       "modernChinese": "命李鸿章暂时兼任南洋通商大臣。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_028": {
@@ -2052,7 +2052,7 @@
       "originalText": "命曾國籓統轄蘇、皖、贛、浙軍務，節制巡撫、提督以下各官。",
       "modernChinese": "命曾国藩统辖江苏、安徽、江西、浙江军务，节制巡抚、提督以下官员。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_001": {
@@ -2062,7 +2062,7 @@
       "originalText": "是歲，普免道光三十年以前民欠錢糧。",
       "modernChinese": "这一年，普遍免除道光三十年以前拖欠的钱粮。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_008": {
@@ -2070,9 +2070,9 @@
       "sourceId": "Q",
       "locator": "1853年；检索句：是歲，免奉天、直隸、山東、山",
       "originalText": "是歲，免奉天、直隸、山東、山西、浙江、湖北、湖南、廣西、雲南、甘肅等省三百四十四廳州縣衛災賦。",
-      "modernChinese": "该年免除所列多省三百四十四厅、州、县、卫的灾害赋税。",
+      "modernChinese": "这一年，免除奉天、直隶、山东、山西、浙江、湖北、湖南、广西、云南、甘肃等省三百四十四厅、州、县、卫的灾赋。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_034": {
@@ -2082,7 +2082,7 @@
       "originalText": "實授沈桂芬山西巡撫。",
       "modernChinese": "正式任命沈桂芬为山西巡抚。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q406-QG_025": {
@@ -2092,7 +2092,7 @@
       "originalText": "林翼久病，聞文宗崩於熱河行在，大慟嘔血，八月，卒。",
       "modernChinese": "胡林翼久病，得知咸丰帝去世后悲痛呕血，八月去世。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_016": {
@@ -2102,7 +2102,7 @@
       "originalText": "免合肥三年額賦。",
       "modernChinese": "免除合肥三年的规定赋税。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_014": {
@@ -2112,7 +2112,7 @@
       "originalText": "恭親王奕訢罷直軍機，回上書房讀書。",
       "modernChinese": "恭亲王奕訢不再在军机处值班，回上书房读书。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_005": {
@@ -2122,7 +2122,7 @@
       "originalText": "大葬宣宗成皇帝於慕陵。",
       "modernChinese": "将道光帝安葬于慕陵。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_024": {
@@ -2132,7 +2132,7 @@
       "originalText": "御史董元醇請皇太后權理朝政，簡親王一二人輔弼。",
       "modernChinese": "御史董元醇请求皇太后暂时处理朝政，选择一两位亲王辅佐。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_023": {
@@ -2142,7 +2142,7 @@
       "originalText": "十一年，就學，編修李鴻藻授讀。",
       "modernChinese": "咸丰十一年，载淳开始学习，由编修李鸿藻教读。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_026": {
@@ -2152,7 +2152,7 @@
       "originalText": "命恭親王奕訢為議政王，在軍機處行走。",
       "modernChinese": "命恭亲王奕訢为议政王，在军机处办事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_035": {
@@ -2162,7 +2162,7 @@
       "originalText": "江南新復，民生彫敝，有司招徠撫恤之。",
       "modernChinese": "江南刚被收复，民生凋敝，地方官应招徕并抚恤居民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_031": {
@@ -2172,7 +2172,7 @@
       "originalText": "允曾國籓議，仍以安慶為省治，設長江水師提督，駐蕪湖。",
       "modernChinese": "同意曾国藩建议，仍以安庆为省治，并设驻芜湖的长江水师提督。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_002": {
@@ -2182,7 +2182,7 @@
       "originalText": "定考試軍機章京例。",
       "modernChinese": "制定军机章京的考试规则。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_013": {
@@ -2192,7 +2192,7 @@
       "originalText": "尊皇貴太妃為康慈皇太后。",
       "modernChinese": "尊皇贵太妃为康慈皇太后。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_018": {
@@ -2202,7 +2202,7 @@
       "originalText": "京師米貴，開五城飯廠，並撥倉穀制錢賑固安六州縣飢民。",
       "modernChinese": "京师米价上涨，在五城开设饭厂，同时拨出仓粮和制钱救济固安等六州县饥民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_027": {
@@ -2212,7 +2212,7 @@
       "originalText": "懿旨以物力維艱，誡內務府，宮闈器用，力行節儉。",
       "modernChinese": "太后谕旨指出物力艰难，要求内务府对宫中器用厉行节俭。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q412-QG_006": {
@@ -2222,7 +2222,7 @@
       "originalText": "咸豐初，廣西盜起，張亮基巡撫湖南，禮闢不就。林翼敦勸之，乃出。",
       "modernChinese": "咸丰初年广西发生起事，张亮基任湖南巡抚，礼聘左宗棠未果；胡林翼劝说后，左宗棠出山。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_007": {
@@ -2232,7 +2232,7 @@
       "originalText": "命恭親王奕訢在軍機處行走。",
       "modernChinese": "命恭亲王奕訢在军机处办事。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_021": {
@@ -2242,7 +2242,7 @@
       "originalText": "胡林翼奏漕糧積弊，請改章徵收，以濟軍需，從之。",
       "modernChinese": "胡林翼上奏漕粮积弊，请求改变征收章程以补军需，朝廷同意。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_030": {
@@ -2252,7 +2252,7 @@
       "originalText": "命六部、九卿再議何桂清罪。",
       "modernChinese": "命六部及九卿重新议定何桂清的罪责。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_010": {
@@ -2262,7 +2262,7 @@
       "originalText": "撥內庫銀三十萬兩解赴勝保軍營。",
       "modernChinese": "从内库拨出三十万两银送往胜保军营。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_011": {
@@ -2272,7 +2272,7 @@
       "originalText": "鄉賢鉅典，非可以捐納得之。",
       "modernChinese": "入祀乡贤是重大礼典，不能通过捐钱取得。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_036": {
@@ -2282,7 +2282,7 @@
       "originalText": "裁江北釐金。復兩淮鹺務。",
       "modernChinese": "裁撤江北厘金，恢复两淮盐务。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_037": {
@@ -2292,7 +2292,7 @@
       "originalText": "晉封曾國籓一等候；曾國荃一等伯，加太子少保銜。",
       "modernChinese": "晋封曾国藩一等侯、曾国荃一等伯，并加曾国荃太子少保衔。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q2-QG_029": {
@@ -2300,9 +2300,9 @@
       "sourceId": "Q2",
       "locator": "同治元年六月；检索句：詔難民陷賊來歸者，概予免罪。",
       "originalText": "詔難民陷賊來歸者，概予免罪。",
-      "modernChinese": "下令对曾陷于敌方控制区而归来的难民一律免罪。",
+      "modernChinese": "下诏，陷入叛军控制区后归来的难民，一律免罪。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     },
     "Q-QG_015": {
@@ -2312,7 +2312,7 @@
       "originalText": "發內帑十萬兩續賑直隸、山東災民。",
       "modernChinese": "从内帑拨十万两银继续救济直隶、山东灾民。",
       "verification": "text_checked",
-      "notes": "据公开电子本节选；只支持所引事实，不独立证明前因后果或公历换算。",
+      "notes": "",
       "kind": "excerpt"
     }
   },
