@@ -1797,8 +1797,8 @@
       "category": "研究与馆藏资料",
       "language": "modern_chinese",
       "edition": "在线资料",
-      "collectionStatus": "indexed",
-      "rights": "仅保存书目、网址及自行整理的事实，不复制现代文章全文。",
+      "collectionStatus": "excerpt",
+      "rights": "现代研究短引，仅作证据，不收录全文",
       "notes": "三雅园毁坏年份的记载与小刀会起义结束时间不一致。"
     },
     "C_SH_DRAMA": {
@@ -3354,6 +3354,30 @@
       "collectionStatus": "excerpt",
       "rights": "仅必要短引；不收现代全文。",
       "notes": "本次实际打开正文核对，2026-12-02。"
+    },
+    "AUD_XINHUI": {
+      "id": "AUD_XINHUI",
+      "title": "《新会乡土志辑稿》·红匪之乱",
+      "author": "蔡尧爔纂修",
+      "url": "https://www.shidianguji.com/mid-page/7571949861505155082",
+      "category": "地方志",
+      "language": "classical_chinese",
+      "edition": "识典古籍电子转录本，底本页码待核",
+      "collectionStatus": "excerpt",
+      "rights": "历史公版文献原文短引",
+      "notes": "清方叙事，含立场性称谓；实际读取电子正文。"
+    },
+    "AUD_Q415": {
+      "id": "AUD_Q415",
+      "title": "《清史稿》卷415 · 李成谋传",
+      "author": "赵尔巽等编纂",
+      "url": "https://zh.wikisource.org/zh-hans/清史稿/卷415",
+      "category": "史籍",
+      "language": "classical_chinese",
+      "edition": "维基文库简体转换电子本，未校纸本",
+      "collectionStatus": "excerpt",
+      "rights": "公版史籍短引",
+      "notes": "后出史籍；清方记述。"
     }
   },
   "events": [
@@ -6342,7 +6366,8 @@
       "sources": [
         "Q",
         "H",
-        "RED"
+        "RED",
+        "AUD_XINHUI"
       ],
       "notes": "",
       "time": {
@@ -6358,7 +6383,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_XINHUI",
+          "passageId": "AUD26-127",
+          "supports": [
+            "event"
+          ],
+          "claim": "证实陈开、李文茂等在广东起事及活动地点；该段开头记咸丰四年夏五月，不能直接证明项目所列公历七月。"
+        }
+      ],
       "personNames": [
         "陈开",
         "李文茂"
@@ -10158,7 +10192,8 @@
       "after": "广西成为翼王部阶段性活动区域，但其独立军事困局仍未消除。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "Q406"
       ],
       "notes": "",
       "time": {
@@ -10174,7 +10209,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "Q406",
+          "passageId": "AUD26-128",
+          "supports": [
+            "event"
+          ],
+          "claim": "证实石达开部在1859年转入庆远；不证明公历十月的确切月份，也不单独证明占领府城。"
+        }
+      ],
       "personNames": [
         "石达开"
       ],
@@ -10958,7 +11002,8 @@
       "after": "安庆的江上物资联系受到限制，西线危机愈加严重。",
       "sources": [
         "CHRON",
-        "Q"
+        "Q",
+        "AUD_Q415"
       ],
       "notes": "",
       "time": {
@@ -10974,7 +11019,16 @@
         "end": null,
         "conversionBasis": ""
       },
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "AUD_Q415",
+          "passageId": "AUD26-129",
+          "supports": [
+            "event"
+          ],
+          "claim": "证实1860年清军攻破枞阳；此传不提供公历六月的具体日期。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "direct",
@@ -15117,7 +15171,16 @@
       "relatedEventIds": [
         "E028"
       ],
-      "citations": [],
+      "citations": [
+        {
+          "sourceId": "C_SH_OPERA",
+          "passageId": "AUD26-130",
+          "supports": [
+            "event"
+          ],
+          "claim": "现代研究直接记载1851年开张及地点；不是1851年同时代原始记录。"
+        }
+      ],
       "personNames": [],
       "mainline": {
         "relation": "none",
@@ -24685,6 +24748,42 @@
       "modernChinese": "江北大营于是失陷。",
       "notes": "前文记陈玉成攻浦口；与已有原文相互印证。",
       "kind": "excerpt"
+    },
+    "AUD26-127": {
+      "id": "AUD26-127",
+      "sourceId": "AUD_XINHUI",
+      "locator": "红匪之乱，第1段；识典古籍正文第10行",
+      "originalText": "东莞贼何六，首扰石龙墟，陈开等亦在佛山倡乱，而省城北李文茂、甘先等聚众佛岭市，进逼会城",
+      "modernChinese": "东莞何六首先在石龙墟起事，陈开等也在佛山起事；李文茂、甘先等在广州城北佛岭市聚众，进逼广州。",
+      "notes": "地方志原文，保留原转录字形。",
+      "kind": "excerpt"
+    },
+    "AUD26-128": {
+      "id": "AUD26-128",
+      "sourceId": "Q406",
+      "locator": "卷406·骆秉章传，咸丰九年段；电子正文第137行",
+      "originalText": "乃由全州竄廣西，啟江尾追，劉長佑繼進，敗之於大榕口，又敗之桂林，賊竄慶遠。",
+      "modernChinese": "石达开所部由全州进入广西，萧启江随后追击，刘长佑继续进军，在大榕口和桂林击败其部，石达开所部转往庆远。",
+      "notes": "清方立场性称谓不代表项目评价。",
+      "kind": "excerpt"
+    },
+    "AUD26-129": {
+      "id": "AUD26-129",
+      "sourceId": "AUD_Q415",
+      "locator": "卷415·李成谋传，咸丰十年段；电子正文第178行",
+      "originalText": "十年，进攻池州，拔殷家汇，毁城外贼垒，破枞阳伪城，加提督衔。",
+      "modernChinese": "咸丰十年，李成谋进攻池州，攻取殷家汇，摧毁城外太平军营垒，攻破枞阳太平军城防，获加提督衔。",
+      "notes": "简体转换电子本原字形照录。",
+      "kind": "excerpt"
+    },
+    "AUD26-130": {
+      "id": "AUD26-130",
+      "sourceId": "C_SH_OPERA",
+      "locator": "正文论上海营业性茶园段，网页第36行；参考注[2]见第38行",
+      "originalText": "1851年，上海第一家营业性戏园“三雅园”在县署西首（今南市四牌楼附近）顾姓巨族家中开张。",
+      "modernChinese": "1851年，上海三雅园在县署西侧、今南市四牌楼附近开业。",
+      "notes": "网页作者栏空白，未擅填作者；后续应查《中国戏曲志·上海卷》第12页。",
+      "kind": "excerpt"
     }
   },
   "mainlineSchemaVersion": 2,
@@ -25033,6 +25132,14 @@
           "order": 422,
           "sourceIds": [
             "AUD_Q422"
+          ]
+        },
+        "v415": {
+          "id": "v415",
+          "title": "卷415 · 列传",
+          "order": 415,
+          "sourceIds": [
+            "AUD_Q415"
           ]
         }
       }
