@@ -203,11 +203,6 @@ main.detail-closed{--right-width:0px}
 }
 .panel-heading:hover{background:#2E4038}
 .panel-heading h2{font-size:var(--fs-4);letter-spacing:.08em;color:#F2F0E6}
-.panel-close{
-  min-width:26px;min-height:26px;padding:0;border-color:transparent;background:transparent;
-  color:#E4DCC6;font-size:var(--fs-5);line-height:1;
-}
-.panel-close:hover{background:rgba(255,255,255,.12);border-color:rgba(242,240,230,.3)}
 
 /* 收起态：内容先撤掉，标题条随列宽一起被 overflow 裁进球笼，不再留竖条 */
 .sidebar.collapsed>:not(.panel-heading){display:none!important}
@@ -1076,11 +1071,9 @@ main.chronicle-closed{--left-width:0px}
 .event-sidebar .panel-heading{cursor:default;gap:6px}
 .event-sidebar .panel-heading:hover{background:var(--green)}
 .event-sidebar .panel-heading h2{margin:0;flex:1;letter-spacing:.03em}
-.event-sidebar[data-page=detail] .panel-heading h2{text-align:center;font-size:var(--fs-3);font-weight:500}
+.event-sidebar[data-page=detail] .panel-heading h2{text-align:right;font-size:var(--fs-3);font-weight:500}
 .event-back{display:inline-flex;align-items:center;gap:5px;min-height:28px;padding:2px 4px;border:0;background:transparent;color:#f2e6cb;font-size:var(--fs-2);white-space:nowrap}
-.event-back span{font-size:23px;line-height:1}
 .event-back:hover{color:#fff;background:#ffffff12}
-.event-sidebar .panel-close{flex:none;margin-left:auto}
 .event-page{display:flex;flex:1;flex-direction:column;min-width:0;min-height:0;overflow:hidden}
 .event-sidebar .event-row>div strong>.event-tags{display:inline-flex;margin-left:5px;vertical-align:middle}
 .event-sidebar .event-row>div strong>.event-tags:empty{display:none}
