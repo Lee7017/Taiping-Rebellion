@@ -113,13 +113,10 @@
   l1.addEventListener('click',e=>{const b=e.target.closest('[data-lens]');if(!b)return;
    if(b.dataset.sub)buildL2(b.dataset.sub);else{closePop();pickAll();}});
 
-  /* 二级仍是悬停出三级，但只做「展开」，不做「收起／换列」：
-     三级已经在场时不再重建，指针划过哪一行只更新待生效的势力。 */
+  /* 悬停只展开三级，不修改已点击或当前生效的势力。
+     指针经过其他行时，不能覆盖用户明确选择的筛选值。 */
   l2.addEventListener('pointermove',e=>{
-   if(cur2!=='main')return;
-   const b=e.target.closest('[data-fac]');
-   if(!b)return;
-   pendingFac=b.dataset.fac||'';
+   if(cur2!=='main'||!e.target.closest('[data-fac]'))return;
    buildL3();
   },true);
   l2.addEventListener('click',e=>{
